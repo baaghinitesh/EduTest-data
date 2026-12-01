@@ -132,3 +132,41 @@ def publish_test(test_data, file_path):
     except Exception as e:
         print(f"  [Publish] ❌ Failed: {e}")
         return False
+
+
+def publish_material(material_data, file_path):
+    """
+    Publish one generated note, formula, or resource to the PrepGuide Lite server.
+    Returns True on success, False on failure (never raises except RunTimeoutError).
+    """
+    if not _configured():
+        print("  [Publish] Server credentials not set — skipping (content on CDN only)")
+        return False
+
+    try:
+        token = _get_token()
+    except RunTimeoutError:
+        raise
+    except Exception as e:
+        print(f"  [Publish] Auth failed ({e}) — skipping server publish")
+        return False
+
+    try:
+        resp = _http_post(
+            "/api/github/publish/note",
+            {"note": material_data, "isAdmin": True},
+            token=token,
+        )
+        db_id   = resp.get("dbId", "N/A")
+        cdn_url = resp.get("cdnUrl", "")
+        kind    = material_data.get("type", "note")
+        print(f"  [Publish] ✅ MongoDB {kind} record created — dbId={db_id}")
+        if cdn_url:
+            print(f"  [Publish]    cdnUrl={cdn_url[:70]}...")
+        return True
+
+    except RunTimeoutError:
+        raise
+    except Exception as e:
+        print(f"  [Publish] ❌ Material publish failed: {e}")
+        return False

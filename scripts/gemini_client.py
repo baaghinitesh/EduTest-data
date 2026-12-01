@@ -369,11 +369,11 @@ def research(prompt, max_tokens=1500):
     _research_seq += 1
 
     attempts = lite_rotated + primary_rotated + [
-        ("mistral", "MISTRAL_API_KEY", "mistral-small-latest", "research_mistral"),
         ("groq", "GROQ_API_KEY",  GROQ_GEN_PRIMARY, "research_groq1_oss"),
         ("groq", "GROQ_API_KEY2", GROQ_GEN_PRIMARY, "research_groq2_oss"),
         ("groq", "GROQ_API_KEY",  GROQ_GEN_FALLBACK, "research_groq1_qwen"),
         ("groq", "GROQ_API_KEY2", GROQ_GEN_FALLBACK, "research_groq2_qwen"),
+        ("mistral", "MISTRAL_API_KEY", "mistral-small-latest", "research_mistral"),
     ]
 
     import mistral_client
@@ -421,7 +421,6 @@ def generate_questions_for_chunk(prompt, chunk_index=0, max_tokens=8192):
         ("gemini", KEY_K1, MODEL_PRIMARY, "gen_k1_38"),
         ("gemini", KEY_K2, MODEL_PRIMARY, "gen_k2_38"),
         ("gemini", KEY_K3, MODEL_PRIMARY, "gen_k3_38"),
-        ("mistral", "MISTRAL_API_KEY", "mistral-small-latest", "gen_mistral"),
         ("groq", "GROQ_API_KEY",  GROQ_GEN_PRIMARY, "gen_groq1_oss"),
         ("groq", "GROQ_API_KEY2", GROQ_GEN_PRIMARY, "gen_groq2_oss"),
     ]
@@ -432,6 +431,7 @@ def generate_questions_for_chunk(prompt, chunk_index=0, max_tokens=8192):
         ("gemini", KEY_K3, MODEL_LITE, "gen_k3_lite"),
         ("groq", "GROQ_API_KEY",  GROQ_GEN_FALLBACK, "gen_groq1_qwen"),
         ("groq", "GROQ_API_KEY2", GROQ_GEN_FALLBACK, "gen_groq2_qwen"),
+        ("mistral", "MISTRAL_API_KEY", "mistral-small-latest", "gen_mistral"),
     ]
 
     def is_set(key_env):
@@ -541,3 +541,80 @@ def structure_with_flash(prompt, max_tokens=8192):
             print(f"  [StructureFlash] {tracker} failed ({e}) — trying next")
 
     raise GeminiError("Flash structuring failed on all keys (3.5-Flash-Lite + 3.8-Flash)")
+
+
+def generate_material_content(system_prompt, user_prompt, expect_json=False, max_tokens=4096):
+    """
+    Unified multi-provider text/JSON generator for Notes, Formulas, and Study Resources.
+    Rotates across free daily Gemini keys + Groq before falling back to Mistral (monthly quota).
+    """
+    global _research_seq
+    check_budget("generate_material_content")
+    import groq_client
+    import mistral_client
+
+    lite_keys = [
+        ("gemini", KEY_K1, MODEL_LITE, "mat_k1_lite"),
+        ("gemini", KEY_K2, MODEL_LITE, "mat_k2_lite"),
+        ("gemini", KEY_K3, MODEL_LITE, "mat_k3_lite"),
+    ]
+    shift = _research_seq % len(lite_keys)
+    _research_seq += 1
+
+    attempts = (
+        lite_keys[shift:] + lite_keys[:shift]
+        + [
+            ("groq", "GROQ_API_KEY",  GROQ_GEN_PRIMARY,  "mat_groq1_oss"),
+            ("groq", "GROQ_API_KEY2", GROQ_GEN_PRIMARY,  "mat_groq2_oss"),
+            ("groq", "GROQ_API_KEY",  GROQ_GEN_FALLBACK, "mat_groq1_qwen"),
+            ("groq", "GROQ_API_KEY2", GROQ_GEN_FALLBACK, "mat_groq2_qwen"),
+            ("gemini", KEY_K1, MODEL_PRIMARY, "mat_k1_38"),
+            ("gemini", KEY_K2, MODEL_PRIMARY, "mat_k2_38"),
+            ("gemini", KEY_K3, MODEL_PRIMARY, "mat_k3_38"),
+            ("mistral", "MISTRAL_API_KEY", "mistral-small-latest", "mat_mistral"),
+        ]
+    )
+
+    combined_prompt = f"{system_prompt}\n\n{user_prompt}".strip()
+    for client_type, key_env, model, label in attempts:
+        check_budget(f"material/{label}")
+        if not os.environ.get(key_env, "").strip():
+            continue
+        try:
+            if client_type == "gemini":
+                if not _model_available(key_env, model):
+                    continue
+                res = _call(model, label, key_env, combined_prompt, expect_json, max_tokens)
+                if res:
+                    print(f"  [MaterialGen] ✅ {label} ({model})")
+                    return res
+            elif client_type == "groq":
+                if not groq_client.is_model_available(key_env, model):
+                    continue
+                text = groq_client._call_one(
+                    key_env, system_prompt, user_prompt,
+                    max_tokens=min(max_tokens, 6000), model=model, expect_json=expect_json
+                )
+                res = groq_client._extract_json(text) if expect_json else text
+                if res:
+                    print(f"  [MaterialGen] ✅ {label} ({model})")
+                    return res
+            elif client_type == "mistral":
+                if not mistral_client.available():
+                    continue
+                res = mistral_client._call(
+                    system_prompt, user_prompt, expect_json=expect_json, max_tokens=max_tokens, model=model
+                )
+                if res:
+                    print(f"  [MaterialGen] ✅ {label} ({model})")
+                    return res
+        except RunTimeoutError:
+            raise
+        except (GeminiQuotaError, mistral_client.MistralQuotaError) as e:
+            print(f"  [MaterialGen] {label} quota/unavailable: {str(e)[:100]}")
+        except Exception as e:
+            print(f"  [MaterialGen] {label} failed: {str(e)[:100]}")
+
+    if all_keys_exhausted():
+        raise GeminiQuotaError("All keys exhausted during material generation")
+    raise GeminiError("Material generation failed across all available providers")

@@ -99,7 +99,7 @@ def _cdn(path):
 def _slug(title, uid):
     s = re.sub(r"[^a-z0-9\s-]", "", title.lower())
     s = re.sub(r"\s+", "-", s.strip())
-    s = re.sub(r"-+", "-", s)[:55]
+    s = re.sub(r"-+", "-", s).strip("-")[:50]
     return f"{s}-{uid.split('-')[0]}"
 
 def _admin_path(folder, uid, title, class_slug):
@@ -118,6 +118,12 @@ def _save_and_publish(path, data):
     """Save to CDN path AND publish to MongoDB. Only called for COMPLETE tests."""
     _save(path, data)
     publish_to_server.publish_test(data, path)
+
+
+def _save_and_publish_material(path, data):
+    """Save a Note / Formula / Study Resource to CDN path AND publish to MongoDB."""
+    _save(path, data)
+    publish_to_server.publish_material(data, path)
 
 def _save_draft(draft_path, data):
     """
@@ -175,12 +181,19 @@ def _validate_q(raw, idx, marks, neg_val, neg_marking, subj_slug):
     diff = raw.get("difficulty", "medium").lower()
     if diff not in ("easy", "medium", "hard"):
         diff = "medium"
+    explanation = str(raw.get("explanation", "")).strip()
+    if not explanation:
+        correct_opt = next((o for o in validated if o["isCorrect"]), None)
+        if correct_opt and correct_opt.get("explanation"):
+            explanation = correct_opt["explanation"]
+        elif correct_opt:
+            explanation = f"Correct option is {correct_opt['letter']}: {correct_opt['text']}."
     return {
         "id": qid, "order": idx + 1,
         "question":    str(raw.get("question", f"Question {idx+1}")).strip(),
         "type":        "mcq", "options": validated,
         "answer":      "", "alternateAnswers": [],
-        "explanation": str(raw.get("explanation", "")).strip(),
+        "explanation": explanation,
         "hint":        str(raw.get("hint", "")).strip(),
         "marks":       marks,
         "negativeMark":    neg_val if neg_marking else 0,
@@ -521,28 +534,42 @@ def _structure_one_chunk(raw_text, exam_name, subject_name):
 
 # ── Core iterator ─────────────────────────────────────────────────────────────
 
+def _norm_stem(q_text):
+    """Normalise a question stem for duplicate detection across chunks."""
+    s = re.sub(r"[^a-z0-9\s]", "", str(q_text or "").lower())
+    return " ".join(s.split())
+
+
+def _is_duplicate_q(cand_q, seen_stems):
+    """Return True if cand_q substantially duplicates an already-collected question."""
+    stem = _norm_stem(cand_q.get("question", ""))
+    if not stem or len(stem) < 12:
+        return True
+    if stem in seen_stems:
+        return True
+    # Also check prefix / high token overlap to catch minor rewordings
+    cand_words = set(stem.split())
+    for prev in seen_stems:
+        if stem[:60] == prev[:60]:
+            return True
+        prev_words = set(prev.split())
+        if cand_words and prev_words:
+            overlap = len(cand_words & prev_words) / max(len(cand_words), len(prev_words))
+            if overlap >= 0.85:
+                return True
+    return False
+
+
 def _iterate_to_target(target_count, exam_name, subject_name,
                         research_ctx, topic_str, prompt_fn, prompt_kwargs=None):
     """
     Iterate 10Q chunks until target_count questions are collected.
-    prompt_fn(count, exam_name, subject_name, research_ctx, topic_str, **prompt_kwargs)
-
-    Returns (list_of_raw_question_dicts, quota_exhausted: bool).
-      - quota_exhausted=True  → ALL API keys are exhausted; caller must stop the run
-      - quota_exhausted=False → stopped due to API glitch / structuring error (non-fatal)
-
-    The caller decides whether the partial result is acceptable.
-
-    Enhanced behaviour:
-      - Each chunk tries ALL 6 keys × 2 models before giving up (via gemini_client)
-      - Short sleep between chunks to avoid hammering rate limits
-      - On structuring failure: retries the chunk once with a fresh prompt before giving up
-      - On generation failure (non-quota): retries the chunk once before giving up
-      - Safety: max_chunks cap prevents infinite loops
+    Includes anti-repetition prompt guidance and stem deduplication across chunks.
     """
     import time as _time
 
     all_qs             = []
+    seen_stems         = []
     collected          = 0
     chunk_idx          = 0
     quota_exhausted    = False
@@ -567,6 +594,14 @@ def _iterate_to_target(target_count, exam_name, subject_name,
 
         kwargs = prompt_kwargs or {}
         prompt = prompt_fn(cnt, exam_name, subject_name, research_ctx, topic_str, **kwargs)
+        if seen_stems:
+            recent = "\n".join(f"- {s[:110]}" for s in seen_stems[-25:])
+            prompt += (
+                f"\n\nANTI-REPETITION REQUIREMENT (Chunk {chunk_num}):\n"
+                f"Do NOT repeat, reword, or test the exact same scenario/answer as any of these already-generated questions:\n"
+                f"{recent}\n"
+                f"Cover distinct subtopics, numerical values, and reasoning angles."
+            )
 
         # ── Generation step ───────────────────────────────────────────────────
         raw = None
@@ -609,11 +644,28 @@ def _iterate_to_target(target_count, exam_name, subject_name,
             break
 
         if qs:
-            all_qs.extend(qs)
-            collected += len(qs)
-            consecutive_fails = 0  # reset on success
-            print(f"    Chunk {chunk_num} → {len(qs)}Q extracted "
-                  f"(total so far: {collected}/{target_count})")
+            unique_qs = []
+            dups_skipped = 0
+            for q_item in qs:
+                if _is_duplicate_q(q_item, seen_stems):
+                    dups_skipped += 1
+                    continue
+                seen_stems.append(_norm_stem(q_item.get("question", "")))
+                unique_qs.append(q_item)
+            if dups_skipped:
+                print(f"    [Dedup] Skipped {dups_skipped} duplicate/empty question(s)")
+            if unique_qs:
+                all_qs.extend(unique_qs)
+                collected += len(unique_qs)
+                consecutive_fails = 0  # reset on success
+                print(f"    Chunk {chunk_num} → {len(unique_qs)}Q extracted "
+                      f"(total so far: {collected}/{target_count})")
+            else:
+                consecutive_fails += 1
+                print(f"    Chunk {chunk_num} yielded only duplicates (fail #{consecutive_fails})")
+                if consecutive_fails >= MAX_CONSECUTIVE:
+                    print(f"    {MAX_CONSECUTIVE} consecutive failures — stopping iteration")
+                    break
             if collected < target_count and INTER_CHUNK_SLEEP > 0:
                 try:
                     safe_sleep(INTER_CHUNK_SLEEP, "between chunks")
@@ -1710,3 +1762,312 @@ def resume_draft(draft):
         "publishedAt": payload.get("publishedAt", _now()),
     }
     return uid, final_path, entry
+
+
+# ════════════════════════════════════════════════════════════════════
+#  HIGH-QUALITY STUDY RESOURCES (NOTES, FORMULAS, STUDY LINKS)
+#  Always generated AFTER research and BEFORE tests, with no-repeat tracking.
+# ════════════════════════════════════════════════════════════════════
+
+def _extract_class_number(topic_info):
+    if topic_info.get("type") != "school":
+        return 0
+    topics_data = topic_picker.load_topics(topic_info["classSlug"])
+    return (topics_data or {}).get("classNumber") or 0
+
+
+def build_note(topic_info):
+    """
+    Generate comprehensive, exam-focused study notes (HTML + LaTeX) using
+    the cached/fresh subject research first, then save + publish to MongoDB.
+    """
+    class_slug   = topic_info["classSlug"]
+    board        = topic_info.get("board", "Competitive")
+    subj_slug    = topic_info["subjectSlug"]
+    subj_name    = topic_info["subjectName"]
+    chapter      = topic_info["chapter"]
+    topic        = topic_info["topic"]
+    exam_name    = _exam_name(class_slug)
+    is_school    = topic_info.get("type", "competitive") == "school"
+    class_number = _extract_class_number(topic_info)
+
+    uid   = _make_id()
+    title = f"{subj_name} — {topic} | Complete Notes"
+
+    print(f"\n  [Note] Researching & building: {title}")
+    research_ctx = _get_research(
+        class_slug, subj_slug, subj_name, chapter, exam_name,
+        is_school_exam=is_school, class_number=class_number or None
+    )
+
+    system_prompt = (
+        f"You are a senior {exam_name} subject author specialising in {subj_name}. "
+        "Write crystal-clear, high-yield, exam-accurate HTML study notes. "
+        "Output ONLY clean HTML (no ```html fences, no <html>/<body> wrapper)."
+    )
+    user_prompt = (
+        f"EXAM RESEARCH CONTEXT:\n{research_ctx}\n\n"
+        f"TASK: Write comprehensive, high-yield study notes for {exam_name}.\n"
+        f"Subject: {subj_name} | Chapter: {chapter} | Topic: {topic}\n"
+        f"Target length: 1200-1800 words.\n"
+        "Required HTML sections:\n"
+        f"<h2>{topic} — Complete Revision Notes</h2>\n"
+        "<h3>1. Core Concept &amp; Definition</h3> (clear conceptual foundation)\n"
+        "<h3>2. High-Yield Mechanisms, Laws &amp; Classifications</h3> (use <ul><li>, <strong>, and <table> where comparisons apply)\n"
+        "<h3>3. Key Formulas, Normal Values &amp; Worked Examples</h3> (use <code> or $...$ LaTeX cleanly)\n"
+        "<h3>4. Common Exam Traps &amp; Misconceptions</h3> (specific distractors students miss)\n"
+        "<h3>5. Quick Revision Summary &amp; Memory Aids</h3>\n"
+        "Ensure factual precision and zero generic filler."
+    )
+
+    content = gemini_client.generate_material_content(
+        system_prompt, user_prompt, expect_json=False, max_tokens=4096
+    )
+    content = re.sub(r"^```(?:html)?\s*|\s*```$", "", str(content or "").strip(), flags=re.IGNORECASE).strip()
+    if len(content) < 500:
+        raise GeminiError(f"Generated note too short ({len(content)} chars)")
+
+    payload = {
+        "id": uid,
+        "title": title,
+        "description": f"Comprehensive exam-focused notes on {topic} ({subj_name}) for {exam_name}.",
+        "type": "note",
+        "board": board,
+        "classSlug": class_slug,
+        "classNumber": class_number,
+        "subject": subj_slug,
+        "subjects": [subj_slug],
+        "chapter": chapter,
+        "topic": topic,
+        "tags": _tags(class_slug, subj_slug, chapter, topic, "notes"),
+        "createdBy": "admin",
+        "createdByName": "PrepGuide Lite Admin",
+        "publishedAt": _now(),
+        "isPublic": True,
+        "isPublished": True,
+        "isAdmin": True,
+        "content": content,
+        "imageUrls": [],
+    }
+    path = _admin_path("notes", uid, title, class_slug)
+    _save_and_publish_material(path, payload)
+
+    entry = {
+        "id": uid, "type": "note", "title": title,
+        "description": payload["description"],
+        "subject": subj_slug, "subjects": [subj_slug],
+        "board": board, "classSlug": class_slug, "classNumber": class_number,
+        "chapter": chapter, "topic": topic,
+        "author": "PrepGuide Lite Admin", "authorId": "admin", "isAdmin": True,
+        "tags": payload["tags"], "cdnUrl": _cdn(path), "path": path,
+        "publishedAt": payload["publishedAt"],
+    }
+    return uid, path, entry
+
+
+def build_formula(topic_info):
+    """
+    Generate a high-yield Formula / Quick Reference Sheet (matching FormulaViewer schema:
+    latex, variables, content HTML, difficulty, category) after researching the subject.
+    """
+    class_slug   = topic_info["classSlug"]
+    board        = topic_info.get("board", "Competitive")
+    subj_slug    = topic_info["subjectSlug"]
+    subj_name    = topic_info["subjectName"]
+    chapter      = topic_info["chapter"]
+    topic        = topic_info["topic"]
+    exam_name    = _exam_name(class_slug)
+    is_school    = topic_info.get("type", "competitive") == "school"
+    class_number = _extract_class_number(topic_info)
+
+    uid   = _make_id()
+    title = f"{subj_name} — {topic} | Formula & Quick Reference"
+
+    print(f"\n  [Formula] Researching & building: {title}")
+    research_ctx = _get_research(
+        class_slug, subj_slug, subj_name, chapter, exam_name,
+        is_school_exam=is_school, class_number=class_number or None
+    )
+
+    system_prompt = (
+        f"You are an expert {exam_name} educator in {subj_name}. "
+        "Output ONLY a valid JSON object matching the exact schema — no markdown fences."
+    )
+    user_prompt = (
+        f"EXAM RESEARCH CONTEXT:\n{research_ctx}\n\n"
+        f"TASK: Create a high-yield Formula & Quick-Reference sheet for {topic} ({subj_name}, {exam_name}).\n"
+        "Return ONLY this JSON object:\n"
+        "{\n"
+        '  "latex": "Primary KaTeX expression or key rule/relation (no surrounding $$, valid KaTeX; e.g. \\\\text{MAP} = \\\\frac{\\\\text{SBP} + 2(\\\\text{DBP})}{3} or core equation)",\n'
+        '  "difficulty": "Basic | Intermediate | Advanced",\n'
+        '  "category": "Short subject/domain category",\n'
+        '  "variables": [\n'
+        '    {"symbol": "sym", "meaning": "what it represents", "unit": "unit or range"}\n'
+        '  ],\n'
+        '  "content": "<h2>...</h2><h3>Key Formulas &amp; Reference Values</h3>...<ul><li>...</li></ul><h3>Mnemonics &amp; Shortcuts</h3>...<h3>Worked Example &amp; Traps</h3>..."\n'
+        "}\n"
+        "Include 3-6 entries in variables and rich, exam-accurate HTML in content (400-800 words)."
+    )
+
+    res = gemini_client.generate_material_content(
+        system_prompt, user_prompt, expect_json=True, max_tokens=3072
+    )
+    if not isinstance(res, dict):
+        raise GeminiError("Formula generator returned non-dict JSON")
+
+    content = str(res.get("content", "")).strip()
+    latex   = str(res.get("latex", "")).strip()
+    variables = res.get("variables", [])
+    if not isinstance(variables, list):
+        variables = []
+    if len(content) < 200 and not latex:
+        raise GeminiError("Formula sheet content too short")
+
+    diff = str(res.get("difficulty", "Intermediate")).strip()
+    if diff not in ("Basic", "Intermediate", "Advanced"):
+        diff = "Intermediate"
+
+    payload = {
+        "id": uid,
+        "title": title,
+        "description": f"High-yield formulas, reference values & mnemonics for {topic} ({exam_name}).",
+        "type": "formula",
+        "board": board,
+        "classSlug": class_slug,
+        "classNumber": class_number,
+        "subject": subj_slug,
+        "subjects": [subj_slug],
+        "chapter": chapter,
+        "topic": topic,
+        "latex": latex,
+        "variables": variables[:10],
+        "difficulty": diff,
+        "category": str(res.get("category", subj_name)).strip() or subj_name,
+        "tags": _tags(class_slug, subj_slug, chapter, topic, "formula"),
+        "createdBy": "admin",
+        "createdByName": "PrepGuide Lite Admin",
+        "publishedAt": _now(),
+        "isPublic": True,
+        "isPublished": True,
+        "isAdmin": True,
+        "content": content,
+        "imageUrls": [],
+    }
+    path = _admin_path("formulas", uid, title, class_slug)
+    _save_and_publish_material(path, payload)
+
+    entry = {
+        "id": uid, "type": "formula", "title": title,
+        "description": payload["description"],
+        "subject": subj_slug, "subjects": [subj_slug],
+        "board": board, "classSlug": class_slug, "classNumber": class_number,
+        "chapter": chapter, "topic": topic,
+        "author": "PrepGuide Lite Admin", "authorId": "admin", "isAdmin": True,
+        "tags": payload["tags"], "cdnUrl": _cdn(path), "path": path,
+        "publishedAt": payload["publishedAt"],
+    }
+    return uid, path, entry
+
+
+def build_resource(topic_info):
+    """
+    Generate a curated Study Resource Guide (structured HTML + real authoritative reference links).
+    Uses type='link' (with content + links) so it passes Material schema and renders in the Resources tab.
+    """
+    class_slug   = topic_info["classSlug"]
+    board        = topic_info.get("board", "Competitive")
+    subj_slug    = topic_info["subjectSlug"]
+    subj_name    = topic_info["subjectName"]
+    chapter      = topic_info["chapter"]
+    topic        = topic_info["topic"]
+    exam_name    = _exam_name(class_slug)
+    is_school    = topic_info.get("type", "competitive") == "school"
+    class_number = _extract_class_number(topic_info)
+
+    uid   = _make_id()
+    title = f"{subj_name} — {topic} | Study Resources"
+
+    print(f"\n  [Resource] Researching & building: {title}")
+    research_ctx = _get_research(
+        class_slug, subj_slug, subj_name, chapter, exam_name,
+        is_school_exam=is_school, class_number=class_number or None
+    )
+
+    system_prompt = (
+        f"You are an expert {exam_name} academic mentor in {subj_name}. "
+        "Output ONLY a valid JSON object matching the exact schema — no markdown fences."
+    )
+    user_prompt = (
+        f"EXAM RESEARCH CONTEXT:\n{research_ctx}\n\n"
+        f"TASK: Create a curated Study Resource Guide for {topic} ({subj_name}, {exam_name}).\n"
+        "Return ONLY this JSON object:\n"
+        "{\n"
+        '  "content": "<h2>Study Guide: ...</h2><h3>Recommended Study Strategy</h3>...<h3>Textbook &amp; Syllabus Checklist</h3>...<h3>Practice Focus</h3>...",\n'
+        '  "links": [\n'
+        '    {"title": "Descriptive title", "url": "https://...", "type": "article"}\n'
+        "  ]\n"
+        "}\n"
+        "Requirements:\n"
+        "- content must be rich, actionable HTML (300-600 words)\n"
+        "- links must contain 3-5 REAL, reputable, publicly accessible educational URLs "
+        "(e.g. ncert.nic.in, en.wikipedia.org, ncbi.nlm.nih.gov/books, khanacademy.org, libretexts.org, openstax.org — NEVER invent fake URLs)."
+    )
+
+    res = gemini_client.generate_material_content(
+        system_prompt, user_prompt, expect_json=True, max_tokens=2500
+    )
+    if not isinstance(res, dict):
+        raise GeminiError("Resource generator returned non-dict JSON")
+
+    content = str(res.get("content", "")).strip()
+    raw_links = res.get("links", [])
+    links = []
+    if isinstance(raw_links, list):
+        for item in raw_links[:6]:
+            if isinstance(item, dict) and str(item.get("url", "")).startswith("http"):
+                links.append({
+                    "title": str(item.get("title", "Reference")).strip(),
+                    "url":   str(item["url"]).strip(),
+                    "type":  str(item.get("type", "article")).strip(),
+                })
+
+    if len(content) < 150:
+        raise GeminiError("Resource guide content too short")
+
+    payload = {
+        "id": uid,
+        "title": title,
+        "description": f"Curated study strategy & reference links for {topic} ({subj_name}).",
+        "type": "link",
+        "board": board,
+        "classSlug": class_slug,
+        "classNumber": class_number,
+        "subject": subj_slug,
+        "subjects": [subj_slug],
+        "chapter": chapter,
+        "topic": topic,
+        "links": links,
+        "tags": _tags(class_slug, subj_slug, chapter, topic, "resources"),
+        "createdBy": "admin",
+        "createdByName": "PrepGuide Lite Admin",
+        "publishedAt": _now(),
+        "isPublic": True,
+        "isPublished": True,
+        "isAdmin": True,
+        "content": content,
+        "imageUrls": [],
+    }
+    path = _admin_path("resources", uid, title, class_slug)
+    _save_and_publish_material(path, payload)
+
+    entry = {
+        "id": uid, "type": "link", "title": title,
+        "description": payload["description"],
+        "subject": subj_slug, "subjects": [subj_slug],
+        "board": board, "classSlug": class_slug, "classNumber": class_number,
+        "chapter": chapter, "topic": topic,
+        "author": "PrepGuide Lite Admin", "authorId": "admin", "isAdmin": True,
+        "tags": payload["tags"], "cdnUrl": _cdn(path), "path": path,
+        "publishedAt": payload["publishedAt"],
+    }
+    return uid, path, entry

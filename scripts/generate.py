@@ -341,7 +341,57 @@ def run_subject(class_slug):
         return None
 
 
-def _print_final_report(generated, failed):
+def _generate_resources_first(class_slug, preferred_topic=None):
+    """
+    Create high-quality, non-repeating Note, Formula, and Study Resource BEFORE
+    generating tests for `class_slug`. Each resource type is independently tracked
+    in state.json (`generated_notes`, `generated_formulas`, `generated_resources`)
+    so topics never repeat within a cycle.
+    """
+    if os.environ.get("GENERATE_RESOURCES", "true").strip().lower() in ("0", "false", "no"):
+        return []
+
+    created = []
+    steps = [
+        ("note",     "Note",           content_builder.build_note),
+        ("formula",  "Formula Sheet",  content_builder.build_formula),
+        ("resource", "Study Resource", content_builder.build_resource),
+    ]
+    for ct, label, builder_fn in steps:
+        if is_expired():
+            print(f"  [Resources] Time budget low — skipping remaining resources")
+            break
+        try:
+            state = topic_picker.load_state()
+            # Prefer matching the upcoming test's topic if it hasn't been generated for this resource type yet
+            if (preferred_topic and
+                preferred_topic.get("classSlug") == class_slug and
+                not topic_picker._is_used(
+                    state, ct, class_slug,
+                    preferred_topic["subjectSlug"],
+                    preferred_topic["chapter"],
+                    preferred_topic["topic"],
+                )):
+                topic_info = preferred_topic
+            else:
+                topic_info, state = topic_picker.pick_topic(ct, class_slug)
+
+            print(f"  [ResourcesFirst] {label}: {topic_info['subjectName']} / {topic_info['topic']}")
+            res, err = _safe(label, builder_fn, topic_info)
+            if res:
+                uid, path, entry = res
+                topic_picker.mark_generated(state, ct, [(topic_info, uid)])
+                created.append(entry)
+            else:
+                print(f"  [ResourcesFirst] ⚠️  {label} skipped ({err}) — continuing")
+        except (AllKeysExhausted, RunTimeoutError):
+            raise
+        except Exception as e:
+            print(f"  [ResourcesFirst] ⚠️  {label} error ({e}) — continuing")
+    return created
+
+
+def _print_final_report(generated, failed, resources_generated=None):
     import gemini_client as _gc
     import groq_client   as _gq
     try:
@@ -352,11 +402,15 @@ def _print_final_report(generated, failed):
 
     eq = chr(61) * 65
     pending = draft_store.load_all_drafts()
+    res_list = resources_generated or []
     print("\n" + eq)
     print("  RUN COMPLETE")
-    print("  Published  : " + str(len(generated)) + " test(s)")
+    print("  Resources  : " + str(len(res_list)) + " item(s) (notes/formulas/links)")
+    print("  Tests Pub  : " + str(len(generated)) + " test(s)")
     print("  Failed     : " + str(failed) + " test(s)")
     print("  Drafts left: " + str(len(pending)))
+    for r in res_list:
+        print("    📚 [" + r.get("type", "note").upper() + "] " + r.get("title", ""))
     for e in generated:
         q   = e["totalQuestions"]
         tgt = e.get("targetQuestions", q)
@@ -461,6 +515,7 @@ def run():
     custom_instructions = os.environ.get("GENERATION_INSTRUCTIONS", "").strip()
 
     generated = []
+    resources_generated = []
     failed    = 0
 
     # ══════════════════════════════════════════════════════════════════
@@ -476,7 +531,7 @@ def run():
         for draft in pending_drafts:
             if is_expired():
                 print("\n  ⏱️  Time budget reached before resuming remaining drafts — stopping run")
-                _print_final_report(generated, failed)
+                _print_final_report(generated, failed, resources_generated)
                 sys.exit(0)
             print("\n" + dq)
             print("  RESUME DRAFT: " + draft["title"])
@@ -494,7 +549,7 @@ def run():
                     if _gc.all_keys_exhausted():
                         print("  🛑 Draft still partial and all keys exhausted — stopping run")
                         print("  ℹ️  No new tests started — will resume this draft next run")
-                        _print_final_report(generated, failed)
+                        _print_final_report(generated, failed, resources_generated)
                         sys.exit(0)
                     else:
                         print("  ⏳ Draft still partial (non-quota issue) — keeping draft, continuing to next draft")
@@ -502,15 +557,15 @@ def run():
 
             except RunTimeoutError as e:
                 print("\n  ⏱️  TIME BUDGET REACHED during draft resume: " + str(e))
-                _print_final_report(generated, failed)
+                _print_final_report(generated, failed, resources_generated)
                 sys.exit(0)
             except AllKeysExhausted as e:
                 print("\n  🛑 ALL API KEYS EXHAUSTED during draft resume: " + str(e))
-                _print_final_report(generated, failed)
+                _print_final_report(generated, failed, resources_generated)
                 sys.exit(0)
             except GeminiQuotaError as e:
                 print("\n  🛑 Quota exhausted during draft resume: " + str(e))
-                _print_final_report(generated, failed)
+                _print_final_report(generated, failed, resources_generated)
                 sys.exit(0)
             except Exception as e:
                 print("  ⚠️  Draft resume error (" + str(e) + ") — skipping this draft")
@@ -522,11 +577,11 @@ def run():
             import gemini_client as _gc
             if _gc.all_keys_exhausted():
                 print("\n  ⏳ " + str(len(still_pending)) + " draft(s) still pending & keys exhausted — stopping run")
-                _print_final_report(generated, failed)
+                _print_final_report(generated, failed, resources_generated)
                 sys.exit(0)
             else:
                 print("\n  ⏳ " + str(len(still_pending)) + " draft(s) still pending — no new tests this run to avoid piling drafts")
-                _print_final_report(generated, failed)
+                _print_final_report(generated, failed, resources_generated)
                 sys.exit(0)
 
         print("\n  ✅ All drafts completed — proceeding to new generation")
@@ -577,6 +632,12 @@ def run():
         print("  Exam: " + class_slug.upper() + " (" + type_label + ")")
 
         try:
+            # Step 1: Create high-quality non-repeating Resources (Note, Formula, Study Resource) FIRST
+            if attempt == 1:
+                res_items = _generate_resources_first(class_slug)
+                resources_generated.extend(res_items)
+
+            # Step 2: Create the Test (reusing warm research cache)
             entry = run_full(class_slug) if mode == "full" else run_subject(class_slug)
 
             if entry is None:
@@ -617,7 +678,7 @@ def run():
             print("  Stopping after " + str(len(generated)) + " test(s).")
             break
 
-    _print_final_report(generated, failed)
+    _print_final_report(generated, failed, resources_generated)
     # Always exit 0 — git commit step must run to save any partial content / drafts
     sys.exit(0)
 
