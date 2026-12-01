@@ -16,15 +16,15 @@
 <p>
   <strong>100% Free Public Test Creation, Question Bank &amp; Digital Notes Ecosystem Powering <a href="https://prepguide.launchyourconcept.com">PrepGuide Lite</a></strong><br/>
   <strong>1,975+ Mock Tests</strong> &amp; <strong>81,541+ MCQ/MSQ Questions</strong> across <strong>81 School Classes &amp; Competitive Exams</strong> — served worldwide on Cloudflare Pages CDN.<br/>
-  Built &amp; Maintained by <a href="https://www.launchyourconcept.com"><strong>Launch Your Concept</strong></a> · Classroom + Digital Institute: <a href="https://preppguide.com"><strong>PrepGuide Institutions</strong></a>
+  Built &amp; Maintained by <a href="https://www.launchyourconcept.com"><strong>Launch Your Concept</strong></a> · Classroom + Digital Institute: <a href="https://guidemyprep.com"><strong>Guide My Prep</strong></a>
 </p>
 
 <p>
   <a href="https://prepguide.launchyourconcept.com">
     <img src="https://img.shields.io/badge/Live_App-PrepGuide_Lite-06b6d4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live App" />
   </a>
-  <a href="https://preppguide.com">
-    <img src="https://img.shields.io/badge/Institutions-preppguide.com-f59e0b?style=for-the-badge" alt="PrepGuide Institutions" />
+  <a href="https://guidemyprep.com">
+    <img src="https://img.shields.io/badge/Coaching-guidemyprep.com-f59e0b?style=for-the-badge" alt="Guide My Prep" />
   </a>
   <a href="https://prepguidedata.launchyourconcept.com/test.json">
     <img src="https://img.shields.io/badge/CDN-Cloudflare_Pages-f38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare CDN" />
@@ -60,30 +60,64 @@
 
 ---
 
-### 2. PrepGuide Institutions — Classes 8, 9 & 10 Classroom + Digital Coaching
+### 2. Guide My Prep — New Coaching Center Opening (Behala, Kolkata)
 
 <div align="center">
-  <a href="https://preppguide.com">
-    <img src="./assets/prepguide-institutions-banner.png" alt="PrepGuide Institutions Banner" width="800" />
+  <a href="https://guidemyprep.com">
+    <img src="./assets/guide-my-prep-banner.png" alt="Guide My Prep Coaching Center Banner" width="800" />
   </a>
   <br/><br/>
-  <img src="./assets/diagrams/institutions-blended-model.png" alt="PrepGuide Institutions Blended Learning Architecture" width="800" />
+  <img src="./assets/diagrams/institutions-blended-model.png" alt="Guide My Prep Blended Learning Architecture" width="800" />
 </div>
 
 <table>
   <tr>
     <td width="220" align="center">
-      <a href="https://preppguide.com">
-        <img src="./assets/prepguide-institutions-logo.png" alt="PrepGuide Institutions Logo" width="180" />
+      <a href="https://guidemyprep.com">
+        <img src="./assets/guide-my-prep-logo.png" alt="Guide My Prep Logo" width="180" />
       </a>
     </td>
     <td>
-      <strong><a href="https://preppguide.com">PrepGuide Institutions</a></strong> pairs focused offline classroom teaching with our full digital &amp; printable study portal:<br/>
+      <strong><a href="https://guidemyprep.com">Guide My Prep</a></strong> is opening our new offline coaching center + digital study portal in Behala, Kolkata:<br/>
+      • <strong>Landmark:</strong> <strong>Besides National James School, Chowrasta</strong><br/>
+      • <strong>Address:</strong> Dr. A. K. Paul Road, Behala, near National James School, Kolkata - 700034<br/>
       • <strong>Now Opening For:</strong> <strong>Classes 8, 9 &amp; 10</strong> <em>(higher &amp; other classes opening shortly!)</em><br/>
       • <strong>Boards Covered:</strong> <strong>ICSE · CBSE · West Bengal Board (WBBSE)</strong><br/>
       • <strong>Subjects:</strong> <strong>PCMB (Physics, Chemistry, Mathematics, Biology) &amp; Computer</strong><br/>
       • <strong>Facilities:</strong> <strong>Air-Conditioned (AC) Classrooms</strong>, <strong>Highly Experienced Teachers</strong>, and a <strong>Full Digital &amp; Printable Notes Platform</strong><br/>
-      • <strong>Website &amp; Quiz:</strong> <a href="https://preppguide.com"><strong>https://preppguide.com</strong></a> · <a href="https://prepguide.launchyourconcept.com/material/prepguide-institutions-intro-readiness-quiz-9e4c7a50"><strong>Take PrepGuide Institutions Intro &amp; PCMB Quiz</strong></a>
+      • <strong>Phone:</strong> <a href="tel:+917980621001"><strong>+91 79806 21001</strong></a> · <strong>Email:</strong> <a href="mailto:guidemyprep.edu@gmail.com"><strong>guidemyprep.edu@gmail.com</strong></a><br/>
+      • <strong>Website &amp; Quiz:</strong> <a href="https://guidemyprep.com"><strong>https://guidemyprep.com</strong></a> · <a href="https://prepguide.launchyourconcept.com/material/prepguide-institutions-intro-readiness-quiz-9e4c7a50"><strong>Take Guide My Prep Intro &amp; PCMB Quiz</strong></a>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="33%" align="center">
+      <img src="./assets/guide-my-prep/outside-institute-gate.jpeg" alt="Guide My Prep Main Gate" width="250" /><br/>
+      <sub>Main Gate · Dr. A. K. Paul Road</sub>
+    </td>
+    <td width="33%" align="center">
+      <img src="./assets/guide-my-prep/beside-national-james-school%20path%20to%20our%20center.jpeg" alt="Path Beside National James School" width="250" /><br/>
+      <sub>Besides National James School, Chowrasta</sub>
+    </td>
+    <td width="34%" align="center">
+      <img src="./assets/guide-my-prep/outside-institute.jpeg" alt="Guide My Prep Coaching Center Exterior" width="250" /><br/>
+      <sub>Coaching Center Building</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center">
+      <img src="./assets/guide-my-prep/class-room1.jpeg" alt="Guide My Prep AC Classroom 1" width="250" /><br/>
+      <sub>Classroom 1</sub>
+    </td>
+    <td width="33%" align="center">
+      <img src="./assets/guide-my-prep/class-room2.jpeg" alt="Guide My Prep AC Classroom 2" width="250" /><br/>
+      <sub>Classroom 2</sub>
+    </td>
+    <td width="34%" align="center">
+      <img src="./assets/guide-my-prep/class-room3.jpeg" alt="Guide My Prep AC Classroom 3" width="250" /><br/>
+      <sub>Classroom 3</sub>
     </td>
   </tr>
 </table>
@@ -100,7 +134,7 @@
       </a>
     </td>
     <td>
-      <strong><a href="https://www.launchyourconcept.com">Launch Your Concept</a></strong> engineers, hosts, and maintains both <strong>PrepGuide Lite</strong> and <strong>PrepGuide Institutions</strong> — owning full-stack platform architecture, Cloudflare Pages CDN pipelines, in-memory question search indexing, SEO/pSEO automation, and continuous feature delivery.<br/>
+      <strong><a href="https://www.launchyourconcept.com">Launch Your Concept</a></strong> engineers, hosts, and maintains both <strong>PrepGuide Lite</strong> and <strong>Guide My Prep</strong> — owning full-stack platform architecture, Cloudflare Pages CDN pipelines, in-memory question search indexing, SEO/pSEO automation, and continuous feature delivery.<br/>
       • Website: <a href="https://www.launchyourconcept.com"><strong>https://www.launchyourconcept.com</strong></a>
     </td>
   </tr>
@@ -162,7 +196,7 @@ flowchart LR
     GitHub -->|Metadata & Slugs| Mongo["MongoDB Atlas + Express API"]
     Mongo --> Search["61,900+ Question Search Index (/api/search)"]
     Mongo --> SEO["Crawler SSR (/api/seo/render) + Dynamic Sitemap XML"]
-    CDN --> App["PrepGuide Lite App & PrepGuide Institutions Portal"]
+    CDN --> App["PrepGuide Lite App & Guide My Prep Portal"]
     Search --> App
 ```
 
@@ -173,7 +207,7 @@ flowchart LR
 | Document | Contents |
 |---|---|
 | **[CATALOG.md](./CATALOG.md)** | **Full SEO-Indexable Catalog** of all **1,975+ Tests** &amp; **81,541+ Questions** with direct practice, preview &amp; CDN JSON links |
-| **[docs/PREPGUIDE_SYSTEM_DESIGN.md](./docs/PREPGUIDE_SYSTEM_DESIGN.md)** | Complete System Design, App Walkthrough, Search Index, Crawler SSR, OG Cards &amp; PrepGuide Institutions Architecture |
+| **[docs/PREPGUIDE_SYSTEM_DESIGN.md](./docs/PREPGUIDE_SYSTEM_DESIGN.md)** | Complete System Design, App Walkthrough, Search Index, Crawler SSR, OG Cards &amp; Guide My Prep Architecture |
 | **[docs/architecture.md](./docs/architecture.md)** | Hybrid MongoDB + GitHub + Cloudflare CDN + Offline IndexedDB Architecture |
 | **[docs/github-cdn.md](./docs/github-cdn.md)** | Static JSON Publishing Schema &amp; Cloudflare CDN Delivery Reference |
 | **[docs/classes-and-exams-reference.md](./docs/classes-and-exams-reference.md)** | Full Registry of 81 School Classes &amp; Competitive Exams |
@@ -220,7 +254,7 @@ Cloudflare Pages serves every JSON file with `Access-Control-Allow-Origin: *` (c
 # CDN health check
 curl https://prepguidedata.launchyourconcept.com/test.json
 
-# PrepGuide Institutions Official Intro & PCMB Readiness Quiz
+# Guide My Prep Official Intro & PCMB Readiness Quiz
 curl https://prepguidedata.launchyourconcept.com/data/admin/cbse-class-10/tests/prepguide-institutions-intro-readiness-quiz-9e4c7a50.json
 
 # NORCET FON Infection Control & Biomedical Waste Management (70Q)
@@ -256,11 +290,11 @@ curl https://prepguidedata.launchyourconcept.com/data/admin/norcet/tests/norcet-
       <sub>Free Tests, Notes &amp; Study Engine</sub>
     </td>
     <td align="center" width="34%">
-      <a href="https://preppguide.com">
-        <img src="./assets/prepguide-institutions-logo.png" alt="PrepGuide Institutions" height="64" /><br/>
-        <strong>PrepGuide Institutions</strong>
+      <a href="https://guidemyprep.com">
+        <img src="./assets/guide-my-prep-logo.png" alt="Guide My Prep" height="64" /><br/>
+        <strong>Guide My Prep</strong>
       </a><br/>
-      <sub>Classes 8–10 · ICSE, CBSE, WBBSE · PCMB &amp; CS</sub>
+      <sub>Classes 8–10 · ICSE, CBSE, WBBSE · Behala, Kolkata</sub>
     </td>
     <td align="center" width="33%">
       <a href="https://www.launchyourconcept.com">
@@ -273,7 +307,7 @@ curl https://prepguidedata.launchyourconcept.com/data/admin/norcet/tests/norcet-
 </table>
 
 <strong><a href="https://prepguide.launchyourconcept.com">prepguide.launchyourconcept.com</a></strong> ·
-<strong><a href="https://preppguide.com">preppguide.com</a></strong> ·
+<strong><a href="https://guidemyprep.com">guidemyprep.com</a></strong> ·
 Built by <strong><a href="https://www.launchyourconcept.com">Launch Your Concept</a></strong>
 
 </div>

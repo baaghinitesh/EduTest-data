@@ -1,4 +1,4 @@
-# PrepGuide Lite & PrepGuide Institutions — Complete System Design & Product Architecture
+# PrepGuide Lite & Guide My Prep — Complete System Design & Product Architecture
 
 <div align="center">
 
@@ -15,7 +15,7 @@ The **PrepGuide Ecosystem** connects a free, nationwide digital assessment and s
 | Pillar | Platform / Brand | Mission & Audience | URL |
 |---|---|---|---|
 | **Digital Practice & Creation** | **PrepGuide Lite** | 100% free public test creator, tabbed topic-wise mock exam engine, digital notes studio, interactive formula sheets, smart search engine & live leaderboards for **Classes 1–12** (7 Boards) and **28+ Competitive Exams**. | [prepguide.launchyourconcept.com](https://prepguide.launchyourconcept.com) |
-| **Classroom + Digital Coaching** | **PrepGuide Institutions** | Opening for **Classes 8, 9 & 10** across **ICSE, CBSE, and West Bengal Board** covering **PCMB & Computer** (*higher & other classes opening shortly*) featuring **AC classrooms**, **highly experienced teachers**, and a **full digital & printable notes platform**. | [preppguide.com](https://preppguide.com) |
+| **Classroom + Digital Coaching** | **Guide My Prep** | Opening at **Dr. A. K. Paul Road, Behala (besides National James School, Chowrasta), Kolkata - 700034** for **Classes 8, 9 & 10** across **ICSE, CBSE, and West Bengal Board** covering **PCMB & Computer** (*higher & other classes opening shortly*) featuring **AC classrooms**, **highly experienced teachers**, and a **full digital & printable notes platform** (+91 79806 21001 · guidemyprep.edu@gmail.com). | [guidemyprep.com](https://guidemyprep.com) |
 | **Engineering & Maintenance** | **Launch Your Concept** | Product architecture, full-stack React + Node/Express + MongoDB development, Cloudflare Pages CDN infrastructure, SEO/pSEO automation, and continuous platform maintenance. | [www.launchyourconcept.com](https://www.launchyourconcept.com) |
 
 ---
@@ -60,10 +60,10 @@ flowchart LR
 
 ---
 
-## 4. PrepGuide Institutions — Blended Classroom + Digital Design
+## 4. Guide My Prep — Blended Classroom + Digital Design
 
 <div align="center">
-  <img src="../assets/diagrams/institutions-blended-model.png" alt="PrepGuide Institutions Blended Learning Model" width="840" />
+  <img src="../assets/diagrams/institutions-blended-model.png" alt="Guide My Prep Blended Learning Model" width="840" />
 </div>
 
 - **Target Cohorts (Phase 1 Admissions Open):** Classes **8, 9 & 10** across **ICSE**, **CBSE**, and **West Bengal Board (WBBSE)** *(higher classes & additional streams opening shortly)*.

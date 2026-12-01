@@ -1,7 +1,7 @@
 # PrepGuide Lite — Master SEO Test & Curriculum Catalog
 
 > **1,975 Open Mock Tests** and **81,541+ MCQ/MSQ Questions** indexed across **81 school classes & competitive exam categories**.
-> Live App: [prepguide.launchyourconcept.com](https://prepguide.launchyourconcept.com) · Institutions: [preppguide.com](https://preppguide.com) · Built by [Launch Your Concept](https://www.launchyourconcept.com)
+> Live App: [prepguide.launchyourconcept.com](https://prepguide.launchyourconcept.com) · Coaching Center: [guidemyprep.com](https://guidemyprep.com) · Built by [Launch Your Concept](https://www.launchyourconcept.com)
 
 ## Quick Category Index
 
