@@ -1,0 +1,2759 @@
+{
+  "id": "c2647b3c-6cc7-40b4-91b9-ff2ec33a8778",
+  "title": "CBSE CLASS 9 — Computer Science | Python Functions Scope and Modules",
+  "description": "Subject-wise test on Python Functions Scope and Modules (Computer Science) for CBSE CLASS 9. 50Q.",
+  "board": "CBSE",
+  "classSlug": "cbse-class-9",
+  "classNumber": 9,
+  "subjects": [
+    "cbse9-computer"
+  ],
+  "subject": "cbse9-computer",
+  "chapter": "Python and Web Foundations",
+  "topic": "Python Functions Scope and Modules",
+  "testType": "subject-wise",
+  "duration": 75,
+  "totalMarks": 50,
+  "passingMarks": 20,
+  "totalQuestions": 50,
+  "targetQuestions": 50,
+  "isPublic": true,
+  "isPublished": true,
+  "isAdmin": true,
+  "showCorrectAnswers": true,
+  "randomizeQuestions": false,
+  "unlimitedAttempts": true,
+  "allowedAttempts": 0,
+  "tags": [
+    "cbse9-computer",
+    "scope",
+    "python",
+    "modules",
+    "functions",
+    "foundations",
+    "cbse-class-9"
+  ],
+  "instructions": [
+    "Subject: Computer Science",
+    "Total Questions: 50",
+    "Total Marks: 50",
+    "Duration: 75 minutes",
+    "Correct answer: +1 mark",
+    "No negative marking",
+    "Topic: Python Functions Scope and Modules"
+  ],
+  "createdBy": "admin",
+  "createdByName": "PrepGuide Lite Admin",
+  "publishedAt": "2026-12-08T17:05:38.875Z",
+  "questions": [
+    {
+      "id": "q-1796749537231-09f55",
+      "order": 1,
+      "question": "Which keyword is used to define a function in Python?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "func",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": "`func` is not a valid Python keyword for defining functions."
+        },
+        {
+          "letter": "B",
+          "text": "define",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": "`define` is not a valid Python keyword for defining functions."
+        },
+        {
+          "letter": "C",
+          "text": "def",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": "The keyword `def` is used to start a function definition in Python."
+        },
+        {
+          "letter": "D",
+          "text": "function",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": "`function` is not a valid Python keyword for defining functions."
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "C"
+      ],
+      "explanation": "The keyword `def` is used to start a function definition in Python.",
+      "hint": "Think about the standard syntax for creating a function in Python.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "cbse9-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1796749537231-3f5fd",
+      "order": 2,
+      "question": "To use the functions of the module *math* without writing the module name each time, which statement is correct?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "import math as *",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": "This is invalid syntax. You cannot alias a module to `*`."
+        },
+        {
+          "letter": "B",
+          "text": "from math import *",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": "`from math import *` imports all names from the *math* module into the current namespace, allowing direct use without the prefix `math.`."
+        },
+        {
+          "letter": "C",
+          "text": "include math",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": "`include` is not a Python keyword."
+        },
+        {
+          "letter": "D",
+          "text": "using math",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": "`using` is not a Python keyword."
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "`from math import *` imports all names from the *math* module into the current namespace, allowing direct use without the prefix `math.`.",
+      "hint": "Look for the import statement that brings all contents of a module into the current scope.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "cbse9-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1796749537231-69234",
+      "order": 3,
+      "question": "In HTML, which tag is used to embed an image on a web page?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "<picture>",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": "`<picture>` is a container element for providing multiple sources for images, but `<img>` is the primary tag for embedding a single image."
+        },
+        {
+          "letter": "B",
+          "text": "<img>",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": "The `<img>` tag is the empty (self‑closing) element that embeds an image; it does not require a closing tag."
+        },
+        {
+          "letter": "C",
+          "text": "<image>",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": "`<image>` is not a standard HTML tag for embedding images in HTML documents (it is used in SVG)."
+        },
+        {
+          "letter": "D",
+          "text": "<src>",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": "`<src>` is an attribute, not a tag."
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "The `<img>` tag is the empty (self‑closing) element that embeds an image; it does not require a closing tag.",
+      "hint": "Recall the standard HTML tag for displaying images.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "cbse9-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1796749537231-236df",
+      "order": 4,
+      "question": "What will be the output of the following Python code?\n\npython\na = 17\nb = 5\nprint(a // b)",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "3.4",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": "This would be the result of standard division (`/`), not floor division."
+        },
+        {
+          "letter": "B",
+          "text": "3",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": "`//` is the floor‑division operator. `17 // 5` gives the integer part of the quotient, which is `3`."
+        },
+        {
+          "letter": "C",
+          "text": "4",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": "This would be the result of ceiling division, which is not what `//` does."
+        },
+        {
+          "letter": "D",
+          "text": "2",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": "This is incorrect; 17 divided by 5 is 3.4, so the floor is 3."
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "`//` is the floor‑division operator. `17 // 5` gives the integer part of the quotient, which is `3`.",
+      "hint": "Remember what the `//` operator does in Python.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "cbse9-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1796749537231-eb660",
+      "order": 5,
+      "question": "Consider the code below. What will be printed when it is executed?\n\npython\nx = 10\ndef demo():\n    x = 5\n    print(x)\ndemo()\nprint(x)",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "5 5",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": "The global variable `x` is not modified by the local assignment inside the function."
+        },
+        {
+          "letter": "B",
+          "text": "5 10",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": "Inside `demo()`, `x` is a local variable (value 5). Outside the function, the global `x` remains 10. Hence the two prints output 5 then 10."
+        },
+        {
+          "letter": "C",
+          "text": "10 5",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": "The first print is inside the function where `x` is 5, and the second is outside where `x` is 10."
+        },
+        {
+          "letter": "D",
+          "text": "10 10",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": "The first print is inside the function where `x` is locally set to 5."
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "Inside `demo()`, `x` is a local variable (value 5). Outside the function, the global `x` remains 10. Hence the two prints output 5 then 10.",
+      "hint": "Consider the scope of variables inside and outside the function.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "cbse9-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1796749537231-416ab",
+      "order": 6,
+      "question": "Which of the following statements correctly calls the function `sqrt()` from the *math* module after importing it with an alias `import math as m`?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "sqrt(16)",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": "This would raise a NameError because `sqrt` is not imported directly into the global namespace."
+        },
+        {
+          "letter": "B",
+          "text": "math.sqrt(16)",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": "This would raise a NameError because the module was imported as `m`, not `math`."
+        },
+        {
+          "letter": "C",
+          "text": "m.sqrt(16)",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": "The alias `m` is used to access the `sqrt` function from the `math` module."
+        },
+        {
+          "letter": "D",
+          "text": "import sqrt(16)",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": "This is syntactically incorrect; `import` is a statement, not a function call."
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "C"
+      ],
+      "explanation": "The alias `m` replaces the original module name, so the function must be called as `m.sqrt(16)`.",
+      "hint": "Remember that the alias replaces the module name in the function call.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "cbse9-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1796749537231-e5416",
+      "order": 7,
+      "question": "Assertion (A): A variable declared inside a function is local to that function. Reason (R): The `global` keyword is required to modify a variable that is defined outside the function. Which of the following is correct?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Both A and R are true and R is the correct explanation of A.",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": "R is true but it does not explain why variables are local; it explains how to access global variables."
+        },
+        {
+          "letter": "B",
+          "text": "Both A and R are true but R is not the correct explanation of A.",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": "Both statements are factually correct, but the reason (using `global`) is a separate concept from the assertion (local scope)."
+        },
+        {
+          "letter": "C",
+          "text": "A is true but R is false.",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": "R is true; the `global` keyword is indeed required to modify global variables inside a function."
+        },
+        {
+          "letter": "D",
+          "text": "A is false but R is true.",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": "A is true; variables declared inside a function are local by default."
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "Both statements are true. Statement A describes locality; Statement R explains how to access a variable outside the function, which is a different concept, so R does not explain A.",
+      "hint": "Consider if the reason directly explains why the assertion is true.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "cbse9-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1796749537231-85607",
+      "order": 8,
+      "question": "Read the following code snippet and choose the correct output:\n\ndef outer():\n    count = 0\n    def inner():\n        nonlocal count\n        count += 1\n        print(count)\n    inner()\n    inner()\nouter()",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "1 1",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": "The variable `count` is not reset between calls because it is nonlocal."
+        },
+        {
+          "letter": "B",
+          "text": "1 2",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": "The first call increments `count` to 1 and prints it. The second call increments `count` to 2 and prints it."
+        },
+        {
+          "letter": "C",
+          "text": "0 1",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": "The increment happens before the print statement."
+        },
+        {
+          "letter": "D",
+          "text": "2 2",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": "The first print occurs when `count` is 1, not 2."
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "`nonlocal` makes `count` refer to the variable in the nearest enclosing scope (`outer`). Each call to `inner()` increments it, so the prints are 1 then 2.",
+      "hint": "Track the value of `count` across multiple calls to `inner()`.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "cbse9-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1796749537231-cb5cb",
+      "order": 9,
+      "question": "A file utils.py contains the following code:\n\nvalue = 20\ndef show():\n    print(\"Value is\", value)\n\nIf another script executes the statements below, what will be the output?\n\nimport utils\nvalue = 5\nutils.show()",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Value is 5",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": "The `value` in the importing script does not affect the `value` in the `utils` module."
+        },
+        {
+          "letter": "B",
+          "text": "Value is 20",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": "The function `show()` uses the `value` variable from its own module's namespace, which is 20."
+        },
+        {
+          "letter": "C",
+          "text": "Value is 0",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": "The variable `value` is explicitly set to 20 in the module."
+        },
+        {
+          "letter": "D",
+          "text": "NameError",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": "The variable `value` exists in the `utils` module, so no error is raised."
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "`utils.show()` accesses the variable `value` defined inside the *utils* module’s namespace, which is `20`. The assignment `value = 5` in the importing script creates a separate global variable and does not affect `utils.value`.",
+      "hint": "Consider the scope of variables within different modules.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "cbse9-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1796749537231-c9e4f",
+      "order": 10,
+      "question": "Assertion (A): When a Python file is run directly, the built-in variable `__name__` is set to `\"__main__\"`. Reason (R): This allows the same file to be used both as a reusable module and as a standalone program. Which of the following is correct?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Both A and R are true and R is the correct explanation of A.",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": "The `__name__` variable being set to `\"__main__\"` when run directly is the mechanism that allows a file to behave differently when imported vs. executed directly."
+        },
+        {
+          "letter": "B",
+          "text": "Both A and R are true but R is not the correct explanation of A.",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": "R is the correct explanation of why the `__name__` variable is set to `\"__main__\"`."
+        },
+        {
+          "letter": "C",
+          "text": "A is true but R is false.",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": "R is true; this is a standard use case for the `__name__` variable."
+        },
+        {
+          "letter": "D",
+          "text": "A is false but R is true.",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": "A is true; `__name__` is set to `\"__main__\"` when the script is run directly."
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "Both statements are true and the reason directly explains the assertion; therefore option A is the right choice.",
+      "hint": "Consider the purpose of the `__name__` variable in Python.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "cbse9-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1796749537231-1eee4",
+      "order": 11,
+      "question": "What will be printed by the following program?\\n\\npython\\ndef add(a, b=10):\\n    return a + b\\nprint(add(5))\\n",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "5",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": "Incorrect: default `b` is 10."
+        },
+        {
+          "letter": "B",
+          "text": "10",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": "Incorrect: `a` is 5."
+        },
+        {
+          "letter": "C",
+          "text": "15",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": "Correct: 5 + 10 = 15."
+        },
+        {
+          "letter": "D",
+          "text": "Error",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": "No error occurs."
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "C"
+      ],
+      "explanation": "The function `add` has a default value `b = 10`. Calling `add(5)` uses `a = 5` and the default `b = 10`, so the result is `5 + 10 = 15`.",
+      "hint": "",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "cbse9-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1796749537231-6a3f2",
+      "order": 12,
+      "question": "What is printed when the following code is executed?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "12.56",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": "Correct answer"
+        },
+        {
+          "letter": "B",
+          "text": "12",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": "Incorrect because PI in calc.py is 3.14"
+        },
+        {
+          "letter": "C",
+          "text": "3.14",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": "Incorrect because area(2) is not 3.14"
+        },
+        {
+          "letter": "D",
+          "text": "Error",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": "No error occurs"
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "The function area uses the PI defined inside calc.py. Changing PI in the importing script does not affect the module’s global variable. Hence area(2) = 3.14 × 4 = 12.56.",
+      "hint": "",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "cbse9-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1796749537231-502e4",
+      "order": 13,
+      "question": "Assertion (A): “Defining __all__ in a module restricts what gets imported when using from module import *.” Reason (R): “__all__ lists the names that should be considered public.” Which statement is correct?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Both A and R are true and R correctly explains A",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": "Correct"
+        },
+        {
+          "letter": "B",
+          "text": "Both A and R are true but R does not explain A",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": "Incorrect because R does explain A"
+        },
+        {
+          "letter": "C",
+          "text": "A is true, R is false",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": "Incorrect because R is true"
+        },
+        {
+          "letter": "D",
+          "text": "A is false, R is true",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": "Incorrect because A is true"
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "When __all__ is present, only the names listed are exported by from module import *. The list indeed represents the public interface of the module, so the reason correctly explains the assertion.",
+      "hint": "",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "cbse9-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1796749537231-8145d",
+      "order": 14,
+      "question": "A function calc(a, b) returns a tuple containing the floor‑division and the modulo of a by b. If we call calc(-20, 6), what tuple is returned?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "(-4, -4)",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": "Incorrect modulo"
+        },
+        {
+          "letter": "B",
+          "text": "(-4, 4)",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": "Correct"
+        },
+        {
+          "letter": "C",
+          "text": "(-3, -2)",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": "Incorrect division and modulo"
+        },
+        {
+          "letter": "D",
+          "text": "(-3, 2)",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": "Incorrect division"
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "-20 // 6 = -4 (floor division). -20 % 6 = 4. So the tuple is (-4, 4).",
+      "hint": "",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "cbse9-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1796749537231-442c7",
+      "order": 15,
+      "question": "What is printed by the following code?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "10",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": "Correct"
+        },
+        {
+          "letter": "B",
+          "text": "7",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": "Only keyword sum"
+        },
+        {
+          "letter": "C",
+          "text": "9",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": "Incorrect sum"
+        },
+        {
+          "letter": "D",
+          "text": "Error",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": "No error"
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "combine sums positional arguments 1+2=3 and keyword arguments 3+4=7, total 10.",
+      "hint": "",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "cbse9-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1796749537231-3d642",
+      "order": 16,
+      "question": "Which change will fix the ModuleNotFoundError without altering PYTHONPATH?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Add import sys; sys.path.append('utils') at the top of main.py",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": "Still runs as script, import fails"
+        },
+        {
+          "letter": "B",
+          "text": "Move helper.py to the same directory as main.py",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": "Changes design, not allowed"
+        },
+        {
+          "letter": "C",
+          "text": "Run the program as python -m project.main (keeping __init__.py unchanged)",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": "Correct method"
+        },
+        {
+          "letter": "D",
+          "text": "Change the import to from utils import helper",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": "Still fails when run as script"
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "C"
+      ],
+      "explanation": "Running the program as a module with -m treats project as a package, allowing relative imports to resolve.",
+      "hint": "",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "cbse9-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1796749537231-03f19",
+      "order": 17,
+      "question": "Which statement correctly imports only the `randint` function from the `random` module?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "import random.randint",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": "This is invalid syntax in Python."
+        },
+        {
+          "letter": "B",
+          "text": "from random import randint",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": "This correctly imports the specific function `randint` from the `random` module."
+        },
+        {
+          "letter": "C",
+          "text": "import random as randint",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": "This imports the entire `random` module and aliases it as `randint`, not the function itself."
+        },
+        {
+          "letter": "D",
+          "text": "random import randint",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": "This is invalid syntax in Python."
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "The `from … import …` syntax imports specified objects directly, so `from random import randint` makes `randint` available without the module prefix.",
+      "hint": "Look for the syntax that allows using the function name directly without the module name.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "cbse9-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1796749537231-5dcf7",
+      "order": 18,
+      "question": "In Python, a variable that is created inside a function without any special keyword is, by default,",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Global",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": "Variables are not global by default inside functions; they must be declared with the `global` keyword."
+        },
+        {
+          "letter": "B",
+          "text": "Local",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": "By default, variables assigned inside a function are local to that function."
+        },
+        {
+          "letter": "C",
+          "text": "Nonlocal",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": "Nonlocal variables are specific to nested functions and require the `nonlocal` keyword."
+        },
+        {
+          "letter": "D",
+          "text": "Built‑in",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": "Built-in variables are predefined by Python, not created by user code inside functions."
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "Variables defined inside a function belong to the function’s local scope unless declared `global` or `nonlocal`.",
+      "hint": "Think about the scope of variables defined within a function body.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "cbse9-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1796749537231-fae27",
+      "order": 19,
+      "question": "Which HTML tag is used to create a numbered (ordered) list?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "<ul>",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": "`<ul>` stands for 'unordered list' and uses bullets, not numbers."
+        },
+        {
+          "letter": "B",
+          "text": "<ol>",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": "`<ol>` stands for 'ordered list' and creates a numbered list."
+        },
+        {
+          "letter": "C",
+          "text": "<dl>",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": "`<dl>` stands for 'definition list'."
+        },
+        {
+          "letter": "D",
+          "text": "<li>",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": "`<li>` stands for 'list item' and is used inside lists, not to define the list type."
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "`<ol>` stands for “ordered list” and automatically numbers its list items.",
+      "hint": "The tag name is an abbreviation for 'ordered list'.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "cbse9-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1796749537231-a9215",
+      "order": 20,
+      "question": "What is the purpose of the built‑in variable `__name__` in a Python module?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "It stores the version number of the module.",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": "Version numbers are typically stored in variables like `__version__`."
+        },
+        {
+          "letter": "B",
+          "text": "It indicates whether the module is being run as the main program.",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": "`__name__` is set to `\"__main__\"` when the script is run directly, allowing conditional execution."
+        },
+        {
+          "letter": "C",
+          "text": "It holds the absolute file path of the module.",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": "File paths are accessed via `__file__`."
+        },
+        {
+          "letter": "D",
+          "text": "It contains a list of all modules imported by the program.",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": "Imported modules are tracked in `sys.modules`."
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "When a file is executed directly, `__name__` is set to `\"__main__\"`; otherwise it holds the module’s name.",
+      "hint": "This variable is often used to check if a script is being run directly or imported.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "cbse9-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1796749537231-3822e",
+      "order": 21,
+      "question": "Consider the following code. What will be printed?\n\npython\nx = 10\ndef modify():\n    global x\n    x = x + 5\n    print(x)\nmodify()\nprint(x)",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "15 15",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": "The `global` keyword ensures that `x` inside the function refers to the global `x`. It is updated to 15, and this change is visible outside the function."
+        },
+        {
+          "letter": "B",
+          "text": "15 10",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": "This would be the output if `global` was not used and a local variable was created, but `global` is used here."
+        },
+        {
+          "letter": "C",
+          "text": "10 15",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": "The first print inside the function happens after the update, so it prints 15, not 10."
+        },
+        {
+          "letter": "D",
+          "text": "10 10",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": "The variable is updated to 15, so neither print will output 10."
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "The `global` keyword makes `x` refer to the variable defined outside the function. Inside `modify()` it becomes `15`, and the change persists, so the second `print` also outputs `15`.",
+      "hint": "The `global` keyword allows the function to modify the variable defined in the global scope.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "cbse9-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1796749537231-f5835",
+      "order": 22,
+      "question": "Given the function below, what is the output of the program?\n\ndef divide_mod(a, b):\n    return a // b, a % b\n\nq = divide_mod(23, 4)\nprint(q[0] + q[1])",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "5",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": "This is only the result of the floor division (23 // 4), not the sum."
+        },
+        {
+          "letter": "B",
+          "text": "7",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": "This is an incorrect calculation of the sum."
+        },
+        {
+          "letter": "C",
+          "text": "8",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": "23 // 4 is 5 and 23 % 4 is 3. 5 + 3 = 8."
+        },
+        {
+          "letter": "D",
+          "text": "9",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": "This is an incorrect calculation of the sum."
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "C"
+      ],
+      "explanation": "23 // 4 = 5 and 23 % 4 = 3. Their sum is 5 + 3 = 8.",
+      "hint": "Calculate the floor division and remainder of 23 divided by 4, then add them.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "cbse9-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1796749537231-1e97a",
+      "order": 23,
+      "question": "You want to use the functions sqrt and sin from the math module without prefixing them with math. each time. Which import statement should you use?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "import math as sqrt, sin",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": "This is invalid syntax. 'as' is used for aliasing the module, not importing specific functions."
+        },
+        {
+          "letter": "B",
+          "text": "from math import sqrt, sin",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": "This correctly imports the specific functions 'sqrt' and 'sin' into the current namespace."
+        },
+        {
+          "letter": "C",
+          "text": "import sqrt, sin from math",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": "This is invalid Python syntax. The correct order is 'from module import names'."
+        },
+        {
+          "letter": "D",
+          "text": "from math import *",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": "This imports ALL names from the math module, not just sqrt and sin. While it would work, it is not the specific statement requested for just those two functions."
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "from math import sqrt, sin brings only those two functions into the current namespace, allowing direct calls like sqrt(9).",
+      "hint": "Look for the syntax that imports specific names from a module.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "cbse9-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1796749537231-a1429",
+      "order": 24,
+      "question": "What will be the output of the following program?\n\ndef outer():\n    count = 5\n    def inner():\n        nonlocal count\n        count += 2\n        print(count)\n    inner()\n    print(count)\n\nouter()",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "7 7",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": "The 'nonlocal' keyword allows 'inner' to modify 'count'. It becomes 7, printed inside 'inner', and remains 7 when printed in 'outer'."
+        },
+        {
+          "letter": "B",
+          "text": "7 5",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": "This would happen if 'nonlocal' was not used and 'count' was treated as a local variable in 'inner', but the change wouldn't persist in 'outer'."
+        },
+        {
+          "letter": "C",
+          "text": "5 7",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": "The order of printing is wrong. 'inner()' is called first, so its print statement executes first."
+        },
+        {
+          "letter": "D",
+          "text": "5 5",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": "This would happen if 'count' was not modified at all, which is incorrect due to the 'nonlocal' declaration and increment."
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "nonlocal lets inner() modify the count variable defined in the nearest enclosing (non-global) scope. After count += 2, its value becomes 7, which is printed both inside inner() and after it returns.",
+      "hint": "Understand how the 'nonlocal' keyword affects variable scope in nested functions.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "cbse9-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1796749537231-2fc8d",
+      "order": 25,
+      "question": "The file stats.py contains the following code:\n\n__all__ = ['mean', 'median']\n\ndef mean(data):\n    pass\n\ndef median(data):\n    pass\n\ndef mode(data):\n    pass\n\nIn another script you write:\n\nfrom stats import *\nprint(sorted([name for name in dir() if not name.startswith('_')]))\n\nWhat will be printed?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "['mean', 'median']",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": "__all__ restricts the star import to only 'mean' and 'median'. 'mode' is not imported."
+        },
+        {
+          "letter": "B",
+          "text": "['mean', 'median', 'mode']",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": "'mode' is not included in __all__, so it is not imported by 'from stats import *'."
+        },
+        {
+          "letter": "C",
+          "text": "['mode']",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": "'mode' is not imported, and 'mean' and 'median' are."
+        },
+        {
+          "letter": "D",
+          "text": "[]",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": "The star import does bring in 'mean' and 'median', so the list is not empty."
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "The __all__ list controls what from module import * brings into the namespace. Only mean and median are exported; mode is omitted. The dir() filter shows exactly those two names.",
+      "hint": "Recall the purpose of the '__all__' variable in a Python module.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "cbse9-computer",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1796749537231-3aee1",
+      "order": 26,
+      "question": "What is the purpose of the `global` keyword in Python?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "To declare a variable that can be accessed only inside the function.",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": "Incorrect"
+        },
+        {
+          "letter": "B",
+          "text": "To modify a variable defined in the outer (global) scope from within a function.",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": "Correct"
+        },
+        {
+          "letter": "C",
+          "text": "To create a constant variable.",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": "Incorrect"
+        },
+        {
+          "letter": "D",
+          "text": "To import a module globally.",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": "Incorrect"
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "`global` tells Python that a name refers to the variable defined at the module (global) level, allowing the function to read and assign to it.",
+      "hint": "",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "cbse9-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1796749537231-23e37",
+      "order": 27,
+      "question": "Which statement correctly imports only the `date` class from the `datetime` module?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "import datetime.date",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": "Incorrect"
+        },
+        {
+          "letter": "B",
+          "text": "from datetime import date",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": "Correct"
+        },
+        {
+          "letter": "C",
+          "text": "import date from datetime",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": "Incorrect"
+        },
+        {
+          "letter": "D",
+          "text": "from date import datetime",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": "Incorrect"
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "The syntax `from <module> import <name>` imports the specified name (`date`) directly, so it can be used without the module prefix.",
+      "hint": "",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "cbse9-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1796749537231-121d0",
+      "order": 28,
+      "question": "If a function does not contain a `return` statement, what does it return by default?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "0",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": "Incorrect"
+        },
+        {
+          "letter": "B",
+          "text": "None",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": "Correct"
+        },
+        {
+          "letter": "C",
+          "text": "An empty string \"\"",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": "Incorrect"
+        },
+        {
+          "letter": "D",
+          "text": "False",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": "Incorrect"
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "In Python, any function that reaches the end without executing a `return` statement automatically returns the singleton object `None`.",
+      "hint": "",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "cbse9-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1796749537231-f1745",
+      "order": 29,
+      "question": "Which of the following is a correct way to define a function with a default argument?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "def greet(name=\"World\"): print(\"Hello\", name)",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": "Correct"
+        },
+        {
+          "letter": "B",
+          "text": "def greet(name): = \"World\" print(\"Hello\", name)",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": "Incorrect"
+        },
+        {
+          "letter": "C",
+          "text": "def greet(name): default = \"World\"; print(\"Hello\", name)",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": "Incorrect"
+        },
+        {
+          "letter": "D",
+          "text": "def greet(name): print(\"Hello\", name = \"World\")",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": "Incorrect"
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "Default values are assigned in the function definition using the syntax `parameter=default`. Option A follows this rule.",
+      "hint": "",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "cbse9-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1796749537231-23e3d",
+      "order": 30,
+      "question": "What will be the output of the following program?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "12",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": "Correct"
+        },
+        {
+          "letter": "B",
+          "text": "24",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": "Incorrect"
+        },
+        {
+          "letter": "C",
+          "text": "6",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": "Incorrect"
+        },
+        {
+          "letter": "D",
+          "text": "Error",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": "Incorrect"
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "`*numbers` collects the arguments into a tuple `(2,4,6)`. The loop adds them: 2+4+6 = 12, which is returned and printed.",
+      "hint": "",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "cbse9-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1796749537231-6d14c",
+      "order": 31,
+      "question": "Consider the code below. What is printed when it is executed?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "15 then 15",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": "Correct: total is 15 inside update() and remains 15 after the call."
+        },
+        {
+          "letter": "B",
+          "text": "15 then 10",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": "Incorrect: total is not reset to 10 after the call."
+        },
+        {
+          "letter": "C",
+          "text": "Error",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": "Incorrect: the code runs without error."
+        },
+        {
+          "letter": "D",
+          "text": "5 then 10",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": "Incorrect: total is not 5 inside update()"
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "global total lets the function modify the module‑level variable. After adding 5, total becomes 15, printed inside the function and again after the call.",
+      "hint": "",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "cbse9-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1796749537231-20beb",
+      "order": 32,
+      "question": "Assertion – Reason Question: Assertion (A): The nonlocal keyword allows a nested function to modify a variable defined in the nearest enclosing function scope. Reason (R): nonlocal can be used to refer to variables defined at the global (module) level. Which statement is correct?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Both A and R are true and R explains A",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": "R is false."
+        },
+        {
+          "letter": "B",
+          "text": "Both A and R are true but R does not explain A",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": "R is false."
+        },
+        {
+          "letter": "C",
+          "text": "A is true, R is false",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": "Correct: A is true, R is false."
+        },
+        {
+          "letter": "D",
+          "text": "A is false, R is true",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": "Both statements are not true."
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "C"
+      ],
+      "explanation": "nonlocal works only for variables in an enclosing (non‑global) function scope; it cannot refer to global variables. Hence A is correct, R is incorrect.",
+      "hint": "",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "cbse9-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1796749537231-031fc",
+      "order": 33,
+      "question": "A file helper.py contains the following code: def greet(): print(\"Hello from helper\") if __name__ == \"__main__\": greet() print(\"Running as script\") Another script main.py contains: import helper print(\"In main\") What will be printed when main.py is executed?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Hello from helper\nRunning as script\nIn main",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": "The block in helper.py does not run on import."
+        },
+        {
+          "letter": "B",
+          "text": "In main",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": "Only the print in main.py runs."
+        },
+        {
+          "letter": "C",
+          "text": "Hello from helper\nIn main",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": "The block in helper.py does not run on import."
+        },
+        {
+          "letter": "D",
+          "text": "No output",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": "main.py prints \"In main\"."
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "When helper.py is imported, its __name__ is set to \"helper\", so the block under if __name__ == \"__main__\": does not run. Only the explicit print in main.py executes.",
+      "hint": "",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "cbse9-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1796749537231-d789b",
+      "order": 34,
+      "question": "What is the output of the following program? x = 1 def outer(): x = 2 def inner(): nonlocal x x = 3 def innermost(): global x x = 4 innermost() print(\"inner x =\", x) inner() print(\"outer x =\", x) outer() print(\"global x =\", x)",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "inner x = 3\nouter x = 3\nglobal x = 4",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": "Correct output."
+        },
+        {
+          "letter": "B",
+          "text": "inner x = 3\nouter x = 2\nglobal x = 4",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": "outer x is 3 after inner modifies it."
+        },
+        {
+          "letter": "C",
+          "text": "inner x = 4\nouter x = 2\nglobal x = 4",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": "inner x is 3, not 4."
+        },
+        {
+          "letter": "D",
+          "text": "inner x = 4\nouter x = 4\nglobal x = 4",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": "outer x remains 3."
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "nonlocal x changes the x in outer() to 3. global x changes the module‑level x to 4. Hence the prints are: inner x = 3, outer x = 3, and finally global x = 4.",
+      "hint": "",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "cbse9-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1796749537231-d74f7",
+      "order": 35,
+      "question": "What will be printed by the following code? def compute(a, b): sum_ab = a + b prod_ab = a * b avg = sum_ab / 2 return sum_ab, prod_ab, avg s, p, a = compute(7, 3) print(int(a), p // s)",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "5 2",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": "Correct output."
+        },
+        {
+          "letter": "B",
+          "text": "5 2.0",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": "p // s is integer division."
+        },
+        {
+          "letter": "C",
+          "text": "5.0 2",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": "int(a) yields 5, not 5.0."
+        },
+        {
+          "letter": "D",
+          "text": "Error",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": "The code runs without error."
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "compute(7,3) returns (10, 21, 5.0). int(a) converts 5.0 to 5. p // s is 21 // 10 = 2. The printed line is 5 2.",
+      "hint": "",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "cbse9-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1796749537231-2146a",
+      "order": 36,
+      "question": "Which of the following statements correctly defines a *local* variable in a Python function?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A variable declared outside all functions.",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "A variable declared inside a function without using `global` or `nonlocal`.",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "A variable declared inside a function using the `global` keyword.",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "A variable declared inside a function using the `nonlocal` keyword.",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "A local variable exists only within the block of the function where it is created and is not declared with `global` or `nonlocal`.",
+      "hint": "",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "cbse9-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1796749537231-3ed3f",
+      "order": 37,
+      "question": "To use only the",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Option A",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Option B",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Option C",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Option D",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "Correct option is A: Option A.",
+      "hint": "",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "cbse9-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1796749537231-575d6",
+      "order": 38,
+      "question": "What is printed by the following code?\npython\ndef outer():\n    count = 3\n    def inner():\n        nonlocal count\n        count = count * 2\n    inner()\n    return count\nprint(outer())",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "6",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": "Correct answer"
+        },
+        {
+          "letter": "B",
+          "text": "3",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": "`count` is not changed"
+        },
+        {
+          "letter": "C",
+          "text": "9",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": "Incorrect multiplication"
+        },
+        {
+          "letter": "D",
+          "text": "12",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": "Incorrect multiplication"
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "`nonlocal` makes `count` refer to the variable in the nearest enclosing scope (`outer`). `inner()` doubles it: `3*2 = 6`. The returned value is `6`.",
+      "hint": "",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "cbse9-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1796749537231-cf991",
+      "order": 39,
+      "question": "Assertion (A): Using `from module import *` imports only the names listed in the module’s `__all__` variable, if it exists.\nReason (R): The `__all__` variable is a list that explicitly defines the public symbols of a module.\nWhich statement is correct?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Both A and R are true and R correctly explains A.",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": "Correct explanation"
+        },
+        {
+          "letter": "B",
+          "text": "Both A and R are true but R does not explain A.",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": "R does explain A"
+        },
+        {
+          "letter": "C",
+          "text": "Both A and R are true and R correctly explains A.",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": "Duplicate of A"
+        },
+        {
+          "letter": "D",
+          "text": "A is true but R is false.",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": "R is true"
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "When `__all__` is defined, `from module import *` imports exactly those names; `__all__` is indeed a list of public symbols, so R explains A.",
+      "hint": "",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "cbse9-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1796749537231-3dc66",
+      "order": 40,
+      "question": "`calc.py` contains:\npython\ndef compute(a, b):\n    q = a // b\n    r = a % b\n    return q, r\n\n`main.py` contains:\npython\nfrom calc import *\nresult = compute(23, 4)\nprint(result[0] * result[1])\n\nWhat is printed when `main.py` is executed?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "15",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": "Correct product"
+        },
+        {
+          "letter": "B",
+          "text": "5",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": "Only quotient"
+        },
+        {
+          "letter": "C",
+          "text": "3",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": "Only remainder"
+        },
+        {
+          "letter": "D",
+          "text": "23",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": "Original number"
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "`23 // 4 = 5` and `23 % 4 = 3`. The returned tuple is `(5, 3)`. Multiplying the two elements gives `5 * 3 = 15`.",
+      "hint": "",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "cbse9-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1796749537231-fd848",
+      "order": 41,
+      "question": "What is the output of the following code?\npython\ndef append_number(num, lst=[]):\n    lst.append(num)\n    return lst\n\nlist1 = append_number(1)\nlist2 = append_number(2, [])\nlist3 = append_number(3)\n\nprint(list1)\nprint(list2)\nprint(list3)",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "[1] [2] [3]",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": "Incorrect"
+        },
+        {
+          "letter": "B",
+          "text": "[1, 3] [2] [1, 3]",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": "Correct output"
+        },
+        {
+          "letter": "C",
+          "text": "[1, 3] [2] [1, 3]",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": "Duplicate of B"
+        },
+        {
+          "letter": "D",
+          "text": "[1, 2, 3] [2] [1, 2, 3]",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": "Incorrect"
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "The default list `lst=[]` is created only once at function definition time. Calls without an explicit list share this same list. First call: `[1]`. Second call supplies a new empty list, so `[2]`. Third call uses the original default list, now `[1, 3]`. Thus `list1` and `list3` are both `[1, 3]`.",
+      "hint": "",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "cbse9-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1796749537231-9c17b",
+      "order": 42,
+      "question": "In a nested function, the `global` keyword cannot be used to modify a variable that is also declared `nonlocal` in an inner function. Which of the following statements is correct?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Both A and R are true and R correctly explains A.",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": "R does not fully explain why the same name cannot be declared both ways, so this option is incorrect."
+        },
+        {
+          "letter": "B",
+          "text": "Both A and R are true but R does not explain A.",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": "This is the correct answer: the assertion is true, the reason is true but does not fully explain the assertion."
+        },
+        {
+          "letter": "C",
+          "text": "A is true but R is false.",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": "R is actually true, so this option is incorrect."
+        },
+        {
+          "letter": "D",
+          "text": "Both A and R are false.",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": "Both statements are true, so this option is incorrect."
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "The assertion is true: a variable cannot be both `global` and `nonlocal` in the same block. The reason correctly identifies the distinct namespaces but does not fully justify why the same name cannot be declared both ways, so the correct choice is B.",
+      "hint": "",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "cbse9-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1796749537231-f661e",
+      "order": 43,
+      "question": "Which statement correctly imports the entire `math` module in Python?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "import math",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": "This is the standard syntax to import a module."
+        },
+        {
+          "letter": "B",
+          "text": "from math import *",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": "This imports all names from the module, not the module object itself, and is generally discouraged."
+        },
+        {
+          "letter": "C",
+          "text": "include math",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": "'include' is not a valid Python keyword for importing modules."
+        },
+        {
+          "letter": "D",
+          "text": "using math",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": "'using' is not a valid Python keyword for importing modules."
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "The `import` keyword followed by the module name loads the whole module. `import math` is the correct syntax.",
+      "hint": "Look for the standard Python keyword used to load modules.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "cbse9-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1796749537231-141e9",
+      "order": 44,
+      "question": "Which statement about a function parameter that has a default value is true?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Default arguments must appear before non‑default arguments.",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": "In Python, default arguments must appear *after* non-default arguments."
+        },
+        {
+          "letter": "B",
+          "text": "The function can be called without providing that argument.",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": "This is the primary purpose of default arguments."
+        },
+        {
+          "letter": "C",
+          "text": "Default values are evaluated each time the function is called.",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": "Default values are evaluated only once, at function definition time."
+        },
+        {
+          "letter": "D",
+          "text": "Default arguments can only be of type `int`.",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": "Default arguments can be of any type (string, list, None, etc.)."
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "When a parameter has a default value, the caller may omit that argument; the default is used instead.",
+      "hint": "Consider what happens if you don't pass an argument for a parameter that has a default.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "cbse9-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1796749537231-c91f2",
+      "order": 45,
+      "question": "Consider the following program. What will be printed?\n\npython\nx = 5\ndef add_to_x(val):\n    global x\n    x = x + val\n    return x\n\nprint(add_to_x(3))\nprint(x)",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "8 8",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": "The function updates the global x to 8, returns 8, and the second print also shows 8."
+        },
+        {
+          "letter": "B",
+          "text": "8 5",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": "The global variable x is modified, so the second print will not be 5."
+        },
+        {
+          "letter": "C",
+          "text": "5 8",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": "The function returns the updated value 8, not the original 5."
+        },
+        {
+          "letter": "D",
+          "text": "3 5",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": "The calculation is 5 + 3 = 8, not 3."
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "`global x` makes the function work on the module‑level variable `x`. Adding 3 changes `x` from 5 to 8, which is returned and then printed again.",
+      "hint": "Pay attention to the `global` keyword and how it affects the variable `x`.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "cbse9-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1796749537231-3c94f",
+      "order": 46,
+      "question": "File `utils.py` contains:\n\npython\ndef greet(name):\n    return \"Hello, \" + name\n\n\nIn `main.py` we write:\n\npython\nimport utils as u\nprint(u.greet(\"Anita\"))\n\n\nWhat is the output?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Hello, Anita",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": "The function concatenates 'Hello, ' with 'Anita'."
+        },
+        {
+          "letter": "B",
+          "text": "utils.greet(\"Anita\")",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": "This is the code, not the output."
+        },
+        {
+          "letter": "C",
+          "text": "Error: utils not defined",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": "The module is imported correctly as 'u', so no error occurs."
+        },
+        {
+          "letter": "D",
+          "text": "greet(Anita)",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": "This is not the output of the function call."
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "The module is imported with alias `u`; calling `u.greet` returns the string `\"Hello, Anita\"` which is printed.",
+      "hint": "Trace the execution of the function call with the provided argument.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "cbse9-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1796749537231-4a20c",
+      "order": 47,
+      "question": "Assertion (A): The `nonlocal` keyword allows a nested function to modify a variable defined in the nearest enclosing function scope. Reason (R): The `global` keyword can be used inside a nested function to modify a variable defined in the outermost (module) scope.",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Both A and R are true and R correctly explains A.",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": "R does not explain A because they refer to different scopes."
+        },
+        {
+          "letter": "B",
+          "text": "Both A and R are true but R does not explain A.",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": "Both statements are factually correct, but R describes the `global` keyword while A describes `nonlocal`, so R is not the reason for A."
+        },
+        {
+          "letter": "C",
+          "text": "A is true but R is false.",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": "R is true; `global` does allow modification of module-level variables."
+        },
+        {
+          "letter": "D",
+          "text": "A is false but R is true.",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": "A is true; `nonlocal` does allow modification of variables in the nearest enclosing function scope."
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "Both statements are correct, but they refer to different scopes—`nonlocal` works with the nearest enclosing function, while `global` works with the module level—so R does not explain A.",
+      "hint": "Consider the specific scope each keyword targets.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "cbse9-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1796749537231-cd70c",
+      "order": 48,
+      "question": "What will be the exact output of the following program?\n\npython\ncount = 10\ndef outer():\n    count = 20\n    def middle():\n        nonlocal count\n        count = 30\n        def inner():\n            global count\n            count = 40\n        inner()\n        print(\"Middle count:\", count)\n    middle()\n    print(\"Outer count:\", count)\n\nouter()\nprint(\"Global count:\", count)",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Middle count: 30\nOuter count: 30\nGlobal count: 40",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": "`middle` modifies the local `count` in `outer` to 30. `inner` modifies the global `count` to 40. The print in `middle` sees 30, the print in `outer` sees 30, and the final print sees 40."
+        },
+        {
+          "letter": "B",
+          "text": "Middle count: 30\nOuter count: 20\nGlobal count: 40",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": "The `nonlocal` statement in `middle` updates the `count` in `outer` to 30, so `Outer count` should be 30, not 20."
+        },
+        {
+          "letter": "C",
+          "text": "Middle count: 40\nOuter count: 20\nGlobal count: 40",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": "`inner` modifies the global variable, not the local one in `middle` or `outer`. `Middle count` remains 30."
+        },
+        {
+          "letter": "D",
+          "text": "Middle count: 30\nOuter count: 20\nGlobal count: 10",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": "`inner` uses `global`, so it changes the global `count` to 40, not leaving it at 10. Also, `Outer count` is 30."
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "`middle()` declares `nonlocal count`, so it changes the `count` defined in `outer()` from 20 to 30. `inner()` declares `global count`, so it changes the module-level `count` from 10 to 40, leaving the `outer`'s `count` unchanged at 30. Hence the prints are 30, 30, and finally the global value 40.",
+      "hint": "Track which variable is modified by `nonlocal` versus `global`.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "cbse9-computer",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1796749537231-4f2ef",
+      "order": 49,
+      "question": "What is the output of the following code?\n\npython\ndef compute(a, b):\n    q = a // b\n    r = a % b\n    return q, r\n\nprint(compute(-23, 5))",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "(-4, 3)",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": "This would be the result of truncating division (rounding towards zero), but Python uses floor division."
+        },
+        {
+          "letter": "B",
+          "text": "(-5, 2)",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": "-23 // 5 is -5 (floor division). -23 % 5 is 2 (since -23 = 5 * -5 + 2)."
+        },
+        {
+          "letter": "C",
+          "text": "(-5, -3)",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": "The remainder in Python has the same sign as the divisor (positive 5), so it cannot be negative."
+        },
+        {
+          "letter": "D",
+          "text": "(-4, -2)",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": "Incorrect quotient and remainder signs/values for Python's floor division and modulo operations."
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "Floor division `//` rounds down to the nearest integer. `-23 // 5 = -5`. Modulo satisfies `a = b*q + r`. With `q = -5`, `r = -23 - (5 * -5) = 2`. Therefore the function returns `(-5, 2)`.",
+      "hint": "Remember that Python's floor division rounds towards negative infinity.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "cbse9-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1796749537232-26e8d",
+      "order": 50,
+      "question": "What will be the output of the following Python program?\n\npython\nnum = 50\n\ndef modify(num):\n    num = num + 10\n    return num\n\nresult = modify(num)\nprint(num, result)",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "50 60",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": "The global variable `num` remains 50 because the function only modifies its local copy. The returned value is 60."
+        },
+        {
+          "letter": "B",
+          "text": "60 60",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": "This would imply the global variable was modified, which does not happen with immutable types like integers passed by value."
+        },
+        {
+          "letter": "C",
+          "text": "50 50",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": "The function returns `num + 10`, which is 60, not 50."
+        },
+        {
+          "letter": "D",
+          "text": "60 50",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": "The global variable is not modified, and the return value is 60, not 50."
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "In Python, function parameters act as local variables within the function's scope. When `modify(num)` is called, the value of the global variable `num` (`50`) is passed as an argument. Inside `modify()`, the expression `num = num + 10` assigns `60` to the local variable `num`. Since integers are immutable in Python, this reassignment creates a new local reference and does not alter the global variable `num`. The function returns `60`, which is assigned to `result`. The global variable `num` remains unchanged with the value `50`. Therefore, the output is `50 60`.",
+      "hint": "Consider the scope of variables in Python. Does modifying a parameter inside a function change the original global variable?",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "cbse9-computer",
+      "difficulty": "medium",
+      "hasError": false
+    }
+  ],
+  "chapters": [
+    "Python and Web Foundations"
+  ],
+  "topics": [
+    "Python Functions Scope and Modules"
+  ],
+  "publishedBy": "69edeed60cbdb69536343b6b",
+  "publishedByName": "Nitesh",
+  "authorRole": "superadmin"
+}
