@@ -532,6 +532,8 @@ def structure_with_flash(prompt, max_tokens=8192):
             continue
         try:
             result = _call(model, tracker, key_env, prompt, True, max_tokens)
+            if isinstance(result, list):
+                result = [x for x in result if isinstance(x, dict)]
             if result:
                 print(f"  [StructureFlash] ✅ {tracker} ({model})")
                 return result

@@ -20,7 +20,7 @@ from json_utils import extract_json
 from run_budget import RunTimeoutError, check_budget, safe_sleep
 
 MODEL       = "mistral-small-latest"
-MAX_RETRIES = 3
+MAX_RETRIES = 1
 MIN_GAP     = 1.2
 
 KEY_ENV = "MISTRAL_API_KEY"
@@ -99,30 +99,14 @@ def _call(system_prompt, user_prompt, expect_json=False, max_tokens=8192, model=
         except Exception as e:
             last_err = e
             s = str(e)
-            s_lower = s.lower()
-            print(f"  [Mistral] attempt {attempt}/{MAX_RETRIES}: {s[:120]}")
-
-            if any(x in s_lower for x in [
-                "status 402", "subscription", "401", "403", "unauthorized", "404"
-            ]):
-                _exhausted = True
-                print("  [Mistral] Account/billing/auth error — disabling Mistral for this run")
-                raise MistralQuotaError(f"Mistral unavailable: {s[:80]}")
-
-            if any(x in s_lower for x in ["429", "rate_limit", "quota", "too many"]):
-                _exhausted = True
-                print("  [Mistral] Quota/rate-limit hit — marking Mistral exhausted for this run")
-                raise MistralQuotaError(f"Mistral quota/rate-limit hit: {s[:80]}")
-
-            if any(x in s_lower for x in ["503", "502", "unavailable"]):
-                wait = 10 * attempt
-                print(f"  [Mistral] server busy — sleeping {wait}s")
-                safe_sleep(wait, "Mistral 503")
-                continue
-
-            if attempt < MAX_RETRIES:
-                safe_sleep(3 * attempt, "Mistral retry")
-    raise MistralError(f"Mistral failed after {MAX_RETRIES} attempts: {last_err}")
+            print(f"  [Mistral] attempt {attempt}/{MAX_RETRIES} failed: {s[:140]}")
+            # Policy: try Mistral at most once per run; on ANY failure immediately
+            # disable Mistral for the rest of the run and fail over to other keys.
+            _exhausted = True
+            print("  [Mistral] Disabling Mistral for rest of run — falling back to other keys")
+            raise MistralQuotaError(f"Mistral failed once: {s[:100]}")
+    _exhausted = True
+    raise MistralQuotaError(f"Mistral failed: {last_err}")
 
 
 def available():
@@ -134,6 +118,7 @@ def _is_exhausted():
 
 
 def generate_questions(prompt, max_tokens=8192, model=None):
+    global _exhausted
     if not os.environ.get(KEY_ENV, "").strip():
         raise MistralError(f"{KEY_ENV} not set — Mistral unavailable")
     if _exhausted:
@@ -148,10 +133,12 @@ def generate_questions(prompt, max_tokens=8192, model=None):
     if result and len(result) > 80:
         print(f"  [Generate] ✅ mistral ({model or MODEL})")
         return result
-    raise MistralError("Mistral response too short")
+    _exhausted = True
+    raise MistralQuotaError("Mistral response too short — disabling for rest of run")
 
 
 def structure_questions(raw_text, schema, exam_name, subject_name="", model=None):
+    global _exhausted
     if not os.environ.get(KEY_ENV, "").strip():
         raise MistralError(f"{KEY_ENV} not set — Mistral unavailable")
     if _exhausted:
@@ -170,15 +157,19 @@ def structure_questions(raw_text, schema, exam_name, subject_name="", model=None
         f"TEXT:\n{raw_text}"
     )
     result = _call(system, user, expect_json=True, max_tokens=4096, model=model)
-    if isinstance(result, list) and result:
-        print(f"  [Structure] ✅ Mistral fallback — {len(result)}Q ({model or MODEL})")
-        return result
+    if isinstance(result, list):
+        dicts = [x for x in result if isinstance(x, dict)]
+        if dicts:
+            print(f"  [Structure] ✅ Mistral fallback — {len(dicts)}Q ({model or MODEL})")
+            return dicts
     if isinstance(result, dict):
         return [result]
-    raise MistralError("Mistral returned unexpected JSON structure")
+    _exhausted = True
+    raise MistralQuotaError("Mistral returned unexpected JSON structure — disabling for rest of run")
 
 
 def research(prompt, max_tokens=1500, model=None):
+    global _exhausted
     if not os.environ.get(KEY_ENV, "").strip():
         return ""
     if _exhausted:
@@ -193,8 +184,10 @@ def research(prompt, max_tokens=1500, model=None):
         if result and len(result) > 50:
             print(f"  [Research] ✅ mistral fallback ({model or MODEL})")
             return result
+        _exhausted = True
     except RunTimeoutError:
         raise
     except Exception as e:
-        print(f"  [Research] Mistral failed ({e}) — using empty context")
+        _exhausted = True
+        print(f"  [Research] Mistral failed ({e}) — disabling for rest of run")
     return ""

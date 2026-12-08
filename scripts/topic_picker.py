@@ -174,6 +174,13 @@ def _build_slug_aliases() -> dict:
         "maha":         "maharashtra",
         "msbshse":      "maharashtra",
         "ssc maharashtra": "maharashtra",
+        "west bengal":  "west-bengal",
+        "west-bengal":  "west-bengal",
+        "wb":           "west-bengal",
+        "wbbse":        "west-bengal",
+        "wbchse":       "west-bengal",
+        "rajasthan":    "rajasthan",
+        "rbse":         "rajasthan",
     }
     # ISC only has class-11 and class-12
     isc_classes = {11, 12}
@@ -256,7 +263,7 @@ def normalize_exam_slug(raw: str) -> str:
     if key_s in _SLUG_ALIASES:
         return _SLUG_ALIASES[key_s]
     # Extract school board + class number even when a subject/extra word is appended (e.g. "cbse class 11 mathematics", "class 10 icse math")
-    board_match = _re.search(r'\b(cbse|icse|isc|maharashtra|maha|msbshse|up\s*board|uttar\s*pradesh|up)\b', key_s)
+    board_match = _re.search(r'\b(cbse|icse|isc|maharashtra|maha|msbshse|up\s*board|uttar\s*pradesh|up|west\s*bengal|wbbse|wbchse|wb|rajasthan|rbse)\b', key_s)
     num_match   = _re.search(r'\b(1[0-2]|[1-9])\b', key_s)
     if board_match and num_match:
         cand = f"{board_match.group(1)} class {num_match.group(1)}"
@@ -358,7 +365,7 @@ def _load_topics_raw(class_slug):
             return json.load(f)
 
     # 3. Check school boards modular
-    for board in ["cbse", "icse", "maharashtra", "up-board", "isc"]:
+    for board in ["cbse", "icse", "maharashtra", "up-board", "isc", "west-bengal", "rajasthan"]:
         if class_slug.startswith(board):
             num = class_slug.replace(board + "-class-", "")
             school_dir = os.path.join(TOPICS_DIR, "school", board, f"class-{num}")
@@ -738,10 +745,45 @@ def _mark_used(state, ct, class_slug, subj_slug, chapter, topic, gen_ids):
 
 # ── Core pickers ───────────────────────────────────────────────────────────────
 
-def _build_available(state, ct, topics_data, class_slug):
+def subject_matches_filter(subj, allowed_subjects):
+    """Return True if a subject dict matches any token/category in allowed_subjects."""
+    if not allowed_subjects:
+        return True
+    slug = str(subj.get("slug") or "").lower()
+    name = str(subj.get("name") or "").lower()
+    # Strip board+class prefix like cbse8-, icse10-, wb9-
+    base_slug = slug.split("-", 1)[1] if "-" in slug else slug
+    for raw_tok in allowed_subjects:
+        tok = str(raw_tok or "").strip().lower()
+        if not tok:
+            continue
+        if tok == slug or tok == base_slug or tok == name:
+            return True
+        if tok in ("math", "maths", "mathematics"):
+            if any(k in slug or k in name for k in ("math", "mathematics")):
+                return True
+            continue
+        if tok in ("science", "sci"):
+            if ("social" in name or "sst" in slug or "computer" in name or "computer" in slug):
+                continue
+            if any(k in slug or k in name for k in ("physics", "chemistry", "biology", "science")):
+                return True
+            continue
+        if tok in ("computer", "computer-science", "cs", "it"):
+            if any(k in slug or k in name for k in ("computer", "informatics", "artificial-intelligence")):
+                return True
+            continue
+        if tok in slug or tok in name:
+            return True
+    return False
+
+
+def _build_available(state, ct, topics_data, class_slug, allowed_subjects=None):
     """Return list of all unused (subject, chapter, topic) combos for a classSlug."""
     available = []
     for subj in topics_data.get("subjects", []):
+        if allowed_subjects and not subject_matches_filter(subj, allowed_subjects):
+            continue
         for chapter in subj.get("chapters", []):
             for topic in chapter.get("topics", []):
                 if not _is_used(state, ct, class_slug, subj["slug"], chapter["name"], topic):
@@ -760,7 +802,7 @@ def _build_available(state, ct, topics_data, class_slug):
     return available
 
 
-def _reset_and_rebuild(state, ct, topics_data, class_slug):
+def _reset_and_rebuild(state, ct, topics_data, class_slug, allowed_subjects=None):
     """Clear used entries for this class+ct, increment cycle, rebuild available list."""
     store_key = f"generated_{ct}s"
     used_count = sum(1 for e in state.get(store_key, []) if e.get("classSlug") == class_slug)
@@ -769,11 +811,12 @@ def _reset_and_rebuild(state, ct, topics_data, class_slug):
     save_state(state)
     total = sum(
         len(t) for s in topics_data.get("subjects", [])
+        if not allowed_subjects or subject_matches_filter(s, allowed_subjects)
         for c in s.get("chapters", [])
         for t in [c.get("topics", [])]
     )
     print(f"  [TopicPicker] Reset {class_slug}: cleared {used_count} used entries, {total} topics available again")
-    return _build_available(state, ct, topics_data, class_slug)
+    return _build_available(state, ct, topics_data, class_slug, allowed_subjects=allowed_subjects)
 
 
 def pick_random_exam():
@@ -781,7 +824,7 @@ def pick_random_exam():
     return random.choice(get_all_available_exams())
 
 
-def pick_topic(ct, class_slug=None):
+def pick_topic(ct, class_slug=None, allowed_subjects=None):
     """
     Pick one unused topic. Randomly selects exam if class_slug is None.
     Returns (topic_info, state). topic_info includes 'cycle' so the
@@ -801,13 +844,13 @@ def pick_topic(ct, class_slug=None):
     if not topics_data:
         raise ValueError(f"No topics for {class_slug} and auto-generation failed")
 
-    available = _build_available(state, ct, topics_data, class_slug)
+    available = _build_available(state, ct, topics_data, class_slug, allowed_subjects=allowed_subjects)
 
     if not available:
         print(f"  [TopicPicker] All {class_slug} topics used — resetting cycle")
-        available = _reset_and_rebuild(state, ct, topics_data, class_slug)
+        available = _reset_and_rebuild(state, ct, topics_data, class_slug, allowed_subjects=allowed_subjects)
 
-    if not available:
+    if not available and not allowed_subjects:
         # Topics data exists but has no topics (empty chapters) — regenerate
         print(f"  [TopicPicker] ⚠️  Topics data for {class_slug} has no usable topics — regenerating...")
         topics_data = _generate_and_save_topics(class_slug, existing_data=topics_data)
@@ -815,10 +858,10 @@ def pick_topic(ct, class_slug=None):
         store_key = f"generated_{ct}s"
         state[store_key] = [e for e in state.get(store_key, []) if e.get("classSlug") != class_slug]
         save_state(state)
-        available = _build_available(state, ct, topics_data, class_slug)
+        available = _build_available(state, ct, topics_data, class_slug, allowed_subjects=allowed_subjects)
 
     if not available:
-        raise ValueError(f"No topics at all for {class_slug} even after regeneration")
+        raise ValueError(f"No matching topics for {class_slug} (filter={allowed_subjects})")
 
     topic = random.choice(available)
     topic["cycle"] = get_cycle(state, class_slug)

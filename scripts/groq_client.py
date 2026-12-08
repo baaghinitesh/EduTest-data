@@ -251,7 +251,10 @@ def _structure_chunk(raw_chunk, exam_name, subject_name, key_env, model=None):
     )
     result = _extract_json(text)
     if isinstance(result, list):
-        return result
+        dicts = [x for x in result if isinstance(x, dict)]
+        if dicts:
+            return dicts
+        raise GroqError("JSON list contained no question objects")
     if isinstance(result, dict):
         return [result]
     raise GroqError("Unexpected JSON structure")
@@ -289,7 +292,7 @@ def _flash_structure_subchunk(raw_chunk):
     qs = gemini_client.structure_with_flash(flash_prompt, max_tokens=4096)
     if isinstance(qs, dict):
         return [qs]
-    return qs if isinstance(qs, list) else []
+    return [q for q in qs if isinstance(q, dict)] if isinstance(qs, list) else []
 
 
 def _try_structure_subchunk(chunk, chunk_idx, total_chunks, exam_name, subject_name, keys_order):

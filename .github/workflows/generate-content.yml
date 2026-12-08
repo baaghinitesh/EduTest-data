@@ -19,9 +19,17 @@ on:
         required: false
         default: ""
       exam:
-        description: "Force exam slug — any format works: jee, jee-advance, JEE-ADVANCED, neet, cbse-class-10, etc."
+        description: "Override exam/class slug (e.g. 'jee-mains', 'cbse-class-12', 'west-bengal-class-10'). Blank = auto (Class 8-10 CBSE/ICSE/West Bengal)."
         required: false
         default: ""
+      subject:
+        description: "Override subject filter (e.g. 'physics', 'hindi', 'all'). Blank = auto (Math, Science, Computer only)."
+        required: false
+        default: ""
+      scope:
+        description: "Override scope: 'default' (Class 8-10 CBSE/ICSE/WB Math/Science/Computer) or 'all' (any class/exam/subject)."
+        required: false
+        default: "default"
       instructions:
         description: "Custom generation instructions, e.g. 'Generate JEE Advanced conceptual and reasoning-based questions with PYQs style'. Leave blank for default."
         required: false
@@ -115,6 +123,8 @@ jobs:
           MISTRAL_API_KEY:         ${{ secrets.MISTRAL_API_KEY }}
           GENERATE_MODE:           ${{ github.event.inputs.mode }}
           FORCE_EXAM:              ${{ github.event.inputs.exam }}
+          FORCE_SUBJECT:           ${{ github.event.inputs.subject }}
+          GENERATION_SCOPE:        ${{ github.event.inputs.scope }}
           GENERATION_INSTRUCTIONS: ${{ github.event.inputs.instructions }}
           MAX_TESTS_PER_RUN:       ${{ github.event.inputs.max_tests || '3' }}
           MAX_RUN_MINUTES:         "75"

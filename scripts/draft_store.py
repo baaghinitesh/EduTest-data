@@ -55,24 +55,25 @@ def _draft_path(class_slug, uid):
 
 
 def save_draft(uid, title, class_slug, test_type, target_q,
-               payload, resume_context, final_path):
+               payload, resume_context, final_path, resume_failures=0):
     """
     Save or update a partial test draft.
     Called when generation is interrupted before reaching target_q.
     """
     collected_q = payload.get("totalQuestions", len(payload.get("questions", [])))
     draft = {
-        "uid":            uid,
-        "title":          title,
-        "class_slug":     class_slug,
-        "test_type":      test_type,
-        "target_q":       target_q,
-        "collected_q":    collected_q,
-        "final_path":     final_path,
-        "payload":        payload,
-        "resume_context": resume_context,
-        "created_at":     _now(),
-        "updated_at":     _now(),
+        "uid":             uid,
+        "title":           title,
+        "class_slug":      class_slug,
+        "test_type":       test_type,
+        "target_q":        target_q,
+        "collected_q":     collected_q,
+        "final_path":      final_path,
+        "payload":         payload,
+        "resume_context":  resume_context,
+        "resume_failures": resume_failures,
+        "created_at":      _now(),
+        "updated_at":      _now(),
     }
     path = _draft_path(class_slug, uid)
     os.makedirs(os.path.dirname(path), exist_ok=True)

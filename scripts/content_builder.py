@@ -46,7 +46,7 @@ Pipeline per chunk:
   Step 2 — Generate   : K3 → K1 → K2 (rotates per chunk, round-robin)
   Step 3 — Structure  : Groq K1 → Groq K2 → Flash K1 → Flash K2
 """
-import os, json, uuid, re, random
+import os, json, uuid, re, random, unicodedata
 from datetime import datetime, timezone
 
 import gemini_client
@@ -487,6 +487,14 @@ def _generate_one_chunk(prompt, chunk_index):
 
 # ── Step 3: Structure one chunk into JSON ─────────────────────────────────────
 
+def _filter_question_dicts(qs):
+    if isinstance(qs, dict):
+        qs = [qs]
+    if not isinstance(qs, list):
+        return []
+    return [q for q in qs if isinstance(q, dict) and str(q.get("question", "")).strip()]
+
+
 def _structure_one_chunk(raw_text, exam_name, subject_name):
     """
     Structure raw text into JSON list using the full fallback chain:
@@ -503,11 +511,11 @@ def _structure_one_chunk(raw_text, exam_name, subject_name):
     Returns list of question dicts, or [] if everything fails.
     """
     try:
-        qs = groq_client.format_questions(raw_text, _SCHEMA, exam_name, subject_name)
-        if isinstance(qs, list) and qs:
+        qs = _filter_question_dicts(
+            groq_client.format_questions(raw_text, _SCHEMA, exam_name, subject_name)
+        )
+        if qs:
             return qs
-        if isinstance(qs, dict):
-            return [qs]
     except GroqError as e:
         print(f"    [Structure] Groq+Mistral all failed ({e}) — trying Flash fallback...")
 
@@ -520,12 +528,12 @@ def _structure_one_chunk(raw_text, exam_name, subject_name):
         f"TEXT:\n{raw_text}"
     )
     try:
-        qs = gemini_client.structure_with_flash(flash_prompt, max_tokens=8192)
-        if isinstance(qs, list) and qs:
+        qs = _filter_question_dicts(
+            gemini_client.structure_with_flash(flash_prompt, max_tokens=8192)
+        )
+        if qs:
             print(f"    [Structure] ✅ Flash fallback succeeded")
             return qs
-        if isinstance(qs, dict):
-            return [qs]
     except GeminiError as e:
         print(f"    [Structure] Flash fallback also failed: {e}")
 
@@ -535,15 +543,23 @@ def _structure_one_chunk(raw_text, exam_name, subject_name):
 # ── Core iterator ─────────────────────────────────────────────────────────────
 
 def _norm_stem(q_text):
-    """Normalise a question stem for duplicate detection across chunks."""
-    s = re.sub(r"[^a-z0-9\s]", "", str(q_text or "").lower())
-    return " ".join(s.split())
+    """Normalise a question stem (Unicode-safe for Hindi/Bengali/English) for dedup."""
+    text = str(q_text or "").lower()
+    # Keep Unicode letters ('L'), combining marks/matras ('M'), and digits ('N');
+    # replace punctuation/symbols with spaces so Devanagari/Bengali/Latin all survive.
+    cleaned = "".join(
+        ch if unicodedata.category(ch)[:1] in ("L", "M", "N") else " "
+        for ch in text
+    )
+    return " ".join(cleaned.split())
 
 
 def _is_duplicate_q(cand_q, seen_stems):
     """Return True if cand_q substantially duplicates an already-collected question."""
+    if not isinstance(cand_q, dict):
+        return True
     stem = _norm_stem(cand_q.get("question", ""))
-    if not stem or len(stem) < 12:
+    if not stem or len(stem) < 10:
         return True
     if stem in seen_stems:
         return True
@@ -561,7 +577,8 @@ def _is_duplicate_q(cand_q, seen_stems):
 
 
 def _iterate_to_target(target_count, exam_name, subject_name,
-                        research_ctx, topic_str, prompt_fn, prompt_kwargs=None):
+                        research_ctx, topic_str, prompt_fn, prompt_kwargs=None,
+                        initial_seen_stems=None):
     """
     Iterate 10Q chunks until target_count questions are collected.
     Includes anti-repetition prompt guidance and stem deduplication across chunks.
@@ -569,7 +586,7 @@ def _iterate_to_target(target_count, exam_name, subject_name,
     import time as _time
 
     all_qs             = []
-    seen_stems         = []
+    seen_stems         = [s for s in (initial_seen_stems or []) if s]
     collected          = 0
     chunk_idx          = 0
     quota_exhausted    = False
@@ -812,10 +829,10 @@ def _build_exam_instructions(
 #  SCHOOL CLASS BUILDERS
 # ════════════════════════════════════════════════════════════════════
 
-def build_school_full_length_test(class_slug):
+def build_school_full_length_test(class_slug, allowed_subjects=None):
     """
     School full-length test:
-      - Pick ONE subject at random from the class
+      - Pick ONE subject at random from the class (respecting allowed_subjects if provided)
       - Generate 100Q spanning ALL chapters of that subject
       - Title: "CBSE CLASS 10 — Mathematics | Full Length Test"
     """
@@ -836,10 +853,14 @@ def build_school_full_length_test(class_slug):
     # Duration: 100Q at ~1.5 min each = 150 min
     duration = 150
 
-    # Pick one subject at random
+    # Pick one subject at random (filtered by allowed_subjects if given)
     subjects = topics_data.get("subjects", [])
+    if allowed_subjects:
+        filtered = [s for s in subjects if topic_picker.subject_matches_filter(s, allowed_subjects)]
+        if filtered:
+            subjects = filtered
     if not subjects:
-        raise ValueError(f"No subjects for {class_slug}")
+        raise ValueError(f"No matching subjects for {class_slug}")
 
     subj = random.choice(subjects)
     subj_slug = subj["slug"]
@@ -1526,9 +1547,10 @@ def resume_draft(draft):
     resume_ctx   = draft["resume_context"]
     exam_name    = _exam_name(class_slug)
 
-    existing_qs  = payload.get("questions", [])
+    existing_qs  = [q for q in payload.get("questions", []) if isinstance(q, dict)]
     collected    = len(existing_qs)
     still_needed = target_q - collected
+    existing_stems = [_norm_stem(q.get("question", "")) for q in existing_qs]
 
     print(f"\n  [Resume] {title}")
     print(f"  Progress: {collected}/{target_q}Q — need {still_needed} more")
@@ -1566,7 +1588,8 @@ def resume_draft(draft):
         raw_qs, quota_hit = _iterate_to_target(
             still_needed, exam_name, subj_name, research,
             f"{chapter} — {topic}",
-            prompt_fn=prompt_fn, prompt_kwargs=prompt_kwargs
+            prompt_fn=prompt_fn, prompt_kwargs=prompt_kwargs,
+            initial_seen_stems=existing_stems
         )
         for raw_q in raw_qs[:still_needed]:
             idx = len(existing_qs) + len(new_qs)
@@ -1585,7 +1608,8 @@ def resume_draft(draft):
         raw_qs, quota_hit = _iterate_to_target(
             still_needed, exam_name, subj_name, research, ch_str,
             prompt_fn=_gen_prompt_school_full,
-            prompt_kwargs={"class_number": class_number}
+            prompt_kwargs={"class_number": class_number},
+            initial_seen_stems=existing_stems
         )
         for raw_q in raw_qs[:still_needed]:
             idx = len(existing_qs) + len(new_qs)

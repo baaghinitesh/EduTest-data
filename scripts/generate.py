@@ -86,6 +86,46 @@ def _get_max_tests_per_run():
 MAX_TESTS_PER_RUN = _get_max_tests_per_run()
 
 
+# Default automatic scope (when not overridden via workflow_dispatch inputs)
+DEFAULT_AUTO_CLASSES = [
+    "cbse-class-8", "cbse-class-9", "cbse-class-10",
+    "icse-class-8", "icse-class-9", "icse-class-10",
+    "west-bengal-class-8", "west-bengal-class-9", "west-bengal-class-10",
+]
+DEFAULT_AUTO_SUBJECTS = ["math", "science", "computer"]
+
+
+def _resolve_scope():
+    """
+    Determine (forced_exam, allowed_classes, allowed_subjects, is_override) from env.
+
+    Automatic / default mode (no override):
+      - Classes: 8, 9, 10 across CBSE, ICSE, West Bengal
+      - Subjects: Math, Science (Physics/Chemistry/Biology/Science), Computer
+    Manual override mode (FORCE_EXAM, FORCE_SUBJECT, or GENERATION_SCOPE=all):
+      - Anything can be generated; if FORCE_EXAM is set without FORCE_SUBJECT,
+        all subjects of that exam/class are allowed.
+    """
+    forced_exam_raw = os.environ.get("FORCE_EXAM", "").strip().lower()
+    forced_exam = topic_picker.normalize_exam_slug(forced_exam_raw) if forced_exam_raw else ""
+    forced_subj_raw = os.environ.get("FORCE_SUBJECT", "").strip()
+    scope_raw = os.environ.get("GENERATION_SCOPE", "").strip().lower()
+
+    is_override = bool(forced_exam or forced_subj_raw or scope_raw == "all")
+
+    if forced_subj_raw.lower() in ("all", "*"):
+        allowed_subjects = None
+    elif forced_subj_raw:
+        allowed_subjects = [s.strip() for s in forced_subj_raw.split(",") if s.strip()]
+    elif is_override:
+        allowed_subjects = None
+    else:
+        allowed_subjects = list(DEFAULT_AUTO_SUBJECTS)
+
+    allowed_classes = None if is_override else list(DEFAULT_AUTO_CLASSES)
+    return forced_exam, allowed_classes, allowed_subjects, is_override
+
+
 class AllKeysExhausted(Exception):
     """Raised when every API key (Gemini + Groq + Mistral) is truly exhausted."""
     pass
@@ -196,7 +236,7 @@ def _print_result(entry):
 
 # ---- Full-length runner -------------------------------------------------------
 
-def run_full(class_slug):
+def run_full(class_slug, allowed_subjects=None):
     """
     Generate one full-length test.
     Returns entry dict on success (even if partial), None on non-quota failure.
@@ -210,7 +250,8 @@ def run_full(class_slug):
         result, err = _safe(
             "school full-length",
             content_builder.build_school_full_length_test,
-            class_slug
+            class_slug,
+            allowed_subjects=allowed_subjects,
         )
     else:
         print("  FULL-LENGTH TEST (Exam -- All Subjects)  |  " + class_slug.upper())
@@ -230,7 +271,7 @@ def run_full(class_slug):
 
 # ---- Subject-wise / combined runner -------------------------------------------
 
-def run_subject(class_slug):
+def run_subject(class_slug, allowed_subjects=None):
     """
     Generate one subject-wise or combined test.
     Returns entry dict on success (even if partial), None on non-quota failure.
@@ -247,7 +288,9 @@ def run_subject(class_slug):
         print("  SUBJECT-WISE TEST (School -- " + str(q_count) + "Q)  |  " + class_slug.upper())
         print(sep)
         try:
-            topic_info, state = topic_picker.pick_topic("test", class_slug)
+            topic_info, state = topic_picker.pick_topic(
+                "test", class_slug, allowed_subjects=allowed_subjects
+            )
             print("  Topic: " + topic_info["subjectName"] + " / " + topic_info["chapter"] + " / " + topic_info["topic"])
             print("  Size:  " + str(q_count) + "Q (randomly chosen from 25/40/50)")
             result, err = _safe(
@@ -288,7 +331,9 @@ def run_subject(class_slug):
             for _ in range(n * 3):
                 if len(picked_topics) >= n:
                     break
-                topic_info, state = topic_picker.pick_topic("test", class_slug)
+                topic_info, state = topic_picker.pick_topic(
+                    "test", class_slug, allowed_subjects=allowed_subjects
+                )
                 if topic_info["subjectSlug"] not in used_subjects:
                     picked_topics.append(topic_info)
                     used_subjects.add(topic_info["subjectSlug"])
@@ -318,7 +363,9 @@ def run_subject(class_slug):
     print("  SUBJECT-WISE TEST (" + str(q_count) + "Q)  |  " + class_slug.upper())
     print(sep)
     try:
-        topic_info, state = topic_picker.pick_topic("test", class_slug)
+        topic_info, state = topic_picker.pick_topic(
+            "test", class_slug, allowed_subjects=allowed_subjects
+        )
         print("  Topic: " + topic_info["subjectName"] + " / " + topic_info["chapter"] + " / " + topic_info["topic"])
         print("  Size:  " + str(q_count) + "Q (range " + str(sw_min) + "--" + str(sw_max) + ")")
         result, err = _safe(
@@ -341,7 +388,7 @@ def run_subject(class_slug):
         return None
 
 
-def _generate_resources_first(class_slug, preferred_topic=None):
+def _generate_resources_first(class_slug, preferred_topic=None, allowed_subjects=None):
     """
     Create high-quality, non-repeating Note, Formula, and Study Resource BEFORE
     generating tests for `class_slug`. Each resource type is independently tracked
@@ -374,7 +421,9 @@ def _generate_resources_first(class_slug, preferred_topic=None):
                 )):
                 topic_info = preferred_topic
             else:
-                topic_info, state = topic_picker.pick_topic(ct, class_slug)
+                topic_info, state = topic_picker.pick_topic(
+                    ct, class_slug, allowed_subjects=allowed_subjects
+                )
 
             print(f"  [ResourcesFirst] {label}: {topic_info['subjectName']} / {topic_info['topic']}")
             res, err = _safe(label, builder_fn, topic_info)
@@ -507,9 +556,8 @@ def run():
 
     _validate_keys()
 
-    mode        = _get_mode()
-    forced_exam = os.environ.get("FORCE_EXAM", "").strip().lower()
-    forced_exam = topic_picker.normalize_exam_slug(forced_exam) if forced_exam else ""
+    mode = _get_mode()
+    forced_exam, allowed_classes, allowed_subjects, is_override = _resolve_scope()
 
     # Custom generation instructions from workflow_dispatch input
     custom_instructions = os.environ.get("GENERATION_INSTRUCTIONS", "").strip()
@@ -552,7 +600,16 @@ def run():
                         _print_final_report(generated, failed, resources_generated)
                         sys.exit(0)
                     else:
-                        print("  ⏳ Draft still partial (non-quota issue) — keeping draft, continuing to next draft")
+                        fails = int(draft.get("resume_failures", 0)) + 1
+                        draft["resume_failures"] = fails
+                        if draft.get("_file_path") and os.path.exists(draft["_file_path"]):
+                            try:
+                                import json as _json
+                                with open(draft["_file_path"], "w", encoding="utf-8") as _df:
+                                    _json.dump({k: v for k, v in draft.items() if k != "_file_path"}, _df, indent=2, ensure_ascii=False)
+                            except Exception:
+                                pass
+                        print(f"  ⏳ Draft still partial (non-quota issue #{fails}) — keeping draft, continuing to next draft")
                         failed += 1
 
             except RunTimeoutError as e:
@@ -568,10 +625,21 @@ def run():
                 _print_final_report(generated, failed, resources_generated)
                 sys.exit(0)
             except Exception as e:
-                print("  ⚠️  Draft resume error (" + str(e) + ") — skipping this draft")
+                fails = int(draft.get("resume_failures", 0)) + 1
+                draft["resume_failures"] = fails
+                if draft.get("_file_path") and os.path.exists(draft["_file_path"]):
+                    try:
+                        import json as _json
+                        with open(draft["_file_path"], "w", encoding="utf-8") as _df:
+                            _json.dump({k: v for k, v in draft.items() if k != "_file_path"}, _df, indent=2, ensure_ascii=False)
+                    except Exception:
+                        pass
+                print(f"  ⚠️  Draft resume error #{fails} ({e}) — skipping this draft")
                 traceback.print_exc()
+                failed += 1
 
-        # If any drafts still remain (e.g. resume errored / still partial), don't start new tests
+        # If any drafts still remain (e.g. resume errored / still partial):
+        # Only stop Phase 2 if keys are exhausted or drafts are freshly stuck (< 3 non-quota failures).
         still_pending = draft_store.load_all_drafts()
         if still_pending:
             import gemini_client as _gc
@@ -579,10 +647,12 @@ def run():
                 print("\n  ⏳ " + str(len(still_pending)) + " draft(s) still pending & keys exhausted — stopping run")
                 _print_final_report(generated, failed, resources_generated)
                 sys.exit(0)
-            else:
-                print("\n  ⏳ " + str(len(still_pending)) + " draft(s) still pending — no new tests this run to avoid piling drafts")
+            blocking_drafts = [d for d in still_pending if int(d.get("resume_failures", 0)) < 3]
+            if blocking_drafts:
+                print("\n  ⏳ " + str(len(blocking_drafts)) + " draft(s) still pending — no new tests this run to avoid piling drafts")
                 _print_final_report(generated, failed, resources_generated)
                 sys.exit(0)
+            print("\n  ⚠️  " + str(len(still_pending)) + " draft(s) repeatedly failed (3+ non-quota attempts) — proceeding to Phase 2 so new tests aren't starved")
 
         print("\n  ✅ All drafts completed — proceeding to new generation")
 
@@ -604,9 +674,15 @@ def run():
 
     print("\n  📝 PHASE 2: Generating new tests")
     if base_exam:
-        print("  Exam: " + base_exam.upper() + " (forced)")
+        print("  Exam: " + base_exam.upper() + " (forced override)")
+    elif allowed_classes:
+        print("  Scope: Auto Class 8-10 (CBSE, ICSE, West Bengal)")
     else:
-        print("  Exam: random per slot (variety across slots)")
+        print("  Exam: random per slot (ALL exams override)")
+    if allowed_subjects:
+        print("  Subjects: " + ", ".join(allowed_subjects))
+    else:
+        print("  Subjects: all subjects")
     print("  Mode: " + mode.upper())
     print("  Target: " + str(MAX_TESTS_PER_RUN) + " test(s) this run")
     if custom_instructions:
@@ -614,6 +690,9 @@ def run():
         # Pass instructions into content_builder for this run
         content_builder.set_custom_instructions(custom_instructions)
     print()
+
+    slot_classes = list(allowed_classes) if allowed_classes else []
+    random.shuffle(slot_classes)
 
     for attempt in range(1, MAX_TESTS_PER_RUN + 1):
         if is_expired():
@@ -623,22 +702,32 @@ def run():
         print("  Test " + str(attempt) + "/" + str(MAX_TESTS_PER_RUN))
         print(dq)
 
-        # Pick exam for this slot — fresh pick each slot for variety
-        # (unless forced via FORCE_EXAM env var)
-        class_slug = base_exam if base_exam else topic_picker.pick_random_exam()
+        # Pick exam/class for this slot — rotate across allowed_classes in auto mode
+        if base_exam:
+            class_slug = base_exam
+        elif slot_classes:
+            class_slug = slot_classes[(attempt - 1) % len(slot_classes)]
+        else:
+            class_slug = topic_picker.pick_random_exam()
         topics_data = topic_picker.load_topics(class_slug)
         exam_type   = (topics_data or {}).get("type", "competitive")
         type_label  = "School Class" if exam_type == "school" else "Competitive Exam"
         print("  Exam: " + class_slug.upper() + " (" + type_label + ")")
 
         try:
-            # Step 1: Create high-quality non-repeating Resources (Note, Formula, Study Resource) FIRST
-            if attempt == 1:
-                res_items = _generate_resources_first(class_slug)
-                resources_generated.extend(res_items)
+            # Step 1: Create high-quality non-repeating Resources (Note, Formula, Study Resource)
+            # Run for each slot (not just attempt == 1) so study materials are created consistently.
+            res_items = _generate_resources_first(
+                class_slug, allowed_subjects=allowed_subjects
+            )
+            resources_generated.extend(res_items)
 
             # Step 2: Create the Test (reusing warm research cache)
-            entry = run_full(class_slug) if mode == "full" else run_subject(class_slug)
+            entry = (
+                run_full(class_slug, allowed_subjects=allowed_subjects)
+                if mode == "full"
+                else run_subject(class_slug, allowed_subjects=allowed_subjects)
+            )
 
             if entry is None:
                 # Non-quota failure (bad topic, API glitch) — try next slot
