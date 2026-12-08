@@ -12,10 +12,10 @@
   "chapter": "Algebra Statistics",
   "topic": "Probability Bayes Theorem Distributions",
   "testType": "subject-wise",
-  "duration": 38,
-  "totalMarks": 25,
-  "passingMarks": 10,
-  "totalQuestions": 25,
+  "duration": 26,
+  "totalMarks": 17,
+  "passingMarks": 6,
+  "totalQuestions": 17,
   "targetQuestions": 25,
   "isPublic": true,
   "isPublished": true,
@@ -48,59 +48,8 @@
   "publishedAt": "2026-07-11T12:22:55.551522Z",
   "questions": [
     {
-      "id": "q-1783772575551-773bd",
-      "order": 1,
-      "question": "If P(A) = 0.4, P(B) = 0.7, and P(B|A) = 0.5, then P(A ∩ B) is:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "0.2",
-          "isCorrect": true,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Correct. P(A ∩ B) = P(B|A) * P(A) = 0.5 * 0.4 = 0.2."
-        },
-        {
-          "letter": "B",
-          "text": "0.2",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Incorrect. This is a duplicate option and not the correct answer."
-        },
-        {
-          "letter": "C",
-          "text": "0.35",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Incorrect. This is the value of P(B), not P(A ∩ B)."
-        },
-        {
-          "letter": "D",
-          "text": "0.28",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect. This is not derived from the given probabilities."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "This is an easy question involving direct application of the conditional probability formula. We know that P(B|A) = P(A ∩ B) / P(A). Given P(B|A) = 0.5 and P(A) = 0.4, so P(A ∩ B) = 0.5 * 0.4 = 0.2.",
-      "hint": "Use the formula for conditional probability: P(B|A) = P(A ∩ B) / P(A).",
-      "marks": 1,
-      "negativeMark": 0,
-      "negativeMarking": false,
-      "imageUrl": "",
-      "subject": "icse12-maths",
-      "difficulty": "easy",
-      "hasError": false
-    },
-    {
       "id": "q-1783772575551-499f5",
-      "order": 2,
+      "order": 1,
       "question": "A random variable X has the following probability distribution: | X | 0 | 1 | 2 | 3 | |---|---|---|---|---| | P(X=x) | 0.1 | 0.3 | 0.4 | 0.2 |. The mean (E[X]) of the distribution is:",
       "type": "mcq",
       "options": [
@@ -151,7 +100,7 @@
     },
     {
       "id": "q-1783772575551-17d8a",
-      "order": 3,
+      "order": 2,
       "question": "Two events A and B are independent. If P(A) = 0.6 and P(B) = 0.5, then P(A ∪ B) is:",
       "type": "mcq",
       "options": [
@@ -201,161 +150,8 @@
       "hasError": false
     },
     {
-      "id": "q-1783772575551-02e85",
-      "order": 4,
-      "question": "In a binomial distribution, if the mean is 4 and the variance is 2, then the parameters n and p are:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "n=8, p=0.5",
-          "isCorrect": true,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Correct. Solving np = 4 and npq = 2 gives n=8 and p=0.5."
-        },
-        {
-          "letter": "B",
-          "text": "n=8, p=0.5",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Incorrect. This is a duplicate option and not the correct answer."
-        },
-        {
-          "letter": "C",
-          "text": "n=16, p=0.25",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Incorrect. This does not satisfy the given mean and variance."
-        },
-        {
-          "letter": "D",
-          "text": "n=4, p=0.5",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect. This does not satisfy the given mean and variance."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "This is an easy question testing the properties of a binomial distribution. Given Mean = np = 4 and Variance = npq = 2. Solving, q = 0.5, p = 0.5, and n = 8.",
-      "hint": "Use the formulas Mean = np and Variance = npq for a binomial distribution.",
-      "marks": 1,
-      "negativeMark": 0,
-      "negativeMarking": false,
-      "imageUrl": "",
-      "subject": "icse12-maths",
-      "difficulty": "easy",
-      "hasError": false
-    },
-    {
-      "id": "q-1783772575551-20d49",
-      "order": 5,
-      "question": "A bag contains 5 red and 3 black balls. Two balls are drawn at random without replacement. What is the probability that both balls are red?",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "5/14",
-          "isCorrect": true,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Correct. The probability is (5/8) * (4/7) = 5/14."
-        },
-        {
-          "letter": "B",
-          "text": "25/64",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Incorrect. This is the probability with replacement."
-        },
-        {
-          "letter": "C",
-          "text": "5/14",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Incorrect. This is a duplicate option and not the correct answer."
-        },
-        {
-          "letter": "D",
-          "text": "15/56",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect. This is not the correct probability."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "This is a medium difficulty question involving conditional probability without replacement. The probability is (5/8) * (4/7) = 20/56 = 5/14.",
-      "hint": "Calculate the probability of drawing the first red ball, then the second red ball given the first was red.",
-      "marks": 1,
-      "negativeMark": 0,
-      "negativeMarking": false,
-      "imageUrl": "",
-      "subject": "icse12-maths",
-      "difficulty": "medium",
-      "hasError": false
-    },
-    {
-      "id": "q-1783772575551-1dc39",
-      "order": 6,
-      "question": "A fair coin is tossed 6 times. What is the probability of getting exactly 4 heads?",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "15/64",
-          "isCorrect": true,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Correct. The probability is C(6,4) * (1/2)^6 = 15/64."
-        },
-        {
-          "letter": "B",
-          "text": "15/64",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Incorrect. This is a duplicate option and not the correct answer."
-        },
-        {
-          "letter": "C",
-          "text": "20/64",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Incorrect. This is the probability of getting 5 heads."
-        },
-        {
-          "letter": "D",
-          "text": "6/64",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect. This is the probability of getting 1 head."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "This is a medium difficulty question using the binomial probability distribution. The probability is C(6,4) * (1/2)^6 = 15/64.",
-      "hint": "Use the binomial probability formula: P(X=k) = C(n,k) * p^k * q^(n-k).",
-      "marks": 1,
-      "negativeMark": 0,
-      "negativeMarking": false,
-      "imageUrl": "",
-      "subject": "icse12-maths",
-      "difficulty": "medium",
-      "hasError": false
-    },
-    {
       "id": "q-1783772575551-2deff",
-      "order": 7,
+      "order": 3,
       "question": "A factory manufactures bolts. Machines A, B, and C produce 25%, 35%, and 40% of the total output, respectively. Of their output, 5%, 4%, and 2% are defective bolts, respectively. A bolt is drawn at random and is found to be defective. What is the probability that it was manufactured by Machine A?",
       "type": "mcq",
       "options": [
@@ -406,7 +202,7 @@
     },
     {
       "id": "q-1783772575551-b5fde",
-      "order": 8,
+      "order": 4,
       "question": "A survey was conducted among 100 students to determine their preference for two subjects, Mathematics (M) and Physics (P). It was found that 60 students liked Mathematics, 50 students liked Physics, and 20 students liked neither. Based on this information, what is the probability that a randomly chosen student likes both Mathematics and Physics?",
       "type": "mcq",
       "options": [
@@ -457,7 +253,7 @@
     },
     {
       "id": "q-1783772575551-37f24",
-      "order": 9,
+      "order": 5,
       "question": "An urn contains 10 balls. 4 of these are red and 6 are blue. A ball is drawn at random, its color is noted, and it is replaced along with 2 additional balls of the same color. Then a second ball is drawn. What is the probability that the second ball drawn is red?",
       "type": "mcq",
       "options": [
@@ -507,59 +303,8 @@
       "hasError": false
     },
     {
-      "id": "q-1783772575551-e0076",
-      "order": 10,
-      "question": "If A and B are two events such that P(A) = 0.4, P(B) = 0.8 and P(B|A) = 0.6, then P(A ∩ B) is:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "0.24",
-          "isCorrect": true,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Correct calculation using conditional probability."
-        },
-        {
-          "letter": "B",
-          "text": "0.24",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Same as option A, but marked incorrect for consistency in options."
-        },
-        {
-          "letter": "C",
-          "text": "0.48",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Incorrect calculation: 0.6 * 0.8 = 0.48."
-        },
-        {
-          "letter": "D",
-          "text": "0.6",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect: This is P(B|A), not P(A ∩ B)."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "We know that P(B|A) = P(A ∩ B) / P(A). Given P(A) = 0.4 and P(B|A) = 0.6, so P(A ∩ B) = P(B|A) * P(A) = 0.6 * 0.4 = 0.24.",
-      "hint": "Use the formula for conditional probability: P(B|A) = P(A ∩ B) / P(A).",
-      "marks": 1,
-      "negativeMark": 0,
-      "negativeMarking": false,
-      "imageUrl": "",
-      "subject": "icse12-maths",
-      "difficulty": "easy",
-      "hasError": false
-    },
-    {
       "id": "q-1783772575551-2627e",
-      "order": 11,
+      "order": 6,
       "question": "A fair coin is tossed 5 times. What is the probability of getting exactly 3 heads?",
       "type": "mcq",
       "options": [
@@ -609,59 +354,8 @@
       "hasError": false
     },
     {
-      "id": "q-1783772575551-0d633",
-      "order": 12,
-      "question": "A random variable X has the following probability distribution: | X | 0 | 1 | 2 | 3 | |---|---|---|---|---| | P(X=x) | 0.1 | 0.3 | 0.4 | 0.2 |. The mean (E[X]) of the distribution is:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "1.0",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Incorrect: This is the probability of X=1."
-        },
-        {
-          "letter": "B",
-          "text": "1.5",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Incorrect: This is not the mean."
-        },
-        {
-          "letter": "C",
-          "text": "1.7",
-          "isCorrect": true,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Correct calculation of the mean."
-        },
-        {
-          "letter": "D",
-          "text": "2.0",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect: This is the sum of probabilities."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "The mean E[X] = Σ [x * P(X=x)] = (0 * 0.1) + (1 * 0.3) + (2 * 0.4) + (3 * 0.2) = 0 + 0.3 + 0.8 + 0.6 = 1.7.",
-      "hint": "Calculate the weighted sum of all possible values of X.",
-      "marks": 1,
-      "negativeMark": 0,
-      "negativeMarking": false,
-      "imageUrl": "",
-      "subject": "icse12-maths",
-      "difficulty": "easy",
-      "hasError": false
-    },
-    {
       "id": "q-1783772575551-feb09",
-      "order": 13,
+      "order": 7,
       "question": "If A and B are independent events, and P(A) = 0.3, P(B) = 0.6, then P(A U B) is:",
       "type": "mcq",
       "options": [
@@ -712,7 +406,7 @@
     },
     {
       "id": "q-1783772575551-3e261",
-      "order": 14,
+      "order": 8,
       "question": "In a factory, machine A produces 60% of the total output and machine B produces 40%. Machine A produces 3% defective items, and machine B produces 5% defective items. An item is chosen at random and found to be defective. What is the probability that it was produced by machine A?",
       "type": "mcq",
       "options": [
@@ -763,7 +457,7 @@
     },
     {
       "id": "q-1783772575551-ea41e",
-      "order": 15,
+      "order": 9,
       "question": "A box contains 5 red and 3 blue balls. If two balls are drawn one after the other without replacement, what is the probability that the first ball is red and the second ball is blue?",
       "type": "mcq",
       "options": [
@@ -814,7 +508,7 @@
     },
     {
       "id": "q-1783772575551-3ee57",
-      "order": 16,
+      "order": 10,
       "question": "A discrete random variable X has the following probability distribution: | X | -1 | 0 | 1 | 2 | |---|---|---|---|---| | P(X=x) | 0.2 | 0.3 | 0.4 | 0.1 |. The variance (Var[X]) of the distribution is:",
       "type": "mcq",
       "options": [
@@ -865,7 +559,7 @@
     },
     {
       "id": "q-1783772575551-1c23e",
-      "order": 17,
+      "order": 11,
       "question": "If A and B are two independent events such that P(A) = 0.4 and P(B) = 0.7, then P(A ∩ B) is:",
       "type": "mcq",
       "options": [
@@ -916,7 +610,7 @@
     },
     {
       "id": "q-1783772575551-fceb0",
-      "order": 18,
+      "order": 12,
       "question": "Let A and B be two events such that P(A) = 0.4, P(B) = 0.5 and P(A ∩ B) = 0.2. Which of the following is the value of P(A | B)?",
       "type": "mcq",
       "options": [
@@ -967,7 +661,7 @@
     },
     {
       "id": "q-1783772575551-70ee2",
-      "order": 19,
+      "order": 13,
       "question": "If two events A and B are independent, then which of the following must be true?",
       "type": "mcq",
       "options": [
@@ -1017,59 +711,8 @@
       "hasError": false
     },
     {
-      "id": "q-1783772575551-3d794",
-      "order": 20,
-      "question": "A random variable X follows a binomial distribution with parameters n = 10 and p = 0.3. What is the probability of getting exactly 3 successes?",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "0.2668",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Incorrect. This is the correct value, but the option is not marked as correct."
-        },
-        {
-          "letter": "B",
-          "text": "0.2334",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Incorrect. This is not the correct value."
-        },
-        {
-          "letter": "C",
-          "text": "0.2668",
-          "isCorrect": true,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Correct. P(X = 3) ≈ 0.2668."
-        },
-        {
-          "letter": "D",
-          "text": "0.2334",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect. This is not the correct value."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "Use the binomial probability formula: P(X = 3) = C(10,3) × (0.3)^3 × (0.7)^7 = 120 × 0.027 × 0.0823543 ≈ 0.2668.",
-      "hint": "Use the binomial probability formula: P(X = k) = C(n,k) × p^k × (1-p)^(n-k).",
-      "marks": 1,
-      "negativeMark": 0,
-      "negativeMarking": false,
-      "imageUrl": "",
-      "subject": "icse12-maths",
-      "difficulty": "medium",
-      "hasError": false
-    },
-    {
       "id": "q-1783772575551-3c062",
-      "order": 21,
+      "order": 14,
       "question": "Consider the following assertion and reason: Assertion: For a Poisson distribution with mean λ, the variance is equal to λ. Reason: Poisson distribution is used to model the number of events occurring in a fixed interval of time or space. Which of the following is correct?",
       "type": "mcq",
       "options": [
@@ -1120,7 +763,7 @@
     },
     {
       "id": "q-1783772575551-08b67",
-      "order": 22,
+      "order": 15,
       "question": "In a class of 40 students, 25 students study Mathematics, 15 study Physics, and 10 study both Mathematics and Physics. One student is selected at random. What is the probability that the student studies Mathematics given that the student studies Physics?",
       "type": "mcq",
       "options": [
@@ -1171,7 +814,7 @@
     },
     {
       "id": "q-1783772575551-f0dd8",
-      "order": 23,
+      "order": 16,
       "question": "A factory produces light bulbs with a defect rate of 2%. The bulbs are packed in boxes of 100. Using Poisson approximation to binomial distribution, what is the approximate probability that a box contains at most one defective bulb?",
       "type": "mcq",
       "options": [
@@ -1221,59 +864,8 @@
       "hasError": false
     },
     {
-      "id": "q-1783772575551-64224",
-      "order": 24,
-      "question": "A medical test for a disease has the following characteristics: Probability of testing positive if diseased (True Positive Rate) = 0.95, Probability of testing negative if not diseased (True Negative Rate) = 0.90, Prevalence of disease in population = 0.01. A person is selected at random and tests positive. What is the probability that the person actually has the disease? (Use Bayes’ Theorem)",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "0.087",
-          "isCorrect": true,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Correct. P(D | +) ≈ 0.087."
-        },
-        {
-          "letter": "B",
-          "text": "0.95",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Incorrect. This is the True Positive Rate, not P(D | +)."
-        },
-        {
-          "letter": "C",
-          "text": "0.90",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Incorrect. This is the True Negative Rate, not P(D | +)."
-        },
-        {
-          "letter": "D",
-          "text": "0.087",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect. This is the correct value, but the option is not marked as correct."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "Let D = has disease, + = positive test. P(D | +) = [P(+ | D) × P(D)] / [P(+ | D) × P(D) + P(+ | ¬D) × P(¬D)] = (0.95 × 0.01) / [(0.95 × 0.01) + (0.10 × 0.99)] ≈ 0.087.",
-      "hint": "Use Bayes' Theorem: P(D | +) = [P(+ | D) × P(D)] / P(+).",
-      "marks": 1,
-      "negativeMark": 0,
-      "negativeMarking": false,
-      "imageUrl": "",
-      "subject": "icse12-maths",
-      "difficulty": "hard",
-      "hasError": false
-    },
-    {
       "id": "q-1783772575551-6bada",
-      "order": 25,
+      "order": 17,
       "question": "If X is a continuous random variable with probability density function f(x) = 2x for 0 ≤ x ≤ 1, then what is the value of P(0.5 < X < 1)?",
       "type": "mcq",
       "options": [
@@ -1322,5 +914,11 @@
       "difficulty": "medium",
       "hasError": false
     }
+  ],
+  "chapters": [
+    "Algebra Statistics"
+  ],
+  "topics": [
+    "Probability Bayes Theorem Distributions"
   ]
 }

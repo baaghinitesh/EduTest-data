@@ -12,10 +12,10 @@
   "chapter": "Algebra Statistics",
   "topic": "Differential Equations Homogeneous",
   "testType": "subject-wise",
-  "duration": 75,
-  "totalMarks": 50,
-  "passingMarks": 20,
-  "totalQuestions": 50,
+  "duration": 58,
+  "totalMarks": 39,
+  "passingMarks": 14,
+  "totalQuestions": 39,
   "targetQuestions": 50,
   "isPublic": true,
   "isPublished": true,
@@ -506,59 +506,8 @@
       "hasError": false
     },
     {
-      "id": "q-1788450123776-cadc1",
-      "order": 10,
-      "question": "Which of the following differential equations is a homogeneous differential equation?",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "dy/dx = (x² + y²)/(x + y)",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "This equation cannot be expressed solely in terms of y/x, hence it is not homogeneous."
-        },
-        {
-          "letter": "B",
-          "text": "dy/dx = (x² + xy + y²)/x²",
-          "isCorrect": true,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "This equation simplifies to dy/dx = 1 + (y/x) + (y/x)², which is a function of y/x, making it homogeneous."
-        },
-        {
-          "letter": "C",
-          "text": "dy/dx = (x + y + 1)/(x - y)",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "This equation includes a constant term (+1), so it cannot be expressed solely in terms of y/x, making it non-homogeneous."
-        },
-        {
-          "letter": "D",
-          "text": "None of the above",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Option B is correct, so this option is invalid."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "A differential equation is homogeneous if it can be expressed in the form dy/dx = f(y/x). Option B simplifies to dy/dx = 1 + (y/x) + (y/x)^2, which is a function of y/x, making it homogeneous.",
-      "hint": "Check if the equation can be rewritten in terms of y/x.",
-      "marks": 1,
-      "negativeMark": 0,
-      "negativeMarking": false,
-      "imageUrl": "",
-      "subject": "maha12-maths",
-      "difficulty": "medium",
-      "hasError": false
-    },
-    {
       "id": "q-1788450123776-4bc41",
-      "order": 11,
+      "order": 10,
       "question": "A function $f(x, y)$ is said to be a homogeneous function of degree $n$ if:",
       "type": "mcq",
       "options": [
@@ -608,59 +557,8 @@
       "hasError": false
     },
     {
-      "id": "q-1788450123776-025c5",
-      "order": 12,
-      "question": "Which of the following differential equations is a homogeneous differential equation?",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "$\\frac{dy}{dx} = \\frac{x^2 + y}{x}$",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Substituting $x = tx$ and $y = ty$ gives $F(tx, ty) = \\frac{t^2x^2 + ty}{tx} = t\\frac{tx^2 + y}{x} \\neq F(x,y)$."
-        },
-        {
-          "letter": "B",
-          "text": "$\\frac{dy}{dx} = \\frac{\\sin(y/x) + y}{x}$",
-          "isCorrect": true,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Substituting $x = tx$ and $y = ty$ gives $F(tx, ty) = \\frac{\\sin(ty/tx) + ty}{tx} = \\frac{\\sin(y/x) + y}{x} = F(x,y)$, confirming it is homogeneous of degree 0."
-        },
-        {
-          "letter": "C",
-          "text": "$\\frac{dy}{dx} = \\frac{x^2 + y^2}{x + 1}$",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Substituting $x = tx$ and $y = ty$ gives $F(tx, ty) = \\frac{t^2(x^2 + y^2)}{tx + 1} \\neq F(x,y)$."
-        },
-        {
-          "letter": "D",
-          "text": "$\\frac{dy}{dx} = x + y + 1$",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Substituting $x = tx$ and $y = ty$ gives $F(tx, ty) = tx + ty + 1 \\neq F(x,y)$."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "A differential equation $\\frac{dy}{dx} = F(x, y)$ is homogeneous if $F(x, y)$ is a homogeneous function of degree zero. This means $F(tx, ty) = F(x, y)$ for all $t \\neq 0$.",
-      "hint": "Check if the function $F(x,y)$ can be expressed purely in terms of $y/x$ or $x/y$.",
-      "marks": 1,
-      "negativeMark": 0,
-      "negativeMarking": false,
-      "imageUrl": "",
-      "subject": "maha12-maths",
-      "difficulty": "easy",
-      "hasError": false
-    },
-    {
       "id": "q-1788450123776-6397e",
-      "order": 13,
+      "order": 11,
       "question": "To solve a homogeneous differential equation of the form $\\frac{dy}{dx} = F\\left(\\frac{y}{x}\\right)$, the standard substitution used is:",
       "type": "mcq",
       "options": [
@@ -711,7 +609,7 @@
     },
     {
       "id": "q-1788450123776-8e93b",
-      "order": 14,
+      "order": 12,
       "question": "The general solution of the differential equation $(x^2 + y^2)dx - 2xy dy = 0$ is:",
       "type": "mcq",
       "options": [
@@ -762,7 +660,7 @@
     },
     {
       "id": "q-1788450123776-78733",
-      "order": 15,
+      "order": 13,
       "question": "The general solution of the differential equation $x \\frac{dy}{dx} = y + \\sqrt{x^2 + y^2}$ is:",
       "type": "mcq",
       "options": [
@@ -812,59 +710,8 @@
       "hasError": false
     },
     {
-      "id": "q-1788450123776-b5bc0",
-      "order": 16,
-      "question": "The solution of the differential equation $ \\frac{dy}{dx} = \\frac{x+y}{x-y} $ is:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "$ \\tan^{-1}(y/x) = \\ln|x| + C $",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Incorrect form of the solution."
-        },
-        {
-          "letter": "B",
-          "text": "$ \\tan^{-1}(x/y) = \\ln|y| + C $",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Incorrect form of the solution."
-        },
-        {
-          "letter": "C",
-          "text": "$ \\tan^{-1}(y/x) = \\ln|x| + C $",
-          "isCorrect": true,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Correct solution after substitution and integration."
-        },
-        {
-          "letter": "D",
-          "text": "$ \\tan^{-1}(x/y) = \\ln|x| + C $",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect form of the solution."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "The given differential equation is homogeneous. Using substitution $ y = vx $, we get $ \\frac{dv}{1+v^2} = \\frac{dx}{x} $. Integrating both sides and substituting back gives option C.",
-      "hint": "Use substitution $ y = vx $ to solve the homogeneous differential equation.",
-      "marks": 1,
-      "negativeMark": 0,
-      "negativeMarking": false,
-      "imageUrl": "",
-      "subject": "maha12-maths",
-      "difficulty": "medium",
-      "hasError": false
-    },
-    {
       "id": "q-1788450123776-90433",
-      "order": 17,
+      "order": 14,
       "question": "The degree of the differential equation $ \\left( \\frac{d^2y}{dx^2} \\right)^3 + 3 \\frac{dy}{dx} - 5y = e^x $ is:",
       "type": "mcq",
       "options": [
@@ -915,7 +762,7 @@
     },
     {
       "id": "q-1788450123776-5e219",
-      "order": 18,
+      "order": 15,
       "question": "Assertion (A): The differential equation $ \\frac{dy}{dx} = \\frac{x^2 + y^2}{xy} $ is homogeneous. Reason (R): A differential equation is homogeneous if it can be written as $ \\frac{dy}{dx} = f\\left(\\frac{y}{x}\\right) $.",
       "type": "mcq",
       "options": [
@@ -966,7 +813,7 @@
     },
     {
       "id": "q-1788450123776-5bafe",
-      "order": 19,
+      "order": 16,
       "question": "The general solution of the differential equation $ \\frac{dy}{dx} + y \\tan x = \\sin x $ is:",
       "type": "mcq",
       "options": [
@@ -1017,7 +864,7 @@
     },
     {
       "id": "q-1788450123776-131a1",
-      "order": 20,
+      "order": 17,
       "question": "Which of the following is a homogeneous differential equation?",
       "type": "mcq",
       "options": [
@@ -1067,59 +914,8 @@
       "hasError": false
     },
     {
-      "id": "q-1788450123776-2ef5f",
-      "order": 21,
-      "question": "A scientist models the growth of a bacterial population using the differential equation $ \\frac{dP}{dt} = kP $, where $ P $ is the population and $ t $ is time. If the initial population is 1000 and it doubles in 5 hours, find the value of $ k $.",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "$ \\frac{\\ln 2}{5} $",
-          "isCorrect": true,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Correct value of $ k $."
-        },
-        {
-          "letter": "B",
-          "text": "$ \\frac{\\ln 2}{5} $",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Same as option A, but marked incorrect due to duplication."
-        },
-        {
-          "letter": "C",
-          "text": "$ \\frac{5}{\\ln 2} $",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Incorrect value of $ k $."
-        },
-        {
-          "letter": "D",
-          "text": "$ \\frac{1}{5} $",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect value of $ k $."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "The solution to the differential equation is $ P(t) = P_0 e^{kt} $. Given $ P(5) = 2P_0 $, we have $ 2P_0 = P_0 e^{5k} $. Solving for $ k $ gives $ k = \\frac{\\ln 2}{5} $.",
-      "hint": "Use the exponential growth model and solve for $ k $.",
-      "marks": 1,
-      "negativeMark": 0,
-      "negativeMarking": false,
-      "imageUrl": "",
-      "subject": "maha12-maths",
-      "difficulty": "medium",
-      "hasError": false
-    },
-    {
       "id": "q-1788450123776-af44a",
-      "order": 22,
+      "order": 18,
       "question": "The solution of the differential equation $ x \\frac{dy}{dx} = y + \\sqrt{x^2 + y^2} $ is:",
       "type": "mcq",
       "options": [
@@ -1170,7 +966,7 @@
     },
     {
       "id": "q-1788450123776-64a93",
-      "order": 23,
+      "order": 19,
       "question": "The order and degree of the differential equation $ \\left( \\frac{d^3y}{dx^3} \\right)^2 + \\left( \\frac{d^2y}{dx^2} \\right)^3 = 0 $ are respectively:",
       "type": "mcq",
       "options": [
@@ -1221,7 +1017,7 @@
     },
     {
       "id": "q-1788450123776-8722b",
-      "order": 24,
+      "order": 20,
       "question": "The solution of the differential equation $ \\frac{dy}{dx} = \\frac{x + y}{x - y} $ with the initial condition $ y(1) = 0 $ is:",
       "type": "mcq",
       "options": [
@@ -1271,59 +1067,8 @@
       "hasError": false
     },
     {
-      "id": "q-1788450123776-18566",
-      "order": 25,
-      "question": "The differential equation $ \\frac{dy}{dx} = \\frac{x^2 + y^2}{xy} $ can be transformed into a separable equation by substituting:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "$ y = vx $",
-          "isCorrect": true,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Correct substitution."
-        },
-        {
-          "letter": "B",
-          "text": "$ y = vx $",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Same as option A, but marked incorrect due to duplication."
-        },
-        {
-          "letter": "C",
-          "text": "$ x = vy $",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Incorrect substitution."
-        },
-        {
-          "letter": "D",
-          "text": "$ x = vy $",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect substitution."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "The given differential equation is homogeneous. Substituting $ y = vx $ (or $ x = vy $) transforms it into a separable equation. The correct substitution is $ y = vx $.",
-      "hint": "Use substitution $ y = vx $ for homogeneous differential equations.",
-      "marks": 1,
-      "negativeMark": 0,
-      "negativeMarking": false,
-      "imageUrl": "",
-      "subject": "maha12-maths",
-      "difficulty": "easy",
-      "hasError": false
-    },
-    {
       "id": "q-1788450123776-59cc3",
-      "order": 26,
+      "order": 21,
       "question": "What defines a homogeneous differential equation of the first order and first degree?",
       "type": "mcq",
       "options": [
@@ -1374,7 +1119,7 @@
     },
     {
       "id": "q-1788450123776-c133c",
-      "order": 27,
+      "order": 22,
       "question": "To solve a homogeneous differential equation dy/dx = f(x,y), the standard substitution used is:",
       "type": "mcq",
       "options": [
@@ -1425,7 +1170,7 @@
     },
     {
       "id": "q-1788450123776-6046a",
-      "order": 28,
+      "order": 23,
       "question": "Which of the following functions is a homogeneous function of degree 2?",
       "type": "mcq",
       "options": [
@@ -1476,7 +1221,7 @@
     },
     {
       "id": "q-1788450123776-3161e",
-      "order": 29,
+      "order": 24,
       "question": "The differential equation (x² + y²)dx - 2xydy = 0, when written in the form dy/dx = f(x,y), has f(x,y) as a homogeneous function. What is the degree of this differential equation?",
       "type": "mcq",
       "options": [
@@ -1526,59 +1271,8 @@
       "hasError": false
     },
     {
-      "id": "q-1788450123776-d8acb",
-      "order": 30,
-      "question": "The general solution of the differential equation dy/dx = (x+y)/x is:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "y = x log|x| + Cx",
-          "isCorrect": true,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "This is the correct general solution obtained by solving the differential equation."
-        },
-        {
-          "letter": "B",
-          "text": "y = x log|x| + C",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "This is incorrect as it misses the 'x' term in the constant of integration."
-        },
-        {
-          "letter": "C",
-          "text": "y = x + C log|x|",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "This is not the solution to the given differential equation."
-        },
-        {
-          "letter": "D",
-          "text": "y = log|x| + Cx",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "This is not the solution to the given differential equation."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "The given differential equation is dy/dx = (x+y)/x = 1 + y/x. This is a homogeneous differential equation. Let y = vx, then dy/dx = v + x(dv/dx). Substitute into the equation: v + x(dv/dx) = 1 + v → x(dv/dx) = 1. Separate variables: dv = (1/x)dx. Integrate both sides: ∫dv = ∫(1/x)dx → v = log|x| + C. Substitute back v = y/x: y/x = log|x| + C → y = x log|x| + Cx.",
-      "hint": "Use the substitution y = vx to solve the homogeneous differential equation.",
-      "marks": 1,
-      "negativeMark": 0,
-      "negativeMarking": false,
-      "imageUrl": "",
-      "subject": "maha12-maths",
-      "difficulty": "medium",
-      "hasError": false
-    },
-    {
       "id": "q-1788450123776-1ff45",
-      "order": 31,
+      "order": 25,
       "question": "If y(1) = 1 is a particular solution to the differential equation (x-y)dy - (x+y)dx = 0, then the value of the constant of integration C in the general solution x² + 2xy - y² = C is:",
       "type": "mcq",
       "options": [
@@ -1629,7 +1323,7 @@
     },
     {
       "id": "q-1788450123776-24c34",
-      "order": 32,
+      "order": 26,
       "question": "Which of the following differential equations is homogeneous?",
       "type": "mcq",
       "options": [
@@ -1679,59 +1373,8 @@
       "hasError": false
     },
     {
-      "id": "q-1788450123776-3031a",
-      "order": 33,
-      "question": "Which of the following is a homogeneous differential equation?",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "dy/dx = (x² + y²)/x",
-          "isCorrect": true,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "This is homogeneous as f(tx, ty) = t f(x, y)."
-        },
-        {
-          "letter": "B",
-          "text": "dy/dx = x + y²",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "This is not homogeneous as f(tx, ty) = tx + t²y² ≠ f(x, y)."
-        },
-        {
-          "letter": "C",
-          "text": "dy/dx = sin(x) + y",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "This is not homogeneous as f(tx, ty) = sin(tx) + ty ≠ f(x, y)."
-        },
-        {
-          "letter": "D",
-          "text": "dy/dx = e^x + y",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "This is not homogeneous as f(tx, ty) = e^(tx) + ty ≠ f(x, y)."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "A differential equation dy/dx = f(x, y) is homogeneous if f(tx, ty) = f(x, y) for all t ≠ 0. For option A, f(x, y) = (x² + y²)/x, and f(tx, ty) = (t²x² + t²y²)/(tx) = t(x² + y²)/x = t f(x, y), which satisfies the condition.",
-      "hint": "Check if f(tx, ty) = f(x, y) for the given function.",
-      "marks": 1,
-      "negativeMark": 0,
-      "negativeMarking": false,
-      "imageUrl": "",
-      "subject": "maha12-maths",
-      "difficulty": "easy",
-      "hasError": false
-    },
-    {
       "id": "q-1788450123776-64ac4",
-      "order": 34,
+      "order": 27,
       "question": "For the differential equation dy/dx = (x² + y²)/x, which substitution will reduce it to a separable form?",
       "type": "mcq",
       "options": [
@@ -1782,7 +1425,7 @@
     },
     {
       "id": "q-1788450123776-fdf04",
-      "order": 35,
+      "order": 28,
       "question": "Solve the differential equation dy/dx = (x² + y²)/x using the substitution y = vx.",
       "type": "mcq",
       "options": [
@@ -1832,110 +1475,8 @@
       "hasError": false
     },
     {
-      "id": "q-1788450123776-39c24",
-      "order": 36,
-      "question": "Which of the following differential equations is a homogeneous differential equation?",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "$\\frac{dy}{dx} = \\frac{x+y+1}{x-y}$",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "This is not a homogeneous function as $f(tx, ty) \\neq f(x, y)$ due to the constant terms."
-        },
-        {
-          "letter": "B",
-          "text": "$\\frac{dy}{dx} = \\frac{x^2+y^2}{x+y}$",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "This is not a homogeneous function of degree zero as $f(tx, ty) \\neq f(x, y)$."
-        },
-        {
-          "letter": "C",
-          "text": "$\\frac{dy}{dx} = \\frac{x^2+y^2}{xy}$",
-          "isCorrect": true,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "This is a homogeneous function of degree zero as $f(tx, ty) = f(x, y)$."
-        },
-        {
-          "letter": "D",
-          "text": "$\\frac{dy}{dx} = \\frac{e^x+e^y}{x+y}$",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "This is not a homogeneous function as $f(tx, ty) \\neq f(x, y)$."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "A differential equation $\\frac{dy}{dx} = f(x, y)$ is homogeneous if $f(x, y)$ is a homogeneous function of degree zero. This means $f(tx, ty) = t^0 f(x, y) = f(x, y)$. For option C, $f(x, y) = \\frac{x^2+y^2}{xy}$. $f(tx, ty) = \\frac{(tx)^2+(ty)^2}{(tx)(ty)} = \\frac{t^2x^2+t^2y^2}{t^2xy} = \\frac{t^2(x^2+y^2)}{t^2xy} = \\frac{x^2+y^2}{xy} = f(x, y)$. Thus, it is a homogeneous differential equation. Options A, B, and D do not satisfy this condition.",
-      "hint": "Check if $f(tx, ty) = f(x, y)$ for the given options.",
-      "marks": 1,
-      "negativeMark": 0,
-      "negativeMarking": false,
-      "imageUrl": "",
-      "subject": "maha12-maths",
-      "difficulty": "medium",
-      "hasError": false
-    },
-    {
-      "id": "q-1788450123776-54252",
-      "order": 37,
-      "question": "Which of the following differential equations is homogeneous?",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "dy/dx = (x+y+1)/(x-y)",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "This equation contains constant terms (+1), so it cannot be expressed purely in terms of y/x or x/y."
-        },
-        {
-          "letter": "B",
-          "text": "dy/dx = x^2 + y^2 + xy",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "This equation is not homogeneous as it contains terms like x^2 and y^2 which cannot be expressed as a function of y/x or x/y."
-        },
-        {
-          "letter": "C",
-          "text": "dy/dx = sin(x) + cos(y)",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "This equation contains trigonometric functions of x and y separately, so it is not homogeneous."
-        },
-        {
-          "letter": "D",
-          "text": "dy/dx = (x^2 + y^2)/(xy)",
-          "isCorrect": true,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "This equation can be rewritten as dy/dx = (x/y) + (y/x), which is a function of y/x, making it homogeneous."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "A differential equation is homogeneous if it can be expressed in the form dy/dx = f(y/x) or dx/dy = f(x/y). Option D can be rewritten as dy/dx = (x/y) + (y/x), which is a function of y/x, making it homogeneous.",
-      "hint": "Check if the equation can be expressed in terms of y/x or x/y.",
-      "marks": 1,
-      "negativeMark": 0,
-      "negativeMarking": false,
-      "imageUrl": "",
-      "subject": "maha12-maths",
-      "difficulty": "easy",
-      "hasError": false
-    },
-    {
       "id": "q-1788450123776-04580",
-      "order": 38,
+      "order": 29,
       "question": "The differential equation dy/dx = (x^2 + y^2)/(xy) is homogeneous. What is its degree?",
       "type": "mcq",
       "options": [
@@ -1986,7 +1527,7 @@
     },
     {
       "id": "q-1788450123776-02e8d",
-      "order": 39,
+      "order": 30,
       "question": "Which substitution is used to solve the homogeneous differential equation dy/dx = f(y/x)?",
       "type": "mcq",
       "options": [
@@ -2037,7 +1578,7 @@
     },
     {
       "id": "q-1788450123776-c473c",
-      "order": 40,
+      "order": 31,
       "question": "Solve the homogeneous differential equation dy/dx = (x^2 + y^2)/(xy). What is the general solution?",
       "type": "mcq",
       "options": [
@@ -2087,59 +1628,8 @@
       "hasError": false
     },
     {
-      "id": "q-1788450123776-a06d0",
-      "order": 41,
-      "question": "Which of the following is a homogeneous differential equation?",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "dy/dx = x + y",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "This equation contains terms x and y separately, so it is not homogeneous."
-        },
-        {
-          "letter": "B",
-          "text": "dy/dx = (x^2 + y^2)/x^2",
-          "isCorrect": true,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "This equation can be rewritten as dy/dx = 1 + (y/x)^2, which is a function of y/x, making it homogeneous."
-        },
-        {
-          "letter": "C",
-          "text": "dy/dx = e^(x+y)",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "This equation contains exponential terms of x and y separately, so it is not homogeneous."
-        },
-        {
-          "letter": "D",
-          "text": "dy/dx = x^2 y + y^2 x",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "This equation is not homogeneous as it contains terms like x^2 y and y^2 x which cannot be expressed as a function of y/x or x/y."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "A differential equation is homogeneous if it can be expressed in the form dy/dx = f(y/x) or dx/dy = f(x/y). Option B can be rewritten as dy/dx = (y/x)^2 + (y/x), which is a function of y/x, making it homogeneous.",
-      "hint": "Check if the equation can be expressed in terms of y/x or x/y.",
-      "marks": 1,
-      "negativeMark": 0,
-      "negativeMarking": false,
-      "imageUrl": "",
-      "subject": "maha12-maths",
-      "difficulty": "easy",
-      "hasError": false
-    },
-    {
       "id": "q-1788450123776-115dc",
-      "order": 42,
+      "order": 32,
       "question": "The differential equation dy/dx = (x^2 + y^2)/x^2 is homogeneous. What substitution should be used to solve it?",
       "type": "mcq",
       "options": [
@@ -2190,7 +1680,7 @@
     },
     {
       "id": "q-1788450123776-d4eba",
-      "order": 43,
+      "order": 33,
       "question": "Solve the homogeneous differential equation dy/dx = (x^2 + y^2)/x^2. What is the general solution?",
       "type": "mcq",
       "options": [
@@ -2241,7 +1731,7 @@
     },
     {
       "id": "q-1788450123776-da90b",
-      "order": 44,
+      "order": 34,
       "question": "Which of the following differential equations is NOT homogeneous?",
       "type": "mcq",
       "options": [
@@ -2292,7 +1782,7 @@
     },
     {
       "id": "q-1788450123776-2759d",
-      "order": 45,
+      "order": 35,
       "question": "The differential equation dy/dx = (x^3 + y^3)/x^2 y is homogeneous. What is its degree?",
       "type": "mcq",
       "options": [
@@ -2343,7 +1833,7 @@
     },
     {
       "id": "q-1788450123776-6a6b0",
-      "order": 46,
+      "order": 36,
       "question": "Which of the following is a homogeneous function of degree 2?",
       "type": "mcq",
       "options": [
@@ -2394,7 +1884,7 @@
     },
     {
       "id": "q-1788450123776-434b8",
-      "order": 47,
+      "order": 37,
       "question": "Which of the following represents a homogeneous differential equation?",
       "type": "mcq",
       "options": [
@@ -2444,59 +1934,8 @@
       "hasError": false
     },
     {
-      "id": "q-1788450123776-125e9",
-      "order": 48,
-      "question": "The general solution of the differential equation dy/dx = (x + y)/x is:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "y = x log x + C",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "This is missing the term Cx."
-        },
-        {
-          "letter": "B",
-          "text": "y = x log x + Cx",
-          "isCorrect": true,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "This is the correct general solution."
-        },
-        {
-          "letter": "C",
-          "text": "y = x log x + Cx",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "This is the correct general solution (duplicate option)."
-        },
-        {
-          "letter": "D",
-          "text": "y = log x + Cx",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "This is incorrect as it misses the x term in log x."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "The equation is homogeneous. Substitute v = y/x ⇒ y = vx ⇒ dy/dx = v + x(dv/dx). Substituting gives v + x(dv/dx) = 1 + v ⇒ x(dv/dx) = 1 ⇒ dv = dx/x ⇒ v = log x + C ⇒ y/x = log x + C ⇒ y = x log x + Cx.",
-      "hint": "Use substitution v = y/x to solve the homogeneous differential equation.",
-      "marks": 1,
-      "negativeMark": 0,
-      "negativeMarking": false,
-      "imageUrl": "",
-      "subject": "maha12-maths",
-      "difficulty": "medium",
-      "hasError": false
-    },
-    {
       "id": "q-1788450123776-f39fb",
-      "order": 49,
+      "order": 38,
       "question": "Assertion (A): The differential equation dy/dx = (x² + y²)/xy is homogeneous. Reason (R): A differential equation M(x,y)dx + N(x,y)dy = 0 is homogeneous if M and N are homogeneous functions of the same degree.",
       "type": "mcq",
       "options": [
@@ -2547,7 +1986,7 @@
     },
     {
       "id": "q-1788450123776-f5528",
-      "order": 50,
+      "order": 39,
       "question": "A population P grows at a rate proportional to its current size and also decreases at a rate proportional to the square of its size, leading to the differential equation: dP/dt = k₁P − k₂P², where k₁ and k₂ are positive constants. Which of the following represents the general solution of this differential equation?",
       "type": "mcq",
       "options": [
@@ -2596,5 +2035,11 @@
       "difficulty": "hard",
       "hasError": false
     }
+  ],
+  "chapters": [
+    "Algebra Statistics"
+  ],
+  "topics": [
+    "Differential Equations Homogeneous"
   ]
 }

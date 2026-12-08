@@ -132,13 +132,14 @@ jobs:
           EDUTEST_ADMIN_EMAIL:     ${{ secrets.EDUTEST_ADMIN_EMAIL }}
           EDUTEST_ADMIN_PASSWORD:  ${{ secrets.EDUTEST_ADMIN_PASSWORD }}
         run: |
+          export PYTHONUNBUFFERED=1
           if [ "${{ github.event.inputs.backfill }}" = "true" ]; then
             echo "=== BACKFILL MODE: Publishing existing content to MongoDB ==="
-            python scripts/backfill_to_server.py
+            python -u scripts/backfill_to_server.py
           else
             # generate.py always exits 0 — even on quota exhaustion —
             # so the commit step always runs and saves any partial content.
-            python scripts/generate.py || true
+            python -u scripts/generate.py || true
           fi
 
       - name: Commit and push

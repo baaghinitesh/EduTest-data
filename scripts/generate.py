@@ -63,6 +63,12 @@ Quota handling:
 import os, sys, traceback, random
 from datetime import datetime, timezone
 
+try:
+    sys.stdout.reconfigure(line_buffering=True)
+    sys.stderr.reconfigure(line_buffering=True)
+except Exception:
+    pass
+
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 import topic_picker
@@ -271,7 +277,7 @@ def run_full(class_slug, allowed_subjects=None):
 
 # ---- Subject-wise / combined runner -------------------------------------------
 
-def run_subject(class_slug, allowed_subjects=None):
+def run_subject(class_slug, allowed_subjects=None, topic_info_override=None):
     """
     Generate one subject-wise or combined test.
     Returns entry dict on success (even if partial), None on non-quota failure.
@@ -288,9 +294,13 @@ def run_subject(class_slug, allowed_subjects=None):
         print("  SUBJECT-WISE TEST (School -- " + str(q_count) + "Q)  |  " + class_slug.upper())
         print(sep)
         try:
-            topic_info, state = topic_picker.pick_topic(
-                "test", class_slug, allowed_subjects=allowed_subjects
-            )
+            if topic_info_override and topic_info_override.get("classSlug") == class_slug:
+                topic_info = topic_info_override
+                state = topic_picker.load_state()
+            else:
+                topic_info, state = topic_picker.pick_topic(
+                    "test", class_slug, allowed_subjects=allowed_subjects
+                )
             print("  Topic: " + topic_info["subjectName"] + " / " + topic_info["chapter"] + " / " + topic_info["topic"])
             print("  Size:  " + str(q_count) + "Q (randomly chosen from 25/40/50)")
             result, err = _safe(
@@ -388,12 +398,42 @@ def run_subject(class_slug, allowed_subjects=None):
         return None
 
 
+def _pick_same_chapter_sibling(state, ct, preferred_topic):
+    """If preferred_topic already has `ct`, pick another topic from the SAME chapter first."""
+    if not preferred_topic:
+        return None
+    class_slug = preferred_topic["classSlug"]
+    subj_slug  = preferred_topic["subjectSlug"]
+    chapter    = preferred_topic["chapter"]
+    topics_data = topic_picker.load_topics(class_slug) or {}
+    for s in topics_data.get("subjects", []):
+        if s.get("slug") != subj_slug:
+            continue
+        for ch in s.get("chapters", []):
+            if ch.get("name") != chapter:
+                continue
+            for tp in ch.get("topics", []):
+                if not topic_picker._is_used(state, ct, class_slug, subj_slug, chapter, tp):
+                    return {
+                        "classSlug":   class_slug,
+                        "board":       topics_data.get("board", preferred_topic.get("board", "Competitive")),
+                        "classNumber": topics_data.get("classNumber", preferred_topic.get("classNumber")),
+                        "type":        topics_data.get("type", preferred_topic.get("type", "competitive")),
+                        "subjectSlug": subj_slug,
+                        "subjectName": preferred_topic["subjectName"],
+                        "chapter":     chapter,
+                        "topic":       tp,
+                        "cycle":       1,
+                    }
+    return None
+
+
 def _generate_resources_first(class_slug, preferred_topic=None, allowed_subjects=None):
     """
     Create high-quality, non-repeating Note, Formula, and Study Resource BEFORE
-    generating tests for `class_slug`. Each resource type is independently tracked
-    in state.json (`generated_notes`, `generated_formulas`, `generated_resources`)
-    so topics never repeat within a cycle.
+    generating tests for `class_slug`. Prefers matching the upcoming test's chapter
+    so all 3 materials consolidate cleanly into one Chapter Study Pack and share 1
+    warm research cache entry with the test.
     """
     if os.environ.get("GENERATE_RESOURCES", "true").strip().lower() in ("0", "false", "no"):
         return []
@@ -410,7 +450,7 @@ def _generate_resources_first(class_slug, preferred_topic=None, allowed_subjects
             break
         try:
             state = topic_picker.load_state()
-            # Prefer matching the upcoming test's topic if it hasn't been generated for this resource type yet
+            # 1) Exact upcoming test topic if unused for this resource type
             if (preferred_topic and
                 preferred_topic.get("classSlug") == class_slug and
                 not topic_picker._is_used(
@@ -421,9 +461,18 @@ def _generate_resources_first(class_slug, preferred_topic=None, allowed_subjects
                 )):
                 topic_info = preferred_topic
             else:
-                topic_info, state = topic_picker.pick_topic(
-                    ct, class_slug, allowed_subjects=allowed_subjects
+                # 2) Sibling topic in the same chapter before switching chapter/subject
+                sibling = (
+                    _pick_same_chapter_sibling(state, ct, preferred_topic)
+                    if (preferred_topic and preferred_topic.get("classSlug") == class_slug)
+                    else None
                 )
+                if sibling:
+                    topic_info = sibling
+                else:
+                    topic_info, state = topic_picker.pick_topic(
+                        ct, class_slug, allowed_subjects=allowed_subjects
+                    )
 
             print(f"  [ResourcesFirst] {label}: {topic_info['subjectName']} / {topic_info['topic']}")
             res, err = _safe(label, builder_fn, topic_info)
@@ -715,10 +764,20 @@ def run():
         print("  Exam: " + class_slug.upper() + " (" + type_label + ")")
 
         try:
+            # Pick upcoming subject-test topic upfront so Notes + Formulas + Study Guide
+            # share the SAME chapter (and 1 research call!) before running the test.
+            slot_topic = None
+            if mode != "full" and _is_school(class_slug):
+                try:
+                    slot_topic, _ = topic_picker.pick_topic(
+                        "test", class_slug, allowed_subjects=allowed_subjects
+                    )
+                except Exception:
+                    slot_topic = None
+
             # Step 1: Create high-quality non-repeating Resources (Note, Formula, Study Resource)
-            # Run for each slot (not just attempt == 1) so study materials are created consistently.
             res_items = _generate_resources_first(
-                class_slug, allowed_subjects=allowed_subjects
+                class_slug, preferred_topic=slot_topic, allowed_subjects=allowed_subjects
             )
             resources_generated.extend(res_items)
 
@@ -726,7 +785,7 @@ def run():
             entry = (
                 run_full(class_slug, allowed_subjects=allowed_subjects)
                 if mode == "full"
-                else run_subject(class_slug, allowed_subjects=allowed_subjects)
+                else run_subject(class_slug, allowed_subjects=allowed_subjects, topic_info_override=slot_topic)
             )
 
             if entry is None:

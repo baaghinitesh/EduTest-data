@@ -14,10 +14,10 @@
   "chapter": "Multiple Chapters",
   "topic": "Combined",
   "testType": "subject-wise",
-  "duration": 120,
-  "totalMarks": 45,
-  "passingMarks": 18,
-  "totalQuestions": 45,
+  "duration": 104,
+  "totalMarks": 39,
+  "passingMarks": 14,
+  "totalQuestions": 39,
   "targetQuestions": 45,
   "isPublic": true,
   "isPublished": true,
@@ -199,59 +199,8 @@
       "hasError": false
     },
     {
-      "id": "q-1781414354554-c31f2",
-      "order": 4,
-      "question": "The value of $\\int_0^{\\pi/2} \\frac{\\sqrt{\\sin x}}{\\sqrt{\\sin x} + \\sqrt{\\cos x}} dx$ is:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "0",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Incorrect. The value is not 0."
-        },
-        {
-          "letter": "B",
-          "text": "$\\pi/4$",
-          "isCorrect": true,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Correct. The value of the integral is $\\pi/4$."
-        },
-        {
-          "letter": "C",
-          "text": "$\\pi/4$",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Correct. The value of the integral is $\\pi/4$."
-        },
-        {
-          "letter": "D",
-          "text": "$\\pi/2$",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect. The value is not $\\pi/2$."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "Use the property $\\int_a^b f(x) dx = \\int_a^b f(a+b-x) dx$. Let $I = \\int_0^{\\pi/2} \\frac{\\sqrt{\\sin x}}{\\sqrt{\\sin x} + \\sqrt{\\cos x}} dx$. Then, $I = \\int_0^{\\pi/2} \\frac{\\sqrt{\\cos x}}{\\sqrt{\\cos x} + \\sqrt{\\sin x}} dx$. Adding these two equations gives $2I = \\int_0^{\\pi/2} 1 \\, dx = \\pi/2$, so $I = \\pi/4$.",
-      "hint": "Use the symmetry property of definite integrals to simplify the expression.",
-      "marks": 1,
-      "negativeMark": 0.25,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "kvpy-maths",
-      "difficulty": "hard",
-      "hasError": false
-    },
-    {
       "id": "q-1781414354554-b8c0f",
-      "order": 5,
+      "order": 4,
       "question": "The value of $\\int_{-2}^2 |x+1| dx$ is:",
       "type": "mcq",
       "options": [
@@ -301,59 +250,8 @@
       "hasError": false
     },
     {
-      "id": "q-1781414354554-b5cdc",
-      "order": 6,
-      "question": "The value of $\\lim_{n \\to \\infty} \\sum_{r=1}^n \\frac{1}{n} \\sqrt{1 + \\frac{r}{n}}$ is:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "$\\frac{2}{3} (2\\sqrt{2} - 1)$",
-          "isCorrect": true,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Correct. The value of the limit is $\\frac{2}{3} (2\\sqrt{2} - 1)$."
-        },
-        {
-          "letter": "B",
-          "text": "$\\frac{2}{3} (2\\sqrt{2} - 1)$",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Correct. The value of the limit is $\\frac{2}{3} (2\\sqrt{2} - 1)$."
-        },
-        {
-          "letter": "C",
-          "text": "$\\frac{1}{3} (2\\sqrt{2} - 1)$",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Incorrect. The value is not $\\frac{1}{3} (2\\sqrt{2} - 1)$."
-        },
-        {
-          "letter": "D",
-          "text": "$\\frac{2}{3} \\sqrt{2}$",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect. The value is not $\\frac{2}{3} \\sqrt{2}$."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "Recognize the limit of a sum as a Riemann sum. The expression can be written as $\\int_0^1 \\sqrt{1+x} dx$. Evaluate the integral using substitution $u = 1+x$ to get $\\frac{2}{3}(2\\sqrt{2} - 1)$.",
-      "hint": "Convert the limit of the sum into a definite integral and evaluate it.",
-      "marks": 1,
-      "negativeMark": 0.25,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "kvpy-maths",
-      "difficulty": "hard",
-      "hasError": false
-    },
-    {
       "id": "q-1781414354554-d9e8a",
-      "order": 7,
+      "order": 5,
       "question": "The value of the definite integral $\\int_1^2 (3x^2 - 4x + 5) dx$ is:",
       "type": "mcq",
       "options": [
@@ -404,7 +302,7 @@
     },
     {
       "id": "q-1781414354554-263ae",
-      "order": 8,
+      "order": 6,
       "question": "The value of $\\int_0^{\\pi/2} \\cos^3 x \\sin x \\, dx$ is:",
       "type": "mcq",
       "options": [
@@ -454,59 +352,8 @@
       "hasError": false
     },
     {
-      "id": "q-1781414354554-4f722",
-      "order": 9,
-      "question": "The value of $\\int_0^{\\pi/2} \\frac{\\sqrt{\\sin x}}{\\sqrt{\\sin x} + \\sqrt{\\cos x}} \\, dx$ is:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "$\\frac{\\pi}{4 \\sqrt{2}}$",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Incorrect. The correct value is $\\frac{\\pi}{4}$."
-        },
-        {
-          "letter": "B",
-          "text": "$\\frac{\\pi}{8}$",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Incorrect. The correct value is $\\frac{\\pi}{4}$."
-        },
-        {
-          "letter": "C",
-          "text": "$\\frac{\\pi}{4}$",
-          "isCorrect": true,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Correct. The integral evaluates to $\\frac{\\pi}{4}$."
-        },
-        {
-          "letter": "D",
-          "text": "$\\frac{\\pi}{2}$",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect. The correct value is $\\frac{\\pi}{4}$."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "Apply King's Rule: Let $I = \\int_0^{\\pi/2} \\frac{\\sqrt{\\sin x}}{\\sqrt{\\sin x} + \\sqrt{\\cos x}} \\, dx$. Then $I = \\int_0^{\\pi/2} \\frac{\\sqrt{\\cos x}}{\\sqrt{\\cos x} + \\sqrt{\\sin x}} \\, dx$. Adding both equations: $2I = \\int_0^{\\pi/2} 1 \\, dx = \\frac{\\pi}{2}$, so $I = \\frac{\\pi}{4}$.",
-      "hint": "Use the property $\\int_0^a f(x) dx = \\int_0^a f(a-x) dx$ (King's Rule) to simplify the integral.",
-      "marks": 1,
-      "negativeMark": 0.25,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "kvpy-maths",
-      "difficulty": "hard",
-      "hasError": false
-    },
-    {
       "id": "q-1781414354554-cab16",
-      "order": 10,
+      "order": 7,
       "question": "The value of the integral $\\int_{-2}^2 |x^2 - 1| \\, dx$ is:",
       "type": "mcq",
       "options": [
@@ -557,7 +404,7 @@
     },
     {
       "id": "q-1781414354554-b9b8d",
-      "order": 11,
+      "order": 8,
       "question": "Evaluate the definite integral: $\\int_0^1 \\frac{x}{1+x^2} dx$",
       "type": "mcq",
       "options": [
@@ -608,7 +455,7 @@
     },
     {
       "id": "q-1781414354554-f64dc",
-      "order": 12,
+      "order": 9,
       "question": "The value of the integral $\\int_0^{\\pi/2} \\frac{\\sin x}{\\sin x + \\cos x} dx$ is:",
       "type": "mcq",
       "options": [
@@ -659,7 +506,7 @@
     },
     {
       "id": "q-1781414354554-5b527",
-      "order": 13,
+      "order": 10,
       "question": "Evaluate the definite integral: $\\int_0^1 x \\sqrt{1-x^2} dx$",
       "type": "mcq",
       "options": [
@@ -710,7 +557,7 @@
     },
     {
       "id": "q-1781414354554-c42c5",
-      "order": 14,
+      "order": 11,
       "question": "The value of the integral $\\int_{-1}^1 \\ln\\left(\\frac{2-x}{2+x}\\right) dx$ is:",
       "type": "mcq",
       "options": [
@@ -761,7 +608,7 @@
     },
     {
       "id": "q-1781414354554-8e798",
-      "order": 15,
+      "order": 12,
       "question": "The value of the integral $\\int_0^1 \\frac{\\ln(1+x)}{1+x^2} dx$ is:",
       "type": "mcq",
       "options": [
@@ -812,7 +659,7 @@
     },
     {
       "id": "q-1781414440028-f952b",
-      "order": 16,
+      "order": 13,
       "question": "Which of the following statements is INCORRECT regarding the pressure in a static fluid?",
       "type": "mcq",
       "options": [
@@ -863,7 +710,7 @@
     },
     {
       "id": "q-1781414440028-21234",
-      "order": 17,
+      "order": 14,
       "question": "A U-tube of uniform cross-sectional area contains a liquid of density ρ. If a liquid of density ρ/2, immiscible with the first, is poured into one arm, filling it to a height h, what is the difference in height of the liquid levels in the two arms?",
       "type": "mcq",
       "options": [
@@ -914,7 +761,7 @@
     },
     {
       "id": "q-1781414440028-713dc",
-      "order": 18,
+      "order": 15,
       "question": "A hydraulic lift system uses two pistons, one with a cross-sectional area A₁ and the other with A₂. If A₂ is 10 times A₁, and a force F₁ is applied to the smaller piston, what is the magnitude of the force F₂ that can be lifted by the larger piston, assuming ideal conditions?",
       "type": "mcq",
       "options": [
@@ -965,7 +812,7 @@
     },
     {
       "id": "q-1781414440028-6a32f",
-      "order": 19,
+      "order": 16,
       "question": "A block of wood floats in water (density = 1000 kg/m³) with 2/3 of its volume submerged. If the same block is placed in an oil of density 800 kg/m³, what fraction of its volume will be submerged?",
       "type": "mcq",
       "options": [
@@ -1016,7 +863,7 @@
     },
     {
       "id": "q-1781414440028-74c02",
-      "order": 20,
+      "order": 17,
       "question": "Water rises in a capillary tube to a height 'h' when the tube is held vertically. If the same capillary tube is tilted at an angle of 60° with the vertical, what will be the length of the water column along the tube?",
       "type": "mcq",
       "options": [
@@ -1066,59 +913,8 @@
       "hasError": false
     },
     {
-      "id": "q-1781414440028-1ace4",
-      "order": 21,
-      "question": "Water flows out of a small hole at the bottom of a large open tank. The water level in the tank is maintained at a constant height of 5 m above the hole. Assuming ideal flow conditions (no viscosity), what is the speed of efflux of water?",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "5 m/s",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "This is not the correct solution, as it does not take into account the correct equation for the speed of efflux."
-        },
-        {
-          "letter": "B",
-          "text": "7.07 m/s",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "This is not the correct solution, as it does not take into account the correct equation for the speed of efflux."
-        },
-        {
-          "letter": "C",
-          "text": "10 m/s",
-          "isCorrect": true,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "This is the correct solution, as it correctly applies the equation for the speed of an object under constant acceleration."
-        },
-        {
-          "letter": "D",
-          "text": "",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "This option is not provided."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "The speed of efflux can be found using the equation for the speed of an object under constant acceleration, which in this case is the acceleration due to gravity.",
-      "hint": "",
-      "marks": 1,
-      "negativeMark": 0.25,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "kvpy-physics",
-      "difficulty": "easy",
-      "hasError": false
-    },
-    {
       "id": "q-1781414440028-9d13e",
-      "order": 22,
+      "order": 18,
       "question": "A submarine is at a depth of 50 m below the surface of the sea. What is the approximate gauge pressure exerted on its surface due to the water column?",
       "type": "mcq",
       "options": [
@@ -1169,7 +965,7 @@
     },
     {
       "id": "q-1781414440028-db3b0",
-      "order": 23,
+      "order": 19,
       "question": "A liquid is flowing through a horizontal pipe of varying cross-sectional area. At point P, the cross-sectional area is A₁ and the velocity of the liquid is v₁. At point Q, the area is A₂ (A₂ < A₁). Which of the following is true about the pressure at P and Q, assuming ideal fluid flow and no energy loss?",
       "type": "mcq",
       "options": [
@@ -1220,7 +1016,7 @@
     },
     {
       "id": "q-1781414440028-fa7ef",
-      "order": 24,
+      "order": 20,
       "question": "A U-tube manometer containing mercury (density = 13600 kg/m³) is used to measure the pressure of a gas in a vessel. The mercury level on the open side is 20 cm higher than on the gas side. If atmospheric pressure is 1.01 × 10⁵ Pa, what is the gas pressure?",
       "type": "mcq",
       "options": [
@@ -1271,7 +1067,7 @@
     },
     {
       "id": "q-1781414440028-1c01d",
-      "order": 25,
+      "order": 21,
       "question": "A ball of density ρ is held submerged in a fluid of density σ (σ > ρ) by a string attached to the bottom of the container. When the string is cut, the ball accelerates upward. The buoyant force on the ball just after the string is cut is:",
       "type": "mcq",
       "options": [
@@ -1322,7 +1118,7 @@
     },
     {
       "id": "q-1781414440028-8264f",
-      "order": 26,
+      "order": 22,
       "question": "Water flows through a pipe of diameter 8 cm with a velocity of 2 m/s. The pipe narrows to a diameter of 4 cm. What is the velocity of water in the narrow section?",
       "type": "mcq",
       "options": [
@@ -1373,7 +1169,7 @@
     },
     {
       "id": "q-1781414440028-2b8c9",
-      "order": 27,
+      "order": 23,
       "question": "An object floats in water such that 3/4 of its volume is submerged. What is the density of the object relative to water?",
       "type": "mcq",
       "options": [
@@ -1424,7 +1220,7 @@
     },
     {
       "id": "q-1781414440028-16830",
-      "order": 28,
+      "order": 24,
       "question": "A Venturi meter has a main pipe diameter of 10 cm and a throat diameter of 5 cm. The pressure drop between the main and throat is 20 kPa. What is the flow rate of water (density = 1000 kg/m³) through the meter?",
       "type": "mcq",
       "options": [
@@ -1475,7 +1271,7 @@
     },
     {
       "id": "q-1781414440028-eff17",
-      "order": 29,
+      "order": 25,
       "question": "A thin hollow sphere of outer radius R and inner radius r floats in water with half its volume submerged. If the density of the material of the sphere is ρ, what is the relationship between ρ, R, and r?",
       "type": "mcq",
       "options": [
@@ -1525,59 +1321,8 @@
       "hasError": false
     },
     {
-      "id": "q-1781414440028-4698a",
-      "order": 30,
-      "question": "A cylindrical tank of height H is filled with a liquid of density ρ. A small hole is made at a depth h from the top. If the liquid exits horizontally, what is the horizontal range of the liquid jet on the ground?",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "2√(h(H + h))",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "This is not the correct horizontal range of the liquid jet."
-        },
-        {
-          "letter": "B",
-          "text": "2√(h(H + h))",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "This is not the correct horizontal range of the liquid jet."
-        },
-        {
-          "letter": "C",
-          "text": "2√(h(H - h))",
-          "isCorrect": true,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "This is the correct horizontal range of the liquid jet."
-        },
-        {
-          "letter": "D",
-          "text": "√(2h(H - h))",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "This is not the correct horizontal range of the liquid jet."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "Velocity of efflux v = √(2gh). Time to fall height (H - h): t = √(2(H - h)/g). Horizontal range R = vt = √(2gh) × √(2(H - h)/g) = 2√(h(H - h)).",
-      "hint": "",
-      "marks": 1,
-      "negativeMark": 0.25,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "kvpy-physics",
-      "difficulty": "hard",
-      "hasError": false
-    },
-    {
       "id": "q-1781414521372-cf2e9",
-      "order": 31,
+      "order": 26,
       "question": "Which of the following properties is NOT a state function?",
       "type": "mcq",
       "options": [
@@ -1628,7 +1373,7 @@
     },
     {
       "id": "q-1781414521372-572ac",
-      "order": 32,
+      "order": 27,
       "question": "Which of the following properties is an intensive property and a state function?",
       "type": "mcq",
       "options": [
@@ -1679,7 +1424,7 @@
     },
     {
       "id": "q-1781414521372-6c43d",
-      "order": 33,
+      "order": 28,
       "question": "An ideal gas is confined in a rigid container and heated from 27°C to 127°C. If the heat supplied to the gas is 500 J, what is the change in internal energy (ΔU) of the gas?",
       "type": "mcq",
       "options": [
@@ -1730,7 +1475,7 @@
     },
     {
       "id": "q-1781414521372-e10f7",
-      "order": 34,
+      "order": 29,
       "question": "One mole of an ideal gas expands isothermally and reversibly from 10 L to 20 L at 300 K. The work done by the gas during this process is (R = 8.314 J mol⁻¹ K⁻¹):",
       "type": "mcq",
       "options": [
@@ -1781,7 +1526,7 @@
     },
     {
       "id": "q-1781414521372-6ec91",
-      "order": 35,
+      "order": 30,
       "question": "Given the following standard enthalpy changes: I. C(graphite) + O₂(g) → CO₂(g) ; ΔH° = -393.5 kJ II. H₂(g) + ½O₂(g) → H₂O(l) ; ΔH° = -285.8 kJ III. C₂H₆(g) + ⁷⁄₂O₂(g) → 2CO₂(g) + 3H₂O(l) ; ΔH° = -1559.7 kJ Calculate the standard enthalpy of formation of ethane (C₂H₆(g)).",
       "type": "mcq",
       "options": [
@@ -1832,7 +1577,7 @@
     },
     {
       "id": "q-1781414521372-0323f",
-      "order": 36,
+      "order": 31,
       "question": "The molar enthalpy of vaporization of water at 100°C is 40.7 kJ mol⁻¹. What is the molar entropy change for the vaporization of water at 100°C and 1 atm?",
       "type": "mcq",
       "options": [
@@ -1883,7 +1628,7 @@
     },
     {
       "id": "q-1781414521372-7aa82",
-      "order": 37,
+      "order": 32,
       "question": "For a certain reaction, ΔH° = -120 kJ mol⁻¹ and ΔS° = -150 J mol⁻¹ K⁻¹. Above what temperature will the reaction become non-spontaneous under standard conditions?",
       "type": "mcq",
       "options": [
@@ -1934,7 +1679,7 @@
     },
     {
       "id": "q-1781414521372-0c182",
-      "order": 38,
+      "order": 33,
       "question": "Which of the following conditions invariably leads to a non-spontaneous reaction?",
       "type": "mcq",
       "options": [
@@ -1984,59 +1729,8 @@
       "hasError": false
     },
     {
-      "id": "q-1781414521372-cde35",
-      "order": 39,
-      "question": "A system absorbs 120 J of heat from the surroundings and does 80 J of work on the surroundings. What is the change in internal energy ($\\Delta U$) of the system?",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "+200 J",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Incorrect, $\\Delta U = q + w$, not $\\Delta U = q - w$ or $\\Delta U = 2q$."
-        },
-        {
-          "letter": "B",
-          "text": "+40 J",
-          "isCorrect": true,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Correct, $\\Delta U = q + w = 120 - 80 = 40$ J."
-        },
-        {
-          "letter": "C",
-          "text": "+40 J",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "This is a duplicate of option B, which is correct, but since B is marked as correct, this one is not."
-        },
-        {
-          "letter": "D",
-          "text": "-40 J",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect, $\\Delta U = q + w = 120 - 80 = 40$ J, not $-40$ J."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "According to the First Law of Thermodynamics, $\\Delta U = q + w$. Heat absorbed by the system ($q$) is positive: $q = +120$ J. Work done by the system ($w$) is negative: $w = -80$ J. Therefore, $\\Delta U = q + w = 120 - 80 = 40$ J.",
-      "hint": "",
-      "marks": 1,
-      "negativeMark": 0.25,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "kvpy-chemistry",
-      "difficulty": "medium",
-      "hasError": false
-    },
-    {
       "id": "q-1781414521372-897b9",
-      "order": 40,
+      "order": 34,
       "question": "What is the standard molar enthalpy change for the reaction N₂(g) + 3H₂(g) → 2NH₃(g)?",
       "type": "mcq",
       "options": [
@@ -2087,7 +1781,7 @@
     },
     {
       "id": "q-1781414521372-2fe5c",
-      "order": 41,
+      "order": 35,
       "question": "For a spontaneous process, which of the following must be true?",
       "type": "mcq",
       "options": [
@@ -2138,7 +1832,7 @@
     },
     {
       "id": "q-1781414521372-582b3",
-      "order": 42,
+      "order": 36,
       "question": "What can be inferred about the reaction if the equilibrium constant doubles when the temperature is increased from 300 K to 400 K?",
       "type": "mcq",
       "options": [
@@ -2189,7 +1883,7 @@
     },
     {
       "id": "q-1781414521372-dd387",
-      "order": 43,
+      "order": 37,
       "question": "For the reaction A(g) ⇌ B(g), the equilibrium constant Kₚ = 4 at temperature T. If the initial pressure of A is 2 atm and no B is present, what is the equilibrium pressure of B (in atm)?",
       "type": "mcq",
       "options": [
@@ -2240,7 +1934,7 @@
     },
     {
       "id": "q-1781414521372-25f7b",
-      "order": 44,
+      "order": 38,
       "question": "Which of the following statements is correct for a process at constant pressure where the system does work on the surroundings?",
       "type": "mcq",
       "options": [
@@ -2291,7 +1985,7 @@
     },
     {
       "id": "q-1781414521372-37301",
-      "order": 45,
+      "order": 39,
       "question": "A certain reaction has ΔH° = +50 kJ mol⁻¹ and ΔS° = +100 J K⁻¹ mol⁻¹. At what temperature (in K) will the reaction become spontaneous?",
       "type": "mcq",
       "options": [
@@ -2343,5 +2037,11 @@
   ],
   "publishedBy": "69edeed60cbdb69536343b6b",
   "publishedByName": "Nitesh",
-  "authorRole": "superadmin"
+  "authorRole": "superadmin",
+  "chapters": [
+    "Multiple Chapters"
+  ],
+  "topics": [
+    "Combined"
+  ]
 }

@@ -46,11 +46,12 @@ Pipeline per chunk:
   Step 2 — Generate   : K3 → K1 → K2 (rotates per chunk, round-robin)
   Step 3 — Structure  : Groq K1 → Groq K2 → Flash K1 → Flash K2
 """
-import os, json, uuid, re, random, unicodedata
+import os, json, uuid, re, random, unicodedata, glob, html as _html
 from datetime import datetime, timezone
 
 import gemini_client
 import groq_client
+import json_utils
 import research_cache
 import publish_to_server
 import draft_store
@@ -62,7 +63,9 @@ import topic_picker
 ROOT     = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CDN_BASE = "https://prepguidedata.launchyourconcept.com"
 
-CHUNK = 10   # always generate in 10Q chunks — safe for all API limits
+CHUNK = 20   # high-yield batch (20Q/call): fits 8192 tokens cleanly and slashes API round-trips
+MAX_PACK_SECTIONS      = 6       # max topic sections before spilling a chapter study pack to Part 2
+MAX_PACK_CONTENT_CHARS = 32000   # max HTML chars per chapter study pack file before Part N+1
 
 # ── Custom instructions (set by generate.py from GENERATION_INSTRUCTIONS env) ─
 _CUSTOM_INSTRUCTIONS = ""
@@ -153,19 +156,90 @@ def _is_school(topics_data):
 
 # ── Question validation ───────────────────────────────────────────────────────
 
-def _validate_q(raw, idx, marks, neg_val, neg_marking, subj_slug):
-    qid = f"q-{int(datetime.now().timestamp()*1000)}-{uuid.uuid4().hex[:5]}"
-    options = raw.get("options", [])
-    validated = []
-    for i, opt in enumerate(options[:4]):
-        validated.append({
-            "letter":      opt.get("letter") or chr(65 + i),
-            "text":        str(opt.get("text", f"Option {chr(65+i)}")).strip(),
-            "isCorrect":   bool(opt.get("isCorrect", False)),
+def _clean_opt_text(raw_text):
+    t = str(raw_text or "").strip()
+    t = re.sub(r"^\*?\s*\(?[A-Da-d]\)\s*", "", t).strip()
+    t = re.sub(r"^\*?\s*[A-Da-d]\.\s+", "", t).strip()
+    return t
+
+
+def _extract_raw_options(raw):
+    """Normalise raw options + optional answer/correctOption into 4 option dicts."""
+    opts_raw = raw.get("options", [])
+    if not isinstance(opts_raw, list):
+        opts_raw = []
+
+    ans_hint = str(
+        raw.get("correctOption") or raw.get("answer") or raw.get("correctAnswer") or ""
+    ).strip().upper()
+    ans_idx_hint = None
+    if ans_hint in ("A", "B", "C", "D"):
+        ans_idx_hint = ord(ans_hint) - 65
+    elif ans_hint in ("0", "1", "2", "3"):
+        ans_idx_hint = int(ans_hint)
+
+    normed = []
+    for i, opt in enumerate(opts_raw[:4]):
+        if isinstance(opt, dict):
+            raw_txt = opt.get("text", "")
+            is_corr = bool(opt.get("isCorrect", False))
+            if not is_corr and str(raw_txt).lstrip().startswith("*"):
+                is_corr = True
+            exp = str(opt.get("explanation", "")).strip()
+            letter = str(opt.get("letter") or chr(65 + i)).strip().upper()[:1] or chr(65 + i)
+        else:
+            raw_txt = str(opt or "")
+            is_corr = raw_txt.lstrip().startswith("*")
+            exp = ""
+            letter = chr(65 + i)
+        if not is_corr and ans_idx_hint is not None and i == ans_idx_hint:
+            is_corr = True
+        normed.append({
+            "letter":      letter,
+            "text":        _clean_opt_text(raw_txt),
+            "isCorrect":   is_corr,
             "index":       i,
             "imageUrl":    "",
-            "explanation": str(opt.get("explanation", "")).strip(),
+            "explanation": exp,
         })
+    return normed
+
+
+def _is_valid_raw_question(raw):
+    """Quality gate: ensure non-empty stem, 4 distinct options, 1 answer, and real explanation."""
+    if not isinstance(raw, dict):
+        return False
+    stem = str(raw.get("question", "")).strip()
+    if len(stem) < 12 or re.match(r"^question\s*\d+$", stem, re.I):
+        return False
+    opts = _extract_raw_options(raw)
+    if len(opts) < 4:
+        return False
+    texts = [o["text"] for o in opts]
+    if any(not t or re.match(r"^option\s*[a-d1-4]$", t, re.I) for t in texts):
+        return False
+    # Reject degenerate duplicate option lists like ["25%", "25%", "20%", "30%"]
+    if len(set(texts)) < 4:
+        return False
+    corr = [o for o in opts if o["isCorrect"]]
+    if len(corr) != 1:
+        # Allow exactly one if clear answer hint matched inside _extract_raw_options
+        if len(corr) == 0:
+            return False
+    exp = str(raw.get("explanation", "")).strip()
+    if len(exp) < 12:
+        # Check if correct option carries its own explanation
+        alt = corr[0].get("explanation", "").strip() if corr else ""
+        if len(alt) < 12:
+            return False
+    elif re.match(r"^(correct (answer|option) is|option\s*[a-d]\s*is correct)\b", exp, re.I) and len(exp) < 40:
+        return False
+    return True
+
+
+def _validate_q(raw, idx, marks, neg_val, neg_marking, subj_slug):
+    qid = f"q-{int(datetime.now().timestamp()*1000)}-{uuid.uuid4().hex[:5]}"
+    validated = _extract_raw_options(raw)
     while len(validated) < 4:
         i = len(validated)
         validated.append({
@@ -178,7 +252,7 @@ def _validate_q(raw, idx, marks, neg_val, neg_marking, subj_slug):
     elif len(correct) > 1:
         for i, o in enumerate(validated):
             o["isCorrect"] = (i == correct[0])
-    diff = raw.get("difficulty", "medium").lower()
+    diff = str(raw.get("difficulty", "medium") or "medium").lower().strip()
     if diff not in ("easy", "medium", "hard"):
         diff = "medium"
     explanation = str(raw.get("explanation", "")).strip()
@@ -187,7 +261,7 @@ def _validate_q(raw, idx, marks, neg_val, neg_marking, subj_slug):
         if correct_opt and correct_opt.get("explanation"):
             explanation = correct_opt["explanation"]
         elif correct_opt:
-            explanation = f"Correct option is {correct_opt['letter']}: {correct_opt['text']}."
+            explanation = f"The correct answer is {correct_opt['letter']} ({correct_opt['text']})."
     return {
         "id": qid, "order": idx + 1,
         "question":    str(raw.get("question", f"Question {idx+1}")).strip(),
@@ -206,40 +280,38 @@ def _validate_q(raw, idx, marks, neg_val, neg_marking, subj_slug):
 # ── Research prompts ──────────────────────────────────────────────────────────
 
 def _research_prompt_school(exam_name, subject_name, chapters_str, class_number=None):
-    """Research prompt for school class subjects — NCERT/board aligned."""
+    """Comprehensive chapter blueprint reused by Notes, Formulas, Resources & MCQs."""
     grade_ctx = f"Class {class_number}" if class_number else exam_name
     return (
-        f"You are a senior {exam_name} board exam expert.\n"
+        f"You are a senior {exam_name} curriculum architect and paper setter.\n"
         f"Subject: {subject_name} | Grade: {grade_ctx}\n"
-        f"Key chapters: {chapters_str}\n\n"
-        "Provide a focused 200-word analysis for question setters:\n"
-        "1. Most-tested question patterns in board exams for this subject\n"
-        "2. Difficulty distribution (Easy 40% / Medium 40% / Hard 20%)\n"
-        "3. Top 6 high-yield topics students must master\n"
-        "4. Common mistakes students make in this subject\n"
-        "5. NCERT-specific concepts that appear frequently\n"
-        "6. Numerical/formula areas with worked examples\n"
-        "Be specific to the board exam pattern. No generic advice."
+        f"Chapter / Scope: {chapters_str}\n\n"
+        "Create a crisp 300-word STRUCTURED STUDY & EXAM BLUEPRINT that will power BOTH "
+        "revision materials (notes, formulas, study guide) AND high-yield board exam MCQs:\n"
+        "1. CORE SYLLABUS & WEIGHTAGE: Essential subtopics and exact NCERT/board scope\n"
+        "2. KEY CONCEPTS, LAWS & DEFINITIONS: Precise rules, classifications, and IUPAC/standard terms\n"
+        "3. KEY FORMULAS, CONSTANTS & VALUES: Exact equations, units, conditions, and numerical traps\n"
+        "4. EXAM QUESTION PATTERNS & TRAPS: Direct, assertion-reason, case-based, and frequent student mistakes\n"
+        "5. DIFFICULTY TARGET: 40% Easy / 40% Medium / 20% Hard\n"
+        "Be factual, dense, and exam-specific. No generic filler."
     )
 
 def _research_prompt_exam(exam_name, subject_name, chapters_str):
-    """Research prompt for competitive exam subjects — high difficulty, exam-pattern."""
+    """Comprehensive competitive-exam blueprint reused across materials & MCQs."""
     custom_note = (
         f"\n\nOperator focus for this run: {_CUSTOM_INSTRUCTIONS}"
         if _CUSTOM_INSTRUCTIONS else ""
     )
     return (
-        f"You are a senior {exam_name} competitive exam expert.\n"
+        f"You are a senior {exam_name} competitive exam architect.\n"
         f"Subject: {subject_name}\n"
-        f"Key chapters: {chapters_str}\n\n"
-        "Provide a detailed 250-word analysis for question setters:\n"
-        "1. Most-tested question patterns and formats in this exam\n"
-        "2. Difficulty distribution (Easy 25% / Medium 45% / Hard 30%)\n"
-        "3. Top 8 high-yield topics students must master\n"
-        "4. Common wrong-answer traps and misconceptions\n"
-        "5. Numerical/formula-heavy areas with calculation examples\n"
-        "6. Recent trend: topics gaining more weightage\n"
-        f"Be specific and exam-focused. No generic advice.{custom_note}"
+        f"Chapter / Scope: {chapters_str}\n\n"
+        "Create a crisp 320-word STRUCTURED EXAM BLUEPRINT to power Notes, Formula Sheets & MCQs:\n"
+        "1. EXAM WEIGHTAGE & PATTERNS: Exact question styles and difficulty mix (25% Easy / 45% Medium / 30% Hard)\n"
+        "2. HIGH-YIELD SUBTOPICS & CORE PRINCIPLES: Key concepts, exceptions, and mechanisms\n"
+        "3. FORMULAS, SHORTCUTS & NUMERICAL DATA: Core equations, units, and multi-step tricks\n"
+        "4. DISTRACTOR TRAPS & MISCONCEPTIONS: Subtle edge cases students confuse\n"
+        f"Be dense and exam-accurate.{custom_note}"
     )
 
 def _full_exam_research_prompt(exam_name, subjects_summary):
@@ -336,69 +408,57 @@ def _get_school_full_research(class_slug, subject_slug, subject_name,
 
 def _gen_prompt_school_subject(count, exam_name, subject_name, research_ctx,
                                 topic_str, class_number=None, cycle=1):
-    """Prompt for school class subject-wise test chunk."""
+    """High-yield direct-JSON prompt for school class subject-wise test chunk."""
     grade_ctx = f"Class {class_number}" if class_number else exam_name
     cycle_note = (
-        f"\nIMPORTANT: This is generation cycle {cycle}. "
-        f"Generate COMPLETELY DIFFERENT questions from any previous tests on this topic. "
-        f"Use different question angles, different numerical values, different scenarios."
+        f"\nIMPORTANT: Generation cycle {cycle}. "
+        f"Write COMPLETELY DIFFERENT questions, angles, and numbers from prior tests."
         if cycle > 1 else ""
     )
     return (
         f"You are an expert question setter for {exam_name} board exams.\n\n"
-        f"EXAM RESEARCH (use this to set correct difficulty and focus):\n"
-        f"{research_ctx}\n\n"
+        f"EXAM RESEARCH BLUEPRINT:\n{research_ctx}\n\n"
         f"TASK: Generate exactly {count} high-quality MCQ questions.\n"
-        f"Grade: {grade_ctx} | Subject: {subject_name}\n"
-        f"Topic/Chapter: {topic_str}{cycle_note}\n\n"
-        f"Requirements:\n"
-        f"- Follow NCERT/board exam pattern strictly\n"
-        f"- Difficulty: 40% easy, 40% medium, 20% hard\n"
-        f"- Include: direct recall, application, assertion-reason, case-based\n"
-        f"- Each question must have a clear, unambiguous stem\n"
-        f"- 4 options (A/B/C/D) — only ONE is correct\n"
-        f"- Mark the correct answer with an asterisk: *A) or *B) etc.\n"
-        f"- After each question, write: EXPLANATION: <why correct answer is right>\n"
-        f"- Questions must match board exam standard — not trivial, not too hard\n"
-        f"- For numerical questions, show the calculation step-by-step\n"
-        f"- Do NOT repeat questions that would have the same answer as obvious recall\n\n"
-        f"Format: number each question 1. 2. 3. etc.\n"
-        f"Do NOT output JSON. Write in plain text."
+        f"Grade: {grade_ctx} | Subject: {subject_name} | Chapter/Topic: {topic_str}{cycle_note}\n\n"
+        f"Quality Rules:\n"
+        f"- Strictly align with NCERT / board syllabus and include recall, application, assertion-reason & case-based MCQs.\n"
+        f"- Difficulty mix: ~40% easy, ~40% medium, ~20% hard.\n"
+        f"- Every question MUST have 4 UNIQUE, plausible non-empty options (A/B/C/D) — NEVER duplicate option texts.\n"
+        f"- EXACTLY ONE option has \"isCorrect\": true.\n"
+        f"- Each \"explanation\" must be 1-2 crisp sentences explaining the concept/calculation step-by-step (never \"Correct option is X\").\n"
+        f"- Escape LaTeX backslashes properly in JSON (e.g. \\\\frac, \\\\theta).\n\n"
+        f'OUTPUT FORMAT: Return ONLY a single valid JSON object: {{"questions": [...]}} where each item matches:\n'
+        f'{{"question":"...","difficulty":"easy|medium|hard","hint":"short clue","explanation":"...","options":['
+        f'{{"letter":"A","text":"...","isCorrect":false}},'
+        f'{{"letter":"B","text":"...","isCorrect":true}},'
+        f'{{"letter":"C","text":"...","isCorrect":false}},'
+        f'{{"letter":"D","text":"...","isCorrect":false}}]}}'
     )
 
 def _gen_prompt_school_full(count, exam_name, subject_name, research_ctx,
                              chapters_str, class_number=None, cycle=1):
-    """Prompt for school class full-length test chunk (100Q, all chapters)."""
+    """High-yield direct-JSON prompt for school class full-length test chunk."""
     grade_ctx = f"Class {class_number}" if class_number else exam_name
     return (
         f"You are an expert question setter for {exam_name} board exams.\n\n"
-        f"EXAM RESEARCH (use this to set correct difficulty and focus):\n"
-        f"{research_ctx}\n\n"
-        f"TASK: Generate exactly {count} high-quality MCQ questions.\n"
+        f"EXAM RESEARCH BLUEPRINT:\n{research_ctx}\n\n"
+        f"TASK: Generate exactly {count} high-quality MCQ questions for a FULL-LENGTH paper.\n"
         f"Grade: {grade_ctx} | Subject: {subject_name}\n"
-        f"Chapters to cover: {chapters_str}\n\n"
-        f"Requirements:\n"
-        f"- This is a FULL-LENGTH test — cover ALL chapters proportionally\n"
-        f"- Follow NCERT/board exam pattern strictly\n"
-        f"- Difficulty: 35% easy, 45% medium, 20% hard\n"
-        f"- Include: direct recall, application, assertion-reason, case-based\n"
-        f"- Spread questions across different chapters — do NOT focus on one chapter\n"
-        f"- Each question must have a clear, unambiguous stem\n"
-        f"- 4 options (A/B/C/D) — only ONE is correct\n"
-        f"- Mark the correct answer with an asterisk: *A) or *B) etc.\n"
-        f"- After each question, write: EXPLANATION: <why correct answer is right>\n"
-        f"- For numerical questions, show the calculation step-by-step\n\n"
-        f"Format: number each question 1. 2. 3. etc.\n"
-        f"Do NOT output JSON. Write in plain text."
+        f"Chapters to cover proportionally: {chapters_str}\n\n"
+        f"Quality Rules:\n"
+        f"- Spread questions evenly across ALL listed chapters (recall, application, assertion-reason, numericals).\n"
+        f"- Difficulty mix: 35% easy, 45% medium, 20% hard.\n"
+        f"- 4 UNIQUE non-empty options (A/B/C/D) per question; EXACTLY ONE \"isCorrect\": true.\n"
+        f"- Step-by-step factual \"explanation\" on every question; escape LaTeX backslashes in JSON.\n\n"
+        f'OUTPUT FORMAT: Return ONLY a valid JSON object {{"questions": [...]}} with each item matching:\n{_SCHEMA}'
     )
 
 def _gen_prompt_exam_subject(count, exam_name, subject_name, research_ctx,
                              topic_str, cycle=1):
-    """Prompt for competitive exam subject-wise / combined test chunk."""
+    """High-yield direct-JSON prompt for competitive exam subject/combined chunk."""
     cycle_note = (
-        f"\nIMPORTANT: This is generation cycle {cycle}. "
-        f"Generate COMPLETELY DIFFERENT questions from any previous tests on this topic. "
-        f"Use different question angles, different numerical values, different application scenarios."
+        f"\nIMPORTANT: Generation cycle {cycle}. "
+        f"Use completely different scenarios, values, and concepts."
         if cycle > 1 else ""
     )
     custom_note = (
@@ -407,82 +467,107 @@ def _gen_prompt_exam_subject(count, exam_name, subject_name, research_ctx,
     )
     return (
         f"You are an expert question setter for the {exam_name} competitive exam.\n\n"
-        f"EXAM RESEARCH (use this to set correct difficulty and focus):\n"
-        f"{research_ctx}\n\n"
+        f"EXAM RESEARCH BLUEPRINT:\n{research_ctx}\n\n"
         f"TASK: Generate exactly {count} high-quality MCQ questions.\n"
-        f"Subject: {subject_name}\n"
-        f"Topic/Chapter: {topic_str}{cycle_note}{custom_note}\n\n"
-        f"Requirements:\n"
-        f"- Match the exact difficulty and style of {exam_name} official papers\n"
-        f"- Difficulty: 25% easy, 45% medium, 30% hard\n"
-        f"- Each question must have a clear, unambiguous stem\n"
-        f"- 4 options (A/B/C/D) — only ONE is correct\n"
-        f"- Mark the correct answer with an asterisk: *A) or *B) etc.\n"
-        f"- After each question, write: EXPLANATION: <why correct answer is right>\n"
-        f"- Questions must be exam-standard — include tricky distractors\n"
-        f"- For numerical questions, show the calculation step-by-step\n"
-        f"- Vary question types: direct recall, application, analytical\n"
-        f"- Do NOT repeat questions with the same stem or answer pattern\n\n"
-        f"Format: number each question 1. 2. 3. etc.\n"
-        f"Do NOT output JSON. Write in plain text."
+        f"Subject: {subject_name} | Topic/Chapter: {topic_str}{cycle_note}{custom_note}\n\n"
+        f"Quality Rules:\n"
+        f"- Match official {exam_name} rigor (25% easy, 45% medium, 30% hard) with tricky distractors.\n"
+        f"- 4 UNIQUE non-empty options (A/B/C/D) per question; EXACTLY ONE \"isCorrect\": true.\n"
+        f"- Crisp step-by-step \"explanation\" on every question; escape LaTeX backslashes in JSON.\n\n"
+        f'OUTPUT FORMAT: Return ONLY a valid JSON object {{"questions": [...]}} with each item matching:\n{_SCHEMA}'
     )
 
 def _gen_prompt_exam_full(count, exam_name, subject_name, research_ctx,
                           chapters_str, cycle=1):
-    """Prompt for competitive exam full-length test chunk (one subject section)."""
+    """High-yield direct-JSON prompt for competitive exam full-length section."""
     custom_note = (
         f"\n\nSPECIAL INSTRUCTIONS FROM OPERATOR:\n{_CUSTOM_INSTRUCTIONS}"
         if _CUSTOM_INSTRUCTIONS else ""
     )
     return (
         f"You are an expert question setter for the {exam_name} competitive exam.\n\n"
-        f"EXAM RESEARCH (use this to set correct difficulty and focus):\n"
-        f"{research_ctx}\n\n"
-        f"TASK: Generate exactly {count} high-quality MCQ questions.\n"
-        f"Subject: {subject_name} (section of the full-length {exam_name} paper)\n"
-        f"Chapters to cover: {chapters_str}\n\n"
-        f"Requirements:\n"
-        f"- This is the {subject_name} SECTION of a full-length {exam_name} mock test\n"
-        f"- Match the exact difficulty and style of {exam_name} official papers\n"
-        f"- Difficulty: 25% easy, 45% medium, 30% hard\n"
-        f"- Spread questions across different chapters — do NOT focus on one chapter\n"
-        f"- Each question must have a clear, unambiguous stem\n"
-        f"- 4 options (A/B/C/D) — only ONE is correct\n"
-        f"- Mark the correct answer with an asterisk: *A) or *B) etc.\n"
-        f"- After each question, write: EXPLANATION: <why correct answer is right>\n"
-        f"- Include tricky distractors that test deep understanding\n"
-        f"- For numerical questions, show the calculation step-by-step\n"
-        f"{custom_note}\n"
-        f"Format: number each question 1. 2. 3. etc.\n"
-        f"Do NOT output JSON. Write in plain text."
+        f"EXAM RESEARCH BLUEPRINT:\n{research_ctx}\n\n"
+        f"TASK: Generate exactly {count} high-quality MCQ questions for the {subject_name} section.\n"
+        f"Chapters to cover proportionally: {chapters_str}{custom_note}\n\n"
+        f"Quality Rules:\n"
+        f"- Match official {exam_name} rigor (25% easy, 45% medium, 30% hard) across all chapters.\n"
+        f"- 4 UNIQUE non-empty options (A/B/C/D) per question; EXACTLY ONE \"isCorrect\": true.\n"
+        f"- Crisp step-by-step \"explanation\" on every question; escape LaTeX backslashes in JSON.\n\n"
+        f'OUTPUT FORMAT: Return ONLY a valid JSON object {{"questions": [...]}} with each item matching:\n{_SCHEMA}'
     )
 
 
-# ── Step 2: Generate one 10Q chunk ────────────────────────────────────────────
+# ── Step 2: Generate + parse zero-waste chunk ─────────────────────────────────
 
 def _generate_one_chunk(prompt, chunk_index):
     """
-    Generate one chunk using the given prompt.
-    Rotates across Gemini keys by chunk_index to spread RPM/RPD load.
-    Returns raw text string or empty string on failure.
-    Raises GeminiQuotaError if ALL keys are quota-exhausted (caller stops iteration).
+    Generate one high-yield chunk directly in JSON (falling back gracefully to raw text).
+    Returns list[dict], dict, or str (or "" on failure).
     """
     try:
         raw = gemini_client.generate_questions_for_chunk(
-            prompt, chunk_index=chunk_index, max_tokens=8192
+            prompt, chunk_index=chunk_index, max_tokens=8192, expect_json=True
         )
-        if raw and len(raw) > 80:
+        if isinstance(raw, dict):
+            raw = raw.get("questions") or [raw]
+        if isinstance(raw, list) and len(raw) >= 1:
+            return raw
+        if isinstance(raw, str) and len(raw) > 80:
             return raw
         print(f"    [Generate] Response too short — skipping chunk")
     except GeminiQuotaError:
         raise   # propagate — all keys exhausted, stop the run
     except GeminiError as e:
         s = str(e)
-        # If the error message indicates all keys are exhausted, re-raise as quota error
         if any(x in s.lower() for x in ["exhausted", "all flash keys", "all keys"]):
             raise GeminiQuotaError(f"All generation keys exhausted: {s}")
         print(f"    [Generate] All keys failed: {e}")
     return ""
+
+
+def _parse_plain_text_mcqs(raw_text):
+    """
+    Deterministic zero-cost parser for numbered plain-text MCQs (handles *B) or ANSWER: B).
+    Avoids burning 4-8 Groq structuring calls whenever text already follows clean format.
+    """
+    if not isinstance(raw_text, str) or len(raw_text) < 40:
+        return []
+    blocks = re.split(r"(?:^|\n)\s*(?:\*\*|#{1,3}\s*)?(?:Q(?:uestion)?\s*)?\d{1,3}[.):]\s+", raw_text)
+    parsed = []
+    for blk in blocks[1:]:
+        blk = blk.strip()
+        opt_m = list(re.finditer(r"(?:^|\n)\s*(\*?)\s*\(?([A-Da-d])\)?[.):]\s*(.+)", blk))
+        if len(opt_m) < 4:
+            continue
+        stem = blk[:opt_m[0].start()].strip()
+        tail = blk[opt_m[3].end():].strip()
+
+        ans_letter = None
+        ans_m = re.search(r"(?:answer|correct(?:\s*option)?)\s*[:=-]\s*\*?\(?([A-Da-d])\)?", tail, re.I)
+        if ans_m:
+            ans_letter = ans_m.group(1).upper()
+
+        exp_m = re.search(r"explanation\s*[:=-]\s*(.+)", tail, re.I | re.S)
+        exp_text = exp_m.group(1).strip() if exp_m else ""
+        exp_text = re.split(r"\n\s*(?:hint|difficulty|tags)\s*:", exp_text, 1, flags=re.I)[0].strip()
+
+        hint_m = re.search(r"hint\s*[:=-]\s*([^\n]+)", tail, re.I)
+        hint_text = hint_m.group(1).strip() if hint_m else ""
+
+        opts = []
+        for i in range(4):
+            star, letter, otext = opt_m[i].group(1), opt_m[i].group(2).upper(), opt_m[i].group(3).strip()
+            otext = re.sub(r"\s*\*$", "", otext).strip()
+            is_corr = bool(star) or (ans_letter == letter)
+            opts.append({"letter": chr(65 + i), "text": otext, "isCorrect": is_corr, "explanation": ""})
+        parsed.append({
+            "question": stem,
+            "difficulty": "medium",
+            "explanation": exp_text,
+            "hint": hint_text,
+            "options": opts,
+        })
+    return parsed
 
 
 # ── Step 3: Structure one chunk into JSON ─────────────────────────────────────
@@ -647,30 +732,48 @@ def _iterate_to_target(target_count, exam_name, subject_name,
             chunk_idx += 1
             continue
 
-        # ── Structuring step ──────────────────────────────────────────────────
-        try:
-            qs = _structure_one_chunk(raw, exam_name, subject_name)
-
+        # ── Parse / Structure step (zero extra API calls when JSON or clean text succeeds) ──
+        qs = []
+        if isinstance(raw, list):
+            qs = _filter_question_dicts(raw)
+        elif isinstance(raw, dict):
+            qs = _filter_question_dicts([raw])
+        elif isinstance(raw, str):
+            # 1) Try JSON extraction / partial-array salvage first
+            try:
+                recovered = json_utils.extract_json(raw)
+                qs = _filter_question_dicts(recovered)
+            except Exception:
+                qs = []
+            # 2) Try zero-cost deterministic plain-text MCQ parser
             if not qs:
-                # Retry structuring once
-                print(f"    Chunk {chunk_num} structuring failed — retrying once...")
-                safe_sleep(2, "before structuring retry")
-                qs = _structure_one_chunk(raw, exam_name, subject_name)
-        except RunTimeoutError as e:
-            print(f"    [TimeBudget] ⏱️  {e} after {collected}Q — saving progress")
-            break
+                qs = _filter_question_dicts(_parse_plain_text_mcqs(raw))
+            # 3) Fall back to Groq/Flash LLM structurer only if text was unformatted
+            if not qs:
+                try:
+                    qs = _structure_one_chunk(raw, exam_name, subject_name)
+                    if not qs:
+                        print(f"    Chunk {chunk_num} structuring failed — retrying once...")
+                        safe_sleep(2, "before structuring retry")
+                        qs = _structure_one_chunk(raw, exam_name, subject_name)
+                except RunTimeoutError as e:
+                    print(f"    [TimeBudget] ⏱️  {e} after {collected}Q — saving progress")
+                    break
 
         if qs:
             unique_qs = []
-            dups_skipped = 0
+            dups_or_bad = 0
             for q_item in qs:
+                if not _is_valid_raw_question(q_item):
+                    dups_or_bad += 1
+                    continue
                 if _is_duplicate_q(q_item, seen_stems):
-                    dups_skipped += 1
+                    dups_or_bad += 1
                     continue
                 seen_stems.append(_norm_stem(q_item.get("question", "")))
                 unique_qs.append(q_item)
-            if dups_skipped:
-                print(f"    [Dedup] Skipped {dups_skipped} duplicate/empty question(s)")
+            if dups_or_bad:
+                print(f"    [Quality/Dedup] Skipped {dups_or_bad} duplicate or low-quality question(s)")
             if unique_qs:
                 all_qs.extend(unique_qs)
                 collected += len(unique_qs)
@@ -1699,6 +1802,9 @@ def resume_draft(draft):
 
     # ── Merge new questions into payload ──────────────────────────────────────
     all_questions = existing_qs + new_qs
+    for i, q_obj in enumerate(all_questions):
+        if isinstance(q_obj, dict):
+            q_obj["order"] = i + 1
     actual_q      = len(all_questions)
     is_partial    = actual_q < target_q
 
@@ -1708,6 +1814,10 @@ def resume_draft(draft):
     payload["totalQuestions"] = actual_q
     payload["totalMarks"]     = total_marks
     payload["passingMarks"]   = round(total_marks * 0.35)
+    if payload.get("description"):
+        payload["description"] = re.sub(
+            r"\(\d+\s+Questions\)", f"({actual_q} Questions)", payload["description"]
+        )
 
     print(f"\n  [Resume] Now have {actual_q}/{target_q}Q"
           + (" [QUOTA EXHAUSTED]" if quota_hit else ""))
@@ -1800,10 +1910,312 @@ def _extract_class_number(topic_info):
     return (topics_data or {}).get("classNumber") or 0
 
 
+# ── Consolidated Same-Chapter Study Pack Helpers ──────────────────────────────
+
+def _chapter_pack_uid(class_slug, subj_slug, chapter, part_num=1):
+    key = f"edutest-chapter-pack:{class_slug}:{subj_slug}:{_norm_stem(chapter)}:part-{part_num}"
+    return str(uuid.uuid5(uuid.NAMESPACE_URL, key))
+
+
+def _chapter_pack_title(subj_name, chapter, part_num=1, total_parts=1):
+    base = f"{subj_name} — {chapter} | Chapter Notes, Formulas & Study Pack"
+    if part_num > 1 or total_parts > 1:
+        return f"{base} (Part {part_num})"
+    return base
+
+
+def _find_existing_chapter_packs(class_slug, subj_slug, chapter):
+    """Return sorted list of (part_num, rel_path, payload) for existing chapter packs."""
+    safe_cls = re.sub(r"[^a-z0-9-]", "-", (class_slug or "general").lower()).strip("-") or "general"
+    notes_dir = os.path.join(ROOT, "data", "admin", safe_cls, "notes")
+    if not os.path.isdir(notes_dir):
+        return []
+    target_ch = _norm_stem(chapter)
+    packs = []
+    for abs_path in glob.glob(os.path.join(notes_dir, "*.json")):
+        try:
+            with open(abs_path, "r", encoding="utf-8") as f:
+                data = json.load(f)
+        except Exception:
+            continue
+        if not isinstance(data, dict) or not data.get("isChapterPack"):
+            continue
+        doc_subjs = set(data.get("subjects") or [])
+        if data.get("subject"):
+            doc_subjs.add(data.get("subject"))
+        if subj_slug not in doc_subjs:
+            continue
+        if _norm_stem(data.get("chapter", "")) != target_ch:
+            continue
+        rel_path = os.path.relpath(abs_path, ROOT).replace("\\", "/")
+        packs.append((int(data.get("partNumber") or 1), rel_path, data))
+    packs.sort(key=lambda item: item[0])
+    return packs
+
+
+def _render_chapter_pack_html(subj_name, chapter, part_num, total_parts, sections):
+    """Render consolidated HTML containing all notes, formulas & links in one chapter file."""
+    kind_labels = {"note": "Revision Notes", "formula": "Formula Sheet", "link": "Study Guide & Links"}
+    part_label = f" — Part {part_num} of {total_parts}" if total_parts > 1 else ""
+    parts = [
+        f"<h2>{_html.escape(subj_name)}: {_html.escape(chapter)}{part_label}</h2>",
+        '<div class="chapter-pack-toc"><p><strong>Included Topics:</strong> '
+        + " | ".join(
+            f"{_html.escape(s.get('topic', ''))} ({kind_labels.get(s.get('kind'), 'Material')})"
+            for s in sections
+        )
+        + "</p></div>",
+    ]
+    for s in sections:
+        kind = s.get("kind", "note")
+        topic = s.get("topic", chapter)
+        sec_id = re.sub(r"[^a-z0-9-]+", "-", f"{kind}-{topic}".lower()).strip("-")
+        parts.append(f'<section id="{sec_id}" data-kind="{_html.escape(kind)}" data-topic="{_html.escape(topic)}">')
+        parts.append(f'<p class="section-kicker"><strong>[{_html.escape(kind_labels.get(kind, "Material"))}] {_html.escape(topic)}</strong></p>')
+        if kind == "formula" and s.get("latex"):
+            parts.append(f'<div class="formula-katex-block">$$ {s["latex"]} $$</div>')
+        vars_list = s.get("variables") or []
+        if vars_list:
+            parts.append("<table><thead><tr><th>Symbol</th><th>Meaning</th><th>Unit</th></tr></thead><tbody>")
+            for v in vars_list:
+                if not isinstance(v, dict):
+                    continue
+                parts.append(
+                    f"<tr><td><code>{_html.escape(str(v.get('symbol', '')))}</code></td>"
+                    f"<td>{_html.escape(str(v.get('meaning', '')))}</td>"
+                    f"<td>{_html.escape(str(v.get('unit', '')))}</td></tr>"
+                )
+            parts.append("</tbody></table>")
+        if s.get("html"):
+            parts.append(s["html"])
+        links = s.get("links") or []
+        if links:
+            parts.append("<h4>Recommended Study Links</h4><ul>")
+            for lnk in links:
+                if not isinstance(lnk, dict) or not lnk.get("url"):
+                    continue
+                url = _html.escape(str(lnk["url"]))
+                ltitle = _html.escape(str(lnk.get("title") or url))
+                parts.append(f'<li><a href="{url}" target="_blank" rel="noopener noreferrer">{ltitle}</a></li>')
+            parts.append("</ul>")
+        parts.append("</section><hr/>")
+    return "\n".join(parts)
+
+
+def _upsert_chapter_pack_section(topic_info, kind, section_entry):
+    """
+    Merge a Note, Formula Sheet, or Study Resource into its consolidated same-chapter
+    Study Pack JSON file, spilling automatically into Part 2/Part 3 when exceeding
+    MAX_PACK_SECTIONS (6) or MAX_PACK_CONTENT_CHARS (32,000).
+    Returns (uid, path, entry).
+    """
+    class_slug   = topic_info["classSlug"]
+    board        = topic_info.get("board", "Competitive")
+    subj_slug    = topic_info["subjectSlug"]
+    subj_name    = topic_info["subjectName"]
+    chapter      = topic_info["chapter"]
+    topic        = topic_info["topic"]
+    class_number = _extract_class_number(topic_info)
+
+    existing_packs = _find_existing_chapter_packs(class_slug, subj_slug, chapter)
+    target_topic_norm = _norm_stem(topic)
+
+    chosen_idx = None
+    updated_sections = None
+
+    # 1) Check if an existing part already holds this (kind, topic) — update in place
+    for idx, (_pnum, _rpath, pdata) in enumerate(existing_packs):
+        secs = list(pdata.get("chapterSections") or [])
+        for s_i, sec in enumerate(secs):
+            if sec.get("kind") == kind and _norm_stem(sec.get("topic", "")) == target_topic_norm:
+                secs[s_i] = section_entry
+                chosen_idx = idx
+                updated_sections = secs
+                break
+        if chosen_idx is not None:
+            break
+
+    # 2) Otherwise try appending to the latest existing part, or spill to next part
+    spilled_new_part = False
+    if chosen_idx is None:
+        if existing_packs:
+            last_pnum, _lpath, last_data = existing_packs[-1]
+            candidate_secs = list(last_data.get("chapterSections") or []) + [section_entry]
+            test_html = _render_chapter_pack_html(
+                subj_name, chapter, last_pnum, len(existing_packs), candidate_secs
+            )
+            if len(candidate_secs) <= MAX_PACK_SECTIONS and len(test_html) <= MAX_PACK_CONTENT_CHARS:
+                chosen_idx = len(existing_packs) - 1
+                updated_sections = candidate_secs
+            else:
+                spilled_new_part = True
+        else:
+            spilled_new_part = True
+
+    if spilled_new_part:
+        new_pnum = (existing_packs[-1][0] + 1) if existing_packs else 1
+        uid = _chapter_pack_uid(class_slug, subj_slug, chapter, new_pnum)
+        title = _chapter_pack_title(subj_name, chapter, new_pnum, max(new_pnum, len(existing_packs) + 1))
+        rel_path = _admin_path("notes", uid, title, class_slug)
+        new_payload = {
+            "id": uid,
+            "title": title,
+            "type": "note",
+            "isChapterPack": True,
+            "partNumber": new_pnum,
+            "totalParts": new_pnum,
+            "board": board,
+            "classSlug": class_slug,
+            "classNumber": class_number,
+            "subject": subj_slug,
+            "subjects": [subj_slug],
+            "chapter": chapter,
+            "chapters": [chapter],
+            "topic": topic,
+            "topics": [topic],
+            "chapterSections": [section_entry],
+            "tags": _tags(class_slug, subj_slug, chapter, topic, "chapter-pack", "notes"),
+            "createdBy": "admin",
+            "createdByName": "PrepGuide Lite Admin",
+            "isPublic": True,
+            "isPublished": True,
+            "isAdmin": True,
+            "imageUrls": [],
+        }
+        existing_packs.append((new_pnum, rel_path, new_payload))
+        chosen_idx = len(existing_packs) - 1
+        updated_sections = [section_entry]
+
+    total_parts = len(existing_packs)
+    # Write updated section list into the chosen pack
+    target_pnum, target_path, target_payload = existing_packs[chosen_idx]
+    target_payload["chapterSections"] = updated_sections
+
+    # Ensure part links & aggregated metadata across affected parts
+    # If spilled into Part N+1, also update Part N so it links forward to Part N+1 cleanly.
+    indices_to_save = set([chosen_idx])
+    if spilled_new_part and chosen_idx > 0:
+        indices_to_save.add(chosen_idx - 1)
+    if total_parts > 1:
+        for i in range(total_parts):
+            p_data = existing_packs[i][2]
+            if p_data.get("totalParts") != total_parts:
+                indices_to_save.add(i)
+
+    final_entry = None
+    final_uid = None
+    final_path = None
+
+    for idx in sorted(indices_to_save):
+        pnum, rpath, pdata = existing_packs[idx]
+        secs = list(pdata.get("chapterSections") or [])
+        topics_list = []
+        for s in secs:
+            tp = s.get("topic")
+            if tp and tp not in topics_list:
+                topics_list.append(tp)
+
+        kinds = sorted({s.get("kind", "note") for s in secs})
+        first_formula = next((s for s in secs if s.get("kind") == "formula" and s.get("latex")), None)
+        merged_links = []
+        seen_urls = set()
+        for s in secs:
+            for lnk in (s.get("links") or []):
+                u = lnk.get("url") if isinstance(lnk, dict) else None
+                if u and u not in seen_urls:
+                    seen_urls.add(u)
+                    merged_links.append(lnk)
+
+        prev_info = existing_packs[idx - 1] if idx > 0 else None
+        next_info = existing_packs[idx + 1] if idx + 1 < total_parts else None
+
+        n_cnt = sum(1 for s in secs if s.get("kind") == "note")
+        f_cnt = sum(1 for s in secs if s.get("kind") == "formula")
+        l_cnt = sum(1 for s in secs if s.get("kind") == "link")
+        summary_bits = []
+        if n_cnt: summary_bits.append(f"{n_cnt} Note(s)")
+        if f_cnt: summary_bits.append(f"{f_cnt} Formula Sheet(s)")
+        if l_cnt: summary_bits.append(f"{l_cnt} Study Guide(s)")
+        part_suffix = f" (Part {pnum} of {total_parts})" if total_parts > 1 else ""
+
+        new_title = _chapter_pack_title(subj_name, chapter, pnum, total_parts)
+        # Keep existing path for already-created Part 1 unless title only changed cleanly
+        if pdata.get("title") != new_title and idx == 0 and total_parts > 1 and os.path.exists(os.path.join(ROOT, rpath)):
+            # Keep Part 1's existing title/githubPath stable so Part 1 URL never shifts on overflow!
+            new_title = pdata.get("title") or new_title
+
+        pdata.update({
+            "title": new_title,
+            "description": f"Consolidated chapter pack for {chapter} ({subj_name}): {', '.join(summary_bits)}{part_suffix}.",
+            "chapter": chapter,
+            "chapters": [chapter],
+            "topic": topics_list[0] if topics_list else topic,
+            "topics": topics_list,
+            "includedKinds": kinds,
+            "totalParts": total_parts,
+            "partNumber": pnum,
+            "prevPartId": prev_info[2]["id"] if prev_info else None,
+            "prevPartTitle": prev_info[2]["title"] if prev_info else None,
+            "prevPartPath": prev_info[1] if prev_info else None,
+            "nextPartId": next_info[2]["id"] if next_info else None,
+            "nextPartTitle": next_info[2]["title"] if next_info else None,
+            "nextPartPath": next_info[1] if next_info else None,
+            "latex": first_formula["latex"] if first_formula else pdata.get("latex", ""),
+            "variables": (first_formula.get("variables") or []) if first_formula else pdata.get("variables", []),
+            "links": merged_links[:20],
+            "formulas": [
+                {
+                    "topic": s.get("topic", ""),
+                    "latex": s.get("latex", ""),
+                    "variables": s.get("variables") or [],
+                    "difficulty": s.get("difficulty", "Intermediate"),
+                    "category": s.get("category", subj_name),
+                }
+                for s in secs if s.get("kind") == "formula" or s.get("latex")
+            ],
+            "tags": _tags(class_slug, subj_slug, chapter, *topics_list, "chapter-pack", *kinds),
+            "publishedAt": _now(),
+            "content": _render_chapter_pack_html(subj_name, chapter, pnum, total_parts, secs),
+        })
+
+        _save_and_publish_material(rpath, pdata)
+
+        if idx == chosen_idx:
+            final_uid = pdata["id"]
+            final_path = rpath
+            final_entry = {
+                "id": final_uid,
+                "type": "note",
+                "isChapterPack": True,
+                "partNumber": pnum,
+                "totalParts": total_parts,
+                "includedKinds": kinds,
+                "title": pdata["title"],
+                "description": pdata["description"],
+                "subject": subj_slug,
+                "subjects": [subj_slug],
+                "board": board,
+                "classSlug": class_slug,
+                "classNumber": class_number,
+                "chapter": chapter,
+                "chapters": [chapter],
+                "topic": topic,
+                "author": "PrepGuide Lite Admin",
+                "authorId": "admin",
+                "isAdmin": True,
+                "tags": pdata["tags"],
+                "cdnUrl": _cdn(rpath),
+                "path": rpath,
+                "publishedAt": pdata["publishedAt"],
+            }
+
+    return final_uid, final_path, final_entry
+
+
 def build_note(topic_info):
     """
-    Generate comprehensive, exam-focused study notes (HTML + LaTeX) using
-    the cached/fresh subject research first, then save + publish to MongoDB.
+    Generate comprehensive, exam-focused study notes (HTML + LaTeX) and store
+    them inside the consolidated same-chapter Study Pack (spilling cleanly to Part 2+ if full).
     """
     class_slug   = topic_info["classSlug"]
     board        = topic_info.get("board", "Competitive")
@@ -1815,7 +2227,6 @@ def build_note(topic_info):
     is_school    = topic_info.get("type", "competitive") == "school"
     class_number = _extract_class_number(topic_info)
 
-    uid   = _make_id()
     title = f"{subj_name} — {topic} | Complete Notes"
 
     print(f"\n  [Note] Researching & building: {title}")
@@ -1851,48 +2262,26 @@ def build_note(topic_info):
     if len(content) < 500:
         raise GeminiError(f"Generated note too short ({len(content)} chars)")
 
-    payload = {
-        "id": uid,
-        "title": title,
-        "description": f"Comprehensive exam-focused notes on {topic} ({subj_name}) for {exam_name}.",
-        "type": "note",
-        "board": board,
-        "classSlug": class_slug,
-        "classNumber": class_number,
-        "subject": subj_slug,
-        "subjects": [subj_slug],
-        "chapter": chapter,
+    section_entry = {
+        "id": f"note-{_slug(topic, _make_id())}",
+        "kind": "note",
         "topic": topic,
-        "tags": _tags(class_slug, subj_slug, chapter, topic, "notes"),
-        "createdBy": "admin",
-        "createdByName": "PrepGuide Lite Admin",
-        "publishedAt": _now(),
-        "isPublic": True,
-        "isPublished": True,
-        "isAdmin": True,
-        "content": content,
-        "imageUrls": [],
+        "title": title,
+        "html": content,
+        "latex": "",
+        "variables": [],
+        "links": [],
+        "difficulty": "Intermediate",
+        "category": subj_name,
+        "updatedAt": _now(),
     }
-    path = _admin_path("notes", uid, title, class_slug)
-    _save_and_publish_material(path, payload)
-
-    entry = {
-        "id": uid, "type": "note", "title": title,
-        "description": payload["description"],
-        "subject": subj_slug, "subjects": [subj_slug],
-        "board": board, "classSlug": class_slug, "classNumber": class_number,
-        "chapter": chapter, "topic": topic,
-        "author": "PrepGuide Lite Admin", "authorId": "admin", "isAdmin": True,
-        "tags": payload["tags"], "cdnUrl": _cdn(path), "path": path,
-        "publishedAt": payload["publishedAt"],
-    }
-    return uid, path, entry
+    return _upsert_chapter_pack_section(topic_info, "note", section_entry)
 
 
 def build_formula(topic_info):
     """
-    Generate a high-yield Formula / Quick Reference Sheet (matching FormulaViewer schema:
-    latex, variables, content HTML, difficulty, category) after researching the subject.
+    Generate a high-yield Formula / Quick Reference Sheet (latex, variables, HTML)
+    and store it in the consolidated same-chapter Study Pack (spilling to Part 2+ if full).
     """
     class_slug   = topic_info["classSlug"]
     board        = topic_info.get("board", "Competitive")
@@ -1904,7 +2293,6 @@ def build_formula(topic_info):
     is_school    = topic_info.get("type", "competitive") == "school"
     class_number = _extract_class_number(topic_info)
 
-    uid   = _make_id()
     title = f"{subj_name} — {topic} | Formula & Quick Reference"
 
     print(f"\n  [Formula] Researching & building: {title}")
@@ -1922,7 +2310,7 @@ def build_formula(topic_info):
         f"TASK: Create a high-yield Formula & Quick-Reference sheet for {topic} ({subj_name}, {exam_name}).\n"
         "Return ONLY this JSON object:\n"
         "{\n"
-        '  "latex": "Primary KaTeX expression or key rule/relation (no surrounding $$, valid KaTeX; e.g. \\\\text{MAP} = \\\\frac{\\\\text{SBP} + 2(\\\\text{DBP})}{3} or core equation)",\n'
+        '  "latex": "Primary KaTeX expression or key rule/relation (no surrounding $$, valid KaTeX)",\n'
         '  "difficulty": "Basic | Intermediate | Advanced",\n'
         '  "category": "Short subject/domain category",\n'
         '  "variables": [\n'
@@ -1951,52 +2339,26 @@ def build_formula(topic_info):
     if diff not in ("Basic", "Intermediate", "Advanced"):
         diff = "Intermediate"
 
-    payload = {
-        "id": uid,
-        "title": title,
-        "description": f"High-yield formulas, reference values & mnemonics for {topic} ({exam_name}).",
-        "type": "formula",
-        "board": board,
-        "classSlug": class_slug,
-        "classNumber": class_number,
-        "subject": subj_slug,
-        "subjects": [subj_slug],
-        "chapter": chapter,
+    section_entry = {
+        "id": f"formula-{_slug(topic, _make_id())}",
+        "kind": "formula",
         "topic": topic,
+        "title": title,
+        "html": content,
         "latex": latex,
         "variables": variables[:10],
+        "links": [],
         "difficulty": diff,
         "category": str(res.get("category", subj_name)).strip() or subj_name,
-        "tags": _tags(class_slug, subj_slug, chapter, topic, "formula"),
-        "createdBy": "admin",
-        "createdByName": "PrepGuide Lite Admin",
-        "publishedAt": _now(),
-        "isPublic": True,
-        "isPublished": True,
-        "isAdmin": True,
-        "content": content,
-        "imageUrls": [],
+        "updatedAt": _now(),
     }
-    path = _admin_path("formulas", uid, title, class_slug)
-    _save_and_publish_material(path, payload)
-
-    entry = {
-        "id": uid, "type": "formula", "title": title,
-        "description": payload["description"],
-        "subject": subj_slug, "subjects": [subj_slug],
-        "board": board, "classSlug": class_slug, "classNumber": class_number,
-        "chapter": chapter, "topic": topic,
-        "author": "PrepGuide Lite Admin", "authorId": "admin", "isAdmin": True,
-        "tags": payload["tags"], "cdnUrl": _cdn(path), "path": path,
-        "publishedAt": payload["publishedAt"],
-    }
-    return uid, path, entry
+    return _upsert_chapter_pack_section(topic_info, "formula", section_entry)
 
 
 def build_resource(topic_info):
     """
-    Generate a curated Study Resource Guide (structured HTML + real authoritative reference links).
-    Uses type='link' (with content + links) so it passes Material schema and renders in the Resources tab.
+    Generate a curated Study Resource Guide (structured HTML + real reference links)
+    and store it in the consolidated same-chapter Study Pack (spilling to Part 2+ if full).
     """
     class_slug   = topic_info["classSlug"]
     board        = topic_info.get("board", "Competitive")
@@ -2008,7 +2370,6 @@ def build_resource(topic_info):
     is_school    = topic_info.get("type", "competitive") == "school"
     class_number = _extract_class_number(topic_info)
 
-    uid   = _make_id()
     title = f"{subj_name} — {topic} | Study Resources"
 
     print(f"\n  [Resource] Researching & building: {title}")
@@ -2058,40 +2419,17 @@ def build_resource(topic_info):
     if len(content) < 150:
         raise GeminiError("Resource guide content too short")
 
-    payload = {
-        "id": uid,
-        "title": title,
-        "description": f"Curated study strategy & reference links for {topic} ({subj_name}).",
-        "type": "link",
-        "board": board,
-        "classSlug": class_slug,
-        "classNumber": class_number,
-        "subject": subj_slug,
-        "subjects": [subj_slug],
-        "chapter": chapter,
+    section_entry = {
+        "id": f"link-{_slug(topic, _make_id())}",
+        "kind": "link",
         "topic": topic,
+        "title": title,
+        "html": content,
+        "latex": "",
+        "variables": [],
         "links": links,
-        "tags": _tags(class_slug, subj_slug, chapter, topic, "resources"),
-        "createdBy": "admin",
-        "createdByName": "PrepGuide Lite Admin",
-        "publishedAt": _now(),
-        "isPublic": True,
-        "isPublished": True,
-        "isAdmin": True,
-        "content": content,
-        "imageUrls": [],
+        "difficulty": "Intermediate",
+        "category": subj_name,
+        "updatedAt": _now(),
     }
-    path = _admin_path("resources", uid, title, class_slug)
-    _save_and_publish_material(path, payload)
-
-    entry = {
-        "id": uid, "type": "link", "title": title,
-        "description": payload["description"],
-        "subject": subj_slug, "subjects": [subj_slug],
-        "board": board, "classSlug": class_slug, "classNumber": class_number,
-        "chapter": chapter, "topic": topic,
-        "author": "PrepGuide Lite Admin", "authorId": "admin", "isAdmin": True,
-        "tags": payload["tags"], "cdnUrl": _cdn(path), "path": path,
-        "publishedAt": payload["publishedAt"],
-    }
-    return uid, path, entry
+    return _upsert_chapter_pack_section(topic_info, "link", section_entry)

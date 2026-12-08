@@ -12,10 +12,10 @@
   "chapter": "Python and Web Foundations",
   "topic": "Python Functions Scope and Modules",
   "testType": "subject-wise",
-  "duration": 75,
-  "totalMarks": 50,
-  "passingMarks": 20,
-  "totalQuestions": 50,
+  "duration": 72,
+  "totalMarks": 48,
+  "passingMarks": 17,
+  "totalQuestions": 48,
   "targetQuestions": 50,
   "isPublic": true,
   "isPublished": true,
@@ -2099,62 +2099,8 @@
       "hasError": false
     },
     {
-      "id": "q-1796749537231-cf991",
-      "order": 39,
-      "question": "Assertion (A): Using `from module import *` imports only the names listed in the module’s `__all__` variable, if it exists.\nReason (R): The `__all__` variable is a list that explicitly defines the public symbols of a module.\nWhich statement is correct?",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "Both A and R are true and R correctly explains A.",
-          "isCorrect": true,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Correct explanation"
-        },
-        {
-          "letter": "B",
-          "text": "Both A and R are true but R does not explain A.",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "R does explain A"
-        },
-        {
-          "letter": "C",
-          "text": "Both A and R are true and R correctly explains A.",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Duplicate of A"
-        },
-        {
-          "letter": "D",
-          "text": "A is true but R is false.",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "R is true"
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "correctAnswers": [
-        "A"
-      ],
-      "explanation": "When `__all__` is defined, `from module import *` imports exactly those names; `__all__` is indeed a list of public symbols, so R explains A.",
-      "hint": "",
-      "marks": 1,
-      "negativeMarking": false,
-      "negativeMark": 0,
-      "imageUrl": "",
-      "subject": "cbse9-computer",
-      "difficulty": "medium",
-      "hasError": false
-    },
-    {
       "id": "q-1796749537231-3dc66",
-      "order": 40,
+      "order": 39,
       "question": "`calc.py` contains:\npython\ndef compute(a, b):\n    q = a // b\n    r = a % b\n    return q, r\n\n`main.py` contains:\npython\nfrom calc import *\nresult = compute(23, 4)\nprint(result[0] * result[1])\n\nWhat is printed when `main.py` is executed?",
       "type": "mcq",
       "options": [
@@ -2207,62 +2153,8 @@
       "hasError": false
     },
     {
-      "id": "q-1796749537231-fd848",
-      "order": 41,
-      "question": "What is the output of the following code?\npython\ndef append_number(num, lst=[]):\n    lst.append(num)\n    return lst\n\nlist1 = append_number(1)\nlist2 = append_number(2, [])\nlist3 = append_number(3)\n\nprint(list1)\nprint(list2)\nprint(list3)",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "[1] [2] [3]",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Incorrect"
-        },
-        {
-          "letter": "B",
-          "text": "[1, 3] [2] [1, 3]",
-          "isCorrect": true,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Correct output"
-        },
-        {
-          "letter": "C",
-          "text": "[1, 3] [2] [1, 3]",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Duplicate of B"
-        },
-        {
-          "letter": "D",
-          "text": "[1, 2, 3] [2] [1, 2, 3]",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect"
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "correctAnswers": [
-        "B"
-      ],
-      "explanation": "The default list `lst=[]` is created only once at function definition time. Calls without an explicit list share this same list. First call: `[1]`. Second call supplies a new empty list, so `[2]`. Third call uses the original default list, now `[1, 3]`. Thus `list1` and `list3` are both `[1, 3]`.",
-      "hint": "",
-      "marks": 1,
-      "negativeMarking": false,
-      "negativeMark": 0,
-      "imageUrl": "",
-      "subject": "cbse9-computer",
-      "difficulty": "medium",
-      "hasError": false
-    },
-    {
       "id": "q-1796749537231-9c17b",
-      "order": 42,
+      "order": 40,
       "question": "In a nested function, the `global` keyword cannot be used to modify a variable that is also declared `nonlocal` in an inner function. Which of the following statements is correct?",
       "type": "mcq",
       "options": [
@@ -2316,7 +2208,7 @@
     },
     {
       "id": "q-1796749537231-f661e",
-      "order": 43,
+      "order": 41,
       "question": "Which statement correctly imports the entire `math` module in Python?",
       "type": "mcq",
       "options": [
@@ -2370,7 +2262,7 @@
     },
     {
       "id": "q-1796749537231-141e9",
-      "order": 44,
+      "order": 42,
       "question": "Which statement about a function parameter that has a default value is true?",
       "type": "mcq",
       "options": [
@@ -2424,7 +2316,7 @@
     },
     {
       "id": "q-1796749537231-c91f2",
-      "order": 45,
+      "order": 43,
       "question": "Consider the following program. What will be printed?\n\npython\nx = 5\ndef add_to_x(val):\n    global x\n    x = x + val\n    return x\n\nprint(add_to_x(3))\nprint(x)",
       "type": "mcq",
       "options": [
@@ -2478,7 +2370,7 @@
     },
     {
       "id": "q-1796749537231-3c94f",
-      "order": 46,
+      "order": 44,
       "question": "File `utils.py` contains:\n\npython\ndef greet(name):\n    return \"Hello, \" + name\n\n\nIn `main.py` we write:\n\npython\nimport utils as u\nprint(u.greet(\"Anita\"))\n\n\nWhat is the output?",
       "type": "mcq",
       "options": [
@@ -2532,7 +2424,7 @@
     },
     {
       "id": "q-1796749537231-4a20c",
-      "order": 47,
+      "order": 45,
       "question": "Assertion (A): The `nonlocal` keyword allows a nested function to modify a variable defined in the nearest enclosing function scope. Reason (R): The `global` keyword can be used inside a nested function to modify a variable defined in the outermost (module) scope.",
       "type": "mcq",
       "options": [
@@ -2586,7 +2478,7 @@
     },
     {
       "id": "q-1796749537231-cd70c",
-      "order": 48,
+      "order": 46,
       "question": "What will be the exact output of the following program?\n\npython\ncount = 10\ndef outer():\n    count = 20\n    def middle():\n        nonlocal count\n        count = 30\n        def inner():\n            global count\n            count = 40\n        inner()\n        print(\"Middle count:\", count)\n    middle()\n    print(\"Outer count:\", count)\n\nouter()\nprint(\"Global count:\", count)",
       "type": "mcq",
       "options": [
@@ -2640,7 +2532,7 @@
     },
     {
       "id": "q-1796749537231-4f2ef",
-      "order": 49,
+      "order": 47,
       "question": "What is the output of the following code?\n\npython\ndef compute(a, b):\n    q = a // b\n    r = a % b\n    return q, r\n\nprint(compute(-23, 5))",
       "type": "mcq",
       "options": [
@@ -2694,7 +2586,7 @@
     },
     {
       "id": "q-1796749537232-26e8d",
-      "order": 50,
+      "order": 48,
       "question": "What will be the output of the following Python program?\n\npython\nnum = 50\n\ndef modify(num):\n    num = num + 10\n    return num\n\nresult = modify(num)\nprint(num, result)",
       "type": "mcq",
       "options": [

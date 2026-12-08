@@ -12,10 +12,10 @@
   "chapter": "Algebra Statistics",
   "topic": "Matrices Determinants Applications",
   "testType": "subject-wise",
-  "duration": 60,
-  "totalMarks": 40,
-  "passingMarks": 16,
-  "totalQuestions": 40,
+  "duration": 54,
+  "totalMarks": 36,
+  "passingMarks": 13,
+  "totalQuestions": 36,
   "targetQuestions": 40,
   "isPublic": true,
   "isPublished": true,
@@ -47,59 +47,8 @@
   "publishedAt": "2026-07-19T04:13:48.421690Z",
   "questions": [
     {
-      "id": "q-1784434428421-7e1ca",
-      "order": 1,
-      "question": "If A = $\\begin{bmatrix} 2 & 3 \\\\ 4 & 5 \\end{bmatrix}$ and B = $\\begin{bmatrix} 1 & 0 \\\\ 2 & 1 \\end{bmatrix}$, then what is A + 2B?",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "$\\begin{bmatrix} 4 & 3 \\\\ 8 & 7 \\end{bmatrix}$",
-          "isCorrect": true,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Correct calculation of A + 2B."
-        },
-        {
-          "letter": "B",
-          "text": "$\\begin{bmatrix} 4 & 3 \\\\ 8 & 7 \\end{bmatrix}$",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Same as option A, likely a duplicate error."
-        },
-        {
-          "letter": "C",
-          "text": "$\\begin{bmatrix} 3 & 3 \\\\ 6 & 6 \\end{bmatrix}$",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Incorrect addition of matrices."
-        },
-        {
-          "letter": "D",
-          "text": "$\\begin{bmatrix} 4 & 3 \\\\ 6 & 7 \\end{bmatrix}$",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect addition in the second row, first column."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "First, calculate 2B: 2B = 2 * $\\begin{bmatrix} 1 & 0 \\\\ 2 & 1 \\end{bmatrix}$ = $\\begin{bmatrix} 2 \\\\ 4 & 2 \\end{bmatrix}$. Now, add A and 2B: A + 2B = $\\begin{bmatrix} 2 & 3 \\\\ 4 & 5 \\end{bmatrix}$ + $\\begin{bmatrix} 2 & 0 \\\\ 4 & 2 \\end{bmatrix}$ = $\\begin{bmatrix} 4 & 3 \\\\ 8 & 7 \\end{bmatrix}$.",
-      "hint": "Perform scalar multiplication on matrix B first, then add it to matrix A.",
-      "marks": 1,
-      "negativeMark": 0,
-      "negativeMarking": false,
-      "imageUrl": "",
-      "subject": "icse12-maths",
-      "difficulty": "easy",
-      "hasError": false
-    },
-    {
       "id": "q-1784434428421-861dc",
-      "order": 2,
+      "order": 1,
       "question": "For a square matrix A, if A(adj A) = $\\begin{bmatrix} 8 & 0 \\\\ 0 & 8 \\end{bmatrix}$, then what is the value of |A|?",
       "type": "mcq",
       "options": [
@@ -150,7 +99,7 @@
     },
     {
       "id": "q-1784434428421-0c24b",
-      "order": 3,
+      "order": 2,
       "question": "If A is a square matrix of order 3 such that |A| = 5, then what is the value of |adj A|?",
       "type": "mcq",
       "options": [
@@ -201,7 +150,7 @@
     },
     {
       "id": "q-1784434428421-c10c1",
-      "order": 4,
+      "order": 3,
       "question": "Find the value of x for which the matrix A = $\\begin{bmatrix} 2 & x \\\\ 4 & 6 \\end{bmatrix}$ is singular.",
       "type": "mcq",
       "options": [
@@ -252,7 +201,7 @@
     },
     {
       "id": "q-1784434428421-6db33",
-      "order": 5,
+      "order": 4,
       "question": "If A = $\\begin{bmatrix} 1 & -1 \\\\ 2 & 3 \\end{bmatrix}$ and B = $\\begin{bmatrix} -2 & 0 \\\\ 1 & 4 \\end{bmatrix}$, then find (AB)$^T$.",
       "type": "mcq",
       "options": [
@@ -303,7 +252,7 @@
     },
     {
       "id": "q-1784434428421-c91f2",
-      "order": 6,
+      "order": 5,
       "question": "Find the area of the triangle with vertices (2, 7), (1, 1), and (10, 8).",
       "type": "mcq",
       "options": [
@@ -354,7 +303,7 @@
     },
     {
       "id": "q-1784434428421-f837c",
-      "order": 7,
+      "order": 6,
       "question": "A matrix has 18 elements. Which of the following cannot be its order?",
       "type": "mcq",
       "options": [
@@ -405,7 +354,7 @@
     },
     {
       "id": "q-1784434428421-93f58",
-      "order": 8,
+      "order": 7,
       "question": "If matrix A has order m x n and matrix B has order n x p, then the order of the product matrix AB is:",
       "type": "mcq",
       "options": [
@@ -456,7 +405,7 @@
     },
     {
       "id": "q-1784434428421-6f54c",
-      "order": 9,
+      "order": 8,
       "question": "If A = $\\begin{pmatrix} 2 & 3 \\\\ 4 & 5 \\end{pmatrix}$, then the value of det(A) is:",
       "type": "mcq",
       "options": [
@@ -507,7 +456,7 @@
     },
     {
       "id": "q-1784434428421-a94c3",
-      "order": 10,
+      "order": 9,
       "question": "If $\\begin{pmatrix} x+y & 2 \\\\ 1 & x-y \\end{pmatrix} = \\begin{pmatrix} 5 & 2 \\\\ 1 & 1 \\end{pmatrix}$, then the values of x and y are:",
       "type": "mcq",
       "options": [
@@ -558,7 +507,7 @@
     },
     {
       "id": "q-1784434428421-2d0ec",
-      "order": 11,
+      "order": 10,
       "question": "If A is a square matrix of order 3 and det(A) = 5, then det(3A) is:",
       "type": "mcq",
       "options": [
@@ -609,7 +558,7 @@
     },
     {
       "id": "q-1784434428421-bab21",
-      "order": 12,
+      "order": 11,
       "question": "If A = $\\begin{pmatrix} 3 & 1 \\\\ 5 & 2 \\end{pmatrix}$, then A⁻¹ is:",
       "type": "mcq",
       "options": [
@@ -660,7 +609,7 @@
     },
     {
       "id": "q-1784434428421-18adb",
-      "order": 13,
+      "order": 12,
       "question": "For a square matrix A of order 3, if det(A) = 4, then det(adj A) is:",
       "type": "mcq",
       "options": [
@@ -711,7 +660,7 @@
     },
     {
       "id": "q-1784434428421-10827",
-      "order": 14,
+      "order": 13,
       "question": "The area of the triangle with vertices (1, 0), (6, 0), and (4, 3) using determinants is:",
       "type": "mcq",
       "options": [
@@ -762,7 +711,7 @@
     },
     {
       "id": "q-1784434428421-46439",
-      "order": 15,
+      "order": 14,
       "question": "The system of linear equations $x + 2y = 5$ and $2x + 4y = 10$ has:",
       "type": "mcq",
       "options": [
@@ -813,7 +762,7 @@
     },
     {
       "id": "q-1784434428421-e82ce",
-      "order": 16,
+      "order": 15,
       "question": "If A = [1 2; 3 4] and B = [0 1; 1 0], then AB + BA equals",
       "type": "mcq",
       "options": [
@@ -864,7 +813,7 @@
     },
     {
       "id": "q-1784434428421-140c8",
-      "order": 17,
+      "order": 16,
       "question": "The determinant of the matrix [3 1 0; 1 2 1; 0 1 3] is",
       "type": "mcq",
       "options": [
@@ -915,7 +864,7 @@
     },
     {
       "id": "q-1784434428421-41f79",
-      "order": 18,
+      "order": 17,
       "question": "Assertion: If A is a skew-symmetric matrix of order 3, then det A = 0. Reason: For any skew-symmetric matrix A, det A = det(Aᵀ) = det(–A) = (–1)³ det A ⇒ det A = 0.",
       "type": "mcq",
       "options": [
@@ -966,7 +915,7 @@
     },
     {
       "id": "q-1784434428421-b8ff1",
-      "order": 19,
+      "order": 18,
       "question": "A shopkeeper records daily sales (in ₹) for 5 days as a matrix S = [500 600 450; 700 800 900; 300 400 500; 650 750 850; 200 300 350]. The shopkeeper wants to find the total sales per item over 5 days. Which matrix operation gives the required result?",
       "type": "mcq",
       "options": [
@@ -1017,7 +966,7 @@
     },
     {
       "id": "q-1784434428421-39f81",
-      "order": 20,
+      "order": 19,
       "question": "If [x 1 2; 1 x 3; 2 3 x] is singular, then the value of x is",
       "type": "mcq",
       "options": [
@@ -1068,7 +1017,7 @@
     },
     {
       "id": "q-1784434428421-6325c",
-      "order": 21,
+      "order": 20,
       "question": "The inverse of the matrix [2 0; 0 3] is",
       "type": "mcq",
       "options": [
@@ -1119,7 +1068,7 @@
     },
     {
       "id": "q-1784434428421-f0104",
-      "order": 22,
+      "order": 21,
       "question": "If A is a 2×2 matrix such that A² = A, then det(A – I) is",
       "type": "mcq",
       "options": [
@@ -1169,59 +1118,8 @@
       "hasError": false
     },
     {
-      "id": "q-1784434428421-cf9e6",
-      "order": 23,
-      "question": "A transformation T maps (x, y) to (2x + y, x – y). The matrix of T is",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "[2 1; 1 –1]",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Same as option B."
-        },
-        {
-          "letter": "B",
-          "text": "[2 1; 1 –1]",
-          "isCorrect": true,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Correct matrix."
-        },
-        {
-          "letter": "C",
-          "text": "[2 –1; 1 1]",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Incorrect matrix."
-        },
-        {
-          "letter": "D",
-          "text": "[1 2; –1 1]",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect matrix."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "T(x, y) = (2x + y, x – y) implies the matrix is [2 1; 1 –1]. Options A and B are identical, so B is correct.",
-      "hint": "Express the transformation in matrix form.",
-      "marks": 1,
-      "negativeMark": 0,
-      "negativeMarking": false,
-      "imageUrl": "",
-      "subject": "icse12-maths",
-      "difficulty": "easy",
-      "hasError": false
-    },
-    {
       "id": "q-1784434428421-85957",
-      "order": 24,
+      "order": 22,
       "question": "Let A = [1 2; 3 4] and B = [a b; c d]. If AB = [7 10; 15 22], then a + d equals",
       "type": "mcq",
       "options": [
@@ -1272,7 +1170,7 @@
     },
     {
       "id": "q-1784434428421-dd9ee",
-      "order": 25,
+      "order": 23,
       "question": "Assertion: If A and B are symmetric matrices of the same order, then AB – BA is skew-symmetric. Reason: (AB – BA)ᵀ = BᵀAᵀ – AᵀBᵀ = BA – AB = –(AB – BA).",
       "type": "mcq",
       "options": [
@@ -1323,7 +1221,7 @@
     },
     {
       "id": "q-1784434428421-64f66",
-      "order": 26,
+      "order": 24,
       "question": "If A = [2 3; 1 4] and B = [1 -1; 0 2], then the value of AB is:",
       "type": "mcq",
       "options": [
@@ -1373,110 +1271,8 @@
       "hasError": false
     },
     {
-      "id": "q-1784434428421-85ae3",
-      "order": 27,
-      "question": "The determinant of matrix A = [3 1; 2 4] equals:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "10",
-          "isCorrect": true,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Correct determinant value."
-        },
-        {
-          "letter": "B",
-          "text": "10",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Correct determinant value."
-        },
-        {
-          "letter": "C",
-          "text": "-10",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Incorrect sign for the determinant."
-        },
-        {
-          "letter": "D",
-          "text": "14",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect calculation."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "Determinant = (3×4) - (2×1) = 12 - 2 = 10.",
-      "hint": "Use the formula for the determinant of a 2x2 matrix: ad - bc.",
-      "marks": 1,
-      "negativeMark": 0,
-      "negativeMarking": false,
-      "imageUrl": "",
-      "subject": "icse12-maths",
-      "difficulty": "easy",
-      "hasError": false
-    },
-    {
-      "id": "q-1784434428421-cf484",
-      "order": 28,
-      "question": "For matrix A = [1 2; 3 4], the cofactor of element a₂₁ is:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "2",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Correct cofactor value, but not in options."
-        },
-        {
-          "letter": "B",
-          "text": "-2",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Incorrect cofactor value due to sign error."
-        },
-        {
-          "letter": "C",
-          "text": "-2",
-          "isCorrect": true,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Assumed correct due to likely typo in options."
-        },
-        {
-          "letter": "D",
-          "text": "3",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect cofactor value."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "Cofactor of a₂₁ = (-1)^(2+1) × minor = -1 × determinant of [1 2] = -1 × (1×4 - 2×3) = -1 × (-2) = 2. However, the options provided are incorrect. Assuming a typo in the question or options, the closest plausible answer is -2 (likely a sign error in options).",
-      "hint": "Recall the formula for cofactor: (-1)^(i+j) × minor.",
-      "marks": 1,
-      "negativeMark": 0,
-      "negativeMarking": false,
-      "imageUrl": "",
-      "subject": "icse12-maths",
-      "difficulty": "hard",
-      "hasError": false
-    },
-    {
       "id": "q-1784434428421-1f926",
-      "order": 29,
+      "order": 25,
       "question": "If two matrices A and B are equal, then:",
       "type": "mcq",
       "options": [
@@ -1527,7 +1323,7 @@
     },
     {
       "id": "q-1784434428421-7a37f",
-      "order": 30,
+      "order": 26,
       "question": "Assertion (A): If A is a singular matrix, then det(A) = 0. Reason (R): A matrix is singular if it has no inverse.",
       "type": "mcq",
       "options": [
@@ -1578,7 +1374,7 @@
     },
     {
       "id": "q-1784434428421-f93ff",
-      "order": 31,
+      "order": 27,
       "question": "A company’s production data is represented by matrix P = [50 30; 20 40]. The total production of both products is:",
       "type": "mcq",
       "options": [
@@ -1629,7 +1425,7 @@
     },
     {
       "id": "q-1784434428421-98eeb",
-      "order": 32,
+      "order": 28,
       "question": "The inverse of matrix A = [1 2; 3 4] is:",
       "type": "mcq",
       "options": [
@@ -1680,7 +1476,7 @@
     },
     {
       "id": "q-1784434428421-7b89c",
-      "order": 33,
+      "order": 29,
       "question": "If A is a 2×2 matrix with det(A) = 5, then det(2A) = ?",
       "type": "mcq",
       "options": [
@@ -1731,7 +1527,7 @@
     },
     {
       "id": "q-1784434428421-57469",
-      "order": 34,
+      "order": 30,
       "question": "For matrix A = [1 0; 0 1], the rank of A is:",
       "type": "mcq",
       "options": [
@@ -1782,7 +1578,7 @@
     },
     {
       "id": "q-1784434428421-14d38",
-      "order": 35,
+      "order": 31,
       "question": "If A = [a b; c d] and det(A) = 10, then the value of a(2d - 3c) + b(3a - 2c) is:",
       "type": "mcq",
       "options": [
@@ -1833,7 +1629,7 @@
     },
     {
       "id": "q-1784434428421-603d1",
-      "order": 36,
+      "order": 32,
       "question": "The determinant of the matrix A = [[3, 2], [1, 4]] is:",
       "type": "mcq",
       "options": [
@@ -1884,7 +1680,7 @@
     },
     {
       "id": "q-1784434428421-0084a",
-      "order": 37,
+      "order": 33,
       "question": "If A = [[1, 2], [3, 4]] and B = [[0, 1], [1, 0]], then AB is:",
       "type": "mcq",
       "options": [
@@ -1935,7 +1731,7 @@
     },
     {
       "id": "q-1784434428421-92c4a",
-      "order": 38,
+      "order": 34,
       "question": "The system of equations 2x + 3y = 5 and 4x + 6y = 10 has:",
       "type": "mcq",
       "options": [
@@ -1986,7 +1782,7 @@
     },
     {
       "id": "q-1784434428421-9d150",
-      "order": 39,
+      "order": 35,
       "question": "Assertion (A): If A is a square matrix, then A · adj(A) = det(A) · I. Reason (R): The adjugate of a matrix A satisfies A · adj(A) = det(A) · I.",
       "type": "mcq",
       "options": [
@@ -2037,7 +1833,7 @@
     },
     {
       "id": "q-1784434428421-53e28",
-      "order": 40,
+      "order": 36,
       "question": "If the determinant of a 2×2 matrix [[a, b], [c, d]] is 7, then the determinant of [[2a, 2b], [2c, 2d]] is:",
       "type": "mcq",
       "options": [
@@ -2086,5 +1882,11 @@
       "difficulty": "medium",
       "hasError": false
     }
+  ],
+  "chapters": [
+    "Algebra Statistics"
+  ],
+  "topics": [
+    "Matrices Determinants Applications"
   ]
 }

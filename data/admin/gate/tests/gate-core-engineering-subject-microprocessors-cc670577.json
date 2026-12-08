@@ -12,10 +12,10 @@
   "chapter": "Digital Logic",
   "topic": "Microprocessors",
   "testType": "subject-wise",
-  "duration": 60,
-  "totalMarks": 40,
-  "passingMarks": 16,
-  "totalQuestions": 20,
+  "duration": 57,
+  "totalMarks": 38,
+  "passingMarks": 13,
+  "totalQuestions": 19,
   "targetQuestions": 20,
   "isPublic": true,
   "isPublished": true,
@@ -912,59 +912,8 @@
       "hasError": false
     },
     {
-      "id": "q-1780344125870-9a704",
-      "order": 18,
-      "question": "In an 8085-based system, the following instructions are executed sequentially: MVI A, 35H; MVI B, 12H; ADD B. What will be the content of the accumulator (A) and the status of the carry flag (CY) after these instructions?",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "A = 47H, CY = 0",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "The accumulator value is correct, but the carry flag status is correct as well."
-        },
-        {
-          "letter": "B",
-          "text": "A = 47H, CY = 1",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "The accumulator value is correct, but the carry flag status is incorrect."
-        },
-        {
-          "letter": "C",
-          "text": "A = 47H, CY = 0",
-          "isCorrect": true,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "The accumulator value is 47H, and the carry flag is 0 since no carry is generated."
-        },
-        {
-          "letter": "D",
-          "text": "A = 47H, CY = 1",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "The accumulator value is correct, but the carry flag status is incorrect."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "MVI A, 35H → A = 35H (0011 0101); MVI B, 12H → B = 12H (0001 0010); ADD B → A = A + B = 35H + 12H = 47H (0100 0111). The addition of 35H and 12H does not produce a carry, so CY = 0.",
-      "hint": "Perform the addition step-by-step to determine the final accumulator value and carry flag status.",
-      "marks": 2,
-      "negativeMark": 0.67,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "gate-core",
-      "difficulty": "easy",
-      "hasError": false
-    },
-    {
       "id": "q-1780344125870-da26c",
-      "order": 19,
+      "order": 18,
       "question": "Which of the following statements about the 8086 microprocessor is INCORRECT when compared to the 8085?",
       "type": "mcq",
       "options": [
@@ -1015,7 +964,7 @@
     },
     {
       "id": "q-1780344125870-7b2ee",
-      "order": 20,
+      "order": 19,
       "question": "A microprocessor system designer is using the 8085 to interface a 4KB EPROM chip (address range 0000H–0FFFH) and a 2KB RAM chip (address range 2000H–27FFH). Which of the following address lines must be decoded to generate the chip select signal for the RAM chip?",
       "type": "mcq",
       "options": [
@@ -1067,5 +1016,11 @@
   ],
   "publishedBy": "69edeed60cbdb69536343b6b",
   "publishedByName": "Nitesh",
-  "authorRole": "superadmin"
+  "authorRole": "superadmin",
+  "chapters": [
+    "Digital Logic"
+  ],
+  "topics": [
+    "Microprocessors"
+  ]
 }

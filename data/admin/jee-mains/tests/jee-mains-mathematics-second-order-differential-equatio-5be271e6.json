@@ -12,10 +12,10 @@
   "chapter": "Differential Equations",
   "topic": "Second Order Differential Equations",
   "testType": "subject-wise",
-  "duration": 60,
-  "totalMarks": 100,
-  "passingMarks": 40,
-  "totalQuestions": 25,
+  "duration": 34,
+  "totalMarks": 56,
+  "passingMarks": 20,
+  "totalQuestions": 14,
   "targetQuestions": 25,
   "isPublic": true,
   "isPublished": true,
@@ -47,110 +47,8 @@
   "publishedAt": "2026-06-01T04:15:08.882095Z",
   "questions": [
     {
-      "id": "q-1780287308881-dfbbf",
-      "order": 1,
-      "question": "The general solution of the differential equation `d²y/dx² + 4 dy/dx + 4y = 0` is:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "`y = (C₁ + C₂x)e^(–2x)`",
-          "isCorrect": true,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Correct general solution for repeated roots."
-        },
-        {
-          "letter": "B",
-          "text": "`y = C₁e^(–2x) + C₂e^(2x)`",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Incorrect as it does not account for repeated roots."
-        },
-        {
-          "letter": "C",
-          "text": "`y = (C₁ + C₂x)e^(2x)`",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Incorrect root sign in the exponential."
-        },
-        {
-          "letter": "D",
-          "text": "`y = (C₁ + C₂x)e^(–2x)`",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Same as option A, but marked as incorrect in the original text (likely a typo)."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "Auxiliary equation: `m² + 4m + 4 = 0` → `(m + 2)² = 0` → Repeated root `m = –2`. General solution: `y = (C₁ + C₂x)e^(–2x)`.",
-      "hint": "Check the nature of roots of the auxiliary equation.",
-      "marks": 4,
-      "negativeMark": 1,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "jee-maths",
-      "difficulty": "medium",
-      "hasError": false
-    },
-    {
-      "id": "q-1780287308881-43211",
-      "order": 2,
-      "question": "The differential equation `d²y/dx² – 5 dy/dx + 6y = e^(2x)` has a particular integral of the form:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "`Ae^(2x)`",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Incorrect as `e^(2x)` is already in the complementary solution."
-        },
-        {
-          "letter": "B",
-          "text": "`Axe^(2x)`",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Incorrect as it omits the `x` multiplier."
-        },
-        {
-          "letter": "C",
-          "text": "`Ae^(x)`",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Incorrect form for the non-homogeneous term."
-        },
-        {
-          "letter": "D",
-          "text": "`Axe^(2x)`",
-          "isCorrect": true,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Correct form for the particular integral."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "Non-homogeneous term is `e^(2x)`. Since `e^(2x)` is a solution of the homogeneous equation (roots `m=2,3`), we multiply by `x` → `Axe^(2x)`.",
-      "hint": "Check if the non-homogeneous term is part of the complementary solution.",
-      "marks": 4,
-      "negativeMark": 1,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "jee-maths",
-      "difficulty": "medium",
-      "hasError": false
-    },
-    {
       "id": "q-1780287308881-d3375",
-      "order": 3,
+      "order": 1,
       "question": "For the equation `d²y/dx² + 2 dy/dx + 5y = 0`, the nature of roots of the auxiliary equation is:",
       "type": "mcq",
       "options": [
@@ -200,365 +98,8 @@
       "hasError": false
     },
     {
-      "id": "q-1780287308881-fc67b",
-      "order": 4,
-      "question": "The solution of `d²y/dx² + y = 0` satisfying `y(0) = 1` and `y'(0) = 0` is:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "`y = cos x`",
-          "isCorrect": true,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Correct solution satisfying the initial conditions."
-        },
-        {
-          "letter": "B",
-          "text": "`y = sin x`",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Incorrect as it does not satisfy `y(0) = 1`."
-        },
-        {
-          "letter": "C",
-          "text": "`y = cos x`",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Same as option A, but marked as incorrect in the original text (likely a typo)."
-        },
-        {
-          "letter": "D",
-          "text": "`y = e^x + e^(–x)`",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect as it is the solution for `d²y/dx² – y = 0`."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "General solution: `y = C₁cos x + C₂sin x`. Using initial conditions: `y(0) = C₁ = 1`, `y'(0) = C₂ = 0` → `y = cos x`.",
-      "hint": "Apply the initial conditions to the general solution.",
-      "marks": 4,
-      "negativeMark": 1,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "jee-maths",
-      "difficulty": "medium",
-      "hasError": false
-    },
-    {
-      "id": "q-1780287308881-92774",
-      "order": 5,
-      "question": "The Wronskian of the functions `y₁ = e^x` and `y₂ = xe^x` is:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "`e^(2x)`",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Incorrect as it omits the `xe^x` term in `y₂'`."
-        },
-        {
-          "letter": "B",
-          "text": "`0`",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Incorrect as the functions are linearly independent."
-        },
-        {
-          "letter": "C",
-          "text": "`e^(2x)`",
-          "isCorrect": true,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Correct Wronskian value."
-        },
-        {
-          "letter": "D",
-          "text": "`x e^(2x)`",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect as the Wronskian does not include an `x` term."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "Wronskian `W = y₁y₂' – y₂y₁' = e^x(e^x + xe^x) – xe^x(e^x) = e^(2x)`.",
-      "hint": "Compute the Wronskian using the formula `W = y₁y₂' – y₂y₁'`.",
-      "marks": 4,
-      "negativeMark": 1,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "jee-maths",
-      "difficulty": "medium",
-      "hasError": false
-    },
-    {
-      "id": "q-1780287308881-56e42",
-      "order": 6,
-      "question": "The particular solution of `d²y/dx² – 4y = 8x²` is of the form:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "`Ax² + B`",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Incorrect as it omits the correct coefficients."
-        },
-        {
-          "letter": "B",
-          "text": "`Ax³ + Bx`",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Incorrect form for the particular solution."
-        },
-        {
-          "letter": "C",
-          "text": "`Ax² + B`",
-          "isCorrect": true,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Correct form for the particular solution."
-        },
-        {
-          "letter": "D",
-          "text": "`Ae^(2x) + Be^(–2x)`",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect as it is the complementary solution."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "Non-homogeneous term is polynomial (`8x²`). Assume `y_p = Ax² + B`. Substitute: `d²y_p/dx² = 2A` → `2A – 4(Ax² + B) = 8x²` → Equate coefficients: `–4A = 8`, `2A – 4B = 0` → `A = –2`, `B = –1`.",
-      "hint": "Assume a polynomial form for the particular solution based on the non-homogeneous term.",
-      "marks": 4,
-      "negativeMark": 1,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "jee-maths",
-      "difficulty": "medium",
-      "hasError": false
-    },
-    {
-      "id": "q-1780287308881-4da97",
-      "order": 7,
-      "question": "If `y = e^(–x)` is a solution of `d²y/dx² + a dy/dx + by = 0`, then the other independent solution must be:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "`e^(x)`",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Incorrect unless `m = ±1`."
-        },
-        {
-          "letter": "B",
-          "text": "`xe^(–x)`",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Incorrect as it omits the `x` multiplier."
-        },
-        {
-          "letter": "C",
-          "text": "`xe^(–x)`",
-          "isCorrect": true,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Correct second solution for repeated roots."
-        },
-        {
-          "letter": "D",
-          "text": "`x²e^(–x)`",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect as it is for a triple root case."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "For repeated roots (`m = –1`), the second solution is `xe^(–x)`.",
-      "hint": "Check if the given solution corresponds to a repeated root.",
-      "marks": 4,
-      "negativeMark": 1,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "jee-maths",
-      "difficulty": "medium",
-      "hasError": false
-    },
-    {
-      "id": "q-1780287308881-f3190",
-      "order": 8,
-      "question": "The differential equation `d²y/dx² + 4 dy/dx + 4y = 0` represents:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "Critically damped motion",
-          "isCorrect": true,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Correct as the roots are repeated."
-        },
-        {
-          "letter": "B",
-          "text": "Overdamped motion",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Incorrect as overdamping requires distinct real roots."
-        },
-        {
-          "letter": "C",
-          "text": "Critically damped motion",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Same as option A, but marked as incorrect in the original text (likely a typo)."
-        },
-        {
-          "letter": "D",
-          "text": "Underdamped motion",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect as underdamping requires complex roots."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "Repeated roots (`m = –2, –2`) imply critical damping.",
-      "hint": "Determine the nature of the roots of the auxiliary equation.",
-      "marks": 4,
-      "negativeMark": 1,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "jee-maths",
-      "difficulty": "easy",
-      "hasError": false
-    },
-    {
-      "id": "q-1780287308881-44930",
-      "order": 9,
-      "question": "The solution of `d²y/dx² + 9y = 0` with `y(0) = 0` and `y(π/3) = 1` is:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "`y = sin 3x`",
-          "isCorrect": true,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Correct form for the solution."
-        },
-        {
-          "letter": "B",
-          "text": "`y = cos 3x`",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Incorrect as it does not satisfy `y(0) = 0`."
-        },
-        {
-          "letter": "C",
-          "text": "`y = sin 3x`",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Same as option A, but marked as incorrect in the original text (likely a typo)."
-        },
-        {
-          "letter": "D",
-          "text": "`y = 3 sin x`",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect form for the solution."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "General solution: `y = C₁cos 3x + C₂sin 3x`. `y(0) = C₁ = 0` → `y = C₂sin 3x`. `y(π/3) = C₂ sin π = 0` → But given `y(π/3) = 1`, no solution exists unless the condition is adjusted. Assuming a typo, the form is `sin 3x`.",
-      "hint": "Apply the initial conditions to the general solution and check consistency.",
-      "marks": 4,
-      "negativeMark": 1,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "jee-maths",
-      "difficulty": "hard",
-      "hasError": false
-    },
-    {
-      "id": "q-1780287308881-56ab9",
-      "order": 10,
-      "question": "For the equation `d²y/dx² + 2 dy/dx + y = e^(–x)`, the method of undetermined coefficients fails because:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "The non-homogeneous term is not a polynomial",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Incorrect reason."
-        },
-        {
-          "letter": "B",
-          "text": "The complementary solution includes `e^(–x)`",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Correct but less precise."
-        },
-        {
-          "letter": "C",
-          "text": "The complementary solution includes `e^(–x)`",
-          "isCorrect": true,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Correct and precise reason."
-        },
-        {
-          "letter": "D",
-          "text": "The method always works",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect as the method has limitations."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "Complementary solution: `(C₁ + C₂x)e^(–x)`. Since `e^(–x)` is already in the complementary solution, we must multiply by `x²` for the particular integral.",
-      "hint": "Check if the non-homogeneous term is part of the complementary solution.",
-      "marks": 4,
-      "negativeMark": 1,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "jee-maths",
-      "difficulty": "medium",
-      "hasError": false
-    },
-    {
       "id": "q-1780287308881-e67a0",
-      "order": 11,
+      "order": 2,
       "question": "The general solution of the differential equation $ \\frac{d^2y}{dx^2} - 6\\frac{dy}{dx} + 9y = 0$ is:",
       "type": "mcq",
       "options": [
@@ -609,7 +150,7 @@
     },
     {
       "id": "q-1780287308881-2e8cf",
-      "order": 12,
+      "order": 3,
       "question": "If $y = e^{2x}$ is a solution of the differential equation $ \\frac{d^2y}{dx^2} + a\\frac{dy}{dx} + by = 0$, then the value of $a + b$ is:",
       "type": "mcq",
       "options": [
@@ -660,7 +201,7 @@
     },
     {
       "id": "q-1780287308881-332a7",
-      "order": 13,
+      "order": 4,
       "question": "The differential equation $ \\frac{d^2y}{dx^2} + 4y = 0$ has a solution of the form:",
       "type": "mcq",
       "options": [
@@ -711,7 +252,7 @@
     },
     {
       "id": "q-1780287308881-33097",
-      "order": 14,
+      "order": 5,
       "question": "The particular integral for the differential equation $ \\frac{d^2y}{dx^2} - 3\\frac{dy}{dx} + 2y = e^{2x}$ is:",
       "type": "mcq",
       "options": [
@@ -762,7 +303,7 @@
     },
     {
       "id": "q-1780287308881-4be57",
-      "order": 15,
+      "order": 6,
       "question": "The solution of $ \\frac{d^2y}{dx^2} + y = \\sec x$ is:",
       "type": "mcq",
       "options": [
@@ -813,7 +354,7 @@
     },
     {
       "id": "q-1780287308881-b4c97",
-      "order": 16,
+      "order": 7,
       "question": "The differential equation $ x^2\\frac{d^2y}{dx^2} + x\\frac{dy}{dx} - y = 0$ is:",
       "type": "mcq",
       "options": [
@@ -864,7 +405,7 @@
     },
     {
       "id": "q-1780287308881-c6d8b",
-      "order": 17,
+      "order": 8,
       "question": "The solution to $ \\frac{d^2y}{dx^2} - 4\\frac{dy}{dx} + 4y = e^{2x}$ is:",
       "type": "mcq",
       "options": [
@@ -915,7 +456,7 @@
     },
     {
       "id": "q-1780287308881-ca1cc",
-      "order": 18,
+      "order": 9,
       "question": "The differential equation $ \\frac{d^2y}{dx^2} + p\\frac{dy}{dx} + qy = 0$ has solutions $y = e^{(-1+i)x}$ and $y = e^{(-1-i)x}$. The values of $p$ and $q$ are:",
       "type": "mcq",
       "options": [
@@ -966,7 +507,7 @@
     },
     {
       "id": "q-1780287308882-e33f1",
-      "order": 19,
+      "order": 10,
       "question": "The differential equation $ \\frac{d^2y}{dx^2} + 4\\frac{dy}{dx} + 4y = 0$ with initial conditions $y(0) = 1$, $y'(0) = 0$ has the solution:",
       "type": "mcq",
       "options": [
@@ -1017,7 +558,7 @@
     },
     {
       "id": "q-1780287308882-8262f",
-      "order": 20,
+      "order": 11,
       "question": "The differential equation $ x^2\\frac{d^2y}{dx^2} + 3x\\frac{dy}{dx} + y = 0$ has a solution of the form:",
       "type": "mcq",
       "options": [
@@ -1067,110 +608,8 @@
       "hasError": false
     },
     {
-      "id": "q-1780287308882-3ebd3",
-      "order": 21,
-      "question": "The differential equation $\\frac{d^2y}{dx^2} + 4\\frac{dy}{dx} + 4y = 0$ has a general solution of the form",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "$y = (C_1 + C_2x)e^{2x}$",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Incorrect exponent sign; the root is $m = -2$, not $m = 2$."
-        },
-        {
-          "letter": "B",
-          "text": "$y = C_1e^{-2x} + C_2e^{2x}$",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Incorrect roots; the characteristic equation has a repeated root $m = -2$, not distinct roots."
-        },
-        {
-          "letter": "C",
-          "text": "$y = (C_1 + C_2x)e^{-2x}$",
-          "isCorrect": true,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Correct; the general solution for a repeated root $m = -2$ is $y = (C_1 + C_2x)e^{-2x}$. Note: This option is identical to D but listed separately due to the original text's formatting."
-        },
-        {
-          "letter": "D",
-          "text": "$y = (C_1 + C_2x)e^{-2x}$",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Correct; the general solution for a repeated root $m = -2$ is $y = (C_1 + C_2x)e^{-2x}$. Note: This option is identical to C but listed separately due to the original text's formatting."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "The auxiliary equation is $m^2 + 4m + 4 = 0$, giving a repeated root $m = -2$. Thus, the general solution is $y = (C_1 + C_2x)e^{-2x}$.",
-      "hint": "Find the auxiliary equation and determine the nature of its roots.",
-      "marks": 4,
-      "negativeMark": 1,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "jee-maths",
-      "difficulty": "medium",
-      "hasError": false
-    },
-    {
-      "id": "q-1780287308882-40c02",
-      "order": 22,
-      "question": "Which of the following represents the general solution to $\\frac{d^2y}{dx^2} - 6\\frac{dy}{dx} + 25y = 0$?",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "$y = e^{3x}(C_1\\cos 4x + C_2\\sin 4x)$",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Incorrect; the exponential term should be $e^{3x}$, not $e^{-3x}$."
-        },
-        {
-          "letter": "B",
-          "text": "$y = e^{-3x}(C_1\\cos 4x + C_2\\sin 4x)$",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Incorrect; the exponential term should be $e^{3x}$, not $e^{-3x}$."
-        },
-        {
-          "letter": "C",
-          "text": "$y = e^{3x}(C_1\\cos 4x + C_2\\sin 4x)$",
-          "isCorrect": true,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Correct; the general solution for complex roots $3 \\pm 4i$ is $y = e^{3x}(C_1\\cos 4x + C_2\\sin 4x)$. Note: This option is identical to A but listed separately due to the original text's formatting."
-        },
-        {
-          "letter": "D",
-          "text": "$y = C_1e^{3x} + C_2e^{-3x}$",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect; this form is for real distinct roots, not complex roots."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "The auxiliary equation is $m^2 - 6m + 25 = 0$, with roots $m = 3 \\pm 4i$. The solution is $y = e^{3x}(C_1\\cos 4x + C_2\\sin 4x)$.",
-      "hint": "Solve the auxiliary equation and identify the nature of the roots (complex conjugate).",
-      "marks": 4,
-      "negativeMark": 1,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "jee-maths",
-      "difficulty": "medium",
-      "hasError": false
-    },
-    {
       "id": "q-1780287308882-0e3dd",
-      "order": 23,
+      "order": 12,
       "question": "If the Wronskian of two solutions of the differential equation $\\frac{d^2y}{dx^2} + p(x)\\frac{dy}{dx} + q(x)y = 0$ is zero at some point in the interval, then which of the following must be true?",
       "type": "mcq",
       "options": [
@@ -1221,7 +660,7 @@
     },
     {
       "id": "q-1780287308882-eda08",
-      "order": 24,
+      "order": 13,
       "question": "The differential equation $\\frac{d^2y}{dx^2} - 5\\frac{dy}{dx} + 6y = e^{2x}$ has a particular integral of the form",
       "type": "mcq",
       "options": [
@@ -1272,7 +711,7 @@
     },
     {
       "id": "q-1780287308882-5ef8b",
-      "order": 25,
+      "order": 14,
       "question": "Consider the differential equation $\\frac{d^2y}{dx^2} + 2\\frac{dy}{dx} + 5y = 0$. Which of the following represents its solution satisfying $y(0) = 1$ and $y'(0) = 0$?",
       "type": "mcq",
       "options": [
@@ -1321,5 +760,11 @@
       "difficulty": "hard",
       "hasError": false
     }
+  ],
+  "chapters": [
+    "Differential Equations"
+  ],
+  "topics": [
+    "Second Order Differential Equations"
   ]
 }

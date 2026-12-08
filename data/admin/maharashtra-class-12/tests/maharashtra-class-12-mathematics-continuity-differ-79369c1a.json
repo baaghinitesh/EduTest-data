@@ -12,10 +12,10 @@
   "chapter": "Calculus",
   "topic": "Continuity Differentiability Rules",
   "testType": "subject-wise",
-  "duration": 60,
-  "totalMarks": 40,
-  "passingMarks": 16,
-  "totalQuestions": 40,
+  "duration": 58,
+  "totalMarks": 39,
+  "passingMarks": 14,
+  "totalQuestions": 39,
   "targetQuestions": 40,
   "isPublic": true,
   "isPublished": true,
@@ -454,59 +454,8 @@
       "hasError": false
     },
     {
-      "id": "q-1795984796023-f22f5",
-      "order": 9,
-      "question": "A function (f(x)) is said to be continuous at (x = a) if",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "\\displaystyle \\lim_{x\\to a}f(x)=f(a)",
-          "isCorrect": true,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Correct definition of continuity."
-        },
-        {
-          "letter": "B",
-          "text": "\\displaystyle \\lim_{x\\to a}f(x)\\text{ exists but may differ from }f(a)",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "If the limit differs, the function is not continuous."
-        },
-        {
-          "letter": "C",
-          "text": "\\displaystyle f(a)\\text{ exists but the limit need not exist}",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Existence of function value alone does not guarantee continuity."
-        },
-        {
-          "letter": "D",
-          "text": "\\displaystyle f(x)\\text{ is differentiable at }x=a",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Differentiability implies continuity but is not the definition."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "By definition, continuity at a point requires the limit to exist and equal the function’s value at that point.",
-      "hint": "",
-      "marks": 1,
-      "negativeMark": 0,
-      "negativeMarking": false,
-      "imageUrl": "",
-      "subject": "maha12-maths",
-      "difficulty": "easy",
-      "hasError": false
-    },
-    {
       "id": "q-1795984796023-976c0",
-      "order": 10,
+      "order": 9,
       "question": "For the piece‑wise function \\[f(x)=\\begin{cases}x^{2}+2x, & x<1\\\\3x-1, & x\\ge 1\\end{cases}\\] the point of discontinuity is",
       "type": "mcq",
       "options": [
@@ -557,7 +506,7 @@
     },
     {
       "id": "q-1795984796023-301bf",
-      "order": 11,
+      "order": 10,
       "question": "Find \\(\\displaystyle \\frac{d}{dx}\\bigl(\\sin x\\; \\cos^{2}x\\bigr)\\).",
       "type": "mcq",
       "options": [
@@ -608,7 +557,7 @@
     },
     {
       "id": "q-1795984796023-cf8f2",
-      "order": 12,
+      "order": 11,
       "question": "Assertion (A): If a function is differentiable at (x=a), then it is continuous at (x=a). Reason (R): Differentiability implies the existence of the limit \\(\\displaystyle \\lim_{h\\to0}\\frac{f(a+h)-f(a)}{h}\\).",
       "type": "mcq",
       "options": [
@@ -659,7 +608,7 @@
     },
     {
       "id": "q-1795984796023-70c53",
-      "order": 13,
+      "order": 12,
       "question": "Let \\[g(x)=\\begin{cases}kx^{2}+1, & x\\le 2\\\\3x-5, & x>2\\end{cases}\\] Find the value of \\(k\\) that makes \\(g(x)\\) continuous at \\(x=2\\).",
       "type": "mcq",
       "options": [
@@ -710,7 +659,7 @@
     },
     {
       "id": "q-1795984796023-a3efd",
-      "order": 14,
+      "order": 13,
       "question": "Consider \\(h(x)=|x-3|\\). Which of the following statements is true about the derivative \\(h'(x)\\) at \\(x=3\\)?",
       "type": "mcq",
       "options": [
@@ -761,7 +710,7 @@
     },
     {
       "id": "q-1795984796023-df273",
-      "order": 15,
+      "order": 14,
       "question": "Let \\[p(x)=\\begin{cases}\\displaystyle \\frac{\\sin(\\pi x)}{x}, & x\\neq 0\\\\k, & x=0\\end{cases}\\] The function \\(p(x)\\) is continuous at \\(x=0\\) if",
       "type": "mcq",
       "options": [
@@ -812,7 +761,7 @@
     },
     {
       "id": "q-1795984796023-5a74e",
-      "order": 16,
+      "order": 15,
       "question": "The curve is given implicitly by \\(x^{2}y + y^{3}=6\\). Find \\(\\displaystyle \\frac{dy}{dx}\\) at the point \\((1,1)\\).",
       "type": "mcq",
       "options": [
@@ -863,7 +812,7 @@
     },
     {
       "id": "q-1795984796023-eceff",
-      "order": 17,
+      "order": 16,
       "question": "Define \\[f(x)=\\begin{cases}ax^{2}+bx+1, & x\\le 0\\\\\\sqrt{x+1}, & x>0\\end{cases}\\] Find the pair \\((a,b)\\) for which \\(f(x)\\) is both continuous and differentiable at \\(x=0\\).",
       "type": "mcq",
       "options": [
@@ -914,7 +863,7 @@
     },
     {
       "id": "q-1795984796023-65a81",
-      "order": 18,
+      "order": 17,
       "question": "Let \\[F(x)=\\begin{cases}\\displaystyle \\frac{e^{2x}-1}{x}, & x\\neq 0\\\\k, & x=0\\end{cases}\\] Find the value of \\(k\\) such that \\(F(x)\\) is both continuous and differentiable at \\(x=0\\).",
       "type": "mcq",
       "options": [
@@ -965,7 +914,7 @@
     },
     {
       "id": "q-1795984796023-2e9cc",
-      "order": 19,
+      "order": 18,
       "question": "The function $f(x) = |x - 3|$ for $x \\in \\mathbb{R}$ is:",
       "type": "mcq",
       "options": [
@@ -1016,7 +965,7 @@
     },
     {
       "id": "q-1795984796023-93c0e",
-      "order": 20,
+      "order": 19,
       "question": "If $y = \\log(\\sec x + \\tan x)$, then $\\frac{dy}{dx}$ is:",
       "type": "mcq",
       "options": [
@@ -1067,7 +1016,7 @@
     },
     {
       "id": "q-1795984796023-849fd",
-      "order": 21,
+      "order": 20,
       "question": "If the function $f(x) = \\begin{cases} \\dfrac{\\sin 5x}{3x}, & x \\neq 0 \\\\ k, & x = 0 \\end{cases}$ is continuous at $x = 0$, then the value of $k$ is:",
       "type": "mcq",
       "options": [
@@ -1118,7 +1067,7 @@
     },
     {
       "id": "q-1795984796023-0b670",
-      "order": 22,
+      "order": 21,
       "question": "If $y = \\cos^{-1}(1 - 2x^2)$, where $0 < x < 1$, then $\\frac{dy}{dx}$ is equal to:",
       "type": "mcq",
       "options": [
@@ -1169,7 +1118,7 @@
     },
     {
       "id": "q-1795984796023-ec0d7",
-      "order": 23,
+      "order": 22,
       "question": "If $x = a(\\theta - \\sin\\theta)$ and $y = a(1 - \\cos\\theta)$, then $\\frac{dy}{dx}$ at $\\theta = \\frac{\\pi}{2}$ is:",
       "type": "mcq",
       "options": [
@@ -1220,7 +1169,7 @@
     },
     {
       "id": "q-1795984796023-4f3f3",
-      "order": 24,
+      "order": 23,
       "question": "If $x^y = e^{x - y}$, then $\\frac{dy}{dx}$ is:",
       "type": "mcq",
       "options": [
@@ -1271,7 +1220,7 @@
     },
     {
       "id": "q-1795984796023-cd40c",
-      "order": 25,
+      "order": 24,
       "question": "The derivative of $y = x^{\\sin x}$ with respect to $x$ is:",
       "type": "mcq",
       "options": [
@@ -1322,7 +1271,7 @@
     },
     {
       "id": "q-1795984796023-0f123",
-      "order": 26,
+      "order": 25,
       "question": "Given below are two statements: an Assertion (A) and a Reason (R).\n**Assertion (A):** The greatest integer function $f(x) = [x]$ is not differentiable at $x = 2$.\n**Reason (R):** If a real-valued function is discontinuous at a point, it cannot be differentiable at that point.\n\nSelect the correct alternative:",
       "type": "mcq",
       "options": [
@@ -1373,7 +1322,7 @@
     },
     {
       "id": "q-1795984796023-2d73a",
-      "order": 27,
+      "order": 26,
       "question": "If $y = \\left(x + \\sqrt{x^2 + 1}\\right)^m$, then $(x^2 + 1)\\frac{d^2y}{dx^2} + x\\frac{dy}{dx}$ is equal to:",
       "type": "mcq",
       "options": [
@@ -1424,7 +1373,7 @@
     },
     {
       "id": "q-1795984796023-5e4fd",
-      "order": 28,
+      "order": 27,
       "question": "**Case-Based Question:**\nA circuit designer models the continuous voltage response $V(t)$ of an electronic system using a piecewise function defined as:\n$$V(t) = \\begin{cases} t^2 + 3t + a, & t \\le 1 \\\\ bt + 2, & t > 1 \\end{cases}$$\nTo avoid voltage spikes and abrupt signal loss, $V(t)$ must be differentiable for all $t \\in \\mathbb{R}$.\n\nThe values of the constants $a$ and $b$ must be:",
       "type": "mcq",
       "options": [
@@ -1475,7 +1424,7 @@
     },
     {
       "id": "q-1795984796023-579b8",
-      "order": 29,
+      "order": 28,
       "question": "Which of the following statements correctly defines a function $f(x)$ being continuous at $x = a$?",
       "type": "mcq",
       "options": [
@@ -1526,7 +1475,7 @@
     },
     {
       "id": "q-1795984796023-93c0f",
-      "order": 30,
+      "order": 29,
       "question": "If a function $f(x)$ is differentiable at $x = a$, which of the following must be true?",
       "type": "mcq",
       "options": [
@@ -1577,7 +1526,7 @@
     },
     {
       "id": "q-1795984796023-e9967",
-      "order": 31,
+      "order": 30,
       "question": "Let $f(x)=\\begin{cases} kx^{2}+3, & x\\le 2\\\\ 4x-5, & x>2 \\end{cases}$. Find the value of $k$ for which $f(x)$ is continuous at $x=2$.",
       "type": "mcq",
       "options": [
@@ -1628,7 +1577,7 @@
     },
     {
       "id": "q-1795984796023-bfdf1",
-      "order": 32,
+      "order": 31,
       "question": "Consider $g(x)=|x-1|$. Which of the following statements is true?",
       "type": "mcq",
       "options": [
@@ -1679,7 +1628,7 @@
     },
     {
       "id": "q-1795984796023-011f1",
-      "order": 33,
+      "order": 32,
       "question": "Assertion (A): If a function $f(x)$ is continuous on $[a,b]$ and differentiable on $(a,b)$, then there exists at least one $c\\in(a,b)$ such that $f'(c)=0$. Reason (R): The statement is a direct consequence of Rolle’s theorem.",
       "type": "mcq",
       "options": [
@@ -1730,7 +1679,7 @@
     },
     {
       "id": "q-1795984796023-30a43",
-      "order": 34,
+      "order": 33,
       "question": "Find the ordered pair ((m,p)) for which (h(x)=\begin{cases}x^{2}+mx+1,&xle0\\sin(px),&x>0end{cases}) is both continuous and differentiable at (x=0).",
       "type": "mcq",
       "options": [
@@ -1781,7 +1730,7 @@
     },
     {
       "id": "q-1795984796023-1b85e",
-      "order": 35,
+      "order": 34,
       "question": "Evaluate the limit (displaystyle f'(4)=lim_{h\to0}\frac{sqrt{4+h}-2}{h}) for (f(x)=sqrt{x}).",
       "type": "mcq",
       "options": [
@@ -1832,7 +1781,7 @@
     },
     {
       "id": "q-1795984796023-6a6c6",
-      "order": 36,
+      "order": 35,
       "question": "If (f(x)=ln (x^{2}+1)) and (g(x)=e^{f(x)}), what is (g'(x))?",
       "type": "mcq",
       "options": [
@@ -1883,7 +1832,7 @@
     },
     {
       "id": "q-1795984796023-48290",
-      "order": 37,
+      "order": 36,
       "question": "Let (f(x)=x^{3}-3x+1) on ([0,2]). Which statement is true regarding the Mean Value Theorem?",
       "type": "mcq",
       "options": [
@@ -1934,7 +1883,7 @@
     },
     {
       "id": "q-1795984796023-65f35",
-      "order": 38,
+      "order": 37,
       "question": "Define (p(x)=\begin{cases}\frac{sin(ax)}{x},&x\neq0\\a,&x=0end{cases}). For which real values of (a) is (p(x)) differentiable at (x=0)?",
       "type": "mcq",
       "options": [
@@ -1985,7 +1934,7 @@
     },
     {
       "id": "q-1795984796023-bb8ed",
-      "order": 39,
+      "order": 38,
       "question": "For the function (f(x)=\frac{sin x}{x}) for (x\neq 0) and (f(0)=k), for the function to be continuous at (x=0), the constant (k) must equal ___?",
       "type": "mcq",
       "options": [
@@ -2036,7 +1985,7 @@
     },
     {
       "id": "q-1795984796023-95767",
-      "order": 40,
+      "order": 39,
       "question": "Given the piecewise function (f(x)=\\begin{cases}ax^{2}+bx+c,&x<2\\3x-5,&x\\ge 2\\end{cases}) with (a=1), the function will be both continuous and differentiable at (x=2) only when ___?",
       "type": "mcq",
       "options": [
@@ -2088,5 +2037,11 @@
   ],
   "publishedBy": "69edeed60cbdb69536343b6b",
   "publishedByName": "Nitesh",
-  "authorRole": "superadmin"
+  "authorRole": "superadmin",
+  "chapters": [
+    "Calculus"
+  ],
+  "topics": [
+    "Continuity Differentiability Rules"
+  ]
 }

@@ -12,10 +12,10 @@
   "chapter": "Sets",
   "topic": "Properties of complement sets",
   "testType": "subject-wise",
-  "duration": 60,
-  "totalMarks": 120,
-  "passingMarks": 48,
-  "totalQuestions": 30,
+  "duration": 54,
+  "totalMarks": 108,
+  "passingMarks": 38,
+  "totalQuestions": 27,
   "targetQuestions": 30,
   "isPublic": true,
   "isPublished": true,
@@ -708,59 +708,8 @@
       "hasError": false
     },
     {
-      "id": "q-1781088434536-dfbb1",
-      "order": 14,
-      "question": "If $ A $ and $ B $ are subsets of a universal set $ U $, then $ (A \\cup B)' $ is equal to:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "$ A' \\cap B' $",
-          "isCorrect": true,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "This is the correct application of De Morgan’s law."
-        },
-        {
-          "letter": "B",
-          "text": "$ A' \\cap B' $",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "This is the same as option A and is correct."
-        },
-        {
-          "letter": "C",
-          "text": "$ A' \\cup B' $",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "This is the complement of the intersection, not the union."
-        },
-        {
-          "letter": "D",
-          "text": "$ U $",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "This is the universal set, not the complement of the union."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "This is De Morgan’s law for sets. The complement of the union of $ A $ and $ B $ is the intersection of their complements. Option C is the complement of the intersection, which is incorrect.",
-      "hint": "Apply De Morgan’s laws for sets: $ (A \\cup B)' = A' \\cap B' $.",
-      "marks": 4,
-      "negativeMark": 0,
-      "negativeMarking": false,
-      "imageUrl": "",
-      "subject": "calculus",
-      "difficulty": "medium",
-      "hasError": false
-    },
-    {
       "id": "q-1781088434536-4f3b6",
-      "order": 15,
+      "order": 14,
       "question": "Let $ U = \\{x \\in \\mathbb{Z} : -3 \\leq x \\leq 3\\} $ and $ A = \\{x \\in U : x \\text{ is odd}\\} $. What is $ A' $?",
       "type": "mcq",
       "options": [
@@ -811,7 +760,7 @@
     },
     {
       "id": "q-1781088434536-ba512",
-      "order": 16,
+      "order": 15,
       "question": "If $ A \\subseteq U $, then which of the following is NOT necessarily true?",
       "type": "mcq",
       "options": [
@@ -862,7 +811,7 @@
     },
     {
       "id": "q-1781088434536-d31e7",
-      "order": 17,
+      "order": 16,
       "question": "Given $ U = \\{1, 2, 3, 4, 5, 6\\} $, $ A = \\{1, 2, 3\\} $, and $ B = \\{2, 3, 4\\} $, what is $ (A \\cap B)' $?",
       "type": "mcq",
       "options": [
@@ -912,59 +861,8 @@
       "hasError": false
     },
     {
-      "id": "q-1781088434536-2f231",
-      "order": 18,
-      "question": "For any set $ A $, which of the following is equal to $ (A')' \\cap A' $?",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "$ A' $",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "This is not equal to $ (A')' \\cap A' $."
-        },
-        {
-          "letter": "B",
-          "text": "$ A $",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "This is not equal to $ (A')' \\cap A' $."
-        },
-        {
-          "letter": "C",
-          "text": "$ \\emptyset $",
-          "isCorrect": true,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "This is the correct result because $ A \\cap A' = \\emptyset $."
-        },
-        {
-          "letter": "D",
-          "text": "$ U $",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "This is the universal set, not the result of the given expression."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "$ (A')' = A $, so $ A \\cap A' = \\emptyset $ because a set and its complement are disjoint. The other options do not satisfy this condition.",
-      "hint": "First simplify $ (A')' $, then find its intersection with $ A' $. Recall that a set and its complement are disjoint.",
-      "marks": 4,
-      "negativeMark": 0,
-      "negativeMarking": false,
-      "imageUrl": "",
-      "subject": "calculus",
-      "difficulty": "hard",
-      "hasError": false
-    },
-    {
       "id": "q-1781088434536-4a5f9",
-      "order": 19,
+      "order": 17,
       "question": "If $ U = \\{x \\in \\mathbb{N} : x \\leq 10\\} $, $ A = \\{x \\in U : x \\text{ is prime}\\} $, and $ B = \\{x \\in U : x \\text{ is even}\\} $, then $ (A \\cup B)' $ is:",
       "type": "mcq",
       "options": [
@@ -1015,7 +913,7 @@
     },
     {
       "id": "q-1781088434536-23b83",
-      "order": 20,
+      "order": 18,
       "question": "Let $ U = \\mathbb{R} $ and $ A = \\{x \\in \\mathbb{R} : |x| < 2\\} $. Then $ A' $ is:",
       "type": "mcq",
       "options": [
@@ -1066,7 +964,7 @@
     },
     {
       "id": "q-1781088434536-66b15",
-      "order": 21,
+      "order": 19,
       "question": "Let $ A $ be a subset of the universal set $ U $. If $ n(U) = 50 $ and $ n(A) = 20 $, then what is the value of $ n(A') $?",
       "type": "mcq",
       "options": [
@@ -1117,7 +1015,7 @@
     },
     {
       "id": "q-1781088434536-18727",
-      "order": 22,
+      "order": 20,
       "question": "If $ A $ and $ B $ are subsets of a universal set $ U $, then $ (A')' $ is equal to:",
       "type": "mcq",
       "options": [
@@ -1167,59 +1065,8 @@
       "hasError": false
     },
     {
-      "id": "q-1781088434536-e9956",
-      "order": 23,
-      "question": "Given $ U = \\{1, 2, 3, 4, 5, 6\\} $, $ A = \\{1, 2, 3\\} $, and $ B = \\{2, 3, 4\\} $, what is $ (A \\cap B)' $?",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "{1, 4, 5, 6}",
-          "isCorrect": true,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Correct. $ (A \\cap B)' = U - (A \\cap B) = \\{1, 4, 5, 6\\} $."
-        },
-        {
-          "letter": "B",
-          "text": "{2, 3}",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "This is $ A \\cap B $, not its complement."
-        },
-        {
-          "letter": "C",
-          "text": "{1, 2, 3, 4}",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "This is $ A \\cup B $, not the complement of $ A \\cap B $."
-        },
-        {
-          "letter": "D",
-          "text": "{5, 6}",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "This is only part of the complement."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "$ A \\cap B = \\{2, 3\\} $. The complement is $ U - \\{2, 3\\} = \\{1, 4, 5, 6\\} $.",
-      "hint": "First find $ A \\cap B $, then subtract it from $ U $ to get the complement.",
-      "marks": 4,
-      "negativeMark": 0,
-      "negativeMarking": false,
-      "imageUrl": "",
-      "subject": "calculus",
-      "difficulty": "medium",
-      "hasError": false
-    },
-    {
       "id": "q-1781088434536-998a7",
-      "order": 24,
+      "order": 21,
       "question": "Which of the following statements is always true for any subset $ A $ of a universal set $ U $?",
       "type": "mcq",
       "options": [
@@ -1270,7 +1117,7 @@
     },
     {
       "id": "q-1781088434536-76ce4",
-      "order": 25,
+      "order": 22,
       "question": "If $ n(U) = 100 $, $ n(A) = 60 $, and $ n(B) = 40 $, with $ n(A \\cap B) = 20 $, then $ n((A \\cup B)') $ is:",
       "type": "mcq",
       "options": [
@@ -1321,7 +1168,7 @@
     },
     {
       "id": "q-1781088434536-0d668",
-      "order": 26,
+      "order": 23,
       "question": "For any two sets $ A $ and $ B $, $ (A - B)' $ is equal to:",
       "type": "mcq",
       "options": [
@@ -1372,7 +1219,7 @@
     },
     {
       "id": "q-1781088434536-a12a8",
-      "order": 27,
+      "order": 24,
       "question": "In a survey of 100 people, 60 like tea, 50 like coffee, and 20 like both. How many like neither tea nor coffee?",
       "type": "mcq",
       "options": [
@@ -1423,7 +1270,7 @@
     },
     {
       "id": "q-1781088434536-3ddb6",
-      "order": 28,
+      "order": 25,
       "question": "If $ A \\subseteq B $, then $ B' \\subseteq A' $. This statement is:",
       "type": "mcq",
       "options": [
@@ -1474,7 +1321,7 @@
     },
     {
       "id": "q-1781088434536-7479a",
-      "order": 29,
+      "order": 26,
       "question": "Let $ U = \\{x : x \\in \\mathbb{N}, 1 \\leq x \\leq 10\\} $, $ A = \\{x : x \\text{ is even}\\} $, and $ B = \\{x : x \\text{ is prime}\\} $. Then $ A' \\cap B' $ is:",
       "type": "mcq",
       "options": [
@@ -1525,7 +1372,7 @@
     },
     {
       "id": "q-1781088434536-46568",
-      "order": 30,
+      "order": 27,
       "question": "If $ A $ and $ B $ are subsets of $ U $, then $ (A \\cup B)' \\cup (A \\cap B)' $ simplifies to:",
       "type": "mcq",
       "options": [
@@ -1574,5 +1421,11 @@
       "difficulty": "hard",
       "hasError": false
     }
+  ],
+  "chapters": [
+    "Sets"
+  ],
+  "topics": [
+    "Properties of complement sets"
   ]
 }

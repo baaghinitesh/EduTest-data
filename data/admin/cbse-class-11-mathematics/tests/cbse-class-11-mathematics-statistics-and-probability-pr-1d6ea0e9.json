@@ -12,10 +12,10 @@
   "chapter": "Chapter 4 - Principle of Mathematical Induction",
   "topic": "Proving Geometric Progression Formulas Using Induction",
   "testType": "subject-wise",
-  "duration": 60,
-  "totalMarks": 140,
-  "passingMarks": 56,
-  "totalQuestions": 35,
+  "duration": 58,
+  "totalMarks": 136,
+  "passingMarks": 48,
+  "totalQuestions": 34,
   "targetQuestions": 35,
   "isPublic": true,
   "isPublished": true,
@@ -560,59 +560,8 @@
       "hasError": false
     },
     {
-      "id": "q-1786276850821-6ad09",
-      "order": 11,
-      "question": "To prove the formula for the sum of the first $n$ terms of a GP, $S_n = a + ar + ... + ar^{n-1} = \\frac{a(r^n - 1)}{r - 1}$ using mathematical induction, if we have established the inductive hypothesis $P(k): S_k = \\frac{a(r^k - 1)}{r - 1}$, which term must be added to $S_k$ to obtain $S_{k+1}$?",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "$ar^{k+1}$",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "This is incorrect as the $(k+1)^{th}$ term is $ar^k$, not $ar^{k+1}$."
-        },
-        {
-          "letter": "B",
-          "text": "$ar^k$",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "This option is repeated and incorrect as it does not specify the term to be added to $S_k$."
-        },
-        {
-          "letter": "C",
-          "text": "$ar^k$",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "This option is repeated and does not specify the term to be added to $S_k$."
-        },
-        {
-          "letter": "D",
-          "text": "$ar^{k-1}$",
-          "isCorrect": true,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "This is the correct term to be added to $S_k$ to obtain $S_{k+1}$."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "The general term of the GP is $ar^{n-1}$. The $(k+1)^{th}$ term is obtained by substituting $n=k+1$ into the general term formula, which gives $ar^{(k+1)-1} = ar^k$. To get the sum of the first $(k+1)$ terms ($S_{k+1}$), we add the $(k+1)^{th}$ term to the sum of the first $k$ terms ($S_k$).",
-      "hint": "The $(k+1)^{th}$ term of a GP is $ar^k$.",
-      "marks": 4,
-      "negativeMark": 0,
-      "negativeMarking": false,
-      "imageUrl": "",
-      "subject": "statistics-probability",
-      "difficulty": "medium",
-      "hasError": false
-    },
-    {
       "id": "q-1786276850821-59c6b",
-      "order": 12,
+      "order": 11,
       "question": "Consider the statement $P(n): \\sum_{i=1}^{n} 3 \\cdot 2^{i-1} = 3(2^n - 1)$. If we assume $P(k)$ is true, i.e., $\\sum_{i=1}^{k} 3 \\cdot 2^{i-1} = 3(2^k - 1)$, what is the complete expression for $P(k+1)$ *before* any simplification based on $P(k)$?",
       "type": "mcq",
       "options": [
@@ -663,7 +612,7 @@
     },
     {
       "id": "q-1786276850821-c693e",
-      "order": 13,
+      "order": 12,
       "question": "In the inductive step for proving $S_n = a + ar + ... + ar^{n-1} = \\frac{a(r^n - 1)}{r - 1}$, we start with $S_k + ar^k$. Which of the following is the *most crucial* algebraic manipulation to transform $S_k + ar^k$ into the form $\\frac{a(r^{k+1} - 1)}{r - 1}$?",
       "type": "mcq",
       "options": [
@@ -714,7 +663,7 @@
     },
     {
       "id": "q-1786276850821-0cda7",
-      "order": 14,
+      "order": 13,
       "question": "Which of the following is the correct base case verification for proving the formula for the sum of the first $ n $ terms of a GP, $ S_n = \\frac{a(1 - r^n)}{1 - r} $, where $ r \\neq 1 $?",
       "type": "mcq",
       "options": [
@@ -765,7 +714,7 @@
     },
     {
       "id": "q-1786276850821-357eb",
-      "order": 15,
+      "order": 14,
       "question": "To prove $ S_n = \\frac{a(1 - r^n)}{1 - r} $ using induction, what is the correct inductive step assumption?",
       "type": "mcq",
       "options": [
@@ -816,7 +765,7 @@
     },
     {
       "id": "q-1786276850821-908be",
-      "order": 16,
+      "order": 15,
       "question": "If $ S_n = \\frac{a(r^n - 1)}{r - 1} $ is the sum of the first $ n $ terms of a GP, what is $ S_2 $ in terms of $ a $ and $ r $?",
       "type": "mcq",
       "options": [
@@ -867,7 +816,7 @@
     },
     {
       "id": "q-1786276850821-4d2d8",
-      "order": 17,
+      "order": 16,
       "question": "During the inductive step for proving $ S_n = \\frac{a(r^n - 1)}{r - 1} $, we write: $ S_{k+1} = S_k + ar^{k+1} $. What is the next step to derive the formula for $ S_{k+1} $?",
       "type": "mcq",
       "options": [
@@ -918,7 +867,7 @@
     },
     {
       "id": "q-1786276850821-a92a0",
-      "order": 18,
+      "order": 17,
       "question": "If the first term of a GP is 3 and the common ratio is 2, what is $ S_3 $ using the induction-proven formula?",
       "type": "mcq",
       "options": [
@@ -969,7 +918,7 @@
     },
     {
       "id": "q-1786276850821-5f909",
-      "order": 19,
+      "order": 18,
       "question": "Which of the following is a correct application of the inductive step for proving $ 1 + r + r^2 + \\dots + r^{n-1} = \\frac{1 - r^n}{1 - r} $?",
       "type": "mcq",
       "options": [
@@ -1020,7 +969,7 @@
     },
     {
       "id": "q-1786276850821-00b2a",
-      "order": 20,
+      "order": 19,
       "question": "For a GP with first term $ a $ and common ratio $ r $, what does the inductive step for $ S_{k+1} $ involve?",
       "type": "mcq",
       "options": [
@@ -1071,7 +1020,7 @@
     },
     {
       "id": "q-1786276850821-95591",
-      "order": 21,
+      "order": 20,
       "question": "If $ S_n = \\frac{a(1 - r^n)}{1 - r} $ is proven by induction, what is the value of $ S_0 $?",
       "type": "mcq",
       "options": [
@@ -1122,7 +1071,7 @@
     },
     {
       "id": "q-1786276850821-8e1bf",
-      "order": 22,
+      "order": 21,
       "question": "During induction for $ S_n = \\frac{a(r^n - 1)}{r - 1} $, the step where we prove $ P(k+1) $ from $ P(k) $ is called:",
       "type": "mcq",
       "options": [
@@ -1173,7 +1122,7 @@
     },
     {
       "id": "q-1786276850821-06329",
-      "order": 23,
+      "order": 22,
       "question": "If a GP has first term $ a = 2 $ and common ratio $ r = -1 $, what is $ S_4 $ using the induction-proven formula?",
       "type": "mcq",
       "options": [
@@ -1224,7 +1173,7 @@
     },
     {
       "id": "q-1786276850821-41c29",
-      "order": 24,
+      "order": 23,
       "question": "Using the Principle of Mathematical Induction, prove that for any positive integer n, the sum of the first n terms of a geometric progression with first term a and common ratio r (r ≠ 1) is given by the formula: S_n = a(1 - r^n)/(1 - r).",
       "type": "mcq",
       "options": [
@@ -1275,7 +1224,7 @@
     },
     {
       "id": "q-1786276850821-07eec",
-      "order": 25,
+      "order": 24,
       "question": "Prove by induction that 2^n > n for all positive integers n.",
       "type": "mcq",
       "options": [
@@ -1326,7 +1275,7 @@
     },
     {
       "id": "q-1786276850821-caecd",
-      "order": 26,
+      "order": 25,
       "question": "Using the Principle of Mathematical Induction, prove that the sum of the first n odd natural numbers is n^2.",
       "type": "mcq",
       "options": [
@@ -1377,7 +1326,7 @@
     },
     {
       "id": "q-1786276850821-ddf28",
-      "order": 27,
+      "order": 26,
       "question": "Prove by induction that 1 + 2 + 3 + ... + n = n(n + 1)/2 for all positive integers n.",
       "type": "mcq",
       "options": [
@@ -1428,7 +1377,7 @@
     },
     {
       "id": "q-1786276850821-05815",
-      "order": 28,
+      "order": 27,
       "question": "Using the Principle of Mathematical Induction, prove that 3^n - 1 is divisible by 2 for all positive integers n.",
       "type": "mcq",
       "options": [
@@ -1479,7 +1428,7 @@
     },
     {
       "id": "q-1786276850821-06e2a",
-      "order": 29,
+      "order": 28,
       "question": "Prove by induction that n^3 - n is divisible by 6 for all positive integers n.",
       "type": "mcq",
       "options": [
@@ -1530,7 +1479,7 @@
     },
     {
       "id": "q-1786276850821-52486",
-      "order": 30,
+      "order": 29,
       "question": "Using the Principle of Mathematical Induction, prove that 1^2 + 2^2 + 3^2 + ... + n^2 = n(n + 1)(2n + 1)/6 for all positive integers n.",
       "type": "mcq",
       "options": [
@@ -1581,7 +1530,7 @@
     },
     {
       "id": "q-1786276850821-12fa3",
-      "order": 31,
+      "order": 30,
       "question": "Prove by induction that 1 + 3 + 5 + ... + (2n - 1) = n^2 for all positive integers n.",
       "type": "mcq",
       "options": [
@@ -1632,7 +1581,7 @@
     },
     {
       "id": "q-1786276850821-1bd82",
-      "order": 32,
+      "order": 31,
       "question": "Using the Principle of Mathematical Induction, prove that 2^n ≥ n^2 for all integers n ≥ 4.",
       "type": "mcq",
       "options": [
@@ -1683,7 +1632,7 @@
     },
     {
       "id": "q-1786276850821-e421e",
-      "order": 33,
+      "order": 32,
       "question": "Consider the statement $P(n): 1 + x + x^2 + ... + x^{n-1} = \\frac{x^n - 1}{x - 1}$, for $x \\neq 1$. To prove this statement using the Principle of Mathematical Induction, the first step is to verify the base case $P(1)$. Which of the following correctly represents $P(1)$?",
       "type": "mcq",
       "options": [
@@ -1734,7 +1683,7 @@
     },
     {
       "id": "q-1786276850821-e67b6",
-      "order": 34,
+      "order": 33,
       "question": "When proving the formula for the sum of the first 'n' terms of a Geometric Progression, $S_n = \\frac{a(r^n - 1)}{r - 1}$ (where $r \\neq 1$), using the Principle of Mathematical Induction, which of the following statements correctly describes the **inductive step**?",
       "type": "mcq",
       "options": [
@@ -1785,7 +1734,7 @@
     },
     {
       "id": "q-1786276850821-7f23d",
-      "order": 35,
+      "order": 34,
       "question": "In the context of the Principle of Mathematical Induction, what is the primary purpose of the **base case**?",
       "type": "mcq",
       "options": [
@@ -1834,5 +1783,11 @@
       "difficulty": "easy",
       "hasError": false
     }
+  ],
+  "chapters": [
+    "Chapter 4 - Principle of Mathematical Induction"
+  ],
+  "topics": [
+    "Proving Geometric Progression Formulas Using Induction"
   ]
 }

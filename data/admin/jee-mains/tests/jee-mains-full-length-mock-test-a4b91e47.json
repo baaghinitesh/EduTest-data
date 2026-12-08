@@ -14,10 +14,10 @@
   "chapter": "Full Syllabus",
   "topic": "Full Length",
   "testType": "full-length",
-  "duration": 180,
-  "totalMarks": 364,
-  "passingMarks": 127,
-  "totalQuestions": 91,
+  "duration": 166,
+  "totalMarks": 336,
+  "passingMarks": 118,
+  "totalQuestions": 84,
   "targetQuestions": 90,
   "isPublic": true,
   "isPublished": true,
@@ -47,161 +47,8 @@
   "publishedAt": "2026-05-24T09:05:14.315Z",
   "questions": [
     {
-      "id": "q-1779429528954-1c0f3",
-      "order": 1,
-      "question": "The velocity $v$ of a particle depends on time $t$ as $v = At^2 + Bt + C$. If $v$ is in m/s and $t$ in seconds, the units of $A$, $B$, and $C$ respectively are:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "m/s³, m/s², m/s",
-          "isCorrect": true,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Correct units derived from dimensional analysis."
-        },
-        {
-          "letter": "B",
-          "text": "m/s², m/s, m",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Incorrect units for A and C."
-        },
-        {
-          "letter": "C",
-          "text": "m/s³, m/s², m/s",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Duplicate option (same as A), but marked incorrect due to potential redundancy in the original question."
-        },
-        {
-          "letter": "D",
-          "text": "m/s², m/s, m/s³",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect units for all terms."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "According to the principle of homogeneity of dimensions, each term in an equation must have the same dimensions. The dimension of velocity $[v]$ is $[L T^{-1}]$. For the term $At^2$: $[A][t^2] = [L T^{-1}]$ leads to $[A] = [L T^{-3}]$, so the unit of A is m/s³. For the term $Bt$: $[B][t] = [L T^{-1}]$ leads to $[B] = [L T^{-2}]$, so the unit of B is m/s². For the term $C$: $[C] = [L T^{-1}]$, so the unit of C is m/s.",
-      "hint": "Use the principle of homogeneity of dimensions to match the units of each term in the velocity equation.",
-      "marks": 4,
-      "negativeMark": 1,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "jee-physics",
-      "difficulty": "easy",
-      "hasError": false
-    },
-    {
-      "id": "q-1779429528954-f0342",
-      "order": 2,
-      "question": "A particle starts from rest and moves with a constant acceleration of $2 \\text{ m/s}^2$ in a straight line. The distance covered by the particle in the 5th second of its motion is:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "25 m",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "This is the distance covered in 5 seconds, not the 5th second alone."
-        },
-        {
-          "letter": "B",
-          "text": "9 m",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Duplicate option (same as C), but marked incorrect due to potential redundancy in the original question."
-        },
-        {
-          "letter": "C",
-          "text": "9 m",
-          "isCorrect": true,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Correct calculation for the distance covered in the 5th second."
-        },
-        {
-          "letter": "D",
-          "text": "24 m",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect value for the distance covered in the 5th second."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "The distance covered in the $n^{th}$ second is given by $S_n = u + \\frac{a}{2}(2n - 1)$. Here, $u = 0$, $a = 2 \\text{ m/s}^2$, and $n = 5$. Substituting: $S_5 = 0 + \\frac{2}{2}(2 \\times 5 - 1) = 1 \\times 9 = 9 \\text{ m}$.",
-      "hint": "Use the formula for distance covered in the $n^{th}$ second for uniformly accelerated motion.",
-      "marks": 4,
-      "negativeMark": 1,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "jee-physics",
-      "difficulty": "medium",
-      "hasError": false
-    },
-    {
-      "id": "q-1779429528954-4d95b",
-      "order": 3,
-      "question": "A block of mass $m$ is placed on a rough inclined plane with inclination $\\theta$. The coefficient of static friction between the block and the plane is $\\mu_s$. The minimum force $F$ parallel to the inclined plane, required to prevent the block from sliding down, is:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "$mg(\\sin\\theta + \\mu_s\\cos\\theta)$",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "This would be the force required to push the block up the incline, not prevent it from sliding down."
-        },
-        {
-          "letter": "B",
-          "text": "$mg(\\sin\\theta - \\mu_s\\cos\\theta)$",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Duplicate option (same as C), but marked incorrect due to potential redundancy in the original question."
-        },
-        {
-          "letter": "C",
-          "text": "$mg(\\sin\\theta - \\mu_s\\cos\\theta)$",
-          "isCorrect": true,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Correct expression for the minimum force required to prevent the block from sliding down."
-        },
-        {
-          "letter": "D",
-          "text": "$mg\\mu_s\\cos\\theta$",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "This is the maximum static frictional force, not the applied force required to prevent sliding."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "For the block to be at rest or on the verge of sliding down, the net force along the incline must be zero. The forces acting along the incline are: component of gravity down the incline ($mg\\sin\\theta$), frictional force up the incline ($\\mu_s mg\\cos\\theta$), and applied force up the incline ($F$). Setting $F + \\mu_s mg\\cos\\theta = mg\\sin\\theta$ gives $F = mg(\\sin\\theta - \\mu_s \\cos\\theta)$.",
-      "hint": "Consider the forces acting along the inclined plane and the condition for the block to be on the verge of sliding.",
-      "marks": 4,
-      "negativeMark": 1,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "jee-physics",
-      "difficulty": "hard",
-      "hasError": false
-    },
-    {
       "id": "q-1779429528954-f2be9",
-      "order": 4,
+      "order": 1,
       "question": "A particle moves along the x-axis from $x=0$ to $x=5$ m under the influence of a force $F = (7 - 2x + 3x^2)$ N. The work done by the force is:",
       "type": "mcq",
       "options": [
@@ -251,59 +98,8 @@
       "hasError": false
     },
     {
-      "id": "q-1779429528954-1b287",
-      "order": 5,
-      "question": "A solid cylinder of mass $M$ and radius $R$ rolls without slipping down an inclined plane of height $h$. The speed of its center of mass when it reaches the bottom of the incline is:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "$\\sqrt{2gh}$",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "This is the speed for a sliding object without rotation."
-        },
-        {
-          "letter": "B",
-          "text": "$\\sqrt{\\frac{4}{3}gh}$",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Duplicate option (same as C), but marked incorrect due to potential redundancy in the original question."
-        },
-        {
-          "letter": "C",
-          "text": "$\\sqrt{\\frac{4}{3}gh}$",
-          "isCorrect": true,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Correct speed accounting for both translational and rotational kinetic energy."
-        },
-        {
-          "letter": "D",
-          "text": "$\\sqrt{\\frac{3}{4}gh}$",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect application of energy conservation."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "Using conservation of energy, the initial potential energy $Mgh$ is converted into translational and rotational kinetic energy: $Mgh = \\frac{1}{2}Mv^2 + \\frac{1}{2}I\\omega^2$. For a solid cylinder, $I = \\frac{1}{2}MR^2$ and $\\omega = v/R$. Substituting, $Mgh = \\frac{1}{2}Mv^2 + \\frac{1}{4}Mv^2 = \\frac{3}{4}Mv^2$. Solving for $v$: $v = \\sqrt{\\frac{4}{3}gh}$.",
-      "hint": "Apply conservation of energy and account for both translational and rotational kinetic energy for rolling motion.",
-      "marks": 4,
-      "negativeMark": 1,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "jee-physics",
-      "difficulty": "hard",
-      "hasError": false
-    },
-    {
       "id": "q-1779429528954-9f997",
-      "order": 6,
+      "order": 2,
       "question": "A satellite of mass $m$ is orbiting the Earth at a height $h$ from its surface. The radius of Earth is $R$ and the mass of Earth is $M$. The minimum energy required to launch the satellite from the Earth's surface to this orbit is:",
       "type": "mcq",
       "options": [
@@ -354,7 +150,7 @@
     },
     {
       "id": "q-1779429528954-cd075",
-      "order": 7,
+      "order": 3,
       "question": "The velocity (v) of a particle depends on time (t) as v = At + B/(t+C), where v is in m/s and t is in seconds. The units of A, B, and C are respectively:",
       "type": "mcq",
       "options": [
@@ -405,7 +201,7 @@
     },
     {
       "id": "q-1779429528954-cfb6b",
-      "order": 8,
+      "order": 4,
       "question": "A physical quantity $P$ is related to four observables $a, b, c, d$ as $P = \\frac{a^3 b^2}{\\sqrt{c} d}$. The percentage errors of measurement in $a, b, c, d$ are 1%, 3%, 4%, and 2% respectively. What is the percentage error in $P$?",
       "type": "mcq",
       "options": [
@@ -456,7 +252,7 @@
     },
     {
       "id": "q-1779429528954-2d8c3",
-      "order": 9,
+      "order": 5,
       "question": "The SI unit of impulse is the same as that of:",
       "type": "mcq",
       "options": [
@@ -507,7 +303,7 @@
     },
     {
       "id": "q-1779429528954-abe55",
-      "order": 10,
+      "order": 6,
       "question": "A particle is projected upward with a velocity of 20 m/s. The time taken to reach the highest point is:",
       "type": "mcq",
       "options": [
@@ -558,7 +354,7 @@
     },
     {
       "id": "q-1779429528954-78cf4",
-      "order": 11,
+      "order": 7,
       "question": "A block of mass 2 kg is placed on a rough horizontal surface. If the coefficient of friction is 0.5, the frictional force acting on the block when a horizontal force of 5 N is applied is:",
       "type": "mcq",
       "options": [
@@ -609,7 +405,7 @@
     },
     {
       "id": "q-1779429528954-52c43",
-      "order": 12,
+      "order": 8,
       "question": "Two bodies of masses 4 kg and 6 kg are tied to the ends of a massless string passing over a frictionless pulley. The acceleration of the system is:",
       "type": "mcq",
       "options": [
@@ -660,7 +456,7 @@
     },
     {
       "id": "q-1779429528954-7f79b",
-      "order": 13,
+      "order": 9,
       "question": "A body of mass 5 kg is moving with a velocity of 10 m/s. The work done to bring it to rest is:",
       "type": "mcq",
       "options": [
@@ -711,7 +507,7 @@
     },
     {
       "id": "q-1779429528954-df82e",
-      "order": 14,
+      "order": 10,
       "question": "A uniform rod of length L and mass M is pivoted at one end. The moment of inertia about the pivot is:",
       "type": "mcq",
       "options": [
@@ -762,7 +558,7 @@
     },
     {
       "id": "q-1779429528954-9b599",
-      "order": 15,
+      "order": 11,
       "question": "A satellite revolves around Earth in a circular orbit of radius R with time period T. If the radius of the orbit is doubled, the new time period will be:",
       "type": "mcq",
       "options": [
@@ -813,7 +609,7 @@
     },
     {
       "id": "q-1779429528954-03cc8",
-      "order": 16,
+      "order": 12,
       "question": "A particle moves in a circular path with constant speed. Which of the following is true?",
       "type": "mcq",
       "options": [
@@ -864,7 +660,7 @@
     },
     {
       "id": "q-1779429528954-c872e",
-      "order": 17,
+      "order": 13,
       "question": "A block slides down an inclined plane of angle θ with coefficient of friction μ. The acceleration of the block is:",
       "type": "mcq",
       "options": [
@@ -915,7 +711,7 @@
     },
     {
       "id": "q-1779429528954-b081a",
-      "order": 18,
+      "order": 14,
       "question": "A planet has a mass 4 times that of Earth and a radius twice that of Earth. The acceleration due to gravity on the planet’s surface compared to Earth’s is:",
       "type": "mcq",
       "options": [
@@ -965,59 +761,8 @@
       "hasError": false
     },
     {
-      "id": "q-1779429528954-659cd",
-      "order": 19,
-      "question": "The percentage error in the measurement of mass and speed are 2% and 3% respectively. The maximum percentage error in the estimation of the kinetic energy obtained by measuring mass and speed will be:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "8%",
-          "isCorrect": true,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Correct. The calculation shows the maximum percentage error is 8%."
-        },
-        {
-          "letter": "B",
-          "text": "10%",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Incorrect. The calculation does not support this value."
-        },
-        {
-          "letter": "C",
-          "text": "12%",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Incorrect. The calculation does not support this value."
-        },
-        {
-          "letter": "D",
-          "text": "8%",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect. This option is a duplicate of option A and cannot be correct."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "The kinetic energy (KE) is given by the formula KE = (1/2)mv². To find the maximum percentage error, we use the error propagation formula for products and powers: (ΔKE/KE) × 100% = (Δm/m) × 100% + 2 × (Δv/v) × 100%. Substituting the given percentage errors: (ΔKE/KE) × 100% = 2% + 2 × 3% = 8%.",
-      "hint": "Use the formula for percentage error in kinetic energy: ΔKE/KE = Δm/m + 2(Δv/v).",
-      "marks": 4,
-      "negativeMark": 1,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "jee-physics",
-      "difficulty": "medium",
-      "hasError": false
-    },
-    {
       "id": "q-1779429528954-77e22",
-      "order": 20,
+      "order": 15,
       "question": "A particle starts from rest and moves with constant acceleration 'a' for time t₁ and then decelerates with constant deceleration 'b' for time t₂ until it comes to rest. The correct relation between t₁, t₂, a, and b is:",
       "type": "mcq",
       "options": [
@@ -1068,7 +813,7 @@
     },
     {
       "id": "q-1779429528954-ec8ad",
-      "order": 21,
+      "order": 16,
       "question": "A block of mass M is placed on a rough horizontal surface and is connected to a light string passing over a smooth pulley as shown. The other end of the string is connected to a block of mass m. The coefficient of kinetic friction between the block M and the surface is μ. If the system is released from rest, the acceleration of the blocks is:",
       "type": "mcq",
       "options": [
@@ -1119,7 +864,7 @@
     },
     {
       "id": "q-1779429528954-05aaf",
-      "order": 22,
+      "order": 17,
       "question": "A variable force F = (2x + 3) N acts on a particle. The work done by this force in displacing the particle from x = 0 to x = 2 m is:",
       "type": "mcq",
       "options": [
@@ -1170,7 +915,7 @@
     },
     {
       "id": "q-1779429528954-0dc5d",
-      "order": 23,
+      "order": 18,
       "question": "A uniform rod of mass M and length L is free to rotate in a vertical plane about a horizontal axis passing through one of its ends. A point mass m is attached to the free end of the rod. The rod is released from rest in the horizontal position. The angular speed of the rod when it becomes vertical is:",
       "type": "mcq",
       "options": [
@@ -1221,7 +966,7 @@
     },
     {
       "id": "q-1779429528954-15bb9",
-      "order": 24,
+      "order": 19,
       "question": "A student measures the diameter of a wire using a screw gauge with least count 0.01 mm. The main scale reading is 1 mm and the circular scale reading is 47 divisions. What is the correct diameter of the wire with appropriate significant figures?",
       "type": "mcq",
       "options": [
@@ -1272,7 +1017,7 @@
     },
     {
       "id": "q-1779429753368-5750f",
-      "order": 25,
+      "order": 20,
       "question": "What is the mass of 0.5 moles of calcium carbonate (CaCO₃)?",
       "type": "mcq",
       "options": [
@@ -1323,7 +1068,7 @@
     },
     {
       "id": "q-1779429753368-772b7",
-      "order": 26,
+      "order": 21,
       "question": "When 60 g of C₂H₆ is completely combusted with 128 g of O₂, what is the mass of CO₂ produced?",
       "type": "mcq",
       "options": [
@@ -1374,7 +1119,7 @@
     },
     {
       "id": "q-1779429753368-178d6",
-      "order": 27,
+      "order": 22,
       "question": "Consider the reaction: $A_2(g) + 3B_2(g) \\rightarrow 2AB_3(g)$. Initially, 50 g of $A_2$ (molar mass = 20 g/mol) and 60 g of $B_2$ (molar mass = 30 g/mol) are mixed. If the percentage yield of the reaction is 75%, what is the actual mass of $AB_3$ produced? (Molar mass of $AB_3 = 55 \\text{ g/mol}$)",
       "type": "mcq",
       "options": [
@@ -1425,7 +1170,7 @@
     },
     {
       "id": "q-1779429753368-da4a4",
-      "order": 28,
+      "order": 23,
       "question": "Which of the following statements is incorrect regarding the ideal gas behavior?",
       "type": "mcq",
       "options": [
@@ -1476,7 +1221,7 @@
     },
     {
       "id": "q-1779429753368-9a48b",
-      "order": 29,
+      "order": 24,
       "question": "The de Broglie wavelength of an electron accelerated through a potential difference of V volts is given by:",
       "type": "mcq",
       "options": [
@@ -1527,7 +1272,7 @@
     },
     {
       "id": "q-1779429753368-98516",
-      "order": 30,
+      "order": 25,
       "question": "Which of the following molecules has the highest bond dissociation energy?",
       "type": "mcq",
       "options": [
@@ -1578,7 +1323,7 @@
     },
     {
       "id": "q-1779429753368-f7e7f",
-      "order": 31,
+      "order": 26,
       "question": "For the reaction: 2SO₂(g) + O₂(g) ⇌ 2SO₃(g), given that ΔH° = -198 kJ/mol and ΔS° = -187 J/mol·K at 298 K, the equilibrium constant Kₚ at 298 K is approximately:",
       "type": "mcq",
       "options": [
@@ -1629,7 +1374,7 @@
     },
     {
       "id": "q-1779429753368-efcee",
-      "order": 32,
+      "order": 27,
       "question": "The enthalpy change for the reaction: C(graphite) + O₂(g) → CO₂(g) is equal to the standard enthalpy of formation of CO₂. However, if the reaction is written as: 2C(graphite) + 2O₂(g) → 2CO₂(g), then the enthalpy change will be:",
       "type": "mcq",
       "options": [
@@ -1680,7 +1425,7 @@
     },
     {
       "id": "q-1779429753368-76507",
-      "order": 33,
+      "order": 28,
       "question": "Which of the following statements is true for the equilibrium: N₂O₄(g) ⇌ 2NO₂(g) at constant temperature and volume?",
       "type": "mcq",
       "options": [
@@ -1731,7 +1476,7 @@
     },
     {
       "id": "q-1779429753368-b3c04",
-      "order": 34,
+      "order": 29,
       "question": "The molality of a solution prepared by dissolving 10 g of NaOH (Molar mass = 40 g/mol) in 250 g of water is:",
       "type": "mcq",
       "options": [
@@ -1782,7 +1527,7 @@
     },
     {
       "id": "q-1779429753368-681ef",
-      "order": 35,
+      "order": 30,
       "question": "Which of the following has the highest bond angle?",
       "type": "mcq",
       "options": [
@@ -1833,7 +1578,7 @@
     },
     {
       "id": "q-1779429753368-7003f",
-      "order": 36,
+      "order": 31,
       "question": "For the reaction: A + B ⇌ C + D, the equilibrium constant Kc is 4. If the initial concentrations of A and B are both 1 M, and no C or D are initially present, the equilibrium concentration of C is:",
       "type": "mcq",
       "options": [
@@ -1884,7 +1629,7 @@
     },
     {
       "id": "q-1779429753368-4157d",
-      "order": 37,
+      "order": 32,
       "question": "The correct order of increasing first ionization enthalpy (IE₁) for the following elements is:",
       "type": "mcq",
       "options": [
@@ -1935,7 +1680,7 @@
     },
     {
       "id": "q-1779429753368-75f39",
-      "order": 38,
+      "order": 33,
       "question": "Which of the following best defines molality?",
       "type": "mcq",
       "options": [
@@ -1986,7 +1731,7 @@
     },
     {
       "id": "q-1779429753368-decf3",
-      "order": 39,
+      "order": 34,
       "question": "What is the threshold energy in a chemical reaction?",
       "type": "mcq",
       "options": [
@@ -2037,7 +1782,7 @@
     },
     {
       "id": "q-1779429753368-f706d",
-      "order": 40,
+      "order": 35,
       "question": "Which of the following species has the highest bond order?",
       "type": "mcq",
       "options": [
@@ -2088,7 +1833,7 @@
     },
     {
       "id": "q-1779429753368-89c33",
-      "order": 41,
+      "order": 36,
       "question": "For the reaction: 2NO₂(g) ⇌ N₂O₄(g), ΔH = -57.2 kJ/mol. Which condition favors the formation of N₂O₄?",
       "type": "mcq",
       "options": [
@@ -2139,7 +1884,7 @@
     },
     {
       "id": "q-1779429753368-ac851",
-      "order": 42,
+      "order": 37,
       "question": "The number of nodal planes in a px orbital is:",
       "type": "mcq",
       "options": [
@@ -2190,7 +1935,7 @@
     },
     {
       "id": "q-1779429753368-959af",
-      "order": 43,
+      "order": 38,
       "question": "If 25 mL of 0.1 M H₂SO₄ is mixed with 25 mL of 0.1 M NaOH, the resulting solution will be:",
       "type": "mcq",
       "options": [
@@ -2241,7 +1986,7 @@
     },
     {
       "id": "q-1779429753368-eb26f",
-      "order": 44,
+      "order": 39,
       "question": "Which of the following molecules has a zero dipole moment?",
       "type": "mcq",
       "options": [
@@ -2292,7 +2037,7 @@
     },
     {
       "id": "q-1779429753368-03f6b",
-      "order": 45,
+      "order": 40,
       "question": "The enthalpy change (ΔH) for the reaction: 2H₂(g) + O₂(g) → 2H₂O(l) is -572 kJ. What is the standard enthalpy of formation (ΔHf°) of H₂O(l)?",
       "type": "mcq",
       "options": [
@@ -2343,7 +2088,7 @@
     },
     {
       "id": "q-1779429753368-cb497",
-      "order": 46,
+      "order": 41,
       "question": "Which of the following statements is incorrect regarding the first law of thermodynamics?",
       "type": "mcq",
       "options": [
@@ -2394,7 +2139,7 @@
     },
     {
       "id": "q-1779429753368-d6674",
-      "order": 47,
+      "order": 42,
       "question": "The pH of a 0.001 M solution of a weak acid (HA) with Ka = 1 × 10⁻⁵ is:",
       "type": "mcq",
       "options": [
@@ -2445,7 +2190,7 @@
     },
     {
       "id": "q-1779429753368-0d7e0",
-      "order": 48,
+      "order": 43,
       "question": "Which of the following statements is **incorrect** regarding the significance of Avogadro's number (Nₐ)?",
       "type": "mcq",
       "options": [
@@ -2496,7 +2241,7 @@
     },
     {
       "id": "q-1779429847140-1b843",
-      "order": 49,
+      "order": 44,
       "question": "The molecular mass of a non-electrolyte is 180 g/mol. 20 g of the substance is dissolved in 250 g of water. What is the molality of the solution?",
       "type": "mcq",
       "options": [
@@ -2547,7 +2292,7 @@
     },
     {
       "id": "q-1779429847140-800ae",
-      "order": 50,
+      "order": 45,
       "question": "Which of the following is the primary cause of the greenhouse effect?",
       "type": "mcq",
       "options": [
@@ -2598,7 +2343,7 @@
     },
     {
       "id": "q-1779429847140-48a44",
-      "order": 51,
+      "order": 46,
       "question": "For the reaction 2A + B → 3C, if the rate of formation of C is 0.6 mol L⁻¹s⁻¹, what is the rate of disappearance of A?",
       "type": "mcq",
       "options": [
@@ -2649,7 +2394,7 @@
     },
     {
       "id": "q-1779429847140-96bbe",
-      "order": 52,
+      "order": 47,
       "question": "Which of the following species has the highest bond order according to Molecular Orbital Theory?",
       "type": "mcq",
       "options": [
@@ -2700,7 +2445,7 @@
     },
     {
       "id": "q-1779429847140-2b60e",
-      "order": 53,
+      "order": 48,
       "question": "Given ΔH° = -57.2 kJ/mol, ΔS° = -175.8 J/K·mol, and T = 298 K, what is the value of ΔG° for the reaction?",
       "type": "mcq",
       "options": [
@@ -2751,7 +2496,7 @@
     },
     {
       "id": "q-1779429847140-266ff",
-      "order": 54,
+      "order": 49,
       "question": "Which of the following is true for a spontaneous process at constant temperature and pressure?",
       "type": "mcq",
       "options": [
@@ -2802,7 +2547,7 @@
     },
     {
       "id": "q-1779433863675-562d8",
-      "order": 55,
+      "order": 50,
       "question": "The percentage error in the measurement of mass and speed are 2% and 3% respectively. What will be the maximum percentage error in the estimation of the kinetic energy obtained by measuring mass and speed?",
       "type": "mcq",
       "options": [
@@ -2853,7 +2598,7 @@
     },
     {
       "id": "q-1779433863675-dd24b",
-      "order": 56,
+      "order": 51,
       "question": "The dimensions of linear mass density ($\\mu$) are:",
       "type": "mcq",
       "options": [
@@ -2904,7 +2649,7 @@
     },
     {
       "id": "q-1779433863675-de43a",
-      "order": 57,
+      "order": 52,
       "question": "The magnitude of the velocity of the particle at this instant is given by:",
       "type": "mcq",
       "options": [
@@ -2955,7 +2700,7 @@
     },
     {
       "id": "q-1779433863675-6001f",
-      "order": 58,
+      "order": 53,
       "question": "The work done by the force $F$ on the block in the time interval from $t=0$ to $t=t_0$ is:",
       "type": "mcq",
       "options": [
@@ -3006,7 +2751,7 @@
     },
     {
       "id": "q-1779433863675-b72a9",
-      "order": 59,
+      "order": 54,
       "question": "The maximum distance the cylinder travels up the incline before coming momentarily to rest is:",
       "type": "mcq",
       "options": [
@@ -3057,7 +2802,7 @@
     },
     {
       "id": "q-1779433863675-bafec",
-      "order": 60,
+      "order": 55,
       "question": "The speed just before striking the Earth's surface will be:",
       "type": "mcq",
       "options": [
@@ -3108,7 +2853,7 @@
     },
     {
       "id": "q-1779435336899-96563",
-      "order": 61,
+      "order": 56,
       "question": "If A is a 3×3 matrix such that det(A) = 5, then det(2A) is equal to:",
       "type": "mcq",
       "options": [
@@ -3159,7 +2904,7 @@
     },
     {
       "id": "q-1779435336899-7591e",
-      "order": 62,
+      "order": 57,
       "question": "A function $f: \\mathbb{R} \\to \\mathbb{R}$ is defined by $f(x) = \\frac{x}{1+|x|}$. Which of the following statements is true about $f(x)$?",
       "type": "mcq",
       "options": [
@@ -3210,7 +2955,7 @@
     },
     {
       "id": "q-1779435336899-474eb",
-      "order": 63,
+      "order": 58,
       "question": "Let $f: \\mathbb{R} \\to \\mathbb{R}$ be a function defined as $f(x) = \\frac{x}{1+|x|}$. Which of the following statements is true about $f(x)$?",
       "type": "mcq",
       "options": [
@@ -3261,7 +3006,7 @@
     },
     {
       "id": "q-1779457518677-34e17",
-      "order": 64,
+      "order": 59,
       "question": "Let $f: \\mathbb{R} \\to \\mathbb{R}$ be a function defined by $f(x) = x^3 - 3x^2 + 3x + 7$. Which of the following statements is true about $f(x)$?",
       "type": "mcq",
       "options": [
@@ -3312,7 +3057,7 @@
     },
     {
       "id": "q-1779457518677-469b8",
-      "order": 65,
+      "order": 60,
       "question": "The determinant of the matrix $\\begin{pmatrix} 1 & \\omega & \\omega^2 \\\\ \\omega & \\omega^2 & 1 \\\\ \\omega^2 & 1 & \\omega \\end{pmatrix}$ where $\\omega$ is a non-real cube root of unity, is:",
       "type": "mcq",
       "options": [
@@ -3362,110 +3107,8 @@
       "hasError": false
     },
     {
-      "id": "q-1779470547063-95a62",
-      "order": 66,
-      "question": "If A is a 3 × 3 matrix such that det(A) = 5, then det(2A) is equal to",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "10",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "This option is incorrect because it does not apply the property det(kA) = k^n det(A) correctly."
-        },
-        {
-          "letter": "B",
-          "text": "25",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "This option is incorrect because it does not consider the dimension of the matrix (n = 3) when applying the property."
-        },
-        {
-          "letter": "C",
-          "text": "40",
-          "isCorrect": true,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "This option is correct because it applies the property det(kA) = k^n det(A) with n = 3 and k = 2, resulting in det(2A) = 2^3 * det(A) = 8 * 5 = 40."
-        },
-        {
-          "letter": "D",
-          "text": "125",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "This option is incorrect because it does not follow the property det(kA) = k^n det(A) for the given matrix and scalar."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "For an n × n matrix A and a scalar k, we have the property det(kA) = k^n det(A). In this problem, A is a 3 × 3 matrix, so n = 3. Given det(A) = 5 and k = 2, we can calculate det(2A) = 2^3 * det(A) = 8 * 5 = 40.",
-      "hint": "",
-      "marks": 4,
-      "negativeMark": 1,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "jee-maths",
-      "difficulty": "easy",
-      "hasError": false
-    },
-    {
-      "id": "q-1779510400252-0fb96",
-      "order": 67,
-      "question": "Let $z = \\frac{1+i\\sqrt{3}}{(1-i)^2}$. The modulus and principal argument of $z$ are:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "$|z|=1, \\arg(z) = \\frac{2\\pi}{3}$",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Incorrect because the principal argument is not $\\frac{2\\pi}{3}$."
-        },
-        {
-          "letter": "B",
-          "text": "$|z|=1, \\arg(z) = \\frac{5\\pi}{6}$",
-          "isCorrect": true,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Correct because the modulus is 1 and the principal argument is $\\frac{5\\pi}{6}$, matching the calculated values."
-        },
-        {
-          "letter": "C",
-          "text": "$|z|=2, \\arg(z) = \\frac{2\\pi}{3}$",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Incorrect because both the modulus and the argument are wrong."
-        },
-        {
-          "letter": "D",
-          "text": "$|z|=2, \\arg(z) = \\frac{2\\pi}{3}$",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect because both the modulus and the argument are wrong."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "To find the modulus and principal argument of $z$, we first simplify the expression for $z$. Given $z = \\frac{1+i\\sqrt{3}}{(1-i)^2}$, we simplify the denominator using the fact that $i^2 = -1$. So, $(1-i)^2 = 1 - 2i + i^2 = 1 - 2i - 1 = -2i$. Thus, $z = \\frac{1+i\\sqrt{3}}{-2i}$. To proceed, multiply the numerator and denominator by $i$ to get rid of the $i$ in the denominator: $z = \\frac{(1+i\\sqrt{3})i}{-2i^2} = \\frac{i + i^2\\sqrt{3}}{2} = \\frac{i - \\sqrt{3}}{2}$. The modulus $|z|$ of a complex number $z = a + bi$ is given by $\\sqrt{a^2 + b^2}$. Here, $a = -\\frac{\\sqrt{3}}{2}$ and $b = \\frac{1}{2}$. So, $|z| = \\sqrt{\\left(-\\frac{\\sqrt{3}}{2}\\right)^2 + \\left(\\frac{1}{2}\\right)^2} = \\sqrt{\\frac{3}{4} + \\frac{1}{4}} = \\sqrt{1} = 1$. The principal argument of $z$, denoted $\\arg(z)$, can be found using the formula $\\arg(z) = \\text{atan2}(b, a)$, where $a$ and $b$ are the real and imaginary parts of $z$, respectively. For $z = -\\frac{\\sqrt{3}}{2} + \\frac{1}{2}i$, we recognize this corresponds to a point in the second quadrant of the complex plane, where $\\arg(z) = \\pi - \\arctan\\left(\\frac{b}{|a|}\\right)$. However, given $|z| = 1$ and the specific values of $a$ and $b$, we identify $z$ with a known complex number on the unit circle. The values $a = -\\frac{\\sqrt{3}}{2}$ and $b = \\frac{1}{2}$ correspond to the complex number representing a rotation of $\\frac{5\\pi}{6}$ radians from the positive real axis in the complex plane. Hence, $\\arg(z) = \\frac{5\\pi}{6}$.",
-      "hint": "Simplify the complex fraction and identify the modulus and argument based on the simplified form.",
-      "marks": 4,
-      "negativeMark": 1,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "jee-maths",
-      "difficulty": "medium",
-      "hasError": false
-    },
-    {
       "id": "q-1779543592549-59676",
-      "order": 68,
+      "order": 61,
       "question": "Let $f: \\mathbb{R} \\to \\mathbb{R}$ be a function defined by $f(x) = x^2 - 6x + 10$. The range of $f$ is:",
       "type": "mcq",
       "options": [
@@ -3516,7 +3159,7 @@
     },
     {
       "id": "q-1779543769515-6e3eb",
-      "order": 69,
+      "order": 62,
       "question": "If $A = \\begin{pmatrix} 1 & 2 & 3 \\\\ 4 & 5 & 6 \\\\ 7 & 8 & 9 \\end{pmatrix}$, then the value of $\\det(A)$ is:",
       "type": "mcq",
       "options": [
@@ -3567,7 +3210,7 @@
     },
     {
       "id": "q-1779543769516-d1832",
-      "order": 70,
+      "order": 63,
       "question": "The coefficient of the term independent of $x$ in the expansion of $\\left(x^2 + \\frac{1}{x}\\right)^9$ is:",
       "type": "mcq",
       "options": [
@@ -3618,7 +3261,7 @@
     },
     {
       "id": "q-1779543769516-006df",
-      "order": 71,
+      "order": 64,
       "question": "Let $f: \\mathbb{R} \\to \\mathbb{R}$ be a function defined by $f(x) = 3x - 5$. The inverse function $f^{-1}(x)$ is:",
       "type": "mcq",
       "options": [
@@ -3669,7 +3312,7 @@
     },
     {
       "id": "q-1779543769516-6baa1",
-      "order": 72,
+      "order": 65,
       "question": "If $\\alpha$ and $\\beta$ are the roots of the quadratic equation $x^2 - 3x + 1 = 0$, then the value of $\\alpha^2 + \\beta^2$ is:",
       "type": "mcq",
       "options": [
@@ -3720,7 +3363,7 @@
     },
     {
       "id": "q-1779543769516-1e53d",
-      "order": 73,
+      "order": 66,
       "question": "The sum of the series $1 \\cdot 2 + 2 \\cdot 3 + 3 \\cdot 4 + \\dots + n(n+1)$ is:",
       "type": "mcq",
       "options": [
@@ -3771,7 +3414,7 @@
     },
     {
       "id": "q-1779543901869-59c28",
-      "order": 74,
+      "order": 67,
       "question": "Let $f: \\mathbb{R} \\to \\mathbb{R}$ be a function defined by $f(x) = \\frac{x}{1+|x|}$. Which of the following statements is true about $f$?",
       "type": "mcq",
       "options": [
@@ -3822,7 +3465,7 @@
     },
     {
       "id": "q-1779543901869-9dfd0",
-      "order": 75,
+      "order": 68,
       "question": "Let $f: \\mathbb{R} \\to \\mathbb{R}$ be a function defined by $f(x) = \\frac{e^x - e^{-x}}{e^x + e^{-x}}$. Then $f^{-1}(x)$ is:",
       "type": "mcq",
       "options": [
@@ -3873,7 +3516,7 @@
     },
     {
       "id": "q-1779544617377-41df8",
-      "order": 76,
+      "order": 69,
       "question": "Let $f: \\mathbb{R} \\setminus \\{1\\} \\to \\mathbb{R} \\setminus \\{1\\}$ be a function defined by $f(x) = \\frac{x+1}{x-1}$. Then $f(f(x))$ is equal to:",
       "type": "mcq",
       "options": [
@@ -3924,7 +3567,7 @@
     },
     {
       "id": "q-1779544617377-842ea",
-      "order": 77,
+      "order": 70,
       "question": "If the sum of the first $n$ terms of an arithmetic progression (A.P.) is given by $S_n = 3n^2 + 5n$, then its common difference is:",
       "type": "mcq",
       "options": [
@@ -3975,7 +3618,7 @@
     },
     {
       "id": "q-1779544993982-032fc",
-      "order": 78,
+      "order": 71,
       "question": "Let $f: \\mathbb{R} - \\{2\\} \\to \\mathbb{R}$ be a function defined by $f(x) = \\frac{x+1}{x-2}$. Then $f(f(x))$ is equal to:",
       "type": "mcq",
       "options": [
@@ -4026,7 +3669,7 @@
     },
     {
       "id": "q-1779544993982-32059",
-      "order": 79,
+      "order": 72,
       "question": "If $f(x) = \\frac{ax+b}{cx+d}$ is a linear fractional transformation such that $f(f(x)) = x$ for all $x$ in its domain, then which of the following must hold?",
       "type": "mcq",
       "options": [
@@ -4077,7 +3720,7 @@
     },
     {
       "id": "q-1779544993982-11e7d",
-      "order": 80,
+      "order": 73,
       "question": "Let $f(x) = \\frac{1}{1-x}$. Then $f(f(f(x)))$ is equal to:",
       "type": "mcq",
       "options": [
@@ -4128,7 +3771,7 @@
     },
     {
       "id": "q-1779544993982-6690d",
-      "order": 81,
+      "order": 74,
       "question": "If $f(x) = \\frac{2x+3}{x-1}$, then $f^{-1}(x)$ (the inverse function of $f$) is given by:",
       "type": "mcq",
       "options": [
@@ -4179,7 +3822,7 @@
     },
     {
       "id": "q-1779544993982-851c9",
-      "order": 82,
+      "order": 75,
       "question": "Let $f(x) = e^x$ and $g(x) = \\ln(x)$. Then the composition $(f \\circ g)(x)$ is equal to:",
       "type": "mcq",
       "options": [
@@ -4230,7 +3873,7 @@
     },
     {
       "id": "q-1779598294295-3fe34",
-      "order": 83,
+      "order": 76,
       "question": "Question 83",
       "type": "mcq",
       "options": [
@@ -4281,7 +3924,7 @@
     },
     {
       "id": "q-1779613489099-362bf",
-      "order": 84,
+      "order": 77,
       "question": "Let $f: \\mathbb{R} - \\{-1\\} \\to \\mathbb{R}$ be a function defined by $f(x) = \\frac{x-1}{x+1}$. Which of the following statements about $f(x)$ is TRUE?",
       "type": "mcq",
       "options": [
@@ -4332,7 +3975,7 @@
     },
     {
       "id": "q-1779613489099-44d43",
-      "order": 85,
+      "order": 78,
       "question": "The value of the determinant $\\begin{vmatrix} 1 & \\omega & \\omega^2 \\\\ \\omega & \\omega^2 & 1 \\\\ \\omega^2 & 1 & \\omega \\end{vmatrix}$, where $\\omega$ is a non-real cube root of unity, is:",
       "type": "mcq",
       "options": [
@@ -4383,7 +4026,7 @@
     },
     {
       "id": "q-1779613489099-0721c",
-      "order": 86,
+      "order": 79,
       "question": "If $z$ is a complex number satisfying $|z-2i| = |z+2i|$, then the locus of $z$ is:",
       "type": "mcq",
       "options": [
@@ -4434,7 +4077,7 @@
     },
     {
       "id": "q-1779613489099-d1998",
-      "order": 87,
+      "order": 80,
       "question": "If $\\alpha, \\beta$ are the roots of the quadratic equation $x^2 - px + q = 0$, then the quadratic equation whose roots are $\\alpha^3$ and $\\beta^3$ is:",
       "type": "mcq",
       "options": [
@@ -4485,7 +4128,7 @@
     },
     {
       "id": "q-1779613489099-0b470",
-      "order": 88,
+      "order": 81,
       "question": "The coefficient of $x^7$ in the expansion of $(1+x)^9 + (1+x)^{10} + \\dots + (1+x)^{14}$ is:",
       "type": "mcq",
       "options": [
@@ -4536,7 +4179,7 @@
     },
     {
       "id": "q-1779613489099-b7566",
-      "order": 89,
+      "order": 82,
       "question": "If A is a square matrix of order 3 such that det(A) = 7, then the value of det(3A) is:",
       "type": "mcq",
       "options": [
@@ -4587,7 +4230,7 @@
     },
     {
       "id": "q-1779613489099-dcafc",
-      "order": 90,
+      "order": 83,
       "question": "The locus of a complex number z = x + iy such that |z - 3i| = |z + 3i| is:",
       "type": "mcq",
       "options": [
@@ -4638,7 +4281,7 @@
     },
     {
       "id": "q-1779613489099-468f1",
-      "order": 91,
+      "order": 84,
       "question": "The sum of the coefficients of all odd powers of x in the expansion of (1 + x + x^2 + x^3)^5 is:",
       "type": "mcq",
       "options": [
@@ -4690,5 +4333,11 @@
   ],
   "publishedBy": "69edeed60cbdb69536343b6b",
   "publishedByName": "Nitesh",
-  "authorRole": "superadmin"
+  "authorRole": "superadmin",
+  "chapters": [
+    "Full Syllabus"
+  ],
+  "topics": [
+    "Full Length"
+  ]
 }

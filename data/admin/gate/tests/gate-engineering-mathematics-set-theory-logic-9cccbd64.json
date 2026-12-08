@@ -12,10 +12,10 @@
   "chapter": "Discrete Mathematics",
   "topic": "Set Theory Logic",
   "testType": "subject-wise",
-  "duration": 60,
-  "totalMarks": 50,
-  "passingMarks": 20,
-  "totalQuestions": 25,
+  "duration": 55,
+  "totalMarks": 46,
+  "passingMarks": 16,
+  "totalQuestions": 23,
   "targetQuestions": 25,
   "isPublic": true,
   "isPublished": true,
@@ -556,110 +556,8 @@
       "hasError": false
     },
     {
-      "id": "q-1784606571774-29b28",
-      "order": 11,
-      "question": "Let A be a set with |A|=m and B be a set with |B|=n. What is the cardinality of the power set of the Cartesian product A × B?",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "2ᵐ⁺ⁿ",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "This is incorrect. The correct formula is 2ᵐⁿ."
-        },
-        {
-          "letter": "B",
-          "text": "2ᵐⁿ",
-          "isCorrect": true,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Correct. The power set of A × B has 2ᵐⁿ elements."
-        },
-        {
-          "letter": "C",
-          "text": "2ᵐⁿ",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "This is the same as option B and is correct."
-        },
-        {
-          "letter": "D",
-          "text": "mn",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "This is the cardinality of the Cartesian product, not its power set."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "The Cartesian product A × B has |A × B| = m × n = mn elements. The power set of a set with k elements has 2ᵏ elements. Therefore, the power set of A × B has 2ᵐⁿ elements.",
-      "hint": "First, find the cardinality of the Cartesian product, then determine the size of its power set.",
-      "marks": 2,
-      "negativeMark": 0.67,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "gate-maths",
-      "difficulty": "medium",
-      "hasError": false
-    },
-    {
-      "id": "q-1784606571774-9a1b1",
-      "order": 12,
-      "question": "Let $ A = \\{1, 2, 3, 4\\} $, $ B = \\{3, 4, 5, 6\\} $, and $ C = \\{5, 6, 7, 8\\} $. What is $ (A \\cap B) \\cup (B \\cap C) $?",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "$ \\{3, 4, 5, 6\\} $",
-          "isCorrect": true,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Correct as per the explanation."
-        },
-        {
-          "letter": "B",
-          "text": "$ \\{1, 2, 5, 6\\} $",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Incorrect because it includes elements not in the intersection results."
-        },
-        {
-          "letter": "C",
-          "text": "$ \\{3, 4, 5, 6\\} $",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Same as option A but marked incorrect in the original text."
-        },
-        {
-          "letter": "D",
-          "text": "$ \\{1, 2, 3, 4, 5, 6\\} $",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect because it includes all elements from A and B, not just the intersection results."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "First, compute $ A \\cap B = \\{3, 4\\} $ and $ B \\cap C = \\{5, 6\\} $. Then, take the union: $ \\{3, 4\\} \\cup \\{5, 6\\} = \\{3, 4, 5, 6\\} $.",
-      "hint": "Compute the intersection of A and B, then the intersection of B and C, and finally take the union of the two results.",
-      "marks": 2,
-      "negativeMark": 0.67,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "gate-maths",
-      "difficulty": "easy",
-      "hasError": false
-    },
-    {
       "id": "q-1784606571774-b40c5",
-      "order": 13,
+      "order": 11,
       "question": "Which of the following statements is always true for any sets $ A $ and $ B $?",
       "type": "mcq",
       "options": [
@@ -710,7 +608,7 @@
     },
     {
       "id": "q-1784606571774-d01a7",
-      "order": 14,
+      "order": 12,
       "question": "If $ P $ and $ Q $ are two sets such that $ P \\subseteq Q $, which of the following must be true?",
       "type": "mcq",
       "options": [
@@ -761,7 +659,7 @@
     },
     {
       "id": "q-1784606571774-2c7f7",
-      "order": 15,
+      "order": 13,
       "question": "The number of elements in the power set of a set with $ n $ elements is:",
       "type": "mcq",
       "options": [
@@ -812,7 +710,7 @@
     },
     {
       "id": "q-1784606571774-e5327",
-      "order": 16,
+      "order": 14,
       "question": "Let $ A $ and $ B $ be two finite sets. If $ |A| = 10 $, $ |B| = 8 $, and $ |A \\cup B| = 15 $, then $ |A \\cap B| $ is:",
       "type": "mcq",
       "options": [
@@ -863,7 +761,7 @@
     },
     {
       "id": "q-1784606571774-282da",
-      "order": 17,
+      "order": 15,
       "question": "Which of the following is the negation of the statement 'For all $ x \\in S $, $ P(x) $ holds'?",
       "type": "mcq",
       "options": [
@@ -914,7 +812,7 @@
     },
     {
       "id": "q-1784606571774-0712a",
-      "order": 18,
+      "order": 16,
       "question": "Let $ A = \\{1, 2, 3\\} $ and $ R = \\{(1, 2), (2, 3), (3, 1)\\} $. Which of the following is true about $ R $?",
       "type": "mcq",
       "options": [
@@ -965,7 +863,7 @@
     },
     {
       "id": "q-1784606571774-6457f",
-      "order": 19,
+      "order": 17,
       "question": "If $ A $ and $ B $ are two sets such that $ A \\setminus B = A $, then which of the following must be true?",
       "type": "mcq",
       "options": [
@@ -1016,7 +914,7 @@
     },
     {
       "id": "q-1784606571774-981c5",
-      "order": 20,
+      "order": 18,
       "question": "The Cartesian product $ A \\times B $ of two sets $ A $ and $ B $ is defined as:",
       "type": "mcq",
       "options": [
@@ -1067,7 +965,7 @@
     },
     {
       "id": "q-1784606571774-b7545",
-      "order": 21,
+      "order": 19,
       "question": "Let $ A = \\{1, 2, 3\\} $, $ B = \\{2, 3, 4\\} $, and $ C = \\{3, 4, 5\\} $. What is $ (A \\triangle B) \\cap C $, where $ \\triangle $ denotes the symmetric difference?",
       "type": "mcq",
       "options": [
@@ -1118,7 +1016,7 @@
     },
     {
       "id": "q-1784606571774-78b6f",
-      "order": 22,
+      "order": 20,
       "question": "Let A = {1, 2, 3, 4} and B = {3, 4, 5, 6} be two sets. What is the cardinality of the set A ∪ B?",
       "type": "mcq",
       "options": [
@@ -1169,7 +1067,7 @@
     },
     {
       "id": "q-1784606571774-a9d38",
-      "order": 23,
+      "order": 21,
       "question": "Consider the statement: \"If it is raining, then the streets are wet.\" Let p be the statement \"it is raining\" and q be the statement \"the streets are wet.\" Which of the following is the logical representation of the given statement?",
       "type": "mcq",
       "options": [
@@ -1220,7 +1118,7 @@
     },
     {
       "id": "q-1784606571774-7e05a",
-      "order": 24,
+      "order": 22,
       "question": "Let R be a relation on the set {1, 2, 3} defined as R = {(1, 1), (2, 2), (3, 3), (1, 2), (2, 1)}. What type of relation is R?",
       "type": "mcq",
       "options": [
@@ -1271,7 +1169,7 @@
     },
     {
       "id": "q-1784606571774-26fb6",
-      "order": 25,
+      "order": 23,
       "question": "Consider the statement: (∀x ∈ Z)(∃y ∈ Z)(x + y = 0). Which of the following is the correct interpretation of this statement?",
       "type": "mcq",
       "options": [
@@ -1323,5 +1221,11 @@
   ],
   "publishedBy": "69edeed60cbdb69536343b6b",
   "publishedByName": "Nitesh",
-  "authorRole": "superadmin"
+  "authorRole": "superadmin",
+  "chapters": [
+    "Discrete Mathematics"
+  ],
+  "topics": [
+    "Set Theory Logic"
+  ]
 }

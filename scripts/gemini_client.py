@@ -38,21 +38,23 @@ MODEL_FLASH_20 = MODEL_LITE
 GROQ_GEN_PRIMARY  = "openai/gpt-oss-120b"
 GROQ_GEN_FALLBACK = "qwen/qwen3.8-27b"
 
-RPM_FLASH   = 8
-MAX_RETRIES = 3
+RPM_FLASH   = 10
+RPM_LITE    = 16
+MAX_RETRIES = 2
 
 KEY_K1 = "GEMINI_API_KEY"
 KEY_K2 = "GEMINI_API_KEY_1"
 KEY_K3 = "GEMINI_API_KEY2"
 
-_clients   = {}
-_last_call = {}
-_research_seq = 0
+_clients        = {}
+_last_call      = {}
+_cooldown_until = {}   # (key_env, model) -> epoch seconds
+_research_seq   = 0
 
 _rpd_exhausted: set = set()
 _model_exhausted: dict = {}
 
-_INTER_KEY_SLEEP = 1.5
+_INTER_KEY_SLEEP = 0.25
 _MAX_SLEEP_CAP   = 60
 
 
@@ -76,14 +78,30 @@ def _get_client(key_env):
     return _clients[key_env]
 
 
-def _rate_limit(tracker, rpm):
-    min_gap = 60.0 / rpm + 0.5
-    elapsed = time.time() - _last_call.get(tracker, 0.0)
+def _rate_limit(key_env, model):
+    rpm = RPM_LITE if model == MODEL_LITE else RPM_FLASH
+    bucket = f"{key_env}:{model}"
+    cooldown = _cooldown_until.get((key_env, model), 0.0) - time.time()
+    if cooldown > 0:
+        wait_cd = min(cooldown, 12.0)
+        safe_sleep(wait_cd, f"Gemini cooldown {key_env}/{model}")
+    min_gap = 60.0 / rpm + 0.2
+    elapsed = time.time() - _last_call.get(bucket, 0.0)
     if elapsed < min_gap:
         wait = min_gap - elapsed
-        print(f"  [RateLimit/{tracker}] waiting {wait:.1f}s...")
         safe_sleep(wait, "Gemini rate limit")
-    _last_call[tracker] = time.time()
+    _last_call[bucket] = time.time()
+
+
+def _in_cooldown(key_env, model):
+    return time.time() < _cooldown_until.get((key_env, model), 0.0)
+
+
+def _set_cooldown(key_env, model, seconds=12.0):
+    _cooldown_until[(key_env, model)] = max(
+        _cooldown_until.get((key_env, model), 0.0),
+        time.time() + seconds,
+    )
 
 
 def _parse_retry_delay(err_str):
@@ -116,9 +134,11 @@ def _mark_model_dead(key_env, model):
         print(f"  [Gemini] Both models exhausted/unavailable — marking {key_env} done")
 
 
-def _call(model, tracker, key_env, prompt, expect_json, max_tokens):
+def _call(model, tracker, key_env, prompt, expect_json, max_tokens, fast_fail_503=True):
     """
     Call one Gemini key+model combination with fast 503 failover and budget checks.
+    When fast_fail_503=True, 503 UNAVAILABLE sets a 12s cooldown on this (key, model)
+    and returns immediately so caller can rotate to healthy keys with zero 10s stalls.
     """
     check_budget(f"Gemini/{tracker}")
 
@@ -142,7 +162,7 @@ def _call(model, tracker, key_env, prompt, expect_json, max_tokens):
     for attempt in range(1, MAX_RETRIES + 1):
         check_budget(f"Gemini/{tracker} attempt {attempt}")
         try:
-            _rate_limit(tracker, RPM_FLASH)
+            _rate_limit(key_env, model)
             resp = client.models.generate_content(
                 model=model,
                 contents=prompt,
@@ -180,20 +200,22 @@ def _call(model, tracker, key_env, prompt, expect_json, max_tokens):
                     _mark_model_dead(key_env, model)
                     raise GeminiQuotaError(f"RPD exhausted on {tracker}/{model} ({key_env})")
                 wait_secs = min(wait_secs, _MAX_SLEEP_CAP)
+                if fast_fail_503 and wait_secs > 10:
+                    _set_cooldown(key_env, model, wait_secs)
+                    raise GeminiError(f"RPM busy ({wait_secs:.0f}s) on {tracker}/{model} — rotating")
                 print(f"  [Gemini/{tracker}] RPM hit — sleeping {wait_secs:.0f}s then retrying")
                 safe_sleep(wait_secs, f"Gemini/{tracker} RPM")
                 continue
 
-            # Fast failover on 503: 1 short retry (10s), then rotate to another key/model
             if any(x in s for x in ["503", "UNAVAILABLE", "overloaded"]):
-                if attempt == 1:
-                    print(f"  [Gemini/{tracker}] server busy (503) — sleeping 10s then rotating if still busy")
-                    safe_sleep(10, f"Gemini/{tracker} 503")
-                    continue
-                raise GeminiError(f"503 UNAVAILABLE on {tracker}/{model}")
+                _set_cooldown(key_env, model, 12.0)
+                if fast_fail_503 or attempt >= MAX_RETRIES:
+                    raise GeminiError(f"503 UNAVAILABLE on {tracker}/{model}")
+                safe_sleep(6, f"Gemini/{tracker} 503")
+                continue
 
             if attempt < MAX_RETRIES:
-                safe_sleep(3 * attempt, f"Gemini/{tracker} retry")
+                safe_sleep(2 * attempt, f"Gemini/{tracker} retry")
 
     raise GeminiError(f"{tracker} failed after {MAX_RETRIES} attempts: {last_err}")
 
@@ -236,36 +258,45 @@ def all_keys_exhausted():
 
 # ── Unified Call Helpers ──────────────────────────────────────────────────────
 
-def _call_gemini_unified(key_env, model, prompt, tracker, max_tokens):
-    return _call(model, tracker, key_env, prompt, False, max_tokens)
+def _call_gemini_unified(key_env, model, prompt, tracker, max_tokens, expect_json=False):
+    return _call(model, tracker, key_env, prompt, expect_json, max_tokens, fast_fail_503=True)
 
 
-def _call_mistral_unified(key_env, model, prompt, max_tokens):
+def _call_mistral_unified(key_env, model, prompt, max_tokens, expect_json=False):
     import mistral_client
     if not mistral_client.available():
         raise GeminiQuotaError("Mistral is not configured or already exhausted")
     return mistral_client.generate_questions(prompt, max_tokens=max_tokens, model=model)
 
 
-def _call_groq_unified(key_env, model, prompt, max_tokens):
+def _call_groq_unified(key_env, model, prompt, max_tokens, expect_json=False):
     import groq_client
     if not groq_client.is_model_available(key_env, model):
         raise GeminiQuotaError(f"Groq {key_env}/{model} unavailable or exhausted")
-    system = "You are an expert MCQ question setter. Generate high-quality questions exactly as instructed. Do NOT output JSON — write in plain numbered text format."
-    return groq_client._call_one(
+    if expect_json:
+        system = (
+            "You are an expert exam question setter. Return ONLY a valid JSON object "
+            'matching {"questions": [...]}. Every option text must be distinct.'
+        )
+    else:
+        system = "You are an expert MCQ question setter. Generate high-quality questions exactly as instructed."
+    raw = groq_client._call_one(
         key_env,
         system,
         prompt,
-        max_tokens=min(max_tokens, 6000),
+        max_tokens=min(max_tokens, 6500),
         model=model,
-        expect_json=False,
+        expect_json=expect_json,
     )
+    if expect_json:
+        return groq_client._extract_json(raw)
+    return raw
 
 
-def _try_key_model_unified(client_type, key_env, model, prompt, tracker_label, max_tokens):
+def _try_key_model_unified(client_type, key_env, model, prompt, tracker_label, max_tokens, expect_json=False):
     """
     Attempt to run the prompt with a specific key and model.
-    Returns (result_text, is_exhausted_error, is_overloaded_503).
+    Returns (result, is_exhausted_error, is_overloaded_503).
     """
     import mistral_client
     import groq_client
@@ -286,15 +317,20 @@ def _try_key_model_unified(client_type, key_env, model, prompt, tracker_label, m
 
     try:
         if client_type == "gemini":
-            res = _call_gemini_unified(key_env, model, prompt, tracker_label, max_tokens)
+            res = _call_gemini_unified(key_env, model, prompt, tracker_label, max_tokens, expect_json=expect_json)
         elif client_type == "mistral":
-            res = _call_mistral_unified(key_env, model, prompt, max_tokens)
+            res = _call_mistral_unified(key_env, model, prompt, max_tokens, expect_json=expect_json)
         elif client_type == "groq":
-            res = _call_groq_unified(key_env, model, prompt, max_tokens)
+            res = _call_groq_unified(key_env, model, prompt, max_tokens, expect_json=expect_json)
         else:
             raise ValueError(f"Unknown client type: {client_type}")
 
-        if res and len(res) > 80:
+        has_payload = (
+            (isinstance(res, list) and len(res) >= 1)
+            or (isinstance(res, dict) and bool(res))
+            or (isinstance(res, str) and len(res) > 80)
+        )
+        if has_payload:
             print(f"  [UnifiedGen] ✅ Success with {client_type}/{key_env} model={model}")
             return res, False, False
         print(f"  [UnifiedGen] ⚠️ Success but response too short with {client_type}/{key_env}")
@@ -408,12 +444,12 @@ def research(prompt, max_tokens=1500):
     return ""
 
 
-def generate_questions_for_chunk(prompt, chunk_index=0, max_tokens=8192):
+def generate_questions_for_chunk(prompt, chunk_index=0, max_tokens=8192, expect_json=False):
     """
-    Generate raw questions for ONE chunk (10Q).
-    Rotates Tier 1 (gemini-3.8-flash + Mistral + Groq gpt-oss-120b) then
-    Tier 2 (gemini-3.5-flash-lite + Groq qwen3.8-27b), skipping congested 503
-    models within a pass after 2 keys hit 503, and retrying up to 3 passes.
+    Generate questions for ONE chunk (up to 20Q).
+    Rotates Tier 1 (gemini-3.8-flash + Groq gpt-oss-120b) then
+    Tier 2 (gemini-3.5-flash-lite + Groq qwen3.8-27b + Mistral), skipping keys in
+    temporary 503/TPM cooldown cleanly first before retrying in a subsequent pass.
     """
     check_budget("generate_questions_for_chunk")
 
@@ -469,6 +505,9 @@ def generate_questions_for_chunk(prompt, chunk_index=0, max_tokens=8192):
             if client_type == "gemini":
                 if not _model_available(key_env, model):
                     continue
+                if pass_idx == 0 and _in_cooldown(key_env, model):
+                    transient_keys_available = True
+                    continue
                 if pass_503_counts.get(model, 0) >= 2:
                     # Skip remaining keys on a currently-overloaded Gemini model in this pass
                     transient_keys_available = True
@@ -476,6 +515,9 @@ def generate_questions_for_chunk(prompt, chunk_index=0, max_tokens=8192):
             elif client_type == "groq":
                 import groq_client
                 if not groq_client.is_model_available(key_env, model):
+                    continue
+                if pass_idx == 0 and groq_client.is_in_cooldown(key_env, model):
+                    transient_keys_available = True
                     continue
             elif client_type == "mistral":
                 import mistral_client
@@ -488,7 +530,7 @@ def generate_questions_for_chunk(prompt, chunk_index=0, max_tokens=8192):
                 safe_sleep(_INTER_KEY_SLEEP, "inter-key pacing")
 
             res, is_exhausted, is_503 = _try_key_model_unified(
-                client_type, key_env, model, prompt, label, max_tokens
+                client_type, key_env, model, prompt, label, max_tokens, expect_json=expect_json
             )
 
             if res:
@@ -503,7 +545,7 @@ def generate_questions_for_chunk(prompt, chunk_index=0, max_tokens=8192):
             break
 
         if pass_idx < MAX_PASSES - 1:
-            wait_time = 20
+            wait_time = 12 if pass_idx == 0 else 20
             print(f"  [Generate] Pass {pass_idx + 1} failed. Sleeping {wait_time}s before next pass...")
             safe_sleep(wait_time, "between generation passes")
 

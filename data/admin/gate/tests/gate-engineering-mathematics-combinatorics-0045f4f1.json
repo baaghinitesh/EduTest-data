@@ -12,10 +12,10 @@
   "chapter": "Discrete Mathematics",
   "topic": "Combinatorics",
   "testType": "subject-wise",
-  "duration": 60,
-  "totalMarks": 60,
-  "passingMarks": 21,
-  "totalQuestions": 30,
+  "duration": 54,
+  "totalMarks": 54,
+  "passingMarks": 19,
+  "totalQuestions": 27,
   "targetQuestions": 30,
   "isPublic": true,
   "isPublished": true,
@@ -1216,59 +1216,8 @@
       "hasError": false
     },
     {
-      "id": "q-1777986251850-e4ddf",
-      "order": 24,
-      "question": "The number of ways to distribute 8 identical balls into 4 distinct boxes such that no box is empty is:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "35",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Incorrect. This matches the correct answer but is listed twice (A and B)."
-        },
-        {
-          "letter": "B",
-          "text": "35",
-          "isCorrect": true,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Correct. Matches the stars and bars calculation."
-        },
-        {
-          "letter": "C",
-          "text": "70",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Incorrect. This is double the correct answer."
-        },
-        {
-          "letter": "D",
-          "text": "165",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect. This is the total number of ways without restrictions."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "This is a stars and bars problem: $ \\binom{8-1}{4-1} = \\binom{7}{3} = 35 $. The correct answer is B) 35.",
-      "hint": "Use the stars and bars theorem for identical items into distinct boxes.",
-      "marks": 2,
-      "negativeMark": 0.67,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "gate-maths",
-      "difficulty": "easy",
-      "hasError": false
-    },
-    {
       "id": "q-1777986251850-4b507",
-      "order": 25,
+      "order": 24,
       "question": "Let $ S = \\{1, 2, 3, \\dots, 10\\} $. How many subsets of $ S $ have the sum of their elements equal to 11?",
       "type": "mcq",
       "options": [
@@ -1319,7 +1268,7 @@
     },
     {
       "id": "q-1777986251850-577b2",
-      "order": 26,
+      "order": 25,
       "question": "A password consists of 6 characters, where each character is either a lowercase letter (26 options) or a digit (10 options). If the password must contain at least 2 letters and at least 2 digits, how many such passwords are possible?",
       "type": "mcq",
       "options": [
@@ -1370,7 +1319,7 @@
     },
     {
       "id": "q-1777986251850-d60de",
-      "order": 27,
+      "order": 26,
       "question": "What is the number of distinct permutations of the word \"MATHEMATICS\" where no two identical letters are adjacent?",
       "type": "mcq",
       "options": [
@@ -1421,7 +1370,7 @@
     },
     {
       "id": "q-1777986251850-2a97b",
-      "order": 28,
+      "order": 27,
       "question": "How many 3-digit numbers (from 100 to 999) can be formed such that the sum of their digits is divisible by 3?",
       "type": "mcq",
       "options": [
@@ -1469,111 +1418,15 @@
       "subject": "gate-maths",
       "difficulty": "easy",
       "hasError": false
-    },
-    {
-      "id": "q-1777986251850-ba77f",
-      "order": 29,
-      "question": "Let $ n $ be a positive integer. The number of subsets of $ \\{1, 2, \\dots, n\\} $ that contain exactly $ k $ elements and do not contain consecutive integers is:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "$ \\binom{n - k + 1}{k} $",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Incorrect. This is the same as option B but listed separately."
-        },
-        {
-          "letter": "B",
-          "text": "$ \\binom{n - k + 1}{k} $",
-          "isCorrect": true,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Correct. Matches the combinatorial identity."
-        },
-        {
-          "letter": "C",
-          "text": "$ \\binom{n}{k} - \\binom{n - k}{k} $",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Incorrect. This formula does not correctly represent the scenario."
-        },
-        {
-          "letter": "D",
-          "text": "$ 2^n - \\binom{n}{k} $",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect. This formula does not correctly represent the scenario."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "This is a combinatorial identity. The number of $ k $-element subsets of $ \\{1, 2, \\dots, n\\} $ with no two consecutive elements is $ \\binom{n - k + 1}{k} $. The correct answer is B.",
-      "hint": "Use combinatorial identities for subsets without consecutive elements.",
-      "marks": 2,
-      "negativeMark": 0.67,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "gate-maths",
-      "difficulty": "medium",
-      "hasError": false
-    },
-    {
-      "id": "q-1777986251850-a725e",
-      "order": 30,
-      "question": "A fair coin is tossed 10 times. What is the probability that the number of heads is exactly 6, given that the first three tosses are heads?",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "$ \\frac{\\binom{7}{3}}{2^7} $",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Incorrect. This is the correct formula but listed as option A."
-        },
-        {
-          "letter": "B",
-          "text": "$ \\frac{\\binom{7}{3}}{2^{10}} $",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Incorrect. The denominator should be $ 2^7 $ for the remaining tosses."
-        },
-        {
-          "letter": "C",
-          "text": "$ \\frac{\\binom{7}{3}}{2^7} $",
-          "isCorrect": true,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Correct. Matches the conditional probability calculation."
-        },
-        {
-          "letter": "D",
-          "text": "$ \\frac{\\binom{10}{6}}{2^{10}} $",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect. This is the unconditional probability of 6 heads in 10 tosses."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "Given the first 3 tosses are heads, we need exactly 3 heads in the remaining 7 tosses. Probability = $ \\frac{\\binom{7}{3}}{2^7} $. The correct answer is C.",
-      "hint": "Use conditional probability and the binomial distribution for the remaining tosses.",
-      "marks": 2,
-      "negativeMark": 0.67,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "gate-maths",
-      "difficulty": "medium",
-      "hasError": false
     }
   ],
   "publishedBy": "69edeed60cbdb69536343b6b",
   "publishedByName": "Nitesh",
-  "authorRole": "superadmin"
+  "authorRole": "superadmin",
+  "chapters": [
+    "Discrete Mathematics"
+  ],
+  "topics": [
+    "Combinatorics"
+  ]
 }

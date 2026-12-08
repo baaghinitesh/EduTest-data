@@ -12,10 +12,10 @@
   "chapter": "Calculus Geometry",
   "topic": "Determinants Properties",
   "testType": "subject-wise",
-  "duration": 38,
-  "totalMarks": 25,
-  "passingMarks": 10,
-  "totalQuestions": 25,
+  "duration": 32,
+  "totalMarks": 21,
+  "passingMarks": 7,
+  "totalQuestions": 21,
   "targetQuestions": 25,
   "isPublic": true,
   "isPublished": true,
@@ -760,59 +760,8 @@
       "hasError": false
     },
     {
-      "id": "q-1780931101007-69392",
-      "order": 15,
-      "question": "If $\\begin{vmatrix} 1 & x & x^2 \\\\ 1 & y & y^2 \\\\ 1 & z & z^2 \\end{vmatrix} = (x-y)(y-z)(z-x)$, then the value of $\\begin{vmatrix} 1 & 2 & 4 \\\\ 1 & 3 & 9 \\\\ 1 & 4 & 16 \\end{vmatrix}$ is:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "1",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "The value is not 1."
-        },
-        {
-          "letter": "B",
-          "text": "2",
-          "isCorrect": true,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "The value of the determinant is 2."
-        },
-        {
-          "letter": "C",
-          "text": "2",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "The value of the determinant is 2."
-        },
-        {
-          "letter": "D",
-          "text": "4",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "The value is not 4."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "This is a Vandermonde determinant. Given $\\begin{vmatrix} 1 & x & x^2 \\\\ 1 & y & y^2 \\\\ 1 & z & z^2 \\end{vmatrix} = (x-y)(y-z)(z-x)$. For the given determinant $\\begin{vmatrix} 1 & 2 & 4 \\\\ 1 & 3 & 9 \\\\ 1 & 4 & 16 \\end{vmatrix}$, we have $x=2, y=3, z=4$. Substitute these values into the formula: Value = $(2-3)(3-4)(4-2) = (-1)(-1)(2) = 2$.",
-      "hint": "Recognize the pattern of a Vandermonde determinant and apply the given formula.",
-      "marks": 1,
-      "negativeMark": 0,
-      "negativeMarking": false,
-      "imageUrl": "",
-      "subject": "maha11-maths",
-      "difficulty": "hard",
-      "hasError": false
-    },
-    {
       "id": "q-1780931101007-22606",
-      "order": 16,
+      "order": 15,
       "question": "If for a $3 \\times 3$ matrix $A$, $\\det(A) = 5$, then $\\det(2A)$ is:",
       "type": "mcq",
       "options": [
@@ -863,7 +812,7 @@
     },
     {
       "id": "q-1780931101007-c1f9a",
-      "order": 17,
+      "order": 16,
       "question": "**Assertion (A):** The value of the determinant $\\begin{vmatrix} a & b & c \\\\ a+x & b+y & c+z \\\\ x & y & z \\end{vmatrix}$ is zero. **Reason (R):** If a determinant has two identical rows, its value is zero.",
       "type": "mcq",
       "options": [
@@ -914,7 +863,7 @@
     },
     {
       "id": "q-1780931101007-3fa7e",
-      "order": 18,
+      "order": 17,
       "question": "Given that $A, B, C$ are the angles of a triangle, and the determinant $\\begin{vmatrix} \\sin^2 A & \\cot C & 1 \\\\ \\sin^2 B & \\cot A & 1 \\\\ \\sin^2 C & \\cot B & 1 \\end{vmatrix} = 0$. If the triangle is isosceles, which of the following must be true?",
       "type": "mcq",
       "options": [
@@ -964,59 +913,8 @@
       "hasError": false
     },
     {
-      "id": "q-1780931101007-082c9",
-      "order": 19,
-      "question": "If A is a square matrix of order 3 and det(A) = 5, then det(2A) is equal to:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "10",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Incorrect. The scalar multiplication property must be applied with the order of the matrix."
-        },
-        {
-          "letter": "B",
-          "text": "20",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Incorrect. The scalar multiplication property must be applied with the order of the matrix."
-        },
-        {
-          "letter": "C",
-          "text": "40",
-          "isCorrect": true,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Correct. det(2A) = 2^3 * det(A) = 8 * 5 = 40."
-        },
-        {
-          "letter": "D",
-          "text": "40",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect. This is a duplicate option and not the correct choice."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "For a square matrix A of order n, det(kA) = k^n * det(A). Here, n = 3 and k = 2. det(2A) = 2^3 * det(A) = 8 * 5 = 40.",
-      "hint": "Recall the property of determinants for scalar multiplication of a matrix.",
-      "marks": 1,
-      "negativeMark": 0,
-      "negativeMarking": false,
-      "imageUrl": "",
-      "subject": "maha11-maths",
-      "difficulty": "medium",
-      "hasError": false
-    },
-    {
       "id": "q-1780931101007-0366b",
-      "order": 20,
+      "order": 18,
       "question": "The value of the determinant $\\begin{vmatrix} 1 & 2 & 3 \\\\ 4 & 5 & 6 \\\\ 7 & 8 & 9 \\end{vmatrix}$ is:",
       "type": "mcq",
       "options": [
@@ -1066,59 +964,8 @@
       "hasError": false
     },
     {
-      "id": "q-1780931101007-08bc8",
-      "order": 21,
-      "question": "The area of the triangle with vertices (1, 0), (6, 0), and (4, 3) is:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "6 sq. units",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Incorrect. The area is not 6 sq. units."
-        },
-        {
-          "letter": "B",
-          "text": "7.5 sq. units",
-          "isCorrect": true,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Correct. The area is 7.5 sq. units."
-        },
-        {
-          "letter": "C",
-          "text": "7.5 sq. units",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Incorrect. This is a duplicate option and not the correct choice."
-        },
-        {
-          "letter": "D",
-          "text": "9 sq. units",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect. The area is not 9 sq. units."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "Using the formula for the area of a triangle with vertices (x1,y1), (x2,y2), (x3,y3): Area = 1/2 |x1(y2 - y3) + x2(y3 - y1) + x3(y1 - y2)|. Substituting the values: Area = 1/2 |1(0 - 3) + 6(3 - 0) + 4(0 - 0)| = 1/2 |-3 + 18| = 1/2 * 15 = 7.5 sq. units.",
-      "hint": "Use the determinant formula for the area of a triangle.",
-      "marks": 1,
-      "negativeMark": 0,
-      "negativeMarking": false,
-      "imageUrl": "",
-      "subject": "maha11-maths",
-      "difficulty": "easy",
-      "hasError": false
-    },
-    {
       "id": "q-1780931101007-3ab50",
-      "order": 22,
+      "order": 19,
       "question": "If A is a square matrix of order 3 such that det(A) = 4, and B is a matrix obtained from A by performing the operation R2 → R2 + 3R1, then det(B) is:",
       "type": "mcq",
       "options": [
@@ -1169,7 +1016,7 @@
     },
     {
       "id": "q-1780931101007-fb5b4",
-      "order": 23,
+      "order": 20,
       "question": "**Assertion (A):** If A is a square matrix of order n, and k is a scalar, then det(kA) = k^n det(A). **Reason (R):** Each of the n rows (or columns) of the matrix A is multiplied by k to form kA, and each such multiplication by k scales the determinant by k.",
       "type": "mcq",
       "options": [
@@ -1220,7 +1067,7 @@
     },
     {
       "id": "q-1780931101007-4920e",
-      "order": 24,
+      "order": 21,
       "question": "If A is a square matrix, then det($A^T$) is equal to:",
       "type": "mcq",
       "options": [
@@ -1268,57 +1115,12 @@
       "subject": "maha11-maths",
       "difficulty": "easy",
       "hasError": false
-    },
-    {
-      "id": "q-1780931101007-4c4e2",
-      "order": 25,
-      "question": "**Case-Based Question:** A system of linear equations is given by: x + y + z = 6, x - y + z = 2, 3x + 2y - z = 4. What is the value of the determinant D of the coefficient matrix?",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "0",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Incorrect. The determinant is not 0."
-        },
-        {
-          "letter": "B",
-          "text": "8",
-          "isCorrect": true,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Correct. The determinant D is 8."
-        },
-        {
-          "letter": "C",
-          "text": "8",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Incorrect. This is a duplicate option and not the correct choice."
-        },
-        {
-          "letter": "D",
-          "text": "-10",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect. The determinant is not -10."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "The coefficient matrix M is [[1,1,1],[1,-1,1],[3,2,-1]]. Calculating the determinant: D = 1((-1)(-1) - (1)(2)) - 1((1)(-1) - (1)(3)) + 1((1)(2) - (-1)(3)) = 1(1-2) - 1(-1-3) + 1(2+3) = -1 + 4 + 5 = 8.",
-      "hint": "Calculate the determinant of the coefficient matrix using expansion by minors.",
-      "marks": 1,
-      "negativeMark": 0,
-      "negativeMarking": false,
-      "imageUrl": "",
-      "subject": "maha11-maths",
-      "difficulty": "medium",
-      "hasError": false
     }
+  ],
+  "chapters": [
+    "Calculus Geometry"
+  ],
+  "topics": [
+    "Determinants Properties"
   ]
 }

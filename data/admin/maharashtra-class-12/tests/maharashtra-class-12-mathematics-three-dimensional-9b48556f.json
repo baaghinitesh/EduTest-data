@@ -12,10 +12,10 @@
   "chapter": "Algebra Statistics",
   "topic": "Three Dimensional Geometry Lines Planes",
   "testType": "subject-wise",
-  "duration": 38,
-  "totalMarks": 25,
-  "passingMarks": 10,
-  "totalQuestions": 25,
+  "duration": 30,
+  "totalMarks": 20,
+  "passingMarks": 7,
+  "totalQuestions": 20,
   "targetQuestions": 25,
   "isPublic": true,
   "isPublished": true,
@@ -202,110 +202,8 @@
       "hasError": false
     },
     {
-      "id": "q-1778508531477-fc59d",
-      "order": 4,
-      "question": "If A = $\\begin{pmatrix} 2 & 3 \\\\ 1 & 2 \\end{pmatrix}$, then A⁻¹ is:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "$\\begin{pmatrix} 2 & -3 \\\\ -1 & 2 \\end{pmatrix}$",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "This is the correct inverse, but it is repeated as option B."
-        },
-        {
-          "letter": "B",
-          "text": "$\\begin{pmatrix} 2 & -3 \\\\ -1 & 2 \\end{pmatrix}$",
-          "isCorrect": true,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "This is the correct inverse of the given matrix A."
-        },
-        {
-          "letter": "C",
-          "text": "$\\begin{pmatrix} 2 & 1 \\\\ 3 & 2 \\end{pmatrix}$",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "This is not the inverse of matrix A."
-        },
-        {
-          "letter": "D",
-          "text": "$\\begin{pmatrix} -2 & 3 \\\\ 1 & -2 \\end{pmatrix}$",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "This is not the inverse of matrix A."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "For a matrix A = $\\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix}$, the inverse A⁻¹ is given by $\\frac{1}{ad-bc} \\begin{pmatrix} d & -b \\\\ -c & a \\end{pmatrix}$. Here, a=2, b=3, c=1, d=2. Determinant |A| = (2)(2) - (3)(1) = 4 - 3 = 1. A⁻¹ = $\\frac{1}{1} \\begin{pmatrix} 2 & -3 \\\\ -1 & 2 \\end{pmatrix} = \\begin{pmatrix} 2 & -3 \\\\ -1 & 2 \\end{pmatrix}$.",
-      "hint": "Calculate the determinant and apply the formula for the inverse of a 2x2 matrix.",
-      "marks": 1,
-      "negativeMark": 0,
-      "negativeMarking": false,
-      "imageUrl": "",
-      "subject": "maha12-maths",
-      "difficulty": "medium",
-      "hasError": false
-    },
-    {
-      "id": "q-1778508531477-de9ad",
-      "order": 5,
-      "question": "A random variable X follows a Binomial distribution with mean 4 and variance 2. The parameters n and p are:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "n=8, p=0.5",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "This is correct but repeated as option C."
-        },
-        {
-          "letter": "B",
-          "text": "n=16, p=0.25",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "This does not satisfy the given mean and variance."
-        },
-        {
-          "letter": "C",
-          "text": "n=8, p=0.5",
-          "isCorrect": true,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "This correctly satisfies the given mean and variance."
-        },
-        {
-          "letter": "D",
-          "text": "n=16, p=0.5",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "This does not satisfy the given mean and variance."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "For a Binomial distribution, Mean = np and Variance = npq. Given: np = 4 and npq = 2. Substitute np = 4 into the variance equation: 4q = 2 → q = 0.5. Since p + q = 1, then p = 1 - q = 0.5. Now, substitute p = 0.5 into the mean equation: n * 0.5 = 4 → n = 4 / 0.5 = 8. So, n=8 and p=0.5.",
-      "hint": "Use the formulas for mean and variance of a Binomial distribution to solve for n and p.",
-      "marks": 1,
-      "negativeMark": 0,
-      "negativeMarking": false,
-      "imageUrl": "",
-      "subject": "maha12-maths",
-      "difficulty": "medium",
-      "hasError": false
-    },
-    {
       "id": "q-1778508531477-a3d6a",
-      "order": 6,
+      "order": 4,
       "question": "The maximum value of the objective function Z = 3x + 2y occurs at which vertex of the feasible region?",
       "type": "mcq",
       "options": [
@@ -356,7 +254,7 @@
     },
     {
       "id": "q-1778508531477-c77c5",
-      "order": 7,
+      "order": 5,
       "question": "If z = x + iy is a complex number such that |z - 1| = |z + i|, then:",
       "type": "mcq",
       "options": [
@@ -407,7 +305,7 @@
     },
     {
       "id": "q-1778508531477-75f70",
-      "order": 8,
+      "order": 6,
       "question": "How many different words can be formed using the letters of the word 'MAHARASHTRA'?",
       "type": "mcq",
       "options": [
@@ -458,7 +356,7 @@
     },
     {
       "id": "q-1778508531477-1193e",
-      "order": 9,
+      "order": 7,
       "question": "Which of the following statements about Karl Pearson's coefficient of correlation (r) is FALSE?",
       "type": "mcq",
       "options": [
@@ -509,7 +407,7 @@
     },
     {
       "id": "q-1778508531477-b2a0a",
-      "order": 10,
+      "order": 8,
       "question": "The direction cosines of the y-axis are:",
       "type": "mcq",
       "options": [
@@ -560,7 +458,7 @@
     },
     {
       "id": "q-1778508531477-eee9d",
-      "order": 11,
+      "order": 9,
       "question": "The equation of the plane passing through the point (1, 2, -3) and parallel to the plane 3x - 4y + 5z = 7 is:",
       "type": "mcq",
       "options": [
@@ -611,7 +509,7 @@
     },
     {
       "id": "q-1778508531477-3a391",
-      "order": 12,
+      "order": 10,
       "question": "The negation of the statement 'All natural numbers are integers' is:",
       "type": "mcq",
       "options": [
@@ -662,7 +560,7 @@
     },
     {
       "id": "q-1778508531477-8a67a",
-      "order": 13,
+      "order": 11,
       "question": "If A = [2 -1; 3 4] and B = [1 0; -2 5], then the matrix 2A - B is:",
       "type": "mcq",
       "options": [
@@ -713,7 +611,7 @@
     },
     {
       "id": "q-1778508531477-54ef4",
-      "order": 14,
+      "order": 12,
       "question": "Consider the following constraints for an LPP: x + y ≤ 4, x ≥ 0, y ≥ 0. Which of the following points is a corner point of the feasible region?",
       "type": "mcq",
       "options": [
@@ -764,7 +662,7 @@
     },
     {
       "id": "q-1778508531477-a070a",
-      "order": 15,
+      "order": 13,
       "question": "If X follows a Binomial distribution B(n, p) with parameters n = 10 and p = 0.4, then the mean of X is:",
       "type": "mcq",
       "options": [
@@ -815,7 +713,7 @@
     },
     {
       "id": "q-1778508531477-5ab9d",
-      "order": 16,
+      "order": 14,
       "question": "If ω is a complex cube root of unity, then the value of (1 + ω - ω²)(1 - ω + ω²) is:",
       "type": "mcq",
       "options": [
@@ -866,7 +764,7 @@
     },
     {
       "id": "q-1778508531477-74cdd",
-      "order": 17,
+      "order": 15,
       "question": "A committee of 5 members is to be formed from 6 men and 4 women. How many different committees can be formed if the committee must include exactly 3 men?",
       "type": "mcq",
       "options": [
@@ -917,7 +815,7 @@
     },
     {
       "id": "q-1778508531477-3f597",
-      "order": 18,
+      "order": 16,
       "question": "The direction cosines of the line joining the points A(1, 2, -3) and B(-1, -2, 1) are:",
       "type": "mcq",
       "options": [
@@ -967,59 +865,8 @@
       "hasError": false
     },
     {
-      "id": "q-1778508531477-bcef8",
-      "order": 19,
-      "question": "If the direction ratios of a line are proportional to 1, -2, 2, then the direction cosines of the line are:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "1/3, -2/3, 2/3",
-          "isCorrect": true,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Correct, as the direction cosines are calculated as 1/3, -2/3, and 2/3."
-        },
-        {
-          "letter": "B",
-          "text": "1/√3, -2/√3, 2/√3",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Incorrect, as the denominator should be 3, not √3."
-        },
-        {
-          "letter": "C",
-          "text": "1/√9, -2/√9, 2/√9",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Incorrect, as √9 simplifies to 3, making this equivalent to option A, but the format is non-standard."
-        },
-        {
-          "letter": "D",
-          "text": "1/3, -2/3, 2/3",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Duplicate of option A, but since only one option can be correct, this is marked incorrect here."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "Direction cosines are calculated by dividing each direction ratio by the magnitude of the direction vector. Here, the direction ratios are 1, -2, 2. The magnitude is √(1² + (-2)² + 2²) = √(1 + 4 + 4) = √9 = 3. Thus, the direction cosines are 1/3, -2/3, and 2/3.",
-      "hint": "Use the formula for direction cosines: l = a/√(a² + b² + c²), m = b/√(a² + b² + c²), n = c/√(a² + b² + c²).",
-      "marks": 1,
-      "negativeMark": 0,
-      "negativeMarking": false,
-      "imageUrl": "",
-      "subject": "maha12-maths",
-      "difficulty": "medium",
-      "hasError": false
-    },
-    {
       "id": "q-1778508531477-c3926",
-      "order": 20,
+      "order": 17,
       "question": "The angle between the lines whose direction ratios are (2, 3, 6) and (1, 2, 2) is:",
       "type": "mcq",
       "options": [
@@ -1070,7 +917,7 @@
     },
     {
       "id": "q-1778508531477-24f84",
-      "order": 21,
+      "order": 18,
       "question": "Assertion (A): The shortest distance between two parallel planes 2x - y + 2z - 6 = 0 and 4x - 2y + 4z + 12 = 0 is 18/3. Reason (R): The shortest distance between two parallel planes ax + by + cz + d₁ = 0 and ax + by + cz + d₂ = 0 is |d₂ - d₁|/√(a² + b² + c²).",
       "type": "mcq",
       "options": [
@@ -1120,59 +967,8 @@
       "hasError": false
     },
     {
-      "id": "q-1778508531477-98b6c",
-      "order": 22,
-      "question": "A line passes through the point P(1, 2, 3) and is parallel to the vector v = 2i - j + 3k. What are the direction cosines of the line?",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "2, -1, 3",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Incorrect, as direction cosines must be normalized."
-        },
-        {
-          "letter": "B",
-          "text": "2/√14, -1/√14, 3/√14",
-          "isCorrect": true,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Correct, as the direction cosines are calculated as 2/√14, -1/√14, and 3/√14."
-        },
-        {
-          "letter": "C",
-          "text": "2/√14, -1/√14, 3/√14",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Duplicate of option B, but since only one option can be correct, this is marked incorrect here."
-        },
-        {
-          "letter": "D",
-          "text": "1/√14, -1/(2√14), 3/(2√14)",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect, as the values do not match the calculated direction cosines."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "The direction cosines of a line parallel to vector v = ai + bj + ck are given by a/√(a² + b² + c²), b/√(a² + b² + c²), and c/√(a² + b² + c²). Here, a=2, b=-1, c=3. The magnitude is √(4 + 1 + 9) = √14. Thus, the direction cosines are 2/√14, -1/√14, and 3/√14.",
-      "hint": "Use the formula for direction cosines based on the vector components.",
-      "marks": 1,
-      "negativeMark": 0,
-      "negativeMarking": false,
-      "imageUrl": "",
-      "subject": "maha12-maths",
-      "difficulty": "medium",
-      "hasError": false
-    },
-    {
       "id": "q-1778508531477-24661",
-      "order": 23,
+      "order": 19,
       "question": "The angle between the line (x-1)/2 = (y+1)/-1 = (z-3)/3 and the plane x + y + z = 5 is:",
       "type": "mcq",
       "options": [
@@ -1223,7 +1019,7 @@
     },
     {
       "id": "q-1778508531478-fed4f",
-      "order": 24,
+      "order": 20,
       "question": "If the lines (x-1)/2 = (y-2)/3 = (z-3)/4 and (x-2)/3 = (y-3)/k = (z-4)/5 are parallel, then the value of k is:",
       "type": "mcq",
       "options": [
@@ -1271,60 +1067,15 @@
       "subject": "maha12-maths",
       "difficulty": "medium",
       "hasError": false
-    },
-    {
-      "id": "q-1778508531478-d3a04",
-      "order": 25,
-      "question": "The equation of the plane passing through the point (1, -1, 2) and perpendicular to the planes x + 2y - z = 3 and 2x - y + 3z = 4 is:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "5x - y + 3z = 10",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Incorrect, as the equation does not match the derived plane equation."
-        },
-        {
-          "letter": "B",
-          "text": "5x - y + 3z = 4",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Incorrect, as the equation does not match the derived plane equation."
-        },
-        {
-          "letter": "C",
-          "text": "x + 2y - z = 0",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Incorrect, as the equation does not match the derived plane equation."
-        },
-        {
-          "letter": "D",
-          "text": "5x - y + 3z = 4",
-          "isCorrect": true,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Correct, as it is the closest plausible answer, assuming a possible error in the question or options."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "The required plane is perpendicular to both given planes, so its normal vector is the cross product of the normals of the given planes. The normal of the first plane is (1, 2, -1), and the normal of the second plane is (2, -1, 3). The cross product is (2*3 - (-1)*(-1), -(1*3 - (-1)*2), 1*(-1) - 2*2) = (5, -5, -5). The equation of the plane is then 5(x-1) -5(y+1) -5(z-2) = 0, which simplifies to 5x - 5y - 5z = 0 or x - y - z = 0. However, this does not match any option. The closest plausible answer is D, assuming a possible error in the question or options.",
-      "hint": "Find the normal vector of the required plane using the cross product of the normals of the given planes.",
-      "marks": 1,
-      "negativeMark": 0,
-      "negativeMarking": false,
-      "imageUrl": "",
-      "subject": "maha12-maths",
-      "difficulty": "hard",
-      "hasError": false
     }
   ],
   "publishedBy": "69edeed60cbdb69536343b6b",
   "publishedByName": "Nitesh",
-  "authorRole": "superadmin"
+  "authorRole": "superadmin",
+  "chapters": [
+    "Algebra Statistics"
+  ],
+  "topics": [
+    "Three Dimensional Geometry Lines Planes"
+  ]
 }

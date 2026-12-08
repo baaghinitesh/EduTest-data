@@ -12,10 +12,10 @@
   "chapter": "Calculus",
   "topic": "Matrices Types Operations Inverse",
   "testType": "subject-wise",
-  "duration": 60,
-  "totalMarks": 40,
-  "passingMarks": 16,
-  "totalQuestions": 40,
+  "duration": 50,
+  "totalMarks": 33,
+  "passingMarks": 12,
+  "totalQuestions": 33,
   "targetQuestions": 40,
   "isPublic": true,
   "isPublished": true,
@@ -710,110 +710,8 @@
       "hasError": false
     },
     {
-      "id": "q-1783156479939-9bb5c",
-      "order": 14,
-      "question": "If matrix A is given by A = [1 2; 3 4], what is the value of A²?",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "[7 10; 15 22]",
-          "isCorrect": true,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Correct calculation of A²."
-        },
-        {
-          "letter": "B",
-          "text": "[5 6; 9 10]",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Incorrect calculation of matrix multiplication."
-        },
-        {
-          "letter": "C",
-          "text": "[7 10; 15 22]",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Same as option A, but marked incorrect in the original text (likely a typo)."
-        },
-        {
-          "letter": "D",
-          "text": "[7 15; 10 22]",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect arrangement of elements in the resulting matrix."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "The square of a matrix is found by multiplying the matrix by itself. A² = A · A = [1 2; 3 4] · [1 2; 3 4]. First row, first column: 1·1 + 2·3 = 7, first row, second column: 1·2 + 2·4 = 10, second row, first column: 3·1 + 4·3 = 15, second row, second column: 3·2 + 4·4 = 22. So, A² = [7 10; 15 22].",
-      "hint": "Multiply the matrix by itself using matrix multiplication rules.",
-      "marks": 1,
-      "negativeMark": 0,
-      "negativeMarking": false,
-      "imageUrl": "",
-      "subject": "maha12-maths",
-      "difficulty": "medium",
-      "hasError": false
-    },
-    {
-      "id": "q-1783156479939-2720d",
-      "order": 15,
-      "question": "What is the inverse of the matrix A = [2 3; 1 2]?",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "[2 -3; -1 2]",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Correct inverse, but marked incorrect in the original text (likely a typo)."
-        },
-        {
-          "letter": "B",
-          "text": "[2 -3; -1 2]",
-          "isCorrect": true,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Correct calculation of the inverse matrix."
-        },
-        {
-          "letter": "C",
-          "text": "[-2 3; 1 -2]",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Incorrect signs in the inverse matrix."
-        },
-        {
-          "letter": "D",
-          "text": "[2 3; -1 -2]",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect arrangement and signs in the inverse matrix."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "For a 2×2 matrix A = [a b; c d], the inverse is (1/(ad - bc)) · [d -b; -c a]. Here, determinant = 2·2 - 3·1 = 1. So, A⁻¹ = [2 -3; -1 2].",
-      "hint": "Use the formula for the inverse of a 2×2 matrix.",
-      "marks": 1,
-      "negativeMark": 0,
-      "negativeMarking": false,
-      "imageUrl": "",
-      "subject": "maha12-maths",
-      "difficulty": "medium",
-      "hasError": false
-    },
-    {
       "id": "q-1783156479939-41c21",
-      "order": 16,
+      "order": 14,
       "question": "If A is a square matrix such that A² = A, what is A called?",
       "type": "mcq",
       "options": [
@@ -864,7 +762,7 @@
     },
     {
       "id": "q-1783156479939-45587",
-      "order": 17,
+      "order": 15,
       "question": "Assertion (A): If A is a singular matrix, then A⁻¹ does not exist. Reason (R): A matrix is singular if its determinant is zero.",
       "type": "mcq",
       "options": [
@@ -915,7 +813,7 @@
     },
     {
       "id": "q-1783156479939-d727e",
-      "order": 18,
+      "order": 16,
       "question": "If A = [0 1; -1 0], what is A⁴ equal to?",
       "type": "mcq",
       "options": [
@@ -966,7 +864,7 @@
     },
     {
       "id": "q-1783156479939-c09e2",
-      "order": 19,
+      "order": 17,
       "question": "A company produces two products P and Q with cost matrix C = [100 150; 200 250] and production matrix N = [5; 10]. What is the total cost matrix?",
       "type": "mcq",
       "options": [
@@ -1017,7 +915,7 @@
     },
     {
       "id": "q-1783156479939-0e43a",
-      "order": 20,
+      "order": 18,
       "question": "What is the trace of a square matrix A = [a₁₁ a₁₂; a₂₁ a₂₂]?",
       "type": "mcq",
       "options": [
@@ -1067,161 +965,8 @@
       "hasError": false
     },
     {
-      "id": "q-1783156479939-8696a",
-      "order": 21,
-      "question": "If A = [1 2; 3 4] and B = [0 1; 1 0], what is AB?",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "[2 1; 4 3]",
-          "isCorrect": true,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Correct multiplication result."
-        },
-        {
-          "letter": "B",
-          "text": "[2 1; 4 3]",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Same as option A, but marked incorrect in the original text (likely a typo)."
-        },
-        {
-          "letter": "C",
-          "text": "[1 2; 3 4]",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Incorrect multiplication result."
-        },
-        {
-          "letter": "D",
-          "text": "[0 1; 1 0]",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect multiplication result."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "Compute AB = [1 2; 3 4] · [0 1; 1 0] = [1·0 + 2·1 1·1 + 2·0; 3·0 + 4·1 3·1 + 4·0] = [2 1; 4 3].",
-      "hint": "Multiply the matrices using the standard matrix multiplication method.",
-      "marks": 1,
-      "negativeMark": 0,
-      "negativeMarking": false,
-      "imageUrl": "",
-      "subject": "maha12-maths",
-      "difficulty": "medium",
-      "hasError": false
-    },
-    {
-      "id": "q-1783156479939-3225b",
-      "order": 22,
-      "question": "What is the determinant of the matrix A = [3 8; 4 6]?",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "-14",
-          "isCorrect": true,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Correct calculation of the determinant."
-        },
-        {
-          "letter": "B",
-          "text": "-14",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Same as option A, but marked incorrect in the original text (likely a typo)."
-        },
-        {
-          "letter": "C",
-          "text": "14",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Incorrect sign in the determinant."
-        },
-        {
-          "letter": "D",
-          "text": "50",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect calculation of the determinant."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "The determinant of a 2×2 matrix [a b; c d] is ad - bc. Here, determinant = 3·6 - 8·4 = 18 - 32 = -14.",
-      "hint": "Use the formula for the determinant of a 2×2 matrix.",
-      "marks": 1,
-      "negativeMark": 0,
-      "negativeMarking": false,
-      "imageUrl": "",
-      "subject": "maha12-maths",
-      "difficulty": "easy",
-      "hasError": false
-    },
-    {
-      "id": "q-1783156479939-3f784",
-      "order": 23,
-      "question": "If A = [1 0; 0 1] and B = [2 3; 4 5], what is A + B?",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "[3 3; 4 6]",
-          "isCorrect": true,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Correct addition result."
-        },
-        {
-          "letter": "B",
-          "text": "[1 3; 4 5]",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Incorrect addition result."
-        },
-        {
-          "letter": "C",
-          "text": "[3 3; 4 6]",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Same as option A, but marked incorrect in the original text (likely a typo)."
-        },
-        {
-          "letter": "D",
-          "text": "[2 3; 4 5]",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect addition result."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "The sum of two matrices is obtained by adding corresponding elements: A + B = [1+2 0+3; 0+4 1+5] = [3 3; 4 6].",
-      "hint": "Add the matrices element-wise.",
-      "marks": 1,
-      "negativeMark": 0,
-      "negativeMarking": false,
-      "imageUrl": "",
-      "subject": "maha12-maths",
-      "difficulty": "easy",
-      "hasError": false
-    },
-    {
       "id": "q-1783156479939-add6e",
-      "order": 24,
+      "order": 19,
       "question": "If $y = \\sin(\\log x)$, then $\\frac{dy}{dx}$ is:",
       "type": "mcq",
       "options": [
@@ -1271,59 +1016,8 @@
       "hasError": false
     },
     {
-      "id": "q-1783156479939-64ee9",
-      "order": 25,
-      "question": "If `y = sin(log x)`, then `dy/dx` is:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "`cos(log x) / x`",
-          "isCorrect": true,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Correct. The derivative of sin(log x) is cos(log x) multiplied by the derivative of log x, which is 1/x."
-        },
-        {
-          "letter": "B",
-          "text": "`-cos(log x) / x`",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Incorrect. The negative sign is not present in the derivative of sin(log x)."
-        },
-        {
-          "letter": "C",
-          "text": "`x cos(log x)`",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Incorrect. The derivative does not include multiplication by x."
-        },
-        {
-          "letter": "D",
-          "text": "`cos x / log x`",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect. The argument of the cosine function is log x, not x."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "Given `y = sin(log x)`. Using the chain rule, differentiate with respect to x: dy/dx = cos(log x) * (1/x) = cos(log x)/x.",
-      "hint": "Apply the chain rule for differentiation: d/dx [sin(u)] = cos(u) * du/dx, where u = log x.",
-      "marks": 1,
-      "negativeMark": 0,
-      "negativeMarking": false,
-      "imageUrl": "",
-      "subject": "maha12-maths",
-      "difficulty": "easy",
-      "hasError": false
-    },
-    {
       "id": "q-1783156479939-7e295",
-      "order": 26,
+      "order": 20,
       "question": "If `y = log(cosec x - cot x)`, then `dy/dx` is:",
       "type": "mcq",
       "options": [
@@ -1374,7 +1068,7 @@
     },
     {
       "id": "q-1783156479939-e874b",
-      "order": 27,
+      "order": 21,
       "question": "The integral of `∫ (e^x (x+1)) / (x * e^x)^2 dx` is:",
       "type": "mcq",
       "options": [
@@ -1425,7 +1119,7 @@
     },
     {
       "id": "q-1783156479939-b6b53",
-      "order": 28,
+      "order": 22,
       "question": "The order and degree of the differential equation `(d^2y/dx^2)^3 + (dy/dx)^2 + sin(dy/dx) + 1 = 0` are:",
       "type": "mcq",
       "options": [
@@ -1476,7 +1170,7 @@
     },
     {
       "id": "q-1783156479939-15db1",
-      "order": 29,
+      "order": 23,
       "question": "The slope of the tangent to the curve `y = x^3 - x + 1` at the point whose x-coordinate is 2 is:",
       "type": "mcq",
       "options": [
@@ -1527,7 +1221,7 @@
     },
     {
       "id": "q-1783156479939-cd1b5",
-      "order": 30,
+      "order": 24,
       "question": "If `x = a(θ + sinθ)` and `y = a(1 - cosθ)`, then `dy/dx` at `θ = π/2` is:",
       "type": "mcq",
       "options": [
@@ -1578,7 +1272,7 @@
     },
     {
       "id": "q-1783156479939-718e5",
-      "order": 31,
+      "order": 25,
       "question": "`∫ (x * e^x) / (1 + x)^2 dx` is equal to:",
       "type": "mcq",
       "options": [
@@ -1629,7 +1323,7 @@
     },
     {
       "id": "q-1783156479939-4beef",
-      "order": 32,
+      "order": 26,
       "question": "The value of `∫[0, π/2] log(tan x) dx` is:",
       "type": "mcq",
       "options": [
@@ -1680,7 +1374,7 @@
     },
     {
       "id": "q-1783156479939-95534",
-      "order": 33,
+      "order": 27,
       "question": "The area (in square units) bounded by the curve `y = x^2`, the x-axis, and the lines `x = 1` and `x = 3` is:",
       "type": "mcq",
       "options": [
@@ -1731,7 +1425,7 @@
     },
     {
       "id": "q-1783156479939-88619",
-      "order": 34,
+      "order": 28,
       "question": "A particle moves along the curve `y = (2/3)x^3 + 1`. The points on the curve at which the y-coordinate is changing twice as fast as the x-coordinate are:",
       "type": "mcq",
       "options": [
@@ -1781,59 +1475,8 @@
       "hasError": false
     },
     {
-      "id": "q-1783156479939-ed8e7",
-      "order": 35,
-      "question": "If `y = log(sec x + tan x)`, then `dy/dx` is:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "`sec x tan x`",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "This is the derivative of `sec x`, not the given function."
-        },
-        {
-          "letter": "B",
-          "text": "`tan x`",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "This is incorrect as it does not match the derived result."
-        },
-        {
-          "letter": "C",
-          "text": "`sec x`",
-          "isCorrect": true,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Correct. The derivative simplifies to `sec x`."
-        },
-        {
-          "letter": "D",
-          "text": "`cosec x`",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "This is unrelated to the derivative of the given function."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "Given `y = log(sec x + tan x)`, using the chain rule, `d/dx (log f(x)) = (1/f(x)) * f'(x)`. Here, `f(x) = sec x + tan x`, so `f'(x) = sec x tan x + sec^2 x`. Simplifying, `dy/dx = sec x`.",
-      "hint": "Use the chain rule for differentiation of logarithmic functions.",
-      "marks": 1,
-      "negativeMark": 0,
-      "negativeMarking": false,
-      "imageUrl": "",
-      "subject": "maha12-maths",
-      "difficulty": "easy",
-      "hasError": false
-    },
-    {
       "id": "q-1783156479939-93732",
-      "order": 36,
+      "order": 29,
       "question": "The integral of `∫ (x^2 * e^(x^3)) dx` is:",
       "type": "mcq",
       "options": [
@@ -1884,7 +1527,7 @@
     },
     {
       "id": "q-1783156479939-fbaa0",
-      "order": 37,
+      "order": 30,
       "question": "The function `f(x) = |x-2|` is not differentiable at `x = 2` because:",
       "type": "mcq",
       "options": [
@@ -1935,7 +1578,7 @@
     },
     {
       "id": "q-1783156479939-5624f",
-      "order": 38,
+      "order": 31,
       "question": "The value of `∫[0, π/2] (sin^3 x / (sin^3 x + cos^3 x)) dx` is:",
       "type": "mcq",
       "options": [
@@ -1986,7 +1629,7 @@
     },
     {
       "id": "q-1783156479939-e14ca",
-      "order": 39,
+      "order": 32,
       "question": "The general solution of the differential equation `dy/dx + (y/x) = x` is:",
       "type": "mcq",
       "options": [
@@ -2037,7 +1680,7 @@
     },
     {
       "id": "q-1783156479939-45cd1",
-      "order": 40,
+      "order": 33,
       "question": "Evaluate `∫ (e^x * (1 + x)) / (cos^2(x * e^x)) dx`.",
       "type": "mcq",
       "options": [
@@ -2089,5 +1732,11 @@
   ],
   "publishedBy": "69edeed60cbdb69536343b6b",
   "publishedByName": "Nitesh",
-  "authorRole": "superadmin"
+  "authorRole": "superadmin",
+  "chapters": [
+    "Calculus"
+  ],
+  "topics": [
+    "Matrices Types Operations Inverse"
+  ]
 }

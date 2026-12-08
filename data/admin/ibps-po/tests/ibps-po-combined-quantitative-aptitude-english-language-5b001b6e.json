@@ -14,10 +14,10 @@
   "chapter": "Multiple Chapters",
   "topic": "Combined",
   "testType": "subject-wise",
-  "duration": 90,
-  "totalMarks": 75,
-  "passingMarks": 30,
-  "totalQuestions": 75,
+  "duration": 82,
+  "totalMarks": 68,
+  "passingMarks": 24,
+  "totalQuestions": 68,
   "targetQuestions": 75,
   "isPublic": true,
   "isPublished": true,
@@ -100,161 +100,8 @@
       "hasError": false
     },
     {
-      "id": "q-1785403152807-b7d67",
-      "order": 2,
-      "question": "How many different words can be formed by arranging the letters of the word 'MATHEMATICS'?",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "11!",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Does not account for repeated letters"
-        },
-        {
-          "letter": "B",
-          "text": "11! / (2! * 2! * 2!)",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Identical to correct option, but not marked as correct"
-        },
-        {
-          "letter": "C",
-          "text": "11! / (2! * 2! * 2!)",
-          "isCorrect": true,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Correctly accounts for repeated letters"
-        },
-        {
-          "letter": "D",
-          "text": "11! / (2! * 2!)",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Does not account for all repeated letters"
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "The word 'MATHEMATICS' has 11 letters. 'M' appears 2 times. 'A' appears 2 times. 'T' appears 2 times. All other letters (H, E, I, C, S) appear 1 time. The number of distinct arrangements of n objects where p objects are of one kind, q objects are of another kind, and r objects are of a third kind, and so on, is given by n! / (p! * q! * r! ...). So, the number of different words = 11! / (2! * 2! * 2!)",
-      "hint": "",
-      "marks": 1,
-      "negativeMark": 0.25,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "bank-quant",
-      "difficulty": "medium",
-      "hasError": false
-    },
-    {
-      "id": "q-1785403152807-3d1e4",
-      "order": 3,
-      "question": "In how many ways can a committee of 3 men and 2 women be formed from a group of 7 men and 5 women?",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "350",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Not the correct option, although the value is correct"
-        },
-        {
-          "letter": "B",
-          "text": "35",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Number of ways to select men, but does not account for women"
-        },
-        {
-          "letter": "C",
-          "text": "10",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Number of ways to select women, but does not account for men"
-        },
-        {
-          "letter": "D",
-          "text": "350",
-          "isCorrect": true,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Correct total number of ways to form the committee"
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "Number of ways to select 3 men from 7 men = C(7, 3) = 35. Number of ways to select 2 women from 5 women = C(5, 2) = 10. Total ways = C(7, 3) * C(5, 2) = 35 * 10 = 350.",
-      "hint": "",
-      "marks": 1,
-      "negativeMark": 0.25,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "bank-quant",
-      "difficulty": "medium",
-      "hasError": false
-    },
-    {
-      "id": "q-1785403152807-348a8",
-      "order": 4,
-      "question": "How many different arrangements can be made from the letters of the word 'CORPORATION' such that all vowels always come together?",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "50400",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Not the correct option, although the value is correct"
-        },
-        {
-          "letter": "B",
-          "text": "50400",
-          "isCorrect": true,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Correct total number of arrangements"
-        },
-        {
-          "letter": "C",
-          "text": "80640",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Incorrect total number of arrangements"
-        },
-        {
-          "letter": "D",
-          "text": "40320",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect total number of arrangements"
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "Treat all vowels as a single block. Number of ways to arrange 7 units = 7! / 2!. Number of ways to arrange vowels within the block = 5! / 3!. Total arrangements = (7! / 2!) * (5! / 3!) = 50400.",
-      "hint": "",
-      "marks": 1,
-      "negativeMark": 0.25,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "bank-quant",
-      "difficulty": "medium",
-      "hasError": false
-    },
-    {
       "id": "q-1785403152807-373ca",
-      "order": 5,
+      "order": 2,
       "question": "A group consists of 5 boys and 4 girls. In how many ways can a committee of 4 members be selected if there must be at least 2 girls?",
       "type": "mcq",
       "options": [
@@ -304,59 +151,8 @@
       "hasError": false
     },
     {
-      "id": "q-1785403152807-3e9c8",
-      "order": 6,
-      "question": "How many 4-digit numbers can be formed using the digits 0, 1, 2, 3, 4, 5, 6 such that the number is even and no digit is repeated?",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "360",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Incorrect total number of ways"
-        },
-        {
-          "letter": "B",
-          "text": "420",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Not the correct option, although the value is correct"
-        },
-        {
-          "letter": "C",
-          "text": "720",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Incorrect total number of ways"
-        },
-        {
-          "letter": "D",
-          "text": "420",
-          "isCorrect": true,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Correct total number of 4-digit even numbers without repetition"
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "For Case 1 (last digit is 0), number of ways = 6 * 5 * 4 * 1 = 120. For Case 2 (last digit is 2, 4, or 6), number of ways = 3 * 5 * 5 * 4 = 300. Total number of ways = 120 + 300 = 420.",
-      "hint": "",
-      "marks": 1,
-      "negativeMark": 0.25,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "bank-quant",
-      "difficulty": "medium",
-      "hasError": false
-    },
-    {
       "id": "q-1785403152807-f5027",
-      "order": 7,
+      "order": 3,
       "question": "A committee of 5 is to be formed from 6 men and 4 women. In how many ways can this be done if the committee must include at least 3 men?",
       "type": "mcq",
       "options": [
@@ -407,7 +203,7 @@
     },
     {
       "id": "q-1785403152807-0dcce",
-      "order": 8,
+      "order": 4,
       "question": "How many 4-digit numbers can be formed using the digits 1, 2, 3, 4, 5, 6, 7, 8 and 9 without repetition such that the number is divisible by 5?",
       "type": "mcq",
       "options": [
@@ -458,7 +254,7 @@
     },
     {
       "id": "q-1785403152807-fd257",
-      "order": 9,
+      "order": 5,
       "question": "In how many ways can 5 boys and 4 girls be seated in a row so that all the girls sit together?",
       "type": "mcq",
       "options": [
@@ -509,7 +305,7 @@
     },
     {
       "id": "q-1785403152807-c459a",
-      "order": 10,
+      "order": 6,
       "question": "A password consists of 3 letters followed by 3 digits. If repetitions are allowed, how many different passwords can be created?",
       "type": "mcq",
       "options": [
@@ -560,7 +356,7 @@
     },
     {
       "id": "q-1785403152807-5c0f4",
-      "order": 11,
+      "order": 7,
       "question": "Find the number of ways to arrange the letters in the word \"MISSISSIPPI\" such that all the S's are together.",
       "type": "mcq",
       "options": [
@@ -611,7 +407,7 @@
     },
     {
       "id": "q-1785403152807-2c076",
-      "order": 12,
+      "order": 8,
       "question": "A committee of 5 people is to be formed from 6 men and 4 women. In how many ways can this be done if the committee must include at least 3 men?",
       "type": "mcq",
       "options": [
@@ -662,7 +458,7 @@
     },
     {
       "id": "q-1785403152807-53b9c",
-      "order": 13,
+      "order": 9,
       "question": "How many 5-digit numbers can be formed using the digits 0, 1, 2, 3, 4, 5, 6, 7, 8, 9 without repetition such that the number is divisible by 4?",
       "type": "mcq",
       "options": [
@@ -712,59 +508,8 @@
       "hasError": false
     },
     {
-      "id": "q-1785403152807-7863c",
-      "order": 14,
-      "question": "In how many ways can 6 different books be distributed among 3 students such that each student gets at least one book?",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "540",
-          "isCorrect": true,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "The correct calculation is: 3⁶ - 3 × 2⁶ + 3 × 1⁶ = 729 - 192 + 3 = 540."
-        },
-        {
-          "letter": "B",
-          "text": "540",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "The correct calculation is: 3⁶ - 3 × 2⁶ + 3 × 1⁶ = 729 - 192 + 3 = 540."
-        },
-        {
-          "letter": "C",
-          "text": "600",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "This option is incorrect because it does not match the correct calculation of 3⁶ - 3 × 2⁶ + 3 × 1⁶."
-        },
-        {
-          "letter": "D",
-          "text": "729",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "This option is incorrect because it does not account for the principle of inclusion-exclusion."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "This is a problem of distributing distinct objects into distinct groups with no group empty. The formula is 3⁶ - 3 × 2⁶ + 3 × 1⁶ = 729 - 192 + 3 = 540 (using the principle of inclusion-exclusion).",
-      "hint": "",
-      "marks": 1,
-      "negativeMark": 0.25,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "bank-quant",
-      "difficulty": "medium",
-      "hasError": false
-    },
-    {
       "id": "q-1785403152807-dc84b",
-      "order": 15,
+      "order": 10,
       "question": "A team of 4 members is to be selected from 5 men and 6 women. In how many ways can the team be selected if it must include at least one woman?",
       "type": "mcq",
       "options": [
@@ -815,7 +560,7 @@
     },
     {
       "id": "q-1785403152807-76a72",
-      "order": 16,
+      "order": 11,
       "question": "How many 3-digit even numbers can be formed using the digits 1, 2, 3, 4, 5, 6, 7, 8 and 9 without repetition?",
       "type": "mcq",
       "options": [
@@ -866,7 +611,7 @@
     },
     {
       "id": "q-1785403152807-0738f",
-      "order": 17,
+      "order": 12,
       "question": "In a group of 10 people, 5 are engineers and 5 are doctors. In how many ways can a committee of 4 people be formed such that it has at least one engineer and at least one doctor?",
       "type": "mcq",
       "options": [
@@ -917,7 +662,7 @@
     },
     {
       "id": "q-1785403152807-00465",
-      "order": 18,
+      "order": 13,
       "question": "How many different words can be formed by arranging the letters of the word \"LEADER\" such that the two 'E's are always together?",
       "type": "mcq",
       "options": [
@@ -968,7 +713,7 @@
     },
     {
       "id": "q-1785403152807-e0fa6",
-      "order": 19,
+      "order": 14,
       "question": "In how many ways can 5 men and 3 women be seated in a row such that no two women sit together?",
       "type": "mcq",
       "options": [
@@ -1018,110 +763,8 @@
       "hasError": false
     },
     {
-      "id": "q-1785403152807-a6217",
-      "order": 20,
-      "question": "How many 4-digit numbers can be formed using the digits 1, 2, 3, 4, 5, 6, 7, 8, and 9 without repetition such that the number is divisible by 5?",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "336",
-          "isCorrect": true,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "This is correct as it accounts for fixing the last digit as 5 and permuting the first three digits."
-        },
-        {
-          "letter": "B",
-          "text": "504",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "This is incorrect as it overcounts the permutations."
-        },
-        {
-          "letter": "C",
-          "text": "168",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "This is incorrect as it undercounts the permutations."
-        },
-        {
-          "letter": "D",
-          "text": "252",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "This is incorrect as it does not account for all possible permutations."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "A number is divisible by 5 if its last digit is either 0 or 5. Since 0 is not in the given digits, the last digit must be 5. Now, we need to form a 4-digit number where the last digit is fixed as 5. The first three digits can be any of the remaining 8 digits (1,2,3,4,6,7,8,9) without repetition. The number of ways to choose the first three digits is 8 × 7 × 6 = 336.",
-      "hint": "Fix the last digit as 5 and calculate the permutations for the first three digits.",
-      "marks": 1,
-      "negativeMark": 0.25,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "bank-quant",
-      "difficulty": "easy",
-      "hasError": false
-    },
-    {
-      "id": "q-1785403152807-2895c",
-      "order": 21,
-      "question": "In how many ways can 6 different books be distributed among 3 students such that each student gets at least one book?",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "540",
-          "isCorrect": true,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "This is correct as it accounts for partitioning the books into 3 non-empty subsets and then distributing them among the students."
-        },
-        {
-          "letter": "B",
-          "text": "216",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "This is incorrect as it does not account for the partitioning of books into non-empty subsets."
-        },
-        {
-          "letter": "C",
-          "text": "720",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "This is incorrect as it overcounts the distributions."
-        },
-        {
-          "letter": "D",
-          "text": "120",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "This is incorrect as it undercounts the distributions."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "This is a problem of distributing distinct objects into distinct groups with no group left empty. The number of ways to distribute 6 distinct books among 3 students such that each student gets at least one book is given by the Stirling numbers of the second kind multiplied by the factorial of the number of groups. The formula is S(6,3) × 3! where S(6,3) is the Stirling number for partitioning 6 objects into 3 non-empty subsets. S(6,3) = 90. Therefore, the total number of ways is 90 × 6 = 540.",
-      "hint": "Use the concept of Stirling numbers of the second kind for partitioning distinct objects into non-empty subsets.",
-      "marks": 1,
-      "negativeMark": 0.25,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "bank-quant",
-      "difficulty": "hard",
-      "hasError": false
-    },
-    {
       "id": "q-1785403152807-dbffe",
-      "order": 22,
+      "order": 15,
       "question": "How many ways can 5 prizes be distributed among 4 students if each student can receive any number of prizes?",
       "type": "mcq",
       "options": [
@@ -1172,7 +815,7 @@
     },
     {
       "id": "q-1785403152807-56983",
-      "order": 23,
+      "order": 16,
       "question": "In how many ways can a committee of 5 members be formed from 6 men and 4 women such that the committee has at least 2 women?",
       "type": "mcq",
       "options": [
@@ -1223,7 +866,7 @@
     },
     {
       "id": "q-1785403152807-1d312",
-      "order": 24,
+      "order": 17,
       "question": "How many 3-digit numbers can be formed using the digits 0, 1, 2, 3, 4, 5, 6, 7, 8, and 9 without repetition such that the number is divisible by 3?",
       "type": "mcq",
       "options": [
@@ -1274,7 +917,7 @@
     },
     {
       "id": "q-1785403152807-96c2a",
-      "order": 25,
+      "order": 18,
       "question": "In how many ways can 7 people be seated around a circular table if two particular people must always sit together?",
       "type": "mcq",
       "options": [
@@ -1325,7 +968,7 @@
     },
     {
       "id": "q-1785403577236-b28f7",
-      "order": 26,
+      "order": 19,
       "question": "What is the most appropriate word to fill in the blank in the sentence: 'The government has introduced new policies to ______ economic growth and create more job opportunities for the youth.'?",
       "type": "mcq",
       "options": [
@@ -1376,7 +1019,7 @@
     },
     {
       "id": "q-1785403577236-b0e7b",
-      "order": 27,
+      "order": 20,
       "question": "Which word best describes the team's attitude in the sentence: 'Despite facing numerous challenges, the team remained ______ in their pursuit of excellence, ultimately achieving their ambitious goals.'?",
       "type": "mcq",
       "options": [
@@ -1427,7 +1070,7 @@
     },
     {
       "id": "q-1785403577236-5163b",
-      "order": 28,
+      "order": 21,
       "question": "What word best fits the blank in the sentence: 'The CEO's ______ remarks during the press conference were widely criticized for their lack of empathy towards the struggling employees.'?",
       "type": "mcq",
       "options": [
@@ -1478,7 +1121,7 @@
     },
     {
       "id": "q-1785403577236-ba188",
-      "order": 29,
+      "order": 22,
       "question": "Which word best completes the sentence: 'The ancient ruins were so well-preserved that they offered a fascinating ______ into the lives of people who lived centuries ago.'?",
       "type": "mcq",
       "options": [
@@ -1529,7 +1172,7 @@
     },
     {
       "id": "q-1785403577236-a2029",
-      "order": 30,
+      "order": 23,
       "question": "What is the correct word to fill the blank in the sentence: 'The new drug has shown promising results in clinical trials, offering a ______ of hope for patients suffering from the rare disease.'?",
       "type": "mcq",
       "options": [
@@ -1580,7 +1223,7 @@
     },
     {
       "id": "q-1785403577236-2ffd7",
-      "order": 31,
+      "order": 24,
       "question": "Which word best fits the blank in the sentence: 'The politician's speech was a masterful ______ of rhetoric, carefully crafted to appeal to a wide range of voters without committing to specific policies.'?",
       "type": "mcq",
       "options": [
@@ -1631,7 +1274,7 @@
     },
     {
       "id": "q-1785403577236-f0419",
-      "order": 32,
+      "order": 25,
       "question": "What is the most appropriate word to fill the blank in the sentence: 'Due to the unexpected economic downturn, the company had to ______ its expansion plans for the upcoming fiscal year.'?",
       "type": "mcq",
       "options": [
@@ -1682,7 +1325,7 @@
     },
     {
       "id": "q-1785403577236-66472",
-      "order": 33,
+      "order": 26,
       "question": "Which word best completes the sentence: 'The sudden heavy rain caused a ______ in the cricket match, forcing the players to leave the field.'?",
       "type": "mcq",
       "options": [
@@ -1733,7 +1376,7 @@
     },
     {
       "id": "q-1785403577236-eb2b8",
-      "order": 34,
+      "order": 27,
       "question": "What word best fits the blank in the sentence: 'The journalist was accused of ______ facts to sensationalize the story, thereby compromising the integrity of the newspaper.'?",
       "type": "mcq",
       "options": [
@@ -1784,7 +1427,7 @@
     },
     {
       "id": "q-1785403577236-cf46f",
-      "order": 35,
+      "order": 28,
       "question": "Which word best completes the sentence: 'The new policy aims to ______ disparities in income and opportunities, promoting a more equitable society.'?",
       "type": "mcq",
       "options": [
@@ -1835,7 +1478,7 @@
     },
     {
       "id": "q-1785403577236-73d06",
-      "order": 36,
+      "order": 29,
       "question": "Which word best completes the sentence: 'Despite facing numerous setbacks, her ______ determination to achieve her goals never wavered.'?",
       "type": "mcq",
       "options": [
@@ -1886,7 +1529,7 @@
     },
     {
       "id": "q-1785403577236-2da08",
-      "order": 37,
+      "order": 30,
       "question": "Which word best completes the sentence: 'The company's new policy aims to ______ employee morale by offering better incentives and a more flexible work environment.'?",
       "type": "mcq",
       "options": [
@@ -1937,7 +1580,7 @@
     },
     {
       "id": "q-1785403577236-647c4",
-      "order": 38,
+      "order": 31,
       "question": "Which word best completes the sentence: 'The investigative journalist uncovered a ______ network of corruption that extended to the highest echelons of government.'?",
       "type": "mcq",
       "options": [
@@ -1988,7 +1631,7 @@
     },
     {
       "id": "q-1785403577236-690cb",
-      "order": 39,
+      "order": 32,
       "question": "Which word best completes the sentence: 'Due to the sudden increase in demand, the prices of essential commodities are expected to ______ in the coming weeks.'?",
       "type": "mcq",
       "options": [
@@ -2039,7 +1682,7 @@
     },
     {
       "id": "q-1785403577236-bf715",
-      "order": 40,
+      "order": 33,
       "question": "Which word best completes the sentence: 'The CEO's decision to invest heavily in renewable energy sources was seen as a ______ move that would secure the company's future in a rapidly changing market.'?",
       "type": "mcq",
       "options": [
@@ -2090,7 +1733,7 @@
     },
     {
       "id": "q-1785403577236-7aa84",
-      "order": 41,
+      "order": 34,
       "question": "Which word best completes the sentence: 'Despite the overwhelming evidence, the accused continued to ______ his innocence, much to the frustration of the prosecution.'?",
       "type": "mcq",
       "options": [
@@ -2141,7 +1784,7 @@
     },
     {
       "id": "q-1785403577236-2f645",
-      "order": 42,
+      "order": 35,
       "question": "Which word best completes the sentence: 'The ancient civilization developed a sophisticated irrigation system to ______ water from the river to their distant farmlands.'?",
       "type": "mcq",
       "options": [
@@ -2192,7 +1835,7 @@
     },
     {
       "id": "q-1785403577236-3eca5",
-      "order": 43,
+      "order": 36,
       "question": "Which word best completes the sentence: 'The sudden downpour forced the organizers to ______ the outdoor concert and move it to an indoor venue.'?",
       "type": "mcq",
       "options": [
@@ -2243,7 +1886,7 @@
     },
     {
       "id": "q-1785403577236-f70a3",
-      "order": 44,
+      "order": 37,
       "question": "Which word best completes the sentence: 'The government's new economic policies are expected to ______ foreign investment and stimulate growth in various sectors.'?",
       "type": "mcq",
       "options": [
@@ -2294,7 +1937,7 @@
     },
     {
       "id": "q-1785403577236-fd9f6",
-      "order": 45,
+      "order": 38,
       "question": "Which word best completes the sentence: 'The scientist's groundbreaking discovery offered a ______ explanation for the previously unexplained phenomenon, revolutionizing the field.'?",
       "type": "mcq",
       "options": [
@@ -2345,7 +1988,7 @@
     },
     {
       "id": "q-1785403577236-71da2",
-      "order": 46,
+      "order": 39,
       "question": "What is the most appropriate word to fill in the blank in the sentence: 'The CEO’s decision to _______ the outdated policies was met with widespread approval from the employees, as it streamlined operations and improved efficiency.'?",
       "type": "mcq",
       "options": [
@@ -2396,7 +2039,7 @@
     },
     {
       "id": "q-1785403577236-cc50c",
-      "order": 47,
+      "order": 40,
       "question": "Which word best describes the management's attitude in the sentence: 'Despite the company’s financial struggles, its management remained _______ in its commitment to employee welfare, ensuring no layoffs occurred.'?",
       "type": "mcq",
       "options": [
@@ -2447,7 +2090,7 @@
     },
     {
       "id": "q-1785403577236-03894",
-      "order": 48,
+      "order": 41,
       "question": "What word best fits the blank in the sentence: 'The auditor’s report was _______ in its criticism of the firm’s accounting practices, leaving no room for doubt about the financial mismanagement.'?",
       "type": "mcq",
       "options": [
@@ -2498,7 +2141,7 @@
     },
     {
       "id": "q-1785403577236-7e677",
-      "order": 49,
+      "order": 42,
       "question": "Which word correctly completes the sentence: 'The diplomat’s speech was carefully crafted to _______ the tensions between the two nations, avoiding any inflammatory language that could escalate the conflict.'?",
       "type": "mcq",
       "options": [
@@ -2549,7 +2192,7 @@
     },
     {
       "id": "q-1785403577236-662e2",
-      "order": 50,
+      "order": 43,
       "question": "What word best fits the blank in the sentence: 'The scientist’s findings were so _______ that even her peers, known for their skepticism, could not dismiss them outright without further investigation.'?",
       "type": "mcq",
       "options": [
@@ -2600,7 +2243,7 @@
     },
     {
       "id": "q-1785404019036-ae3e1",
-      "order": 51,
+      "order": 44,
       "question": "Who sits exactly opposite to C?",
       "type": "mcq",
       "options": [
@@ -2651,7 +2294,7 @@
     },
     {
       "id": "q-1785404019036-92bcf",
-      "order": 52,
+      "order": 45,
       "question": "Who is an immediate neighbor of both G and F?",
       "type": "mcq",
       "options": [
@@ -2702,7 +2345,7 @@
     },
     {
       "id": "q-1785404019036-59ad0",
-      "order": 53,
+      "order": 46,
       "question": "Who sits second to the left of A?",
       "type": "mcq",
       "options": [
@@ -2753,7 +2396,7 @@
     },
     {
       "id": "q-1785404019036-4bf21",
-      "order": 54,
+      "order": 47,
       "question": "Which of the following statements is true about F?",
       "type": "mcq",
       "options": [
@@ -2804,7 +2447,7 @@
     },
     {
       "id": "q-1785404019036-b6bb7",
-      "order": 55,
+      "order": 48,
       "question": "Who sits third to the right of C?",
       "type": "mcq",
       "options": [
@@ -2855,7 +2498,7 @@
     },
     {
       "id": "q-1785404019036-8f52f",
-      "order": 56,
+      "order": 49,
       "question": "Who sits second to the left of B?",
       "type": "mcq",
       "options": [
@@ -2906,7 +2549,7 @@
     },
     {
       "id": "q-1785404019036-30abb",
-      "order": 57,
+      "order": 50,
       "question": "Who is sitting immediately to the right of P?",
       "type": "mcq",
       "options": [
@@ -2957,7 +2600,7 @@
     },
     {
       "id": "q-1785404019036-58ef8",
-      "order": 58,
+      "order": 51,
       "question": "Who is sitting second to the left of R?",
       "type": "mcq",
       "options": [
@@ -3008,7 +2651,7 @@
     },
     {
       "id": "q-1785404019036-e9cd9",
-      "order": 59,
+      "order": 52,
       "question": "Who is sitting immediately to the left of V?",
       "type": "mcq",
       "options": [
@@ -3059,7 +2702,7 @@
     },
     {
       "id": "q-1785404019036-a3c22",
-      "order": 60,
+      "order": 53,
       "question": "Who is sitting third to the right of U?",
       "type": "mcq",
       "options": [
@@ -3110,7 +2753,7 @@
     },
     {
       "id": "q-1785404019036-42da0",
-      "order": 61,
+      "order": 54,
       "question": "Which of the following statements is true about the arrangement?",
       "type": "mcq",
       "options": [
@@ -3161,7 +2804,7 @@
     },
     {
       "id": "q-1785404019036-f504a",
-      "order": 62,
+      "order": 55,
       "question": "Who sits between A and D?",
       "type": "mcq",
       "options": [
@@ -3212,7 +2855,7 @@
     },
     {
       "id": "q-1785404019036-b61ac",
-      "order": 63,
+      "order": 56,
       "question": "If U is not sitting next to P, who is sitting exactly opposite to P?",
       "type": "mcq",
       "options": [
@@ -3263,7 +2906,7 @@
     },
     {
       "id": "q-1785404019036-95a46",
-      "order": 64,
+      "order": 57,
       "question": "Who is sitting third to the right of M?",
       "type": "mcq",
       "options": [
@@ -3314,7 +2957,7 @@
     },
     {
       "id": "q-1785404019036-992f2",
-      "order": 65,
+      "order": 58,
       "question": "If all are facing the center, who sits exactly opposite to B?",
       "type": "mcq",
       "options": [
@@ -3365,7 +3008,7 @@
     },
     {
       "id": "q-1785404019036-b7e80",
-      "order": 66,
+      "order": 59,
       "question": "Who is sitting between W and Y?",
       "type": "mcq",
       "options": [
@@ -3416,7 +3059,7 @@
     },
     {
       "id": "q-1785404019036-3d652",
-      "order": 67,
+      "order": 60,
       "question": "If E is not sitting next to A, who is sitting to the immediate right of C?",
       "type": "mcq",
       "options": [
@@ -3467,7 +3110,7 @@
     },
     {
       "id": "q-1785404019036-16bb7",
-      "order": 68,
+      "order": 61,
       "question": "Who sits third to the left of P?",
       "type": "mcq",
       "options": [
@@ -3518,7 +3161,7 @@
     },
     {
       "id": "q-1785404019036-33fe0",
-      "order": 69,
+      "order": 62,
       "question": "If R is sitting to the immediate left of O, who is sitting opposite to N?",
       "type": "mcq",
       "options": [
@@ -3569,7 +3212,7 @@
     },
     {
       "id": "q-1785404019036-8f0f0",
-      "order": 70,
+      "order": 63,
       "question": "If D is not sitting next to B, who is sitting to the immediate right of F?",
       "type": "mcq",
       "options": [
@@ -3620,7 +3263,7 @@
     },
     {
       "id": "q-1785404019036-ab707",
-      "order": 71,
+      "order": 64,
       "question": "Who sits exactly opposite to N?",
       "type": "mcq",
       "options": [
@@ -3671,7 +3314,7 @@
     },
     {
       "id": "q-1785404019036-7a7fe",
-      "order": 72,
+      "order": 65,
       "question": "Who among the following sits exactly between D and F when counted from the left of D?",
       "type": "mcq",
       "options": [
@@ -3722,7 +3365,7 @@
     },
     {
       "id": "q-1785404019036-9087c",
-      "order": 73,
+      "order": 66,
       "question": "Who is 3rd to the right of E in the given arrangement?",
       "type": "mcq",
       "options": [
@@ -3773,7 +3416,7 @@
     },
     {
       "id": "q-1785404019037-30b68",
-      "order": 74,
+      "order": 67,
       "question": "Which of the following is NOT a neighbor of H?",
       "type": "mcq",
       "options": [
@@ -3824,7 +3467,7 @@
     },
     {
       "id": "q-1785404019037-5556d",
-      "order": 75,
+      "order": 68,
       "question": "What is the position of B relative to H?",
       "type": "mcq",
       "options": [
@@ -3873,5 +3516,11 @@
       "difficulty": "medium",
       "hasError": false
     }
+  ],
+  "chapters": [
+    "Multiple Chapters"
+  ],
+  "topics": [
+    "Combined"
   ]
 }

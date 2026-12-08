@@ -27,14 +27,15 @@ from run_budget import RunTimeoutError, check_budget, safe_sleep
 
 MODEL          = "qwen/qwen3.8-27b"
 MODEL_FALLBACK = "openai/gpt-oss-20b"
-MAX_RETRIES    = 3
-MIN_GAP        = 4.0  # seconds between calls per key (with 2 keys rotating, ~8s per key)
+MAX_RETRIES    = 2
+MIN_GAP        = 2.0  # seconds between calls per (key, model)
 
 KEY_G1 = "GROQ_API_KEY"
 KEY_G2 = "GROQ_API_KEY2"
 
 _clients          = {}
 _last_call        = {}
+_cooldown_until   = {}   # (key_env, model) -> epoch timestamp
 _subchunk_seq     = 0
 _tpd_exhausted: set   = set()
 _auth_failed: set     = set()
@@ -61,11 +62,27 @@ def _get_client(key_env):
     return _clients[key_env]
 
 
-def _rate_limit(key_env):
-    elapsed = time.time() - _last_call.get(key_env, 0.0)
+def is_in_cooldown(key_env, model=None):
+    call_model = model if model is not None else MODEL
+    return time.time() < _cooldown_until.get((key_env, call_model), 0.0)
+
+
+def _set_cooldown(key_env, model, seconds=45.0):
+    _cooldown_until[(key_env, model)] = max(
+        _cooldown_until.get((key_env, model), 0.0),
+        time.time() + seconds,
+    )
+
+
+def _rate_limit(key_env, model=None):
+    bucket = (key_env, model or MODEL)
+    wait_cd = _cooldown_until.get(bucket, 0.0) - time.time()
+    if wait_cd > 0:
+        safe_sleep(min(wait_cd, 20.0), f"Groq/{key_env} cooldown")
+    elapsed = time.time() - _last_call.get(bucket, 0.0)
     if elapsed < MIN_GAP:
         safe_sleep(MIN_GAP - elapsed, f"Groq/{key_env} pacing")
-    _last_call[key_env] = time.time()
+    _last_call[bucket] = time.time()
 
 
 def _extract_json(text):
@@ -146,7 +163,7 @@ def _call_one(key_env, system_prompt, user_prompt, max_tokens, model=None, expec
     for attempt in range(1, MAX_RETRIES + 1):
         check_budget(f"Groq/{key_env} attempt {attempt}")
         try:
-            _rate_limit(key_env)
+            _rate_limit(key_env, call_model)
             resp = client.chat.completions.create(**create_kwargs)
             text = (resp.choices[0].message.content or "").strip()
             if not text:
@@ -191,13 +208,15 @@ def _call_one(key_env, system_prompt, user_prompt, max_tokens, model=None, expec
                     raise GroqError(f"TPD exhausted on {key_env}")
 
                 # "Request too large for model ... TPM" means prompt + max_tokens exceeded
-                # the current minute budget — fail fast so caller rotates key/model immediately.
+                # the current minute budget — cool down this key/model for 45s & rotate fast.
                 if "request too large" in s_lower or wait is None:
+                    _set_cooldown(key_env, call_model, 45.0)
                     raise GroqRateLimitError(
-                        f"Groq TPM/window limit on {key_env}/{call_model} — rotating"
+                        f"Groq TPM/window limit on {key_env}/{call_model} — cooling 45s & rotating"
                     )
 
-                if wait <= 15.0 and attempt == 1:
+                _set_cooldown(key_env, call_model, wait + 0.5)
+                if wait <= 8.0 and attempt == 1:
                     print(f"  [Groq/{key_env}] TPM hit — sleeping {wait:.0f}s then retrying once")
                     safe_sleep(wait + 0.5, f"Groq/{key_env} TPM")
                     continue
@@ -207,7 +226,7 @@ def _call_one(key_env, system_prompt, user_prompt, max_tokens, model=None, expec
                 )
 
             if attempt < MAX_RETRIES:
-                safe_sleep(3 * attempt, f"Groq/{key_env} retry")
+                safe_sleep(2 * attempt, f"Groq/{key_env} retry")
 
     raise GroqError(f"Groq/{key_env} failed after {MAX_RETRIES} attempts: {last_err}")
 
@@ -260,10 +279,30 @@ def _structure_chunk(raw_chunk, exam_name, subject_name, key_env, model=None):
     raise GroqError("Unexpected JSON structure")
 
 
-def _split_raw_text(raw_text, questions_per_chunk=5):
-    """Split raw numbered question text into sub-chunks of N questions each."""
-    pattern = re.compile(r'(?:^|\n)\s*(\d+)\s*[.)]\s', re.MULTILINE)
-    matches = list(pattern.finditer(raw_text))
+def _split_raw_text(raw_text, questions_per_chunk=6):
+    """
+    Split raw numbered question text into sub-chunks of `questions_per_chunk` questions.
+    Filters out numbered list steps inside explanations by keeping boundaries whose
+    following segment contains options (A/B) or sequentially increments the Q number.
+    """
+    pattern = re.compile(r'(?:^|\n)\s*(?:\*\*|#{1,3}\s*)?(?:Q(?:uestion)?\s*)?(\d{1,3})\s*[.):]\s+', re.MULTILINE)
+    raw_matches = list(pattern.finditer(raw_text))
+
+    if len(raw_matches) < 2:
+        return [raw_text]
+
+    opt_re = re.compile(r'(?:^|\n)\s*\*?\s*\(?[A-Da-d]\)?\s*[.)]\s', re.MULTILINE)
+    matches = []
+    for i, m in enumerate(raw_matches):
+        seg_end = raw_matches[i + 1].start() if i + 1 < len(raw_matches) else len(raw_text)
+        # Keep if it looks like a question block (followed by options before the next numbered item,
+        # OR starts at #1 and next match is #2, or directly precedes option A).
+        seg = raw_text[m.end():min(len(raw_text), m.start() + 900)]
+        num = int(m.group(1))
+        has_opt_soon = bool(opt_re.search(seg))
+        if has_opt_soon or not matches:
+            if not matches or num == 1 or num > int(matches[-1].group(1)):
+                matches.append(m)
 
     if len(matches) < 2:
         return [raw_text]
@@ -296,51 +335,40 @@ def _flash_structure_subchunk(raw_chunk):
 
 
 def _try_structure_subchunk(chunk, chunk_idx, total_chunks, exam_name, subject_name, keys_order):
-    """Try Groq primary (both keys) → Mistral → Groq fallback (both keys) for one sub-chunk."""
-    # Step 1: Primary Groq model across rotated keys
-    for key_env in keys_order:
-        if not is_model_available(key_env, MODEL):
-            continue
-        try:
-            qs = _structure_chunk(chunk, exam_name, subject_name, key_env, model=MODEL)
-            if qs:
-                print(f"  [Groq] ✅ sub-chunk {chunk_idx}/{total_chunks} — {len(qs)}Q via {key_env} ({MODEL})")
-                return qs
-        except RunTimeoutError:
-            raise
-        except GroqError as e:
-            print(f"  [Groq] {key_env} ({MODEL}) failed on sub-chunk {chunk_idx} ({str(e)[:80]}) — trying next")
+    """Try healthy Groq models (skipping cooled-down models) → Mistral → Flash/Groq fallback."""
+    # Step 1: Try non-cooled primary Groq keys, then fallback Groq model if primary is cooling down
+    model_chain = [MODEL, MODEL_FALLBACK]
+    for candidate_model in model_chain:
+        ordered = keys_order if candidate_model == MODEL else list(reversed(keys_order))
+        for key_env in ordered:
+            if not is_model_available(key_env, candidate_model) or is_in_cooldown(key_env, candidate_model):
+                continue
+            try:
+                qs = _structure_chunk(chunk, exam_name, subject_name, key_env, model=candidate_model)
+                if qs:
+                    print(f"  [Groq] ✅ sub-chunk {chunk_idx}/{total_chunks} — {len(qs)}Q via {key_env} ({candidate_model})")
+                    return qs
+            except RunTimeoutError:
+                raise
+            except GroqError as e:
+                print(f"  [Groq] {key_env} ({candidate_model}) failed on sub-chunk {chunk_idx} ({str(e)[:80]}) — trying next")
 
-    # Step 2: Mistral fallback
-    try:
-        import mistral_client
-        if mistral_client.available():
-            print(f"  [Groq] Trying Mistral for sub-chunk {chunk_idx}")
-            qs = mistral_client.structure_questions(
-                chunk, _COMPACT_SCHEMA, exam_name, subject_name
-            )
-            if qs:
-                print(f"  [Groq] ✅ sub-chunk {chunk_idx}/{total_chunks} — {len(qs)}Q via Mistral")
-                return qs
-    except RunTimeoutError:
-        raise
-    except Exception as e:
-        print(f"  [Groq] Mistral fallback failed on sub-chunk {chunk_idx} ({str(e)[:80]})")
-
-    # Step 3: Fallback Groq model across reversed keys
-    for key_env in reversed(keys_order):
-        if not is_model_available(key_env, MODEL_FALLBACK):
-            continue
-        try:
-            print(f"  [Groq] Trying {key_env} fallback ({MODEL_FALLBACK}) for sub-chunk {chunk_idx}")
-            qs = _structure_chunk(chunk, exam_name, subject_name, key_env, model=MODEL_FALLBACK)
-            if qs:
-                print(f"  [Groq] ✅ sub-chunk {chunk_idx}/{total_chunks} — {len(qs)}Q via {key_env} ({MODEL_FALLBACK})")
-                return qs
-        except RunTimeoutError:
-            raise
-        except GroqError as e:
-            print(f"  [Groq] {key_env} ({MODEL_FALLBACK}) failed on sub-chunk {chunk_idx} ({str(e)[:80]})")
+        # Try Mistral once between primary and fallback Groq model if available
+        if candidate_model == MODEL:
+            try:
+                import mistral_client
+                if mistral_client.available():
+                    print(f"  [Groq] Trying Mistral for sub-chunk {chunk_idx}")
+                    qs = mistral_client.structure_questions(
+                        chunk, _COMPACT_SCHEMA, exam_name, subject_name
+                    )
+                    if qs:
+                        print(f"  [Groq] ✅ sub-chunk {chunk_idx}/{total_chunks} — {len(qs)}Q via Mistral")
+                        return qs
+            except RunTimeoutError:
+                raise
+            except Exception as e:
+                print(f"  [Groq] Mistral fallback failed on sub-chunk {chunk_idx} ({str(e)[:80]})")
 
     return None
 
@@ -357,7 +385,7 @@ def format_questions(raw_text, schema_example, exam_name, subject_name=""):
     global _subchunk_seq
     check_budget("Groq format_questions")
 
-    chunks = _split_raw_text(raw_text, questions_per_chunk=5)
+    chunks = _split_raw_text(raw_text, questions_per_chunk=8)
     print(f"  [Groq] Structuring {len(chunks)} sub-chunk(s)...")
 
     all_questions = []

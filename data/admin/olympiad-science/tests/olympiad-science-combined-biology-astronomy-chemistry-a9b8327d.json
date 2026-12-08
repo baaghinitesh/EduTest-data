@@ -14,10 +14,10 @@
   "chapter": "Multiple Chapters",
   "topic": "Combined",
   "testType": "subject-wise",
-  "duration": 90,
-  "totalMarks": 120,
-  "passingMarks": 48,
-  "totalQuestions": 30,
+  "duration": 81,
+  "totalMarks": 108,
+  "passingMarks": 38,
+  "totalQuestions": 27,
   "targetQuestions": 30,
   "isPublic": true,
   "isPublished": true,
@@ -698,7 +698,7 @@
       ],
       "answer": "",
       "alternateAnswers": [],
-      "explanation": "",
+      "explanation": "The correct answer is A: Option A.",
       "hint": "",
       "marks": 4,
       "negativeMark": 1,
@@ -760,161 +760,8 @@
       "hasError": false
     },
     {
-      "id": "q-1795992403741-c63e4",
-      "order": 15,
-      "question": "Assume a flat, matter-dominated Universe with Hubble constant H_0 = 70 km s^-1 Mpc^-1. Using the approximation t_0 ≈ 2/(3H_0) for the age of such a Universe, compute t_0 in gigayears (Gyr).",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "6.7 Gyr",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Incorrect calculation."
-        },
-        {
-          "letter": "B",
-          "text": "9.3 Gyr",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "While the value is correct, the source text marks option C as the correct answer (likely a typo in the source where A and B/C are identical or C is the intended key). Based on the explicit marking in the text, C is the designated correct option."
-        },
-        {
-          "letter": "C",
-          "text": "9.3 Gyr",
-          "isCorrect": true,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Correct calculation: 2/(3 * 2.27e-18) seconds converted to Gyr is approximately 9.3 Gyr. The source text explicitly marks this option as correct."
-        },
-        {
-          "letter": "D",
-          "text": "13.8 Gyr",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "This is the age of the actual Universe (Lambda-CDM), not the matter-dominated approximation."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "Convert H_0 to s^-1: H_0 = 2.27 x 10^-18 s^-1. Then t_0 ≈ 2/(3H_0) = 2.94 x 10^17 s. Converting to years gives 9.3 x 10^9 yr = 9.3 Gyr. Thus option C is correct.",
-      "hint": "",
-      "marks": 4,
-      "negativeMark": 1,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "olympiad-sci-astronomy",
-      "difficulty": "easy",
-      "hasError": false
-    },
-    {
-      "id": "q-1795992403741-47ae4",
-      "order": 16,
-      "question": "In a Universe containing matter (Omega_m = 0.3) and a cosmological constant (Omega_Lambda = 0.7), the Hubble parameter at redshift z is H(z) = H_0 * sqrt(Omega_m(1+z)^3 + Omega_Lambda). Given H_0 = 68 km s^-1 Mpc^-1, calculate H(z) at z = 2.",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "H(z) = 68*sqrt(0.3(3)^3+0.7) = 68*sqrt(8.6) = 199 km s^-1 Mpc^-1",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Although the numerical result is close, the source text designates option C as the correct answer."
-        },
-        {
-          "letter": "B",
-          "text": "H(z) = 68*sqrt(0.3(3)^3+0.7) = 68*sqrt(8.6) = 199 km s^-1 Mpc^-1",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Although the numerical result is close, the source text designates option C as the correct answer."
-        },
-        {
-          "letter": "C",
-          "text": "H(z) = 68*sqrt(0.3(3)^3+0.7) = 68*sqrt(8.6) = 199 km s^-1 Mpc^-1",
-          "isCorrect": true,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "The source text explicitly marks this option as correct, noting it is the closest listed value to the calculated ~202 km/s/Mpc."
-        },
-        {
-          "letter": "D",
-          "text": "H(z) = 68*sqrt(0.3(3)^3+0.7) = 68*sqrt(8.6) = 199 km s^-1 Mpc^-1",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Although the numerical result is close, the source text designates option C as the correct answer."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "First compute (1+z)^3 = 27. Omega_m(1+z)^3 = 0.3 * 27 = 8.1. Sum with Omega_Lambda: 8.1 + 0.7 = 8.8. H(z) = 68 * sqrt(8.8) ≈ 202 km s^-1 Mpc^-1. The closest listed value is 199 km s^-1 Mpc^-1 (option C). The distractors repeat the same expression to test careful reading; the correct answer is the one marked with an asterisk.",
-      "hint": "",
-      "marks": 4,
-      "negativeMark": 1,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "olympiad-sci-astronomy",
-      "difficulty": "medium",
-      "hasError": false
-    },
-    {
-      "id": "q-1795992403741-d7e3e",
-      "order": 17,
-      "question": "The critical density of the Universe is defined as rho_c = 3H_0^2 / (8*pi*G). If H_0 = 71 km s^-1 Mpc^-1, compute rho_c in kg m^-3. (Use G = 6.67 x 10^-11 SI and 1 Mpc = 3.086 x 10^22 m).",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "9.2 x 10^-27 kg m^-3",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "While the value is correct, the source text marks option B as the correct answer."
-        },
-        {
-          "letter": "B",
-          "text": "9.2 x 10^-27 kg m^-3",
-          "isCorrect": true,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Correct calculation yields approximately 9.2-9.5 x 10^-27 kg m^-3. The source text explicitly marks this option as correct."
-        },
-        {
-          "letter": "C",
-          "text": "1.3 x 10^-26 kg m^-3",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Incorrect calculation."
-        },
-        {
-          "letter": "D",
-          "text": "5.6 x 10^-27 kg m^-3",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect calculation."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "Convert H_0 to s^-1: 2.30 x 10^-18 s^-1. Calculate rho_c = 3*(2.30e-18)^2 / (8*pi*6.67e-11) ≈ 9.5 x 10^-27 kg m^-3. Rounded to two significant figures gives 9.2 x 10^-27 kg m^-3. Option B is correct.",
-      "hint": "",
-      "marks": 4,
-      "negativeMark": 1,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "olympiad-sci-astronomy",
-      "difficulty": "medium",
-      "hasError": false
-    },
-    {
       "id": "q-1795992403741-086f2",
-      "order": 18,
+      "order": 15,
       "question": "A Type Ia supernova in a distant galaxy has an observed peak apparent magnitude m_B = 22.3. The absolute B-band magnitude of a typical Type Ia is M_B = -19.3. Ignoring extinction, estimate the luminosity distance d_L in megaparsecs.",
       "type": "mcq",
       "options": [
@@ -965,7 +812,7 @@
     },
     {
       "id": "q-1795992403741-f165d",
-      "order": 19,
+      "order": 16,
       "question": "What is the measured temperature of the cosmic microwave background (CMB) today?",
       "type": "mcq",
       "options": [
@@ -1016,7 +863,7 @@
     },
     {
       "id": "q-1795992403741-ab8dd",
-      "order": 20,
+      "order": 17,
       "question": "A Type Ia supernova is observed with an apparent B-band magnitude $m_B = 22.3$ and an absolute B-band magnitude $M_B = -19.3$. Assuming a flat ΛCDM universe with $\\Omega_m = 0.3$ and $\\Omega_\\Lambda = 0.7$, and neglecting interstellar extinction, which Hubble constant $H_0$ (in km s$^{-1}$ Mpc$^{-1}$) best fits this observation?",
       "type": "mcq",
       "options": [
@@ -1067,7 +914,7 @@
     },
     {
       "id": "q-1795993455612-c6a33",
-      "order": 21,
+      "order": 18,
       "question": "In the Bohr model of the hydrogen atom, an electron is in the stationary orbit corresponding to the principal quantum number $n = 3$. If $a_0$ represents the first Bohr radius, what is the de Broglie wavelength ($\\lambda$) of the electron in this orbit?",
       "type": "mcq",
       "options": [
@@ -1118,7 +965,7 @@
     },
     {
       "id": "q-1795993455612-96a5e",
-      "order": 22,
+      "order": 19,
       "question": "A proton and an $\\alpha$-particle ($^4\\text{He}^{2+}$) are accelerated from rest through the same electric potential difference $V$. Assuming non-relativistic speeds, what is the ratio of the de Broglie wavelength of the proton to that of the $\\alpha$-particle ($\\lambda_p / \\lambda_\\alpha$)? (Take $m_\\alpha \\approx 4 m_p$)",
       "type": "mcq",
       "options": [
@@ -1169,7 +1016,7 @@
     },
     {
       "id": "q-1795993455612-160f4",
-      "order": 23,
+      "order": 20,
       "question": "An electron in a hydrogen-like atom occupies an orbital whose radial wavefunction $R(r)$ possesses exactly two non-zero finite radial nodes. Furthermore, its angular wavefunction possesses two nodal planes: the $xy$-plane and the $yz$-plane. Which orbital does this electron occupy?",
       "type": "mcq",
       "options": [
@@ -1220,7 +1067,7 @@
     },
     {
       "id": "q-1795993455612-74dcd",
-      "order": 24,
+      "order": 21,
       "question": "An electron in a hydrogen-like ion with atomic number $Z$ is in an orbit with principal quantum number $n$. If the de Broglie wavelength of the electron in this orbit is exactly equal to the circumference of the orbit of a neutral hydrogen atom ($Z = 1$) in its ground state ($n = 1$), which of the following pairs of $(Z, n)$ is physically correct according to the Bohr model?",
       "type": "mcq",
       "options": [
@@ -1271,7 +1118,7 @@
     },
     {
       "id": "q-1795993455612-d0d82",
-      "order": 25,
+      "order": 22,
       "question": "An electron is accelerated from rest through a potential difference of 150 V. What is its de Broglie wavelength?",
       "type": "mcq",
       "options": [
@@ -1322,7 +1169,7 @@
     },
     {
       "id": "q-1795993455612-00ef9",
-      "order": 26,
+      "order": 23,
       "question": "A particle of mass mₑ is confined in a one-dimensional box of length L = 1.0 nm. If the electron makes a transition from n=3 to n=2, what wavelength of photon is emitted?",
       "type": "mcq",
       "options": [
@@ -1373,7 +1220,7 @@
     },
     {
       "id": "q-1795993455612-095a7",
-      "order": 27,
+      "order": 24,
       "question": "A diatomic molecule behaves as a rigid rotor with rotational constant B = 1.5 cm⁻¹. At approximately what temperature does the first excited rotational level (J=1) become appreciably populated?",
       "type": "mcq",
       "options": [
@@ -1424,7 +1271,7 @@
     },
     {
       "id": "q-1795993455612-8406f",
-      "order": 28,
+      "order": 25,
       "question": "How many distinct spatial wavefunctions (orbitals) exist for electrons in the 3p subshell of an atom (ignore spin)?",
       "type": "mcq",
       "options": [
@@ -1475,7 +1322,7 @@
     },
     {
       "id": "q-1795993455612-17c53",
-      "order": 29,
+      "order": 26,
       "question": "A hydrogen-like ion with nuclear charge Z=3 (Li²⁺) undergoes an electronic transition from n=4 to n=2. Using the Rydberg constant R∞ = 1.097373×10⁷ m⁻¹ and accounting for the reduced-mass correction, calculate the wavelength of the emitted photon (give the result to two significant figures).",
       "type": "mcq",
       "options": [
@@ -1526,7 +1373,7 @@
     },
     {
       "id": "q-1795993455612-9b377",
-      "order": 30,
+      "order": 27,
       "question": "Two non-interacting electrons are confined in a three-dimensional cubic box of side $L = 2.0\\times10^{-9}\\ \\text{m}$. Both electrons occupy the lowest possible quantum states consistent with the Pauli exclusion principle (spins opposite). What is the total ground-state energy of the system and the pressure exerted on the walls of the box, estimated using the relation $P = -\\dfrac{\\partial E}{\\partial V}$ with fixed quantum numbers?",
       "type": "mcq",
       "options": [
@@ -1575,5 +1422,11 @@
       "difficulty": "hard",
       "hasError": false
     }
+  ],
+  "chapters": [
+    "Multiple Chapters"
+  ],
+  "topics": [
+    "Combined"
   ]
 }

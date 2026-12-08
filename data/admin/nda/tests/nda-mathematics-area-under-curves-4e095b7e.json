@@ -12,10 +12,10 @@
   "chapter": "Calculus",
   "topic": "Area Under Curves",
   "testType": "subject-wise",
-  "duration": 60,
-  "totalMarks": 260,
-  "passingMarks": 104,
-  "totalQuestions": 65,
+  "duration": 42,
+  "totalMarks": 180,
+  "passingMarks": 63,
+  "totalQuestions": 45,
   "targetQuestions": 65,
   "isPublic": true,
   "isPublished": true,
@@ -250,59 +250,8 @@
       "hasError": false
     },
     {
-      "id": "q-1785988754064-28140",
-      "order": 5,
-      "question": "The area bounded by the curve $ y = x^2 $, the x-axis, and the lines $ x = 1 $ and $ x = 3 $ is:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "$ \\frac{26}{3} $",
-          "isCorrect": true,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Correct. The integral evaluates to $ \\frac{26}{3} $."
-        },
-        {
-          "letter": "B",
-          "text": "$ \\frac{28}{3} $",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Incorrect. The correct value is $ \\frac{26}{3} $."
-        },
-        {
-          "letter": "C",
-          "text": "$ \\frac{29}{3} $",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Incorrect. The correct value is $ \\frac{26}{3} $."
-        },
-        {
-          "letter": "D",
-          "text": "$ \\frac{26}{3} $",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect. This option is a duplicate of A and not the correct choice."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "The area under the curve $ y = x^2 $ from $ x = 1 $ to $ x = 3 $ is given by the definite integral $ \\int_{1}^{3} x^2 \\, dx = \\left[ \\frac{x^3}{3} \\right]_{1}^{3} = \\frac{27}{3} - \\frac{1}{3} = \\frac{26}{3} $.",
-      "hint": "Use the definite integral of $ x^2 $ from 1 to 3.",
-      "marks": 4,
-      "negativeMark": 1.33,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "nda-maths",
-      "difficulty": "easy",
-      "hasError": false
-    },
-    {
       "id": "q-1785988754064-5112f",
-      "order": 6,
+      "order": 5,
       "question": "The area enclosed between the curves $ y = x^2 $ and $ y = x $ in the first quadrant is:",
       "type": "mcq",
       "options": [
@@ -353,7 +302,7 @@
     },
     {
       "id": "q-1785988754064-05250",
-      "order": 7,
+      "order": 6,
       "question": "The area of the region bounded by the parabola $ y^2 = 4ax $ and its latus rectum is:",
       "type": "mcq",
       "options": [
@@ -403,110 +352,8 @@
       "hasError": false
     },
     {
-      "id": "q-1785988754064-8c894",
-      "order": 8,
-      "question": "The area under the curve $ y = \\sin x $ from $ x = 0 $ to $ x = \\pi $ is:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "1",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Incorrect. The correct area is 2."
-        },
-        {
-          "letter": "B",
-          "text": "2",
-          "isCorrect": true,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Correct. The area under $ y = \\sin x $ from 0 to $ \\pi $ is 2."
-        },
-        {
-          "letter": "C",
-          "text": "2",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Incorrect. This is a duplicate option and not the correct choice."
-        },
-        {
-          "letter": "D",
-          "text": "0",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect. The correct area is 2."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "The area is $ \\int_{0}^{\\pi} \\sin x \\, dx = [-\\cos x]_{0}^{\\pi} = -\\cos \\pi + \\cos 0 = 1 + 1 = 2 $.",
-      "hint": "Compute the definite integral of $ \\sin x $ from 0 to $ \\pi $.",
-      "marks": 4,
-      "negativeMark": 1.33,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "nda-maths",
-      "difficulty": "easy",
-      "hasError": false
-    },
-    {
-      "id": "q-1785988754064-f2bd3",
-      "order": 9,
-      "question": "The area bounded by the curve $ y = e^x $, the x-axis, and the lines $ x = 0 $ and $ x = 1 $ is:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "$ e - 1 $",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Incorrect. This option is a duplicate of B and not the correct choice."
-        },
-        {
-          "letter": "B",
-          "text": "$ e - 1 $",
-          "isCorrect": true,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Correct. The area is $ e - 1 $."
-        },
-        {
-          "letter": "C",
-          "text": "$ e + 1 $",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Incorrect. The correct area is $ e - 1 $."
-        },
-        {
-          "letter": "D",
-          "text": "$ e $",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect. The correct area is $ e - 1 $."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "The area is $ \\int_{0}^{1} e^x \\, dx = [e^x]_{0}^{1} = e - 1 $.",
-      "hint": "Compute the definite integral of $ e^x $ from 0 to 1.",
-      "marks": 4,
-      "negativeMark": 1.33,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "nda-maths",
-      "difficulty": "easy",
-      "hasError": false
-    },
-    {
       "id": "q-1785988754064-09943",
-      "order": 10,
+      "order": 7,
       "question": "The area between the curves $ y = \\ln x $ and $ y = \\ln (x^2) $ from $ x = 1 $ to $ x = e $ is:",
       "type": "mcq",
       "options": [
@@ -557,7 +404,7 @@
     },
     {
       "id": "q-1785988754064-176e6",
-      "order": 11,
+      "order": 8,
       "question": "The area of the region bounded by the curves $ y = x^3 $ and $ y = x $ in the first quadrant is:",
       "type": "mcq",
       "options": [
@@ -608,7 +455,7 @@
     },
     {
       "id": "q-1785988754064-d6c18",
-      "order": 12,
+      "order": 9,
       "question": "The area bounded by the curve y = x², the x-axis, and the lines x = 0 and x = 2 is equal to:",
       "type": "mcq",
       "options": [
@@ -658,59 +505,8 @@
       "hasError": false
     },
     {
-      "id": "q-1785988754064-5265a",
-      "order": 13,
-      "question": "Find the area enclosed between the parabola y = x² and the line y = x + 2:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "4/3",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Incorrect. The area is not 4/3."
-        },
-        {
-          "letter": "B",
-          "text": "9/2",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Incorrect. The correct answer is 9/2, but this option is repeated."
-        },
-        {
-          "letter": "C",
-          "text": "9/2",
-          "isCorrect": true,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Correct. The area is 9/2."
-        },
-        {
-          "letter": "D",
-          "text": "10/3",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect. The area is not 10/3."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "The points of intersection are found by solving x² = x + 2 → x² - x - 2 = 0 → x = -1 and x = 2. The area is ∫₋₁² [(x + 2) - x²] dx = [x²/2 + 2x - x³/3]₋₁² = (2 + 4 - 8/3) - (1/2 - 2 + 1/3) = 9/2.",
-      "hint": "Find the points of intersection first, then integrate the difference between the line and the parabola.",
-      "marks": 4,
-      "negativeMark": 1.33,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "nda-maths",
-      "difficulty": "medium",
-      "hasError": false
-    },
-    {
       "id": "q-1785988754064-a0971",
-      "order": 14,
+      "order": 10,
       "question": "The area of the region bounded by the curves y = ln x, y = 0, and x = e is:",
       "type": "mcq",
       "options": [
@@ -761,7 +557,7 @@
     },
     {
       "id": "q-1785988754064-245b1",
-      "order": 15,
+      "order": 11,
       "question": "What is the area between the curves y = sin x and y = cos x from x = 0 to x = π/4?",
       "type": "mcq",
       "options": [
@@ -811,59 +607,8 @@
       "hasError": false
     },
     {
-      "id": "q-1785988754064-b01f5",
-      "order": 16,
-      "question": "The area of the region bounded by the curve y = eˣ, the x-axis, and the lines x = 0 and x = 1 is:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "e - 1",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Incorrect. The correct answer is e - 1, but this option is repeated."
-        },
-        {
-          "letter": "B",
-          "text": "e",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Incorrect. The area is not e."
-        },
-        {
-          "letter": "C",
-          "text": "e - 1",
-          "isCorrect": true,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Correct. The area is e - 1."
-        },
-        {
-          "letter": "D",
-          "text": "1",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect. The area is not 1."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "The area is ∫₀¹ eˣ dx = [eˣ]₀¹ = e - 1.",
-      "hint": "Integrate eˣ from 0 to 1.",
-      "marks": 4,
-      "negativeMark": 1.33,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "nda-maths",
-      "difficulty": "easy",
-      "hasError": false
-    },
-    {
       "id": "q-1785988754064-28c73",
-      "order": 17,
+      "order": 12,
       "question": "Find the area enclosed by the curves y² = 4x and x² = 4y:",
       "type": "mcq",
       "options": [
@@ -914,7 +659,7 @@
     },
     {
       "id": "q-1785988754064-50fc1",
-      "order": 18,
+      "order": 13,
       "question": "The area of the region bounded by the parabola y = x² + 1, the x-axis, x = 0 and x = 2 is:",
       "type": "mcq",
       "options": [
@@ -965,7 +710,7 @@
     },
     {
       "id": "q-1785988754064-0d035",
-      "order": 19,
+      "order": 14,
       "question": "What is the area bounded by the curve y = x³ - 3x and the x-axis between x = -2 and x = 2?",
       "type": "mcq",
       "options": [
@@ -1016,7 +761,7 @@
     },
     {
       "id": "q-1785988754064-194de",
-      "order": 20,
+      "order": 15,
       "question": "The area between the curve y = √x and the line y = x from x = 0 to x = 1 is:",
       "type": "mcq",
       "options": [
@@ -1067,7 +812,7 @@
     },
     {
       "id": "q-1785988754064-1bca2",
-      "order": 21,
+      "order": 16,
       "question": "Find the area enclosed by the curves y = 4 - x² and y = x² - 2x + 2:",
       "type": "mcq",
       "options": [
@@ -1118,7 +863,7 @@
     },
     {
       "id": "q-1785988754064-ecfc6",
-      "order": 22,
+      "order": 17,
       "question": "The area enclosed between the curve y = x² and the line y = 4 is:",
       "type": "mcq",
       "options": [
@@ -1169,7 +914,7 @@
     },
     {
       "id": "q-1785988754064-fdc6d",
-      "order": 23,
+      "order": 18,
       "question": "The area of the region bounded by the curve y = e^x, the lines x = 0, x = 1 and the x-axis is:",
       "type": "mcq",
       "options": [
@@ -1220,7 +965,7 @@
     },
     {
       "id": "q-1785988754064-52fac",
-      "order": 24,
+      "order": 19,
       "question": "The area enclosed by the parabola y = x² and the line y = 2x is:",
       "type": "mcq",
       "options": [
@@ -1271,7 +1016,7 @@
     },
     {
       "id": "q-1785988754064-cc079",
-      "order": 25,
+      "order": 20,
       "question": "The area bounded by the curve y = sin x, the x-axis and the lines x = 0 to x = π/2 is:",
       "type": "mcq",
       "options": [
@@ -1322,7 +1067,7 @@
     },
     {
       "id": "q-1785988754064-43ccf",
-      "order": 26,
+      "order": 21,
       "question": "The area of the region bounded by the curve y² = 4x and the line x = 4 is:",
       "type": "mcq",
       "options": [
@@ -1373,7 +1118,7 @@
     },
     {
       "id": "q-1785988754064-a2c99",
-      "order": 27,
+      "order": 22,
       "question": "The area enclosed between the curves y = x² and y = √x is:",
       "type": "mcq",
       "options": [
@@ -1424,7 +1169,7 @@
     },
     {
       "id": "q-1785988754064-d08be",
-      "order": 28,
+      "order": 23,
       "question": "The area bounded by the curve y = log x, the x-axis and the lines x = 1 to x = e is:",
       "type": "mcq",
       "options": [
@@ -1475,7 +1220,7 @@
     },
     {
       "id": "q-1785988754064-ba8e7",
-      "order": 29,
+      "order": 24,
       "question": "The area enclosed between the curve y = x³ and the line y = x is:",
       "type": "mcq",
       "options": [
@@ -1526,7 +1271,7 @@
     },
     {
       "id": "q-1785988754064-8af80",
-      "order": 30,
+      "order": 25,
       "question": "The area of the region bounded by the curve y = cos x, the x-axis and the lines x = 0 to x = π/2 is:",
       "type": "mcq",
       "options": [
@@ -1577,7 +1322,7 @@
     },
     {
       "id": "q-1785988754064-85b9f",
-      "order": 31,
+      "order": 26,
       "question": "The area enclosed between the curves y² = x and x² = y is:",
       "type": "mcq",
       "options": [
@@ -1628,7 +1373,7 @@
     },
     {
       "id": "q-1785988754064-c08a8",
-      "order": 32,
+      "order": 27,
       "question": "What is the area enclosed between the curve y = x² and the line y = 4?",
       "type": "mcq",
       "options": [
@@ -1679,7 +1424,7 @@
     },
     {
       "id": "q-1785988754064-f4829",
-      "order": 33,
+      "order": 28,
       "question": "The area under the curve y = sin(x) from x = 0 to x = π/2 is:",
       "type": "mcq",
       "options": [
@@ -1730,7 +1475,7 @@
     },
     {
       "id": "q-1785988754064-50436",
-      "order": 34,
+      "order": 29,
       "question": "What is the area bounded by the parabola y² = 4x and the line x = 4?",
       "type": "mcq",
       "options": [
@@ -1780,59 +1525,8 @@
       "hasError": false
     },
     {
-      "id": "q-1785988754064-62ec8",
-      "order": 35,
-      "question": "The area of the region bounded by the curve y = eˣ, the x-axis, and the lines x = 0 and x = 1 is:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "e - 1",
-          "isCorrect": true,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Correct. The integral evaluates to e - 1."
-        },
-        {
-          "letter": "B",
-          "text": "e",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Incorrect. The result is e minus 1."
-        },
-        {
-          "letter": "C",
-          "text": "1",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Incorrect. The area is not 1."
-        },
-        {
-          "letter": "D",
-          "text": "e + 1",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect. The result is e minus 1."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "The area is found by integrating eˣ over the interval [0, 1].",
-      "hint": "Recall that the integral of eˣ is eˣ.",
-      "marks": 4,
-      "negativeMark": 1.33,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "nda-maths",
-      "difficulty": "easy",
-      "hasError": false
-    },
-    {
       "id": "q-1785988754064-6a13a",
-      "order": 36,
+      "order": 30,
       "question": "What is the area enclosed between the curves y = x² and y = x³?",
       "type": "mcq",
       "options": [
@@ -1883,7 +1577,7 @@
     },
     {
       "id": "q-1785988754064-88d24",
-      "order": 37,
+      "order": 31,
       "question": "The area under the curve y = ln(x) from x = 1 to x = e is:",
       "type": "mcq",
       "options": [
@@ -1934,7 +1628,7 @@
     },
     {
       "id": "q-1785988754064-20a90",
-      "order": 38,
+      "order": 32,
       "question": "What is the area bounded by the curves y = √x and y = x²?",
       "type": "mcq",
       "options": [
@@ -1985,7 +1679,7 @@
     },
     {
       "id": "q-1785988754065-c496d",
-      "order": 39,
+      "order": 33,
       "question": "The area of the region bounded by the curve y = 1/x, the x-axis, and the lines x = 1 and x = 2 is:",
       "type": "mcq",
       "options": [
@@ -2036,7 +1730,7 @@
     },
     {
       "id": "q-1785988754065-51236",
-      "order": 40,
+      "order": 34,
       "question": "What is the area enclosed between the curves y = sin(x) and y = cos(x) from x = 0 to x = π/4?",
       "type": "mcq",
       "options": [
@@ -2087,7 +1781,7 @@
     },
     {
       "id": "q-1785988754065-9d14c",
-      "order": 41,
+      "order": 35,
       "question": "The area under the curve y = 1/(1 + x²) from x = -∞ to x = ∞ is:",
       "type": "mcq",
       "options": [
@@ -2138,7 +1832,7 @@
     },
     {
       "id": "q-1785988754065-56afb",
-      "order": 42,
+      "order": 36,
       "question": "The area bounded by the curve $ y = x^2 $, the x-axis, and the lines $ x = 0 $ and $ x = 3 $ is:",
       "type": "mcq",
       "options": [
@@ -2188,518 +1882,8 @@
       "hasError": false
     },
     {
-      "id": "q-1785988754065-407f9",
-      "order": 43,
-      "question": "The area between the curves $ y = \\sin x $ and $ y = \\cos x $ from $ x = 0 $ to $ x = \\frac{\\pi}{4} $ is:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "$ \\sqrt{2} - 1 $",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Incorrect. This is the correct value, but the correct option is D."
-        },
-        {
-          "letter": "B",
-          "text": "$ 1 - \\frac{\\sqrt{2}}{2} $",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Incorrect. The correct value is $ \\sqrt{2} - 1 $."
-        },
-        {
-          "letter": "C",
-          "text": "$ \\frac{\\sqrt{2}}{2} $",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Incorrect. The correct value is $ \\sqrt{2} - 1 $."
-        },
-        {
-          "letter": "D",
-          "text": "$ \\sqrt{2} - 1 $",
-          "isCorrect": true,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Correct. The integral evaluates to $ \\sqrt{2} - 1 $."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "Between $ x = 0 $ and $ x = \\frac{\\pi}{4} $, $ \\cos x > \\sin x $. The area is $ \\int_{0}^{\\frac{\\pi}{4}} (\\cos x - \\sin x) \\, dx = [\\sin x + \\cos x]_{0}^{\\frac{\\pi}{4}} = \\left( \\frac{\\sqrt{2}}{2} + \\frac{\\sqrt{2}}{2} \\right) - (0 + 1) = \\sqrt{2} - 1 $. Thus, the correct answer is **D) $ \\sqrt{2} - 1 $**.",
-      "hint": "Determine which function is greater in the interval and compute the difference.",
-      "marks": 4,
-      "negativeMark": 1.33,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "nda-maths",
-      "difficulty": "medium",
-      "hasError": false
-    },
-    {
-      "id": "q-1785988754065-91310",
-      "order": 44,
-      "question": "The area enclosed by the parabola $ y = 4x - x^2 $ and the x-axis is:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "$ \\frac{22}{3} $",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Incorrect. The integral evaluates to $ \\frac{32}{3} $."
-        },
-        {
-          "letter": "B",
-          "text": "$ \\frac{32}{3} $",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Incorrect. This is the correct value, but the correct option is C."
-        },
-        {
-          "letter": "C",
-          "text": "$ \\frac{32}{3} $",
-          "isCorrect": true,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Correct. The integral evaluates to $ \\frac{32}{3} $."
-        },
-        {
-          "letter": "D",
-          "text": "$ \\frac{32}{3} $",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect. This is the correct value, but the correct option is C."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "The parabola intersects the x-axis at $ x = 0 $ and $ x = 4 $. The area is $ \\int_{0}^{4} (4x - x^2) \\, dx = \\left[ 2x^2 - \\frac{x^3}{3} \\right]_{0}^{4} = (32 - \\frac{64}{3}) - 0 = \\frac{32}{3} $. Thus, the correct answer is **C) $ \\frac{32}{3} $**.",
-      "hint": "Find the roots of the parabola and compute the definite integral.",
-      "marks": 4,
-      "negativeMark": 1.33,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "nda-maths",
-      "difficulty": "medium",
-      "hasError": false
-    },
-    {
-      "id": "q-1785988754065-21cae",
-      "order": 45,
-      "question": "The area bounded by the curve $ y = e^x $, the x-axis, and the lines $ x = 0 $ and $ x = 1 $ is:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "$ e - 1 $",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Incorrect. This is the correct value, but the correct option is B."
-        },
-        {
-          "letter": "B",
-          "text": "$ e - 1 $",
-          "isCorrect": true,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Correct. The integral evaluates to $ e - 1 $."
-        },
-        {
-          "letter": "C",
-          "text": "1",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Incorrect. The integral evaluates to $ e - 1 $."
-        },
-        {
-          "letter": "D",
-          "text": "e",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect. The integral evaluates to $ e - 1 $."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "The area is $ \\int_{0}^{1} e^x \\, dx = [e^x]_{0}^{1} = e - 1 $. Thus, the correct answer is **B) $ e - 1 $**.",
-      "hint": "Compute the definite integral of $ e^x $ from 0 to 1.",
-      "marks": 4,
-      "negativeMark": 1.33,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "nda-maths",
-      "difficulty": "easy",
-      "hasError": false
-    },
-    {
-      "id": "q-1785988754065-030e3",
-      "order": 46,
-      "question": "The area of the region bounded by the curves $ y = x^2 $ and $ y = 2x $ is:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "$ \\frac{2}{3} $",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Incorrect. The integral evaluates to $ \\frac{4}{3} $."
-        },
-        {
-          "letter": "B",
-          "text": "$ \\frac{4}{3} $",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Incorrect. This is the correct value, but the correct option is C."
-        },
-        {
-          "letter": "C",
-          "text": "$ \\frac{4}{3} $",
-          "isCorrect": true,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Correct. The integral evaluates to $ \\frac{4}{3} $."
-        },
-        {
-          "letter": "D",
-          "text": "$ \\frac{4}{3} $",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect. This is the correct value, but the correct option is C."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "The curves intersect at $ x = 0 $ and $ x = 2 $. The area is $ \\int_{0}^{2} (2x - x^2) \\, dx = \\left[ x^2 - \\frac{x^3}{3} \\right]_{0}^{2} = (4 - \\frac{8}{3}) - 0 = \\frac{4}{3} $. Thus, the correct answer is **C) $ \\frac{4}{3} $**.",
-      "hint": "Find the points of intersection and compute the definite integral of the difference.",
-      "marks": 4,
-      "negativeMark": 1.33,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "nda-maths",
-      "difficulty": "medium",
-      "hasError": false
-    },
-    {
-      "id": "q-1785988754065-8a122",
-      "order": 47,
-      "question": "The area bounded by the curve $ y = \\ln x $, the x-axis, and the lines $ x = 1 $ and $ x = e $ is:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "1",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Incorrect. This is the correct value, but the correct option is C."
-        },
-        {
-          "letter": "B",
-          "text": "$ e - 1 $",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Incorrect. The integral evaluates to 1."
-        },
-        {
-          "letter": "C",
-          "text": "1",
-          "isCorrect": true,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Correct. The integral evaluates to 1."
-        },
-        {
-          "letter": "D",
-          "text": "e",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect. The integral evaluates to 1."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "The area is $ \\int_{1}^{e} \\ln x \\, dx = [x \\ln x - x]_{1}^{e} = (e \\ln e - e) - (0 - 1) = (e - e) + 1 = 1 $. Thus, the correct answer is **C) 1**.",
-      "hint": "Use integration by parts to evaluate the integral of $ \\ln x $.",
-      "marks": 4,
-      "negativeMark": 1.33,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "nda-maths",
-      "difficulty": "medium",
-      "hasError": false
-    },
-    {
-      "id": "q-1785988754065-6ddbc",
-      "order": 48,
-      "question": "The area enclosed between the curves $ y = x^3 $ and $ y = x $ is:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "$ \\frac{1}{2} $",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Incorrect. This is the correct value, but the correct option is C."
-        },
-        {
-          "letter": "B",
-          "text": "1",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Incorrect. The area is $ \\frac{1}{2} $."
-        },
-        {
-          "letter": "C",
-          "text": "$ \\frac{1}{2} $",
-          "isCorrect": true,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Correct. The area is $ \\frac{1}{2} $."
-        },
-        {
-          "letter": "D",
-          "text": "$ \\frac{3}{2} $",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect. The area is $ \\frac{1}{2} $."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "The curves intersect at $ x = -1 $, $ x = 0 $, and $ x = 1 $. The area is $ 2 \\times \\int_{0}^{1} (x - x^3) \\, dx = 2 \\left[ \\frac{x^2}{2} - \\frac{x^4}{4} \\right]_{0}^{1} = 2 \\left( \\frac{1}{2} - \\frac{1}{4} \\right) = \\frac{1}{2} $. Thus, the correct answer is **C) $ \\frac{1}{2} $**.",
-      "hint": "Find the points of intersection and compute the area symmetrically about the y-axis.",
-      "marks": 4,
-      "negativeMark": 1.33,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "nda-maths",
-      "difficulty": "hard",
-      "hasError": false
-    },
-    {
-      "id": "q-1785988754065-af7fb",
-      "order": 49,
-      "question": "The area bounded by the curve $ y = \\frac{1}{x} $, the x-axis, and the lines $ x = 1 $ and $ x = 2 $ is:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "$ \\ln 2 $",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Incorrect. This is the correct value, but the correct option is B."
-        },
-        {
-          "letter": "B",
-          "text": "$ \\ln 2 $",
-          "isCorrect": true,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Correct. The integral evaluates to $ \\ln 2 $."
-        },
-        {
-          "letter": "C",
-          "text": "1",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Incorrect. The integral evaluates to $ \\ln 2 $."
-        },
-        {
-          "letter": "D",
-          "text": "2",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect. The integral evaluates to $ \\ln 2 $."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "The area is $ \\int_{1}^{2} \\frac{1}{x} \\, dx = [\\ln x]_{1}^{2} = \\ln 2 - \\ln 1 = \\ln 2 $. Thus, the correct answer is **B) $ \\ln 2 $**.",
-      "hint": "Compute the definite integral of $ \\frac{1}{x} $ from 1 to 2.",
-      "marks": 4,
-      "negativeMark": 1.33,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "nda-maths",
-      "difficulty": "easy",
-      "hasError": false
-    },
-    {
-      "id": "q-1785988754065-f0dc4",
-      "order": 50,
-      "question": "The area enclosed by the ellipse $ \\frac{x^2}{4} + \\frac{y^2}{9} = 1 $ is:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "$ 6\\pi $",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Incorrect. This is the correct value, but the correct option is C."
-        },
-        {
-          "letter": "B",
-          "text": "$ 12\\pi $",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Incorrect. The area is $ 6\\pi $."
-        },
-        {
-          "letter": "C",
-          "text": "$ 6\\pi $",
-          "isCorrect": true,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Correct. The area is $ 6\\pi $."
-        },
-        {
-          "letter": "D",
-          "text": "$ 3\\pi $",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect. The area is $ 6\\pi $."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "The area of an ellipse $ \\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1 $ is $ \\pi a b $. Here, $ a = 2 $, $ b = 3 $, so the area is $ \\pi \\times 2 \\times 3 = 6\\pi $. Thus, the correct answer is **C) $ 6\\pi $**.",
-      "hint": "Use the formula for the area of an ellipse.",
-      "marks": 4,
-      "negativeMark": 1.33,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "nda-maths",
-      "difficulty": "medium",
-      "hasError": false
-    },
-    {
-      "id": "q-1785988754065-20b94",
-      "order": 51,
-      "question": "The area bounded by the curve $ y = \\tan x $, the x-axis, and the lines $ x = 0 $ and $ x = \\frac{\\pi}{4} $ is:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "$ \\ln \\sqrt{2} $",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Incorrect. This is the correct value, but the correct option is B."
-        },
-        {
-          "letter": "B",
-          "text": "$ \\ln \\sqrt{2} $",
-          "isCorrect": true,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Correct. The integral evaluates to $ \\ln \\sqrt{2} $."
-        },
-        {
-          "letter": "C",
-          "text": "$ \\frac{1}{2} $",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Incorrect. The integral evaluates to $ \\ln \\sqrt{2} $."
-        },
-        {
-          "letter": "D",
-          "text": "$ \\sqrt{2} $",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect. The integral evaluates to $ \\ln \\sqrt{2} $."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "The area is $ \\int_{0}^{\\frac{\\pi}{4}} \\tan x \\, dx = [-\\ln |\\cos x|]_{0}^{\\frac{\\pi}{4}} = -\\ln \\left( \\frac{\\sqrt{2}}{2} \\right) + \\ln 1 = \\ln \\sqrt{2} $. Thus, the correct answer is **B) $ \\ln \\sqrt{2} $**.",
-      "hint": "Compute the definite integral of $ \\tan x $ and simplify the result.",
-      "marks": 4,
-      "negativeMark": 1.33,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "nda-maths",
-      "difficulty": "medium",
-      "hasError": false
-    },
-    {
-      "id": "q-1785988754065-cbf97",
-      "order": 52,
-      "question": "The area bounded by the curve $ y = \\cos x $, the x-axis, and the lines $ x = 0 $ and $ x = \\pi/2 $ is:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "0",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Incorrect. The integral evaluates to 1."
-        },
-        {
-          "letter": "B",
-          "text": "1",
-          "isCorrect": true,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Correct. The integral evaluates to 1."
-        },
-        {
-          "letter": "C",
-          "text": "1",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Incorrect. This is a duplicate option and not the correct answer."
-        },
-        {
-          "letter": "D",
-          "text": "2",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect. The integral evaluates to 1."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "The area is given by the definite integral $ \\int_{0}^{\\pi/2} \\cos x \\, dx = \\sin(\\pi/2) - \\sin(0) = 1 - 0 = 1 $.",
-      "hint": "Recall that the integral of $\\cos x$ is $\\sin x$.",
-      "marks": 4,
-      "negativeMark": 1.33,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "nda-maths",
-      "difficulty": "easy",
-      "hasError": false
-    },
-    {
       "id": "q-1785988754065-21393",
-      "order": 53,
+      "order": 37,
       "question": "The area of the region bounded by the parabola $ y^2 = 4x $ and the line $ y = 2x $ is:",
       "type": "mcq",
       "options": [
@@ -2749,59 +1933,8 @@
       "hasError": false
     },
     {
-      "id": "q-1785988754065-f6e26",
-      "order": 54,
-      "question": "The area enclosed by the curve $ y = e^x $, the x-axis, and the lines $ x = 0 $ and $ x = 1 $ is:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "$ e $",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Incorrect. The correct area is $ e - 1 $."
-        },
-        {
-          "letter": "B",
-          "text": "$ e - 1 $",
-          "isCorrect": true,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Correct. The area is $ e - 1 $."
-        },
-        {
-          "letter": "C",
-          "text": "$ e - 1 $",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Incorrect. This is a duplicate option and not the correct answer."
-        },
-        {
-          "letter": "D",
-          "text": "$ 1 - e $",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect. The correct area is $ e - 1 $."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "The area is $ \\int_{0}^{1} e^x \\, dx = e^1 - e^0 = e - 1 $.",
-      "hint": "The integral of $ e^x $ is $ e^x $.",
-      "marks": 4,
-      "negativeMark": 1.33,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "nda-maths",
-      "difficulty": "easy",
-      "hasError": false
-    },
-    {
       "id": "q-1785988754065-f4356",
-      "order": 55,
+      "order": 38,
       "question": "The area of the region bounded by the curves $ y = x^2 $, $ y = 2x $, and the lines $ x = 0 $ and $ x = 2 $ is:",
       "type": "mcq",
       "options": [
@@ -2851,110 +1984,8 @@
       "hasError": false
     },
     {
-      "id": "q-1785988754065-7a41c",
-      "order": 56,
-      "question": "The area bounded by the curve $ y = \\ln x $, the x-axis, and the lines $ x = 1 $ and $ x = e $ is:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "1",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Incorrect. This is a duplicate option and not the correct answer."
-        },
-        {
-          "letter": "B",
-          "text": "$ e $",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Incorrect. The correct area is 1."
-        },
-        {
-          "letter": "C",
-          "text": "1",
-          "isCorrect": true,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Correct. The area is 1."
-        },
-        {
-          "letter": "D",
-          "text": "$ e - 1 $",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect. The correct area is 1."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "The area is $ \\int_{1}^{e} \\ln x \\, dx = [x \\ln x - x]_{1}^{e} = (e \\ln e - e) - (1 \\ln 1 - 1) = e - e - (0 - 1) = 1 $.",
-      "hint": "Use integration by parts for $ \\int \\ln x \\, dx $.",
-      "marks": 4,
-      "negativeMark": 1.33,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "nda-maths",
-      "difficulty": "medium",
-      "hasError": false
-    },
-    {
-      "id": "q-1785988754065-cbe3c",
-      "order": 57,
-      "question": "The area of the region bounded by the curves $ y = \\sin x $, $ y = \\cos x $, and the lines $ x = 0 $ and $ x = \\pi/4 $ is:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "$ \\sqrt{2} - 1 $",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Incorrect. This is a duplicate option and not the correct answer."
-        },
-        {
-          "letter": "B",
-          "text": "$ \\sqrt{2} - 1 $",
-          "isCorrect": true,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Correct. The area is $ \\sqrt{2} - 1 $."
-        },
-        {
-          "letter": "C",
-          "text": "$ 1 - \\sqrt{2} $",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Incorrect. The correct area is $ \\sqrt{2} - 1 $."
-        },
-        {
-          "letter": "D",
-          "text": "0",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect. The correct area is $ \\sqrt{2} - 1 $."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "The area is $ \\int_{0}^{\\pi/4} (\\cos x - \\sin x) \\, dx = [\\sin x + \\cos x]_{0}^{\\pi/4} = \\left( \\frac{\\sqrt{2}}{2} + \\frac{\\sqrt{2}}{2} \\right) - (0 + 1) = \\sqrt{2} - 1 $.",
-      "hint": "Determine which function is greater in the interval $ [0, \\pi/4] $.",
-      "marks": 4,
-      "negativeMark": 1.33,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "nda-maths",
-      "difficulty": "medium",
-      "hasError": false
-    },
-    {
       "id": "q-1785988754065-f5a53",
-      "order": 58,
+      "order": 39,
       "question": "The area enclosed by the ellipse $ \\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1 $ is:",
       "type": "mcq",
       "options": [
@@ -3004,59 +2035,8 @@
       "hasError": false
     },
     {
-      "id": "q-1785988754065-87ba2",
-      "order": 59,
-      "question": "The area bounded by the curve $ y = x^3 $, the x-axis, and the lines $ x = -1 $ and $ x = 1 $ is:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "0",
-          "isCorrect": true,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Correct. The net area is zero due to symmetry."
-        },
-        {
-          "letter": "B",
-          "text": "$ \\frac{1}{2} $",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Incorrect. The net area is zero."
-        },
-        {
-          "letter": "C",
-          "text": "0",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Incorrect. This is a duplicate option and not the correct answer."
-        },
-        {
-          "letter": "D",
-          "text": "1",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect. The net area is zero."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "The area is $ \\int_{-1}^{0} (-x^3) \\, dx + \\int_{0}^{1} x^3 \\, dx = \\left[ -\\frac{x^4}{4} \\right]_{-1}^{0} + \\left[ \\frac{x^4}{4} \\right]_{0}^{1} = -\\frac{1}{4} + 0 + \\frac{1}{4} - 0 = 0 $. Since the curve is symmetric about the origin, the net area is zero.",
-      "hint": "Consider the symmetry of the function $ y = x^3 $ about the origin.",
-      "marks": 4,
-      "negativeMark": 1.33,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "nda-maths",
-      "difficulty": "medium",
-      "hasError": false
-    },
-    {
       "id": "q-1785988754065-23807",
-      "order": 60,
+      "order": 40,
       "question": "The area of the region bounded by the curves $ y = x^2 $, $ y = x^3 $, and the lines $ x = 0 $ and $ x = 1 $ is:",
       "type": "mcq",
       "options": [
@@ -3107,7 +2087,7 @@
     },
     {
       "id": "q-1785988754065-9ef30",
-      "order": 61,
+      "order": 41,
       "question": "The area enclosed between the curves $ y = x^2 $ and $ y = x^4 $ is:",
       "type": "mcq",
       "options": [
@@ -3158,7 +2138,7 @@
     },
     {
       "id": "q-1785988754065-bc906",
-      "order": 62,
+      "order": 42,
       "question": "The area bounded by the curve y = x², the x-axis, and the lines x = 1 and x = 3 is:",
       "type": "mcq",
       "options": [
@@ -3209,7 +2189,7 @@
     },
     {
       "id": "q-1785988754065-c0cf7",
-      "order": 63,
+      "order": 43,
       "question": "The area of the region enclosed between the curves y = sin x and y = cos x from x = 0 to x = π/4 is:",
       "type": "mcq",
       "options": [
@@ -3260,7 +2240,7 @@
     },
     {
       "id": "q-1785988754065-36e81",
-      "order": 64,
+      "order": 44,
       "question": "The area bounded by the parabola y² = 4x, the line x = 1, and the x-axis is:",
       "type": "mcq",
       "options": [
@@ -3311,7 +2291,7 @@
     },
     {
       "id": "q-1785988754065-6e8ab",
-      "order": 65,
+      "order": 45,
       "question": "The area of the region bounded by the curve y = x³ - 3x² + 2x, the x-axis, and the lines x = 0 and x = 2 is:",
       "type": "mcq",
       "options": [
@@ -3360,5 +2340,11 @@
       "difficulty": "hard",
       "hasError": false
     }
+  ],
+  "chapters": [
+    "Calculus"
+  ],
+  "topics": [
+    "Area Under Curves"
   ]
 }

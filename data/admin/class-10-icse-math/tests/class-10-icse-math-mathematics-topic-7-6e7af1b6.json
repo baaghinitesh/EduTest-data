@@ -12,10 +12,10 @@
   "chapter": "General Topics",
   "topic": "Topic 7",
   "testType": "subject-wise",
-  "duration": 60,
-  "totalMarks": 100,
-  "passingMarks": 35,
-  "totalQuestions": 25,
+  "duration": 53,
+  "totalMarks": 88,
+  "passingMarks": 31,
+  "totalQuestions": 22,
   "targetQuestions": 25,
   "isPublic": true,
   "isPublished": true,
@@ -606,110 +606,8 @@
       "hasError": false
     },
     {
-      "id": "q-1778497612164-ed605",
-      "order": 12,
-      "question": "If $A = \\begin{bmatrix} 2 & 3 \\\\ 1 & 4 \\end{bmatrix}$ and $B = \\begin{bmatrix} 1 & 0 \\\\ -1 & 2 \\end{bmatrix}$, then $A + B$ is:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "$\\begin{bmatrix} 3 & 3 \\\\ 0 & 6 \\end{bmatrix}$",
-          "isCorrect": true,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "This is the correct sum of the matrices."
-        },
-        {
-          "letter": "B",
-          "text": "$\\begin{bmatrix} 3 & 3 \\\\ 2 & 6 \\end{bmatrix}$",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "The second row first column should be $1 + (-1) = 0$, not $2$."
-        },
-        {
-          "letter": "C",
-          "text": "$\\begin{bmatrix} 3 & 3 \\\\ 0 & 6 \\end{bmatrix}$",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "This is identical to option A; likely a duplicate."
-        },
-        {
-          "letter": "D",
-          "text": "$\\begin{bmatrix} 2 & 3 \\\\ 0 & 6 \\end{bmatrix}$",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "The first row first column should be $2+1=3$, not $2$."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "Adding the matrices, $A + B = \\begin{bmatrix} 2+1 & 3+0 \\\\ 1+(-1) & 4+2 \\end{bmatrix} = \\begin{bmatrix} 3 & 3 \\\\ 0 & 6 \\end{bmatrix}$.",
-      "hint": "Add corresponding elements of the matrices.",
-      "marks": 4,
-      "negativeMark": 0,
-      "negativeMarking": false,
-      "imageUrl": "",
-      "subject": "mathematics",
-      "difficulty": "easy",
-      "hasError": false
-    },
-    {
-      "id": "q-1778497612164-fd9b1",
-      "order": 13,
-      "question": "The probability of getting a sum of 9 when two dice are thrown is:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "$\\frac{1}{6}$",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "This is the probability for a sum of 7."
-        },
-        {
-          "letter": "B",
-          "text": "$\\frac{1}{9}$",
-          "isCorrect": true,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "This is the correct probability for a sum of 9."
-        },
-        {
-          "letter": "C",
-          "text": "$\\frac{1}{9}$",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "This is identical to option B; likely a duplicate."
-        },
-        {
-          "letter": "D",
-          "text": "$\\frac{1}{12}$",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "This is incorrect; the correct probability is $\\frac{1}{9}$."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "Total outcomes = $6 \\times 6 = 36$. Favorable outcomes for sum 9: (3,6), (4,5), (5,4), (6,3) → 4 outcomes. Probability = $\\frac{4}{36} = \\frac{1}{9}$.",
-      "hint": "List all possible outcomes that result in a sum of 9.",
-      "marks": 4,
-      "negativeMark": 0,
-      "negativeMarking": false,
-      "imageUrl": "",
-      "subject": "mathematics",
-      "difficulty": "easy",
-      "hasError": false
-    },
-    {
       "id": "q-1778500844483-382d7",
-      "order": 14,
+      "order": 12,
       "question": "If the roots of the quadratic equation $x^2 + kx + 4 = 0$ are real and equal, what is the value of $k$?",
       "type": "mcq",
       "options": [
@@ -760,7 +658,7 @@
     },
     {
       "id": "q-1778500844483-527df",
-      "order": 15,
+      "order": 13,
       "question": "For what value of k does the quadratic equation $kx^2 - 4x + 1 = 0$ have real and equal roots?",
       "type": "mcq",
       "options": [
@@ -810,59 +708,8 @@
       "hasError": false
     },
     {
-      "id": "q-1778500844483-4e23e",
-      "order": 16,
-      "question": "The discriminant of the quadratic equation $\\sqrt{3}x^2 - 2\\sqrt{2}x - 2\\sqrt{3} = 0$ is:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "24",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Incorrect. The calculation yields 32, not 24."
-        },
-        {
-          "letter": "B",
-          "text": "32",
-          "isCorrect": true,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Correct. The discriminant is calculated as 32."
-        },
-        {
-          "letter": "C",
-          "text": "40",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Incorrect. The calculation does not yield 40."
-        },
-        {
-          "letter": "D",
-          "text": "32",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect. This option is a duplicate and should not be marked as correct."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "The discriminant of a quadratic equation $ax^2 + bx + c = 0$ is given by $D = b^2 - 4ac$. For the given equation, $a = \\sqrt{3}$, $b = -2\\sqrt{2}$, and $c = -2\\sqrt{3}$. Substituting these values, we get $D = (-2\\sqrt{2})^2 - 4(\\sqrt{3})(-2\\sqrt{3}) = 8 + 24 = 32$.",
-      "hint": "Use the formula $D = b^2 - 4ac$ for the discriminant.",
-      "marks": 4,
-      "negativeMark": 0,
-      "negativeMarking": false,
-      "imageUrl": "",
-      "subject": "mathematics",
-      "difficulty": "medium",
-      "hasError": false
-    },
-    {
       "id": "q-1778500844483-002a7",
-      "order": 17,
+      "order": 14,
       "question": "A retailer buys an article for ₹5000 and marks it 20% above the cost price. He then sells it at a discount of 10% on the marked price. If the rate of GST is 18%, the amount of GST paid by the customer is:",
       "type": "mcq",
       "options": [
@@ -913,7 +760,7 @@
     },
     {
       "id": "q-1778500844483-0108e",
-      "order": 18,
+      "order": 15,
       "question": "In the given figure, O is the center of the circle. PQ is a tangent to the circle at point A. If $\\angle PAB = 58^\\circ$, what is the measure of $\\angle AOB$?",
       "type": "mcq",
       "options": [
@@ -964,7 +811,7 @@
     },
     {
       "id": "q-1778500844484-690db",
-      "order": 19,
+      "order": 16,
       "question": "If the 5th term of an Arithmetic Progression (AP) is 18 and the 12th term is 32, what is the sum of the first 20 terms?",
       "type": "mcq",
       "options": [
@@ -1015,7 +862,7 @@
     },
     {
       "id": "q-1778520830980-98b14",
-      "order": 20,
+      "order": 17,
       "question": "If one root of the quadratic equation $x^2 - 5x + p = 0$ is 2, then what is the value of $p$?",
       "type": "mcq",
       "options": [
@@ -1066,7 +913,7 @@
     },
     {
       "id": "q-1778520830980-939fc",
-      "order": 21,
+      "order": 18,
       "question": "For what value of k does the quadratic equation 4x^2 - 12x + k = 0 have real and equal roots?",
       "type": "mcq",
       "options": [
@@ -1117,7 +964,7 @@
     },
     {
       "id": "q-1778520830980-98939",
-      "order": 22,
+      "order": 19,
       "question": "A bag contains 5 red balls, 3 blue balls, and 2 green balls. If a ball is drawn at random from the bag, what is the probability that the ball drawn is not blue?",
       "type": "mcq",
       "options": [
@@ -1168,7 +1015,7 @@
     },
     {
       "id": "q-1778598855796-a6f62",
-      "order": 23,
+      "order": 20,
       "question": "For what value of 'k' will the quadratic equation $2x^2 - kx + 8 = 0$ have equal roots?",
       "type": "mcq",
       "options": [
@@ -1219,7 +1066,7 @@
     },
     {
       "id": "q-1778598855796-9bc07",
-      "order": 24,
+      "order": 21,
       "question": "The coordinates of point P which divides the line segment joining A(4, -3) and B(9, 7) in the ratio 3:2 internally are:",
       "type": "mcq",
       "options": [
@@ -1270,7 +1117,7 @@
     },
     {
       "id": "q-1778598855796-1df0a",
-      "order": 25,
+      "order": 22,
       "question": "If $(x-2)$ is a factor of $x^3 - kx^2 + 12x - 8$ and also of $x^2 - mx + 6$, then the value of $(k+m)$ is:",
       "type": "mcq",
       "options": [
@@ -1322,5 +1169,11 @@
   ],
   "publishedBy": "69edeed60cbdb69536343b6b",
   "publishedByName": "Nitesh",
-  "authorRole": "superadmin"
+  "authorRole": "superadmin",
+  "chapters": [
+    "General Topics"
+  ],
+  "topics": [
+    "Topic 7"
+  ]
 }

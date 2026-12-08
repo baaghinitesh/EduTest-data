@@ -12,10 +12,10 @@
   "chapter": "Digital Logic",
   "topic": "Boolean Algebra",
   "testType": "subject-wise",
-  "duration": 60,
-  "totalMarks": 60,
-  "passingMarks": 24,
-  "totalQuestions": 30,
+  "duration": 54,
+  "totalMarks": 54,
+  "passingMarks": 19,
+  "totalQuestions": 27,
   "targetQuestions": 30,
   "isPublic": true,
   "isPublished": true,
@@ -46,59 +46,8 @@
   "publishedAt": "2026-08-12T16:28:53.812716Z",
   "questions": [
     {
-      "id": "q-1786552133812-242f7",
-      "order": 1,
-      "question": "Which of the following Boolean expressions is equivalent to the expression $A'B'C' + A'B'C + A'BC'$?",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "$A' (B' + C')$",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": ""
-        },
-        {
-          "letter": "B",
-          "text": "$A' (B' + C')$",
-          "isCorrect": true,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": ""
-        },
-        {
-          "letter": "C",
-          "text": "$A'B' + A'C'$",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": ""
-        },
-        {
-          "letter": "D",
-          "text": "$A' (B'C' + BC')$",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": ""
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "The given expression is $A'B'C' + A'B'C + A'BC'$. We can factor out $A'$ from all terms: $A'(B'C' + B'C + BC')$. Now, consider the terms inside the parenthesis: $B'C' + B'C + BC'$. Factor out $B'$ from the first two terms: $B'(C' + C) + BC'$. Since $C' + C = 1$: $B'(1) + BC'$. $B' + BC'$. Using the absorption law (or $X + X'Y = X + Y$): $B' + C'$. So, the original expression simplifies to $A'(B' + C')$.",
-      "hint": "",
-      "marks": 2,
-      "negativeMark": 0.67,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "gate-core",
-      "difficulty": "medium",
-      "hasError": false
-    },
-    {
       "id": "q-1786552133812-34f81",
-      "order": 2,
+      "order": 1,
       "question": "What is the value of $m_4$ and $m_5$ in the given problem?",
       "type": "mcq",
       "options": [
@@ -149,7 +98,7 @@
     },
     {
       "id": "q-1786552133812-6af44",
-      "order": 3,
+      "order": 2,
       "question": "Which of the following Boolean expressions is equivalent to $X \\cdot Y + \\bar{X} \\cdot Y + X \\cdot \\bar{Y}$?",
       "type": "mcq",
       "options": [
@@ -200,7 +149,7 @@
     },
     {
       "id": "q-1786552133812-fea5a",
-      "order": 4,
+      "order": 3,
       "question": "The complement of the Boolean expression $F = (A \\cdot \\bar{B} + C) \\cdot (\\bar{A} + B)$ is:",
       "type": "mcq",
       "options": [
@@ -251,7 +200,7 @@
     },
     {
       "id": "q-1786552133812-0a7f2",
-      "order": 5,
+      "order": 4,
       "question": "The Boolean expression $F(X, Y, Z) = X \\cdot Y + \\bar{X} \\cdot Z + Y \\cdot Z$ is equivalent to:",
       "type": "mcq",
       "options": [
@@ -302,7 +251,7 @@
     },
     {
       "id": "q-1786552133812-5bdb8",
-      "order": 6,
+      "order": 5,
       "question": "Given the Boolean function $F(A, B, C) = \\sum m(0, 1, 2, 5, 6, 7)$. What is the minimal Product-of-Sums (POS) expression for $F$?",
       "type": "mcq",
       "options": [
@@ -353,7 +302,7 @@
     },
     {
       "id": "q-1786552133812-856bf",
-      "order": 7,
+      "order": 6,
       "question": "Which of the following Boolean expressions is equivalent to A + A'B?",
       "type": "mcq",
       "options": [
@@ -404,7 +353,7 @@
     },
     {
       "id": "q-1786552133812-2233a",
-      "order": 8,
+      "order": 7,
       "question": "Consider the Boolean expression: F(A,B,C) = (A + B') · (B + C') · (A' + C). Which of the following represents the complement of F?",
       "type": "mcq",
       "options": [
@@ -455,7 +404,7 @@
     },
     {
       "id": "q-1786552133812-a1b88",
-      "order": 9,
+      "order": 8,
       "question": "Which of the following Boolean expressions is equivalent to the given truth table?",
       "type": "mcq",
       "options": [
@@ -506,7 +455,7 @@
     },
     {
       "id": "q-1786552133812-93bb8",
-      "order": 10,
+      "order": 9,
       "question": "The Boolean function F(A,B,C) = Σm(0,1,2,4) is implemented using a 3-to-8 decoder with active-low outputs. Which of the following expressions represents the output of the decoder when F is active?",
       "type": "mcq",
       "options": [
@@ -557,7 +506,7 @@
     },
     {
       "id": "q-1786552133812-4790b",
-      "order": 11,
+      "order": 10,
       "question": "Simplify the following Boolean expression to its minimal SOP form: F(A,B,C) = A·B·C + A·B·C' + A'·B·C + A'·B·C'",
       "type": "mcq",
       "options": [
@@ -608,7 +557,7 @@
     },
     {
       "id": "q-1786552133812-c5cde",
-      "order": 12,
+      "order": 11,
       "question": "Given the Boolean function F(A,B,C,D) = Σm(0,1,2,3,4,5,6,7,12,13,14,15), which of the following represents the simplified expression for F'?",
       "type": "mcq",
       "options": [
@@ -659,7 +608,7 @@
     },
     {
       "id": "q-1786552133812-5aae0",
-      "order": 13,
+      "order": 12,
       "question": "Which of the following represents the dual of the Boolean expression (A + B')·(C + D')?",
       "type": "mcq",
       "options": [
@@ -710,7 +659,7 @@
     },
     {
       "id": "q-1786552133812-8a817",
-      "order": 14,
+      "order": 13,
       "question": "For the Boolean function F(A,B,C) = A·B + B'·C + A·C, which of the following is the correct POS form?",
       "type": "mcq",
       "options": [
@@ -761,7 +710,7 @@
     },
     {
       "id": "q-1786552133812-bb266",
-      "order": 15,
+      "order": 14,
       "question": "The Boolean expression F(A,B,C) = A·B' + B·C' + A'·C simplifies to which of the following?",
       "type": "mcq",
       "options": [
@@ -812,7 +761,7 @@
     },
     {
       "id": "q-1786552133812-616e9",
-      "order": 16,
+      "order": 15,
       "question": "Given the Boolean function F(A,B,C) = (A + B')·(B + C')·(A' + C), which of the following represents its complement in minimal SOP form?",
       "type": "mcq",
       "options": [
@@ -863,7 +812,7 @@
     },
     {
       "id": "q-1786552133812-0c231",
-      "order": 17,
+      "order": 16,
       "question": "Which of the following Boolean expressions represents the carry-out (Cout) of a full adder with inputs A, B, and Cin?",
       "type": "mcq",
       "options": [
@@ -914,7 +863,7 @@
     },
     {
       "id": "q-1786552133812-af1f3",
-      "order": 18,
+      "order": 17,
       "question": "What is the result of the Boolean operation (A + B)(A' + C), where A, B, and C are Boolean variables?",
       "type": "mcq",
       "options": [
@@ -965,7 +914,7 @@
     },
     {
       "id": "q-1786552133812-80f21",
-      "order": 19,
+      "order": 18,
       "question": "A digital circuit has two inputs, X and Y. The output is 1 only when both inputs are 1. What is the Boolean expression for this circuit?",
       "type": "mcq",
       "options": [
@@ -1016,7 +965,7 @@
     },
     {
       "id": "q-1786552133812-6015c",
-      "order": 20,
+      "order": 19,
       "question": "What is the simplified form of the Boolean expression A + A'B?",
       "type": "mcq",
       "options": [
@@ -1067,7 +1016,7 @@
     },
     {
       "id": "q-1786552133812-cbfe0",
-      "order": 21,
+      "order": 20,
       "question": "A K-map has the following entries: 00 - 1, 01 - 1, 10 - 0, 11 - 1. What is the simplified Boolean expression for this K-map?",
       "type": "mcq",
       "options": [
@@ -1118,7 +1067,7 @@
     },
     {
       "id": "q-1786552133812-a5851",
-      "order": 22,
+      "order": 21,
       "question": "What is the result of the Boolean operation A(A' + B), where A and B are Boolean variables?",
       "type": "mcq",
       "options": [
@@ -1169,7 +1118,7 @@
     },
     {
       "id": "q-1786552133812-d948d",
-      "order": 23,
+      "order": 22,
       "question": "A digital circuit has three inputs, A, B, and C. The output is 1 when at least two of the inputs are 1. What is the Boolean expression for this circuit?",
       "type": "mcq",
       "options": [
@@ -1219,59 +1168,8 @@
       "hasError": false
     },
     {
-      "id": "q-1786552133812-67a6e",
-      "order": 24,
-      "question": "What is the result of the Boolean operation (A + B)'?",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "A'B",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Incorrect application of De Morgan's law."
-        },
-        {
-          "letter": "B",
-          "text": "A'B'",
-          "isCorrect": true,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Correct application of De Morgan's law."
-        },
-        {
-          "letter": "C",
-          "text": "AB'",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Incorrect application of De Morgan's law."
-        },
-        {
-          "letter": "D",
-          "text": "A'B'",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Duplicate option."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "The correct answer can be obtained by applying De Morgan's law: (A + B)' = A' * B'.",
-      "hint": "Recall De Morgan's laws for simplification.",
-      "marks": 2,
-      "negativeMark": 0.67,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "gate-core",
-      "difficulty": "easy",
-      "hasError": false
-    },
-    {
       "id": "q-1786552133812-f532e",
-      "order": 25,
+      "order": 23,
       "question": "A K-map has the following entries: 000 - 0, 001 - 0, 010 - 1, 011 - 1, 100 - 0, 101 - 0, 110 - 0, 111 - 1. What is the simplified Boolean expression for this K-map?",
       "type": "mcq",
       "options": [
@@ -1321,59 +1219,8 @@
       "hasError": false
     },
     {
-      "id": "q-1786552133812-e444b",
-      "order": 26,
-      "question": "What is the result of the Boolean operation A + A'B, where A and B are Boolean variables?",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "A + B'",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Incorrect simplification."
-        },
-        {
-          "letter": "B",
-          "text": "A + B",
-          "isCorrect": true,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Correct simplification."
-        },
-        {
-          "letter": "C",
-          "text": "AB + B",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Incorrect simplification."
-        },
-        {
-          "letter": "D",
-          "text": "A'B + B'",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect simplification."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "The correct answer can be obtained by applying the distributive law and the absorption law: A + A'B = A + B (since A + A' = 1, and 1 * B = B).",
-      "hint": "Use the distributive and absorption laws to simplify.",
-      "marks": 2,
-      "negativeMark": 0.67,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "gate-core",
-      "difficulty": "medium",
-      "hasError": false
-    },
-    {
       "id": "q-1786552133812-40b30",
-      "order": 27,
+      "order": 24,
       "question": "A digital circuit has two inputs, A and B. The output is 1 when the inputs are different. What is the Boolean expression for this circuit?",
       "type": "mcq",
       "options": [
@@ -1424,7 +1271,7 @@
     },
     {
       "id": "q-1786552133812-56f62",
-      "order": 28,
+      "order": 25,
       "question": "Which of the following Boolean expressions is equivalent to $X \\cdot (X + Y)$?",
       "type": "mcq",
       "options": [
@@ -1475,7 +1322,7 @@
     },
     {
       "id": "q-1786552133812-092b1",
-      "order": 29,
+      "order": 26,
       "question": "The simplified form of the Boolean expression $(\\overline{A \\cdot B}) + (\\overline{A} + B)$ is:",
       "type": "mcq",
       "options": [
@@ -1526,7 +1373,7 @@
     },
     {
       "id": "q-1786552133812-e38bb",
-      "order": 30,
+      "order": 27,
       "question": "Consider the Boolean function $F(A, B, C) = A \\cdot B + \\overline{A} \\cdot C$. Which of the following expressions is equivalent to $F(A, B, C)$?",
       "type": "mcq",
       "options": [
@@ -1575,5 +1422,11 @@
       "difficulty": "hard",
       "hasError": false
     }
+  ],
+  "chapters": [
+    "Digital Logic"
+  ],
+  "topics": [
+    "Boolean Algebra"
   ]
 }

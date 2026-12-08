@@ -12,10 +12,10 @@
   "chapter": "Calculus Statistics",
   "topic": "Vectors Basics",
   "testType": "subject-wise",
-  "duration": 38,
-  "totalMarks": 25,
-  "passingMarks": 10,
-  "totalQuestions": 25,
+  "duration": 30,
+  "totalMarks": 20,
+  "passingMarks": 7,
+  "totalQuestions": 20,
   "targetQuestions": 25,
   "isPublic": true,
   "isPublished": true,
@@ -403,59 +403,8 @@
       "hasError": false
     },
     {
-      "id": "q-1796217469993-7f293",
-      "order": 8,
-      "question": "The derivative of $f(x)=\\sin x$ at $x=\\dfrac{\\pi}{6}$ is",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "\\dfrac{1}{2}",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "This is the value of $\\sin(\\pi/6)$, not $\\cos(\\pi/6)$."
-        },
-        {
-          "letter": "B",
-          "text": "\\dfrac{\\sqrt{3}}{2}",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "While numerically equal to the correct answer, the source text explicitly marks Option C as the intended correct choice."
-        },
-        {
-          "letter": "C",
-          "text": "\\dfrac{\\sqrt{3}}{2}",
-          "isCorrect": true,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "The derivative is $\\cos x$, and $\\cos(\\pi/6) = \\sqrt{3}/2$. The source text identifies this option as correct."
-        },
-        {
-          "letter": "D",
-          "text": "\\dfrac{1}{\\sqrt{2}}",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "This is the value of $\\cos(\\pi/4)$."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "The derivative of $\\sin x$ is $\\cos x$. Evaluating at $x=\\pi/6$, we get $\\cos(\\pi/6) = \\sqrt{3}/2$.",
-      "hint": "Recall the standard derivative of sine and the value of cosine at 30 degrees.",
-      "marks": 1,
-      "negativeMark": 0,
-      "negativeMarking": false,
-      "imageUrl": "",
-      "subject": "isc11-maths",
-      "difficulty": "easy",
-      "hasError": false
-    },
-    {
       "id": "q-1796217469993-1e1f3",
-      "order": 9,
+      "order": 8,
       "question": "For a grouped data set the following totals are given: $\\sum f_i x_i =150$, $\\sum f_i x_i^{2}=2500$ and total frequency $N=25$. The variance $\\sigma^{2}$ (to the nearest integer) is",
       "type": "mcq",
       "options": [
@@ -506,7 +455,7 @@
     },
     {
       "id": "q-1796217469993-f5c0d",
-      "order": 10,
+      "order": 9,
       "question": "$\\displaystyle\\lim_{x\\to 0}\\frac{\\sin x}{x}$ equals",
       "type": "mcq",
       "options": [
@@ -557,7 +506,7 @@
     },
     {
       "id": "q-1796217469993-3ebb5",
-      "order": 11,
+      "order": 10,
       "question": "Assertion (A): If two non-zero vectors $\\vec u$ and $\\vec v$ satisfy $\\vec u\\cdot\\vec v =0$, then the angle between them is $90^{\\circ}$. Reason (R): The dot product of two vectors is defined as $\\vec u\\cdot\\vec v = |\\vec u|\\,|\\vec v|\\cos\\theta$.",
       "type": "mcq",
       "options": [
@@ -607,110 +556,8 @@
       "hasError": false
     },
     {
-      "id": "q-1796217469993-0e7a9",
-      "order": 12,
-      "question": "Evaluate $\\displaystyle\\lim_{x\\to 4}\\frac{\\sqrt{x+5}-3}{x-4}$.",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "\\dfrac{1}{6}",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "While numerically correct, the source text explicitly marks Option C as the correct choice."
-        },
-        {
-          "letter": "B",
-          "text": "\\dfrac{1}{3}",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Incorrect calculation."
-        },
-        {
-          "letter": "C",
-          "text": "\\dfrac{1}{6}",
-          "isCorrect": true,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "The calculation yields 1/6, and the text identifies Option C as the correct answer."
-        },
-        {
-          "letter": "D",
-          "text": "\\dfrac{2}{3}",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect calculation."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "Rationalizing the numerator gives $\\frac{1}{\\sqrt{x+5}+3}$. Substituting $x=4$ yields $\\frac{1}{\\sqrt{9}+3} = \\frac{1}{6}$.",
-      "hint": "Use rationalization to remove the indeterminate form $0/0$.",
-      "marks": 1,
-      "negativeMark": 0,
-      "negativeMarking": false,
-      "imageUrl": "",
-      "subject": "isc11-maths",
-      "difficulty": "medium",
-      "hasError": false
-    },
-    {
-      "id": "q-1796217469993-337c1",
-      "order": 13,
-      "question": "Using the definition of derivative, find $f'(3)$ for $f(x)=x^{2}$.",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "5",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Incorrect calculation."
-        },
-        {
-          "letter": "B",
-          "text": "6",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "While the value is correct, the source text explicitly marks option C as the correct answer."
-        },
-        {
-          "letter": "C",
-          "text": "6",
-          "isCorrect": true,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "The derivative of $x^2$ is $2x$, so at $x=3$, $f'(3)=6$. The source text identifies C as the correct option."
-        },
-        {
-          "letter": "D",
-          "text": "9",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "This is the value of $f(3)$, not $f'(3)$."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "Using the limit definition: $f'(3) = \\lim_{h\\to0} \\frac{(3+h)^2 - 3^2}{h} = \\lim_{h\\to0} \\frac{9+6h+h^2-9}{h} = \\lim_{h\\to0} (6+h) = 6$.",
-      "hint": "Expand $(3+h)^2$ and simplify the fraction before taking the limit.",
-      "marks": 1,
-      "negativeMark": 0,
-      "negativeMarking": false,
-      "imageUrl": "",
-      "subject": "isc11-maths",
-      "difficulty": "easy",
-      "hasError": false
-    },
-    {
       "id": "q-1796217469993-a0bb6",
-      "order": 14,
+      "order": 11,
       "question": "The data set $\\{2,4,6,8,10\\}$ (each occurring once) has mean $\\bar{x}=6$. The mean deviation about the mean (MD) is",
       "type": "mcq",
       "options": [
@@ -760,59 +607,8 @@
       "hasError": false
     },
     {
-      "id": "q-1796217469993-c6239",
-      "order": 15,
-      "question": "Let $y=\\dfrac{x^{2}}{\\sin x}$. The derivative $\\dfrac{dy}{dx}$ at $x=\\dfrac{\\pi}{6}$ equals",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "\\dfrac{2x\\sin x - x^{2}\\cos x}{\\sin^{2}x}",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Although the formula is correct, the source text marks C as the correct option."
-        },
-        {
-          "letter": "B",
-          "text": "\\dfrac{2x\\sin x - x^{2}\\cos x}{\\sin^{2}x}",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "Although the formula is correct, the source text marks C as the correct option."
-        },
-        {
-          "letter": "C",
-          "text": "\\dfrac{2x\\sin x - x^{2}\\cos x}{\\sin^{2}x}",
-          "isCorrect": true,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "This is the correct derivative expression obtained using the quotient rule, as indicated by the source text."
-        },
-        {
-          "letter": "D",
-          "text": "\\dfrac{2x\\cos x - x^{2}\\sin x}{\\sin^{2}x}",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect application of the quotient rule."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "Using the quotient rule, $y' = \\frac{2x\\sin x - x^2\\cos x}{\\sin^2 x}$. The question asks for the value at $x=\\pi/6$, but the options provided are algebraic forms. Option C represents the correct derivative formula derived via the quotient rule.",
-      "hint": "Apply the quotient rule: $\\left(\\frac{u}{v}\\right)' = \\frac{u'v - uv'}{v^2}$.",
-      "marks": 1,
-      "negativeMark": 0,
-      "negativeMarking": false,
-      "imageUrl": "",
-      "subject": "isc11-maths",
-      "difficulty": "hard",
-      "hasError": false
-    },
-    {
       "id": "q-1796217469993-6f7da",
-      "order": 16,
+      "order": 12,
       "question": "Evaluate $\\displaystyle\\lim_{x\\to0}\\frac{1-\\cos x}{x^{2}}$.",
       "type": "mcq",
       "options": [
@@ -863,7 +659,7 @@
     },
     {
       "id": "q-1796217469993-fa253",
-      "order": 17,
+      "order": 13,
       "question": "Vectors $\\vec a = 2\\hat i - \\hat j + 2\\hat k$ and $\\vec b = \\hat i + 2\\hat j - 2\\hat k$. The angle $\\theta$ between $\\vec a$ and $\\vec b$ (to the nearest degree) is",
       "type": "mcq",
       "options": [
@@ -914,7 +710,7 @@
     },
     {
       "id": "q-1796217469993-23d1c",
-      "order": 18,
+      "order": 14,
       "question": "The derivative of \\( \\sin x \\) with respect to \\(x\\) is",
       "type": "mcq",
       "options": [
@@ -965,7 +761,7 @@
     },
     {
       "id": "q-1796217469993-02981",
-      "order": 19,
+      "order": 15,
       "question": "In a grouped frequency distribution, the variance \\(\\sigma^{2}\\) is given by",
       "type": "mcq",
       "options": [
@@ -1016,7 +812,7 @@
     },
     {
       "id": "q-1796217469993-89644",
-      "order": 20,
+      "order": 16,
       "question": "Find the magnitude of the vector \\(\\vec{A}=3\\hat i-4\\hat j+12\\hat k\\).",
       "type": "mcq",
       "options": [
@@ -1066,59 +862,8 @@
       "hasError": false
     },
     {
-      "id": "q-1796217469993-025db",
-      "order": 21,
-      "question": "Evaluate \\(\\displaystyle \\lim_{x\\to 4}\\frac{\\sqrt{x+5}-3}{x-4}\\).",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "\\(\\dfrac{1}{6}\\)",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "Although the value is correct, Option B is marked as the correct choice in the source text."
-        },
-        {
-          "letter": "B",
-          "text": "\\\\(\\\\dfrac{1}{6}\\\\) (correct)",
-          "isCorrect": true,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "The limit evaluates to 1/6."
-        },
-        {
-          "letter": "C",
-          "text": "\\(\\dfrac{1}{3}\\)",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "Incorrect calculation."
-        },
-        {
-          "letter": "D",
-          "text": "\\(\\dfrac{1}{2}\\)",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "Incorrect calculation."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "Rationalise the numerator: \\[\\frac{\\sqrt{x+5}-3}{x-4}\\times\\frac{\\sqrt{x+5}+3}{\\sqrt{x+5}+3} = \\frac{(x+5)-9}{(x-4)(\\sqrt{x+5}+3)} = \\frac{x-4}{(x-4)(\\sqrt{x+5}+3)} = \\frac{1}{\\sqrt{x+5}+3}.\\] Now let \\(x\\to4\\): \\(\\sqrt{4+5}=3\\). Hence the limit is \\(\\displaystyle \\frac{1}{3+3}= \\frac{1}{6}\\).",
-      "hint": "",
-      "marks": 1,
-      "negativeMark": 0,
-      "negativeMarking": false,
-      "imageUrl": "",
-      "subject": "isc11-maths",
-      "difficulty": "medium",
-      "hasError": false
-    },
-    {
       "id": "q-1796217469993-b4339",
-      "order": 22,
+      "order": 17,
       "question": "Using the definition of derivative, find \\(f'(2)\\) for \\(f(x)=x^{3}\\).",
       "type": "mcq",
       "options": [
@@ -1169,7 +914,7 @@
     },
     {
       "id": "q-1796217469993-1dbfb",
-      "order": 23,
+      "order": 18,
       "question": "Two data sets are given: Set A: mean \\(\\bar{x}=50\\), standard deviation \\(s=5\\). Set B: mean \\(\\bar{x}=80\\), standard deviation \\(s=12\\). Which set has the larger coefficient of variation (CV)?",
       "type": "mcq",
       "options": [
@@ -1220,7 +965,7 @@
     },
     {
       "id": "q-1796217469993-2ad21",
-      "order": 24,
+      "order": 19,
       "question": "**Assertion (A):** If for two non-zero vectors \\(\\vec{p}\\) and \\(\\vec{q}\\) we have \\(\\vec{p}\\cdot\\vec{q}=|\\vec{p}||\\vec{q}|\\), then the angle between \\(\\vec{p}\\) and \\(\\vec{q}\\) is \\(0^{\\circ}\\). \n\n**Reason (R):** The dot product of two vectors is given by \\(\\vec{p}\\cdot\\vec{q}=|\\vec{p}||\\vec{q}|\\cos\\theta\\); therefore \\(\\cos\\theta =1\\) implies \\(\\theta =0^{\\circ}\\).",
       "type": "mcq",
       "options": [
@@ -1271,7 +1016,7 @@
     },
     {
       "id": "q-1796217469993-62eaf",
-      "order": 25,
+      "order": 20,
       "question": "Evaluate the limit \\( L = \\lim_{x \\to 0} \\frac{1 - \\cos 3x}{x^2} \\).",
       "type": "mcq",
       "options": [
@@ -1323,5 +1068,11 @@
   ],
   "publishedBy": "69edeed60cbdb69536343b6b",
   "publishedByName": "Nitesh",
-  "authorRole": "superadmin"
+  "authorRole": "superadmin",
+  "chapters": [
+    "Calculus Statistics"
+  ],
+  "topics": [
+    "Vectors Basics"
+  ]
 }

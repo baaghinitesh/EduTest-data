@@ -12,10 +12,10 @@
   "chapter": "Digital Logic",
   "topic": "Memory",
   "testType": "subject-wise",
-  "duration": 60,
-  "totalMarks": 50,
-  "passingMarks": 20,
-  "totalQuestions": 25,
+  "duration": 53,
+  "totalMarks": 44,
+  "passingMarks": 15,
+  "totalQuestions": 22,
   "targetQuestions": 25,
   "isPublic": true,
   "isPublished": true,
@@ -708,59 +708,8 @@
       "hasError": false
     },
     {
-      "id": "q-1783314014988-b77ba",
-      "order": 14,
-      "question": "A 16-bit address bus can directly address up to:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "64 KB",
-          "isCorrect": true,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "This is correct because 2^16 equals 65,536 memory locations or 64 KB."
-        },
-        {
-          "letter": "B",
-          "text": "128 KB",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "This is incorrect because 2^16 is less than 128 KB."
-        },
-        {
-          "letter": "C",
-          "text": "64 KB",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "This option is a duplicate of the correct answer and is thus incorrect in this context."
-        },
-        {
-          "letter": "D",
-          "text": "256 KB",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "This is incorrect because 2^16 is less than 256 KB."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "2^16 = 65,536 memory locations = 64 KB (since each location is typically 1 byte).",
-      "hint": "",
-      "marks": 2,
-      "negativeMark": 0.67,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "gate-core",
-      "difficulty": "easy",
-      "hasError": false
-    },
-    {
       "id": "q-1783314014988-b18ec",
-      "order": 15,
+      "order": 14,
       "question": "In a flash memory cell, data is stored using:",
       "type": "mcq",
       "options": [
@@ -811,7 +760,7 @@
     },
     {
       "id": "q-1783314014988-f1d31",
-      "order": 16,
+      "order": 15,
       "question": "Which of the following is NOT a characteristic of SRAM compared to DRAM?",
       "type": "mcq",
       "options": [
@@ -861,59 +810,8 @@
       "hasError": false
     },
     {
-      "id": "q-1783314014988-328e3",
-      "order": 17,
-      "question": "A computer system uses a 32-bit address bus and byte-addressable memory. The total addressable memory space is:",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "2 GB",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "This is incorrect because 2^32 is greater than 2 GB."
-        },
-        {
-          "letter": "B",
-          "text": "4 GB",
-          "isCorrect": true,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "This is correct because 2^32 bytes equals approximately 4 GB."
-        },
-        {
-          "letter": "C",
-          "text": "16 GB",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "This is incorrect because 2^32 is less than 16 GB."
-        },
-        {
-          "letter": "D",
-          "text": "4 GB",
-          "isCorrect": false,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "This option is a duplicate of the correct answer and is thus incorrect in this context."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "2^32 bytes = 4,294,967,296 bytes ≈ 4 GB.",
-      "hint": "",
-      "marks": 2,
-      "negativeMark": 0.67,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "gate-core",
-      "difficulty": "easy",
-      "hasError": false
-    },
-    {
       "id": "q-1783314014988-03d8f",
-      "order": 18,
+      "order": 16,
       "question": "Which memory technology is primarily used for firmware storage in embedded systems due to its non-volatility and low power consumption?",
       "type": "mcq",
       "options": [
@@ -963,59 +861,8 @@
       "hasError": false
     },
     {
-      "id": "q-1783314014988-53307",
-      "order": 19,
-      "question": "A cache memory system has a hit ratio of 0.9 and a miss penalty of 50 ns. If the cache access time is 5 ns, what is the average memory access time (AMAT)?",
-      "type": "mcq",
-      "options": [
-        {
-          "letter": "A",
-          "text": "5 ns",
-          "isCorrect": false,
-          "index": 0,
-          "imageUrl": "",
-          "explanation": "This is the cache access time but does not account for misses."
-        },
-        {
-          "letter": "B",
-          "text": "9.5 ns",
-          "isCorrect": false,
-          "index": 1,
-          "imageUrl": "",
-          "explanation": "This calculation seems close but does not correctly apply the formula for AMAT."
-        },
-        {
-          "letter": "C",
-          "text": "9.5 ns",
-          "isCorrect": false,
-          "index": 2,
-          "imageUrl": "",
-          "explanation": "This option is a duplicate and the explanation provided does not match the correct calculation."
-        },
-        {
-          "letter": "D",
-          "text": "10 ns",
-          "isCorrect": true,
-          "index": 3,
-          "imageUrl": "",
-          "explanation": "This is the correct calculation based on the given hit ratio and miss penalty."
-        }
-      ],
-      "answer": "",
-      "alternateAnswers": [],
-      "explanation": "AMAT = (Hit ratio × Cache access time) + (Miss ratio × (Cache access time + Miss penalty)) = (0.9 × 5 ns) + (0.1 × (5 + 50) ns) = 4.5 ns + 5.5 ns = 10 ns.",
-      "hint": "",
-      "marks": 2,
-      "negativeMark": 0.67,
-      "negativeMarking": true,
-      "imageUrl": "",
-      "subject": "gate-core",
-      "difficulty": "hard",
-      "hasError": false
-    },
-    {
       "id": "q-1783314014988-26194",
-      "order": 20,
+      "order": 17,
       "question": "In a hierarchical memory system, which level typically has the largest capacity but the slowest access time?",
       "type": "mcq",
       "options": [
@@ -1066,7 +913,7 @@
     },
     {
       "id": "q-1783314014988-5367d",
-      "order": 21,
+      "order": 18,
       "question": "Which of the following memory devices is non-volatile and retains data even when power is turned off?",
       "type": "mcq",
       "options": [
@@ -1117,7 +964,7 @@
     },
     {
       "id": "q-1783314014988-37f6b",
-      "order": 22,
+      "order": 19,
       "question": "A 4K × 8 memory chip has an address bus of width 12 bits. How many address lines are used to select each word in the chip?",
       "type": "mcq",
       "options": [
@@ -1168,7 +1015,7 @@
     },
     {
       "id": "q-1783314014988-f82d7",
-      "order": 23,
+      "order": 20,
       "question": "In a synchronous SRAM, the data is latched on the rising edge of the clock signal. If the clock frequency is 100 MHz, what is the time period of the clock signal?",
       "type": "mcq",
       "options": [
@@ -1219,7 +1066,7 @@
     },
     {
       "id": "q-1783314014988-e1944",
-      "order": 24,
+      "order": 21,
       "question": "A memory system uses a 16-bit address bus and a 16-bit data bus. The memory is organized as 64K × 16. How many memory chips are required if each chip has an organization of 16K × 8?",
       "type": "mcq",
       "options": [
@@ -1270,7 +1117,7 @@
     },
     {
       "id": "q-1783314014988-f4eed",
-      "order": 25,
+      "order": 22,
       "question": "Which of the following statements is TRUE for a DRAM cell compared to an SRAM cell?",
       "type": "mcq",
       "options": [
@@ -1322,5 +1169,11 @@
   ],
   "publishedBy": "69edeed60cbdb69536343b6b",
   "publishedByName": "Nitesh",
-  "authorRole": "superadmin"
+  "authorRole": "superadmin",
+  "chapters": [
+    "Digital Logic"
+  ],
+  "topics": [
+    "Memory"
+  ]
 }
