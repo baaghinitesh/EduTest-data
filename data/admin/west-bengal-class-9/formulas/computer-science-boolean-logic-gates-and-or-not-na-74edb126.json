@@ -1,0 +1,68 @@
+{
+  "id": "74edb126-1f88-4650-aebb-b272bcb40041",
+  "title": "Computer Science — Boolean Logic Gates AND OR NOT NAND NOR | Formula & Quick Reference",
+  "description": "High-yield formulas, reference values & mnemonics for Boolean Logic Gates AND OR NOT NAND NOR (WEST BENGAL CLASS 9).",
+  "type": "formula",
+  "board": "West Bengal",
+  "classSlug": "west-bengal-class-9",
+  "classNumber": 9,
+  "subject": "wb9-computer",
+  "subjects": [
+    "wb9-computer"
+  ],
+  "chapter": "Computer Fundamentals and Number Systems",
+  "topic": "Boolean Logic Gates AND OR NOT NAND NOR",
+  "latex": "Y = A \\cdot B \\quad (\\text{AND}), \\quad Y = A + B \\quad (\\text{OR}), \\quad Y = \\overline{A} \\quad (\\text{NOT})",
+  "variables": [
+    {
+      "symbol": "A, B",
+      "meaning": "Binary input variables",
+      "unit": "Logic 0 or Logic 1"
+    },
+    {
+      "symbol": "Y",
+      "meaning": "Output of the logic gate",
+      "unit": "Logic 0 or Logic 1"
+    },
+    {
+      "symbol": "\\cdot",
+      "meaning": "Logical AND operation (Boolean multiplication)",
+      "unit": "Operator"
+    },
+    {
+      "symbol": "+",
+      "meaning": "Logical OR operation (Boolean addition)",
+      "unit": "Operator"
+    },
+    {
+      "symbol": "\\overline{\\phantom{A}}",
+      "meaning": "Logical NOT operation (Complement/Inversion)",
+      "unit": "Operator"
+    }
+  ],
+  "difficulty": "Intermediate",
+  "category": "Boolean Logic Gates",
+  "tags": [
+    "boolean",
+    "number",
+    "computer",
+    "wb9-computer",
+    "nand",
+    "west-bengal-class-9",
+    "formula",
+    "gates",
+    "logic",
+    "fundamentals"
+  ],
+  "createdBy": "admin",
+  "createdByName": "PrepGuide Lite Admin",
+  "publishedAt": "2026-12-08T19:20:10.053Z",
+  "isPublic": true,
+  "isPublished": true,
+  "isAdmin": true,
+  "content": "<h2>WBBSE Class 9 Computer Science: Boolean Logic Gates Quick-Reference</h2><h3>Key Formulas &amp; Reference Values</h3><p>Boolean logic gates are the fundamental building blocks of digital integrated circuits. In Class 9, you must master the truth tables, logical expressions, and standard graphic symbols for the basic and universal gates.</p><ul><li><strong>AND Gate:</strong> Output is HIGH (1) only if all inputs are HIGH. Expression: $Y = A \\cdot B$.</li><li><strong>OR Gate:</strong> Output is HIGH (1) if at least one input is HIGH. Expression: $Y = A + B$.</li><li><strong>NOT Gate (Inverter):</strong> Reverses the input state. Expression: $Y = \\overline{A}$.</li><li><strong>NAND Gate:</strong> AND followed by NOT. Output is LOW (0) only when all inputs are 1. Expression: $Y = \\overline{A \\cdot B}$. Universal gate.</li><li><strong>NOR Gate:</strong> OR followed by NOT. Output is HIGH (1) only when all inputs are 0. Expression: $Y = \\overline{A + B}$. Universal gate.</li></ul><h3>Mnemonics &amp; Shortcuts</h3><p><strong>AND vs OR:</strong> Think of AND as a strict parent (needs *everyone* to agree for a 'Yes'/1), and OR as a lenient parent (needs *just one* person to say 'Yes'/1).<br><strong>NAND/NOR:</strong> Just remember 'N' stands for 'NOT'. Take the standard AND or OR result and simply flip (invert) the bits to get your NAND/NOR output.</p><h3>Worked Example &amp; Traps</h3><p><strong>Problem:</strong> Evaluate the output of a logic circuit where inputs $A = 1$ and $B = 0$ are fed into a NAND gate, followed by a NOT gate.</p><ul><li><strong>Step 1 (NAND gate):</strong> Inputs are $1$ and $0$. $A \\cdot B = 1 \\cdot 0 = 0$. Inverting for NAND gives $\\overline{0} = 1$.</li><li><strong>Step 2 (NOT gate):</strong> The output from Step 1 ($1$) is passed through a NOT gate. $\\overline{1} = 0$.</li><li><strong>Final Answer:</strong> $Y = 0$.</li></ul><p><strong>Common Student Traps:</strong> Do not confuse Boolean addition ($1 + 1 = 1$) with arithmetic addition ($1 + 1 = 10$ or $2$). Always use logic levels (0 and 1) strictly.</p>",
+  "imageUrls": [],
+  "publishedBy": "69edeed60cbdb69536343b6b",
+  "publishedByName": "Nitesh",
+  "authorRole": "superadmin"
+}
