@@ -33,6 +33,45 @@
       "difficulty": "Intermediate",
       "category": "Computer Science",
       "updatedAt": "2026-12-09T21:36:12.381975Z"
+    },
+    {
+      "id": "formula-number-systems-binary-octal-decimal-hexadecimal-96f57a99",
+      "kind": "formula",
+      "topic": "Number Systems Binary Octal Decimal Hexadecimal",
+      "title": "Computer Science — Number Systems Binary Octal Decimal Hexadecimal | Formula & Quick Reference",
+      "html": "<h2>WBBSE Class 9 Computer Science: Number Systems Quick-Reference</h2><h3>Key Formulas &amp; Reference Values</h3><p>Number systems form the foundation of computer architecture. WBBSE board exams frequently test conversions between Decimal, Binary, Octal, and Hexadecimal systems, alongside binary arithmetic.</p><ul><li><strong>Decimal to Any Base (Integer Part):</strong> Successive division by the target base, collecting remainders from bottom to top (MSB to LSB).</li><li><strong>Decimal to Any Base (Fractional Part):</strong> Successive multiplication by the target base, collecting integers from top to bottom.</li><li><strong>Binary to Octal:</strong> Group bits in sets of 3 from the radix point outward, substituting equivalent octal digits.</li><li><strong>Binary to Hexadecimal:</strong> Group bits in sets of 4 from the radix point outward, substituting equivalent hex digits (0-9, A-F).</li></ul><h3>Mnemonics &amp; Shortcuts</h3><p>Remember the <strong>8-4-2-1 code</strong> for quick binary-to-hex conversions! For octal, use the <strong>4-2-1 code</strong>. Always remember to append base subscripts (e.g., $101_2$) to avoid losing 1-mark deductions in your board exam.</p><h3>Worked Example &amp; Common Traps</h3><p><strong>Problem:</strong> Convert $(13.625)_{10}$ to $(\\quad)_2$.<br><strong>Integer Part (13):</strong> $13 \\div 2 = 6$ R $1$, $6 \\div 2 = 3$ R $0$, $3 \\div 2 = 1$ R $1$, $1 \\div 2 = 0$ R $1 \\rightarrow 1101_2$.<br><strong>Fractional Part (0.625):</strong> $0.625 \\times 2 = 1.25$ (1), $0.25 \\times 2 = 0.5$ (0), $0.5 \\times 2 = 1.0$ (1) $\\rightarrow .101_2$.<br><strong>Result:</strong> $(1101.101)_2$.<br><strong>Trap Alert:</strong> Do not reverse the fractional part remainders! Integer remainders go bottom-to-top, but fractional integer outputs go top-to-bottom.</p>",
+      "latex": "N_{10} = \\sum_{i} d_i \\cdot b^i",
+      "variables": [
+        {
+          "symbol": "b",
+          "meaning": "Base or radix of the number system",
+          "unit": "2, 8, 10, or 16"
+        },
+        {
+          "symbol": "d_i",
+          "meaning": "Digit at position i",
+          "unit": "0 to b-1"
+        },
+        {
+          "symbol": "i",
+          "meaning": "Position index from the radix point",
+          "unit": "Integer (... -2, -1, 0, 1, 2 ...)"
+        },
+        {
+          "symbol": "LSB",
+          "meaning": "Least Significant Bit",
+          "unit": "Rightmost bit"
+        },
+        {
+          "symbol": "MSB",
+          "meaning": "Most Significant Bit",
+          "unit": "Leftmost bit"
+        }
+      ],
+      "links": [],
+      "difficulty": "Intermediate",
+      "category": "Number Systems & Binary Arithmetic",
+      "updatedAt": "2026-12-09T21:36:21.201470Z"
     }
   ],
   "tags": [
@@ -53,8 +92,9 @@
   "isPublished": true,
   "isAdmin": true,
   "imageUrls": [],
-  "description": "Consolidated chapter pack for Computer Fundamentals and Number Systems (Computer Science): 1 Note(s).",
+  "description": "Consolidated chapter pack for Computer Fundamentals and Number Systems (Computer Science): 1 Note(s), 1 Formula Sheet(s).",
   "includedKinds": [
+    "formula",
     "note"
   ],
   "prevPartId": null,
@@ -63,12 +103,72 @@
   "nextPartId": null,
   "nextPartTitle": null,
   "nextPartPath": null,
-  "latex": "",
-  "variables": [],
+  "latex": "N_{10} = \\sum_{i} d_i \\cdot b^i",
+  "variables": [
+    {
+      "symbol": "b",
+      "meaning": "Base or radix of the number system",
+      "unit": "2, 8, 10, or 16"
+    },
+    {
+      "symbol": "d_i",
+      "meaning": "Digit at position i",
+      "unit": "0 to b-1"
+    },
+    {
+      "symbol": "i",
+      "meaning": "Position index from the radix point",
+      "unit": "Integer (... -2, -1, 0, 1, 2 ...)"
+    },
+    {
+      "symbol": "LSB",
+      "meaning": "Least Significant Bit",
+      "unit": "Rightmost bit"
+    },
+    {
+      "symbol": "MSB",
+      "meaning": "Most Significant Bit",
+      "unit": "Leftmost bit"
+    }
+  ],
   "links": [],
-  "formulas": [],
-  "publishedAt": "2026-12-09T21:36:13.364Z",
-  "content": "<h2>Computer Science: Computer Fundamentals and Number Systems</h2>\n<div class=\"chapter-pack-toc\"><p><strong>Included Topics:</strong> Number Systems Binary Octal Decimal Hexadecimal (Revision Notes)</p></div>\n<section id=\"note-number-systems-binary-octal-decimal-hexadecimal\" data-kind=\"note\" data-topic=\"Number Systems Binary Octal Decimal Hexadecimal\">\n<p class=\"section-kicker\"><strong>[Revision Notes] Number Systems Binary Octal Decimal Hexadecimal</strong></p>\n<h2>Number Systems Binary Octal Decimal Hexadecimal — Complete Revision Notes</h2>\n\n<h3>1. Core Concept &amp; Definition</h3>\n<p>A <strong>Number System</strong> is a mathematical notation for representing quantities of numbers using digits or other symbols in a consistent manner. In computer architecture, number systems form the fundamental basis of data storage, instruction execution, and arithmetic computation. Because digital electronic circuits operate using voltage states (ON/OFF, HIGH/LOW), computers rely exclusively on electronic switches that represent binary states.</p>\n<p>Every standard positional number system is defined by its <strong>Radix</strong> or <strong>Base</strong> ($r$), which specifies the total number of unique digits—including zero—used to represent numbers in that system. The value of any digit depends upon its face value and its positional weight (powers of the base).</p>\n<ul>\n    <li><strong>Decimal Number System:</strong> Base 10 ($r = 10$). Uses digits <code>0, 1, 2, 3, 4, 5, 6, 7, 8, 9</code>. This is the human-centric numbering system.</li>\n    <li><strong>Binary Number System:</strong> Base 2 ($r = 2$). Uses digits <code>0, 1</code>. This is the core machine-level language of digital computers.</li>\n    <li><strong>Octal Number System:</strong> Base 8 ($r = 8$). Uses digits <code>0, 1, 2, 3, 4, 5, 6, 7</code>. Used historically for compact grouping of binary data.</li>\n    <li><strong>Hexadecimal Number System:</strong> Base 16 ($r = 16$). Uses digits <code>0-9</code> and letters <code>A-F</code> (where $A=10, B=11, C=12, D=13, E=14, F=15$). Used extensively in memory addressing and machine-level debugging.</li>\n</ul>\n\n<h3>2. High-Yield Mechanisms, Laws &amp; Classifications</h3>\n<p>Understanding the structural relationships among these four major number systems is essential for scoring high marks in WBBSE Class 9 examinations. Direct comparative questions frequently appear as 2-mark definitions or 3-mark analytical differences.</p>\n\n<h4>Comparative Structure of Number Systems</h4>\n<table>\n    <thead>\n        <tr>\n            <th>Number System</th>\n            <th>Radix (Base)</th>\n            <th>Allowed Digits / Symbols</th>\n            <th>Example Representation</th>\n        </tr>\n    </thead>\n    <tbody>\n        <tr>\n            <td>Decimal</td>\n            <td>10</td>\n            <td>0, 1, 2, 3, 4, 5, 6, 7, 8, 9</td>\n            <td>$(487)_10$</td>\n        </tr>\n        <tr>\n            <td>Binary</td>\n            <td>2</td>\n            <td>0, 1</td>\n            <td>$(110101)_2$</td>\n        </tr>\n        <tr>\n            <td>Octal</td>\n            <td>8</td>\n            <td>0, 1, 2, 3, 4, 5, 6, 7</td>\n            <td>$(753)_8$</td>\n        </tr>\n        <tr>\n            <td>Hexadecimal</td>\n            <td>16</td>\n            <td>0-9, A, B, C, D, E, F</td>\n            <td>$(2AF)_16$</td>\n        </tr>\n    </tbody>\n</table>\n\n<h4>Mechanisms of Inter-Conversion</h4>\n<ul>\n    <li><strong>Decimal to Any Base ($r$):</strong> Divide the integer part successively by the target base $r$ until the quotient is $0$, noting remainders from bottom to top (Last Remainder is Most Significant Bit/Digit, MSB). For fractional parts, multiply successively by base $r$, extracting the integer carry from top to bottom.</li>\n    <li><strong>Any Base to Decimal:</strong> Multiply each digit by its corresponding positional weight (i.e., $\\text{Digit} \\times \\text{Base}^{\\text{Position Index}}$) and sum all the products together.</li>\n    <li><strong>Binary to Octal:</strong> Group binary digits into sets of <strong>3</strong> starting from the binary point (right-to-left for integers, left-to-right for fractions) and replace each triplet with its equivalent octal digit.</li>\n    <li><strong>Binary to Hexadecimal:</strong> Group binary digits into sets of <strong>4</strong> starting from the binary point and replace each quadruplet with its equivalent hexadecimal symbol.</li>\n</ul>\n\n<h3>3. Key Formulas, Normal Values &amp; Worked Examples</h3>\n\n<h4>General Positional Value Formula</h4>\n<p>For any number represented as $d_n d_{n-1} \\dots d_1 d_0 . d_{-1} d_{-2} \\dots d_{-m}$ in base $r$, its decimal equivalent is calculated as:</p>\n<p><code>Value = $\\sum_{i=-m}^{n} d_i \\times r^i$</code></p>\n\n<h4>Worked Example: Fractional Decimal to Binary Conversion</h4>\n<p><strong>Problem:</strong> Convert $(13.625)_{10}$ to $(\\quad)_2$.</p>\n\n<ul>\n    <li><strong>Step 1: Integer Part ($13$) Conversion via Successive Division by 2</strong>\n        <ul>\n            <li>$13 \\div 2 = 6$, Remainder = $1$ (LSB)</li>\n            <li>$6 \\div 2 = 3$, Remainder = $0$</li>\n            <li>$3 \\div 2 = 1$, Remainder = $1$</li>\n            <li>$1 \\div 2 = 0$, Remainder = $1$ (MSB)</li>\n            <li>*Integer Binary Result:* $1101_2$</li>\n        </ul>\n    </li>\n    <li><strong>Step 2: Fractional Part ($0.625$) Conversion via Successive Multiplication by 2</strong>\n        <ul>\n            <li>$0.625 \\times 2 = 1.250 \\rightarrow$ Integer Carry = $1$</li>\n            <li>$0.250 \\times 2 = 0.500 \\rightarrow$ Integer Carry = $0$</li>\n            <li>$0.500 \\times 2 = 1.000 \\rightarrow$ Integer Carry = $1$</li>\n            <li>*Fractional Binary Result (Top-to-Bottom):* $.101_2$</li>\n        </ul>\n    </li>\n    <li><strong>Final Answer:</strong> $(13.625)_{10} = (1101.101)_2$</li>\n</ul>\n\n<h4>Worked Example: Hexadecimal to Binary Conversion</h4>\n<p><strong>Problem:</strong> Convert $(5B.C)_{16}$ to $(\\quad)_2$.</p>\n<ul>\n    <li>Substitute each hexadecimal digit with its equivalent 4-bit binary code:\n        <ul>\n            <li>$5_{16} = 0101_2$</li>\n            <li>$B_{16} = 11_{10} = 1011_2$</li>\n            <li>$C_{16} = 12_{10} = 1100_2$</li>\n        </ul>\n    </li>\n    <li><strong>Final Answer:</strong> $(01011011.1100)_2$ (or simply $1011011.1100_2$)</li>\n</ul>\n\n<h3>4. Common Exam Traps &amp; Misconceptions</h3>\n<p>Examiners routinely deduct marks for specific formatting errors and conceptual oversights. Avoid these common mistakes:</p>\n<ul>\n    <li><strong>Omitting Base Subscripts:</strong> Writing $1101$ instead of $1101_2$. Without the base subscript, numbers lose their contextual definition (e.g., $10$ could mean decimal ten or binary two). Always specify bases clearly.</li>\n    <li><strong>Reversing Remainder Direction:</strong> Reading division remainders from top to bottom instead of bottom to top during decimal-to-binary conversions. The first remainder obtained is always the Least Significant Bit (LSB).</li>\n    <li><strong>Incorrect Grouping Direction for Fractions:</strong> When converting binary to octal or hexadecimal, fractions must be grouped starting from the binary point moving <em>outwards</em> to the right. Padding zeros must be added to the rightmost end of fractions, not the left.</li>\n    <li><strong>Using Invalid Digits:</strong> Writing numbers like $(489)_8$. This is invalid because the octal system only permits digits from $0$ to $7$. Always check that individual digits are strictly less than the base.</li>\n    <li><strong>Confusing Hexadecimal Letters:</strong> Writing lowercase letters incorrectly or mixing up values (e.g., treating $F$ as $16$ instead of $15$). Remember that hexadecimal counts from $0$ through $15$, where $A=10$ and $F=15$.</li>\n</ul>\n\n<h3>5. Quick Revision Summary &amp; Memory Aids</h3>\n<ul>\n    <li><strong>Base Reference Quick-Check:</strong> Decimal = 10, Binary = 2, Octal = 8, Hexadecimal = 16.</li>\n    <li><strong>Binary Grouping Rule:</strong> Octal = $2^3$ (Groups of <strong>3 bits</strong>); Hexadecimal = $2^4$ (Groups of <strong>4 bits</strong>).</li>\n    <li><strong>The Hex Alphabet:</strong> $A=10, B=11, C=12, D=13, E=14, F=15$. Keep this sequence memorized for quick substitution.</li>\n    <li><strong>Integer Conversion Direction:</strong> Divide by base, read remainders <strong>BOTTOM-UP</strong> (Upward arrow).</li>\n    <li><strong>Fractional Conversion Direction:</strong> Multiply by base, read integer carries <strong>TOP-DOWN</strong> (Downward arrow).</li>\n</ul>\n</section><hr/>",
+  "formulas": [
+    {
+      "topic": "Number Systems Binary Octal Decimal Hexadecimal",
+      "latex": "N_{10} = \\sum_{i} d_i \\cdot b^i",
+      "variables": [
+        {
+          "symbol": "b",
+          "meaning": "Base or radix of the number system",
+          "unit": "2, 8, 10, or 16"
+        },
+        {
+          "symbol": "d_i",
+          "meaning": "Digit at position i",
+          "unit": "0 to b-1"
+        },
+        {
+          "symbol": "i",
+          "meaning": "Position index from the radix point",
+          "unit": "Integer (... -2, -1, 0, 1, 2 ...)"
+        },
+        {
+          "symbol": "LSB",
+          "meaning": "Least Significant Bit",
+          "unit": "Rightmost bit"
+        },
+        {
+          "symbol": "MSB",
+          "meaning": "Most Significant Bit",
+          "unit": "Leftmost bit"
+        }
+      ],
+      "difficulty": "Intermediate",
+      "category": "Number Systems & Binary Arithmetic"
+    }
+  ],
+  "publishedAt": "2026-12-09T21:36:22.175Z",
+  "content": "<h2>Computer Science: Computer Fundamentals and Number Systems</h2>\n<div class=\"chapter-pack-toc\"><p><strong>Included Topics:</strong> Number Systems Binary Octal Decimal Hexadecimal (Revision Notes) | Number Systems Binary Octal Decimal Hexadecimal (Formula Sheet)</p></div>\n<section id=\"note-number-systems-binary-octal-decimal-hexadecimal\" data-kind=\"note\" data-topic=\"Number Systems Binary Octal Decimal Hexadecimal\">\n<p class=\"section-kicker\"><strong>[Revision Notes] Number Systems Binary Octal Decimal Hexadecimal</strong></p>\n<h2>Number Systems Binary Octal Decimal Hexadecimal — Complete Revision Notes</h2>\n\n<h3>1. Core Concept &amp; Definition</h3>\n<p>A <strong>Number System</strong> is a mathematical notation for representing quantities of numbers using digits or other symbols in a consistent manner. In computer architecture, number systems form the fundamental basis of data storage, instruction execution, and arithmetic computation. Because digital electronic circuits operate using voltage states (ON/OFF, HIGH/LOW), computers rely exclusively on electronic switches that represent binary states.</p>\n<p>Every standard positional number system is defined by its <strong>Radix</strong> or <strong>Base</strong> ($r$), which specifies the total number of unique digits—including zero—used to represent numbers in that system. The value of any digit depends upon its face value and its positional weight (powers of the base).</p>\n<ul>\n    <li><strong>Decimal Number System:</strong> Base 10 ($r = 10$). Uses digits <code>0, 1, 2, 3, 4, 5, 6, 7, 8, 9</code>. This is the human-centric numbering system.</li>\n    <li><strong>Binary Number System:</strong> Base 2 ($r = 2$). Uses digits <code>0, 1</code>. This is the core machine-level language of digital computers.</li>\n    <li><strong>Octal Number System:</strong> Base 8 ($r = 8$). Uses digits <code>0, 1, 2, 3, 4, 5, 6, 7</code>. Used historically for compact grouping of binary data.</li>\n    <li><strong>Hexadecimal Number System:</strong> Base 16 ($r = 16$). Uses digits <code>0-9</code> and letters <code>A-F</code> (where $A=10, B=11, C=12, D=13, E=14, F=15$). Used extensively in memory addressing and machine-level debugging.</li>\n</ul>\n\n<h3>2. High-Yield Mechanisms, Laws &amp; Classifications</h3>\n<p>Understanding the structural relationships among these four major number systems is essential for scoring high marks in WBBSE Class 9 examinations. Direct comparative questions frequently appear as 2-mark definitions or 3-mark analytical differences.</p>\n\n<h4>Comparative Structure of Number Systems</h4>\n<table>\n    <thead>\n        <tr>\n            <th>Number System</th>\n            <th>Radix (Base)</th>\n            <th>Allowed Digits / Symbols</th>\n            <th>Example Representation</th>\n        </tr>\n    </thead>\n    <tbody>\n        <tr>\n            <td>Decimal</td>\n            <td>10</td>\n            <td>0, 1, 2, 3, 4, 5, 6, 7, 8, 9</td>\n            <td>$(487)_10$</td>\n        </tr>\n        <tr>\n            <td>Binary</td>\n            <td>2</td>\n            <td>0, 1</td>\n            <td>$(110101)_2$</td>\n        </tr>\n        <tr>\n            <td>Octal</td>\n            <td>8</td>\n            <td>0, 1, 2, 3, 4, 5, 6, 7</td>\n            <td>$(753)_8$</td>\n        </tr>\n        <tr>\n            <td>Hexadecimal</td>\n            <td>16</td>\n            <td>0-9, A, B, C, D, E, F</td>\n            <td>$(2AF)_16$</td>\n        </tr>\n    </tbody>\n</table>\n\n<h4>Mechanisms of Inter-Conversion</h4>\n<ul>\n    <li><strong>Decimal to Any Base ($r$):</strong> Divide the integer part successively by the target base $r$ until the quotient is $0$, noting remainders from bottom to top (Last Remainder is Most Significant Bit/Digit, MSB). For fractional parts, multiply successively by base $r$, extracting the integer carry from top to bottom.</li>\n    <li><strong>Any Base to Decimal:</strong> Multiply each digit by its corresponding positional weight (i.e., $\\text{Digit} \\times \\text{Base}^{\\text{Position Index}}$) and sum all the products together.</li>\n    <li><strong>Binary to Octal:</strong> Group binary digits into sets of <strong>3</strong> starting from the binary point (right-to-left for integers, left-to-right for fractions) and replace each triplet with its equivalent octal digit.</li>\n    <li><strong>Binary to Hexadecimal:</strong> Group binary digits into sets of <strong>4</strong> starting from the binary point and replace each quadruplet with its equivalent hexadecimal symbol.</li>\n</ul>\n\n<h3>3. Key Formulas, Normal Values &amp; Worked Examples</h3>\n\n<h4>General Positional Value Formula</h4>\n<p>For any number represented as $d_n d_{n-1} \\dots d_1 d_0 . d_{-1} d_{-2} \\dots d_{-m}$ in base $r$, its decimal equivalent is calculated as:</p>\n<p><code>Value = $\\sum_{i=-m}^{n} d_i \\times r^i$</code></p>\n\n<h4>Worked Example: Fractional Decimal to Binary Conversion</h4>\n<p><strong>Problem:</strong> Convert $(13.625)_{10}$ to $(\\quad)_2$.</p>\n\n<ul>\n    <li><strong>Step 1: Integer Part ($13$) Conversion via Successive Division by 2</strong>\n        <ul>\n            <li>$13 \\div 2 = 6$, Remainder = $1$ (LSB)</li>\n            <li>$6 \\div 2 = 3$, Remainder = $0$</li>\n            <li>$3 \\div 2 = 1$, Remainder = $1$</li>\n            <li>$1 \\div 2 = 0$, Remainder = $1$ (MSB)</li>\n            <li>*Integer Binary Result:* $1101_2$</li>\n        </ul>\n    </li>\n    <li><strong>Step 2: Fractional Part ($0.625$) Conversion via Successive Multiplication by 2</strong>\n        <ul>\n            <li>$0.625 \\times 2 = 1.250 \\rightarrow$ Integer Carry = $1$</li>\n            <li>$0.250 \\times 2 = 0.500 \\rightarrow$ Integer Carry = $0$</li>\n            <li>$0.500 \\times 2 = 1.000 \\rightarrow$ Integer Carry = $1$</li>\n            <li>*Fractional Binary Result (Top-to-Bottom):* $.101_2$</li>\n        </ul>\n    </li>\n    <li><strong>Final Answer:</strong> $(13.625)_{10} = (1101.101)_2$</li>\n</ul>\n\n<h4>Worked Example: Hexadecimal to Binary Conversion</h4>\n<p><strong>Problem:</strong> Convert $(5B.C)_{16}$ to $(\\quad)_2$.</p>\n<ul>\n    <li>Substitute each hexadecimal digit with its equivalent 4-bit binary code:\n        <ul>\n            <li>$5_{16} = 0101_2$</li>\n            <li>$B_{16} = 11_{10} = 1011_2$</li>\n            <li>$C_{16} = 12_{10} = 1100_2$</li>\n        </ul>\n    </li>\n    <li><strong>Final Answer:</strong> $(01011011.1100)_2$ (or simply $1011011.1100_2$)</li>\n</ul>\n\n<h3>4. Common Exam Traps &amp; Misconceptions</h3>\n<p>Examiners routinely deduct marks for specific formatting errors and conceptual oversights. Avoid these common mistakes:</p>\n<ul>\n    <li><strong>Omitting Base Subscripts:</strong> Writing $1101$ instead of $1101_2$. Without the base subscript, numbers lose their contextual definition (e.g., $10$ could mean decimal ten or binary two). Always specify bases clearly.</li>\n    <li><strong>Reversing Remainder Direction:</strong> Reading division remainders from top to bottom instead of bottom to top during decimal-to-binary conversions. The first remainder obtained is always the Least Significant Bit (LSB).</li>\n    <li><strong>Incorrect Grouping Direction for Fractions:</strong> When converting binary to octal or hexadecimal, fractions must be grouped starting from the binary point moving <em>outwards</em> to the right. Padding zeros must be added to the rightmost end of fractions, not the left.</li>\n    <li><strong>Using Invalid Digits:</strong> Writing numbers like $(489)_8$. This is invalid because the octal system only permits digits from $0$ to $7$. Always check that individual digits are strictly less than the base.</li>\n    <li><strong>Confusing Hexadecimal Letters:</strong> Writing lowercase letters incorrectly or mixing up values (e.g., treating $F$ as $16$ instead of $15$). Remember that hexadecimal counts from $0$ through $15$, where $A=10$ and $F=15$.</li>\n</ul>\n\n<h3>5. Quick Revision Summary &amp; Memory Aids</h3>\n<ul>\n    <li><strong>Base Reference Quick-Check:</strong> Decimal = 10, Binary = 2, Octal = 8, Hexadecimal = 16.</li>\n    <li><strong>Binary Grouping Rule:</strong> Octal = $2^3$ (Groups of <strong>3 bits</strong>); Hexadecimal = $2^4$ (Groups of <strong>4 bits</strong>).</li>\n    <li><strong>The Hex Alphabet:</strong> $A=10, B=11, C=12, D=13, E=14, F=15$. Keep this sequence memorized for quick substitution.</li>\n    <li><strong>Integer Conversion Direction:</strong> Divide by base, read remainders <strong>BOTTOM-UP</strong> (Upward arrow).</li>\n    <li><strong>Fractional Conversion Direction:</strong> Multiply by base, read integer carries <strong>TOP-DOWN</strong> (Downward arrow).</li>\n</ul>\n</section><hr/>\n<section id=\"formula-number-systems-binary-octal-decimal-hexadecimal\" data-kind=\"formula\" data-topic=\"Number Systems Binary Octal Decimal Hexadecimal\">\n<p class=\"section-kicker\"><strong>[Formula Sheet] Number Systems Binary Octal Decimal Hexadecimal</strong></p>\n<div class=\"formula-katex-block\">$$ N_{10} = \\sum_{i} d_i \\cdot b^i $$</div>\n<table><thead><tr><th>Symbol</th><th>Meaning</th><th>Unit</th></tr></thead><tbody>\n<tr><td><code>b</code></td><td>Base or radix of the number system</td><td>2, 8, 10, or 16</td></tr>\n<tr><td><code>d_i</code></td><td>Digit at position i</td><td>0 to b-1</td></tr>\n<tr><td><code>i</code></td><td>Position index from the radix point</td><td>Integer (... -2, -1, 0, 1, 2 ...)</td></tr>\n<tr><td><code>LSB</code></td><td>Least Significant Bit</td><td>Rightmost bit</td></tr>\n<tr><td><code>MSB</code></td><td>Most Significant Bit</td><td>Leftmost bit</td></tr>\n</tbody></table>\n<h2>WBBSE Class 9 Computer Science: Number Systems Quick-Reference</h2><h3>Key Formulas &amp; Reference Values</h3><p>Number systems form the foundation of computer architecture. WBBSE board exams frequently test conversions between Decimal, Binary, Octal, and Hexadecimal systems, alongside binary arithmetic.</p><ul><li><strong>Decimal to Any Base (Integer Part):</strong> Successive division by the target base, collecting remainders from bottom to top (MSB to LSB).</li><li><strong>Decimal to Any Base (Fractional Part):</strong> Successive multiplication by the target base, collecting integers from top to bottom.</li><li><strong>Binary to Octal:</strong> Group bits in sets of 3 from the radix point outward, substituting equivalent octal digits.</li><li><strong>Binary to Hexadecimal:</strong> Group bits in sets of 4 from the radix point outward, substituting equivalent hex digits (0-9, A-F).</li></ul><h3>Mnemonics &amp; Shortcuts</h3><p>Remember the <strong>8-4-2-1 code</strong> for quick binary-to-hex conversions! For octal, use the <strong>4-2-1 code</strong>. Always remember to append base subscripts (e.g., $101_2$) to avoid losing 1-mark deductions in your board exam.</p><h3>Worked Example &amp; Common Traps</h3><p><strong>Problem:</strong> Convert $(13.625)_{10}$ to $(\\quad)_2$.<br><strong>Integer Part (13):</strong> $13 \\div 2 = 6$ R $1$, $6 \\div 2 = 3$ R $0$, $3 \\div 2 = 1$ R $1$, $1 \\div 2 = 0$ R $1 \\rightarrow 1101_2$.<br><strong>Fractional Part (0.625):</strong> $0.625 \\times 2 = 1.25$ (1), $0.25 \\times 2 = 0.5$ (0), $0.5 \\times 2 = 1.0$ (1) $\\rightarrow .101_2$.<br><strong>Result:</strong> $(1101.101)_2$.<br><strong>Trap Alert:</strong> Do not reverse the fractional part remainders! Integer remainders go bottom-to-top, but fractional integer outputs go top-to-bottom.</p>\n</section><hr/>",
   "publishedBy": "69edeed60cbdb69536343b6b",
   "publishedByName": "Nitesh",
   "authorRole": "superadmin"
