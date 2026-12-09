@@ -33,6 +33,40 @@
       "difficulty": "Intermediate",
       "category": "Mathematics",
       "updatedAt": "2026-12-09T11:55:51.738757Z"
+    },
+    {
+      "id": "formula-polynomials-remainder-theorem-and-factor-theorem-197b0477",
+      "kind": "formula",
+      "topic": "Polynomials Remainder Theorem and Factor Theorem",
+      "title": "Mathematics — Polynomials Remainder Theorem and Factor Theorem | Formula & Quick Reference",
+      "html": "<h2>Polynomials: Remainder Theorem and Factor Theorem</h2><h3>Key Formulas &amp; Reference Values</h3><p>Mastering the Remainder and Factor Theorems is crucial for WBBSE Class 9 Algebra. These theorems allow us to evaluate polynomials and find factors without performing long algebraic division.</p><ul><li><strong>Remainder Theorem:</strong> If a polynomial $P(x)$ of degree $\\ge 1$ is divided by a linear binomial $(x - a)$, the remainder is given by $P(a)$.</li><li><strong>Factor Theorem:</strong> If $(x - a)$ is a factor of the polynomial $P(x)$, then $P(a) = 0$. Conversely, if $P(a) = 0$, then $(x - a)$ is a factor of $P(x)$.</li><li><strong>Generalization for $(ax - b)$:</strong> If $P(x)$ is divided by $(ax - b)$, the remainder is $P\\left(\\frac{b}{a}\\right)$.</li></ul><h3>Mnemonics &amp; Shortcuts</h3><p>Remember the golden rule of roots: <em>'Set the divisor to zero, substitute the value into the polynomial.'</em> If the result is zero, it's a factor; otherwise, the result is your remainder!</p><h3>Worked Example &amp; Traps</h3><p><strong>Problem:</strong> Find the remainder when $P(x) = x^3 - 3x^2 + 4x - 5$ is divided by $(x - 2)$.</p><p><strong>Solution:</strong><br>1. Set the divisor to zero: $x - 2 = 0 \\implies x = 2$.<br>2. Substitute $x = 2$ into $P(x)$:<br>$P(2) = (2)^3 - 3(2)^2 + 4(2) - 5$<br>$P(2) = 8 - 3(4) + 8 - 5$<br>$P(2) = 8 - 12 + 8 - 5 = -1$.<br>The remainder is $-1$.</p><p><strong>Numerical Traps:</strong> Be extremely careful with signs when substituting negative values. For instance, dividing by $(x + 2)$ means substituting $x = -2$, not $2$. Another common mistake is forgetting that the remainder theorem only applies when dividing by a <em>linear</em> divisor.</p>",
+      "latex": "P(x) = (x - a)Q(x) + R",
+      "variables": [
+        {
+          "symbol": "P(x)",
+          "meaning": "Polynomial in variable x",
+          "unit": "Real coefficients"
+        },
+        {
+          "symbol": "x",
+          "meaning": "Independent variable",
+          "unit": "Real numbers"
+        },
+        {
+          "symbol": "a",
+          "meaning": "Constant value used for evaluation",
+          "unit": "Real number"
+        },
+        {
+          "symbol": "R",
+          "meaning": "Remainder obtained after division",
+          "unit": "Constant"
+        }
+      ],
+      "links": [],
+      "difficulty": "Intermediate",
+      "category": "Algebra",
+      "updatedAt": "2026-12-09T11:56:01.059415Z"
     }
   ],
   "tags": [
@@ -45,7 +79,7 @@
     "remainder",
     "theorem",
     "logarithms",
-    "wb9-maths"
+    "formula"
   ],
   "createdBy": "admin",
   "createdByName": "PrepGuide Lite Admin",
@@ -53,8 +87,9 @@
   "isPublished": true,
   "isAdmin": true,
   "imageUrls": [],
-  "description": "Consolidated chapter pack for Real Numbers Algebra and Logarithms (Mathematics): 1 Note(s).",
+  "description": "Consolidated chapter pack for Real Numbers Algebra and Logarithms (Mathematics): 1 Note(s), 1 Formula Sheet(s).",
   "includedKinds": [
+    "formula",
     "note"
   ],
   "prevPartId": null,
@@ -63,12 +98,62 @@
   "nextPartId": null,
   "nextPartTitle": null,
   "nextPartPath": null,
-  "latex": "",
-  "variables": [],
+  "latex": "P(x) = (x - a)Q(x) + R",
+  "variables": [
+    {
+      "symbol": "P(x)",
+      "meaning": "Polynomial in variable x",
+      "unit": "Real coefficients"
+    },
+    {
+      "symbol": "x",
+      "meaning": "Independent variable",
+      "unit": "Real numbers"
+    },
+    {
+      "symbol": "a",
+      "meaning": "Constant value used for evaluation",
+      "unit": "Real number"
+    },
+    {
+      "symbol": "R",
+      "meaning": "Remainder obtained after division",
+      "unit": "Constant"
+    }
+  ],
   "links": [],
-  "formulas": [],
-  "publishedAt": "2026-12-09T11:55:52.886Z",
-  "content": "<h2>Mathematics: Real Numbers Algebra and Logarithms</h2>\n<div class=\"chapter-pack-toc\"><p><strong>Included Topics:</strong> Polynomials Remainder Theorem and Factor Theorem (Revision Notes)</p></div>\n<section id=\"note-polynomials-remainder-theorem-and-factor-theorem\" data-kind=\"note\" data-topic=\"Polynomials Remainder Theorem and Factor Theorem\">\n<p class=\"section-kicker\"><strong>[Revision Notes] Polynomials Remainder Theorem and Factor Theorem</strong></p>\n<h2>Polynomials Remainder Theorem and Factor Theorem — Complete Revision Notes</h2>\n\n<h3>1. Core Concept &amp; Definition</h3>\n<p>In West Bengal Board (WBBSE) Class 9 Mathematics, the extension of algebraic operations leads us to the study of polynomials in a single variable. A deep comprehension of the <strong>Remainder Theorem</strong> and the <strong>Factor Theorem</strong> is crucial for factoring higher-degree polynomials and solving advanced algebraic equations.</p>\n\n<p><strong>Polynomial in One Variable:</strong> An algebraic expression of the form $P(x) = a_n x^n + a_{n-1} x^{n-1} + \\dots + a_1 x + a_0$, where $x$ is the variable, $n$ is a non-negative integer (called the degree of the polynomial), and $a_n, a_{n-1}, \\dots, a_0$ are real coefficients with $a_n \\neq 0$.</p>\n\n<ul>\n    <li><strong>Degree of a Polynomial:</strong> The highest power of the variable $x$ in a polynomial with a non-zero coefficient.</li>\n    <li><strong>Zero of a Polynomial:</strong> A real number $c$ is called a zero of the polynomial $P(x)$ if $P(c) = 0$.</li>\n    <li><strong>Remainder Theorem Foundation:</strong> When a polynomial $P(x)$ of degree $n \\ge 1$ is divided by a linear divisor $(x - c)$, the division process yields a quotient $Q(x)$ and a constant remainder $R$ (since the degree of the divisor is 1, the remainder must have degree 0).</li>\n</ul>\n\n<h3>2. High-Yield Mechanisms, Laws &amp; Classifications</h3>\n\n<p>The operational framework relies strictly on the Division Algorithm for polynomials. Let us break down the governing theorems and comparative traits evaluated in Summative Evaluations.</p>\n\n<ul>\n    <li><strong>The Remainder Theorem:</strong> If $P(x)$ is any polynomial of degree greater than or equal to 1 and $P(x)$ is divided by the linear binomial $(x - c)$, then the remainder is equal to $P(c)$. \n    <br><em>Generalization:</em> If divided by $(ax - b)$, the remainder is $P\\left(\\frac{b}{a}\\right)$.</li>\n    <li><strong>The Factor Theorem:</strong> If $P(x)$ is a polynomial of degree $n \\ge 1$ and $c$ is a real number, then:\n        <ul>\n            <li>$(x - c)$ is a factor of $P(x)$ if and only if $P(c) = 0$.</li>\n            <li>Conversely, if $(x - c)$ is a factor of $P(x)$, then $P(c) = 0$.</li>\n        </ul>\n    </li>\n</ul>\n\n<table>\n    <thead>\n        <tr>\n            <th>Theorem</th>\n            <th>Algebraic Condition</th>\n            <th>Primary Objective</th>\n            <th>WBBSE Exam Application</th>\n        </tr>\n    </thead>\n    <tbody>\n        <tr>\n            <td><strong>Remainder Theorem</strong></td>\n            <td>$P(x) = (x - c)Q(x) + R$</td>\n            <td>To find the leftover value when dividing without actual long division.</td>\n            <td>Finding unknown constants ($k, a, b$) inside polynomials given specific remainders.</td>\n        </tr>\n        <tr>\n            <td><strong>Factor Theorem</strong></td>\n            <td>$P(x) = (x - c)Q(x)$ (where $R = 0$)</td>\n            <td>To test and prove divisibility; factorizing cubic and quadratic expressions.</td>\n            <td>Splitting cubic polynomials into linear and quadratic factors using the Hit-and-Trial method.</td>\n        </tr>\n    </tbody>\n</table>\n\n<h3>3. Key Formulas, Normal Values &amp; Worked Examples</h3>\n\n<p>Mastery of step-by-step analytical execution is required to secure full marks in 3-mark and 5-mark WBBSE geometry/algebra construct questions. Review the core computational formulas and modeled problems below.</p>\n\n<ul>\n    <li><strong>Division Identity:</strong> $\\text{Dividend} = (\\text{Divisor} \\times \\text{Quotient}) + \\text{Remainder}$ $\\implies P(x) = D(x) \\cdot Q(x) + R(x)$</li>\n    <li><strong>Synthetic/Direct Evaluation Rule for $ax + b$:</strong> Set divisor to zero $\\to ax + b = 0 \\implies x = -\\frac{b}{a}$, then evaluate $P\\left(-\\frac{b}{a}\\right)$.</li>\n</ul>\n\n<h4>Worked Example 1: Direct Application of the Remainder Theorem (Medium)</h4>\n<p><strong>Problem:</strong> Find the remainder when $P(x) = x^3 - 3x^2 + 4x - 5$ is divided by $(x - 2)$.</p>\n<p><strong>Solution:</strong> \n<br>Step 1: Identify the zero of the divisor by equating $(x - 2) = 0 \\implies x = 2$.\n<br>Step 2: Substitute $x = 2$ into the polynomial $P(x)$:\n<br>$P(2) = (2)^3 - 3(2)^2 + 4(2) - 5$\n<br>$P(2) = 8 - 3(4) + 8 - 5$\n<br>$P(2) = 8 - 12 + 8 - 5 = -1$.\n<br><strong>Answer:</strong> The remainder is $-1$.</p>\n\n<h4>Worked Example 2: Finding an Unknown Constant Using the Remainder Theorem (Medium)</h4>\n<p><strong>Problem:</strong> If the polynomial $2x^3 + kx^2 + 3x - 5$ leaves a remainder of $7$ when divided by $(x - 2)$, find the value of $k$.</p>\n<p><strong>Solution:</strong>\n<br>Step 1: Let $P(x) = 2x^3 + kx^2 + 3x - 5$.\n<br>Step 2: According to the Remainder Theorem, dividing by $(x - 2)$ leaves a remainder of $P(2)$.\n<br>Step 3: Evaluate $P(2)$:\n<br>$P(2) = 2(2)^3 + k(2)^2 + 3(2) - 5 = 2(8) + 4k + 6 - 5 = 16 + 4k + 6 - 5 = 4k + 17$.\n<br>Step 4: Equate the calculated remainder to the given remainder ($7$):\n<br>$4k + 17 = 7 \\implies 4k = 7 - 17 \\implies 4k = -10 \\implies k = -\\frac{10}{4} = -\\frac{5}{2}$.\n<br><strong>Answer:</strong> $k = -2.5$ or $-\\frac{5}{2}$.</p>\n\n<h4>Worked Example 3: Factorization of a Cubic Polynomial (Hard - High Yield)</h4>\n<p><strong>Problem:</strong> Factorize completely: $P(x) = x^3 - 6x^2 + 11x - 6$.</p>\n<p><strong>Solution:</strong>\n<br>Step 1: Find a factor using the Hit-and-Trial method. The constant term is $-6$, whose factors are $\\pm 1, \\pm 2, \\pm 3, \\pm 6$.\n<br>Test $x = 1$: $P(1) = (1)^3 - 6(1)^2 + 11(1) - 6 = 1 - 6 + 11 - 6 = 12 - 12 = 0$.\n<br>Since $P(1) = 0$, by the Factor Theorem, $(x - 1)$ is a factor of $P(x)$.\n<br>Step 2: Perform algebraic manipulation or long division to find the remaining quadratic factor. \n<br>$x^3 - 6x^2 + 11x - 6 = x^3 - x^2 - 5x^2 + 5x + 6x - 6$\n<br>$= x^2(x - 1) - 5x(x - 1) + 6(x - 1)$\n<br>$= (x - 1)(x^2 - 5x + 6)$.\n<br>Step 3: Further factorize the quadratic expression $x^2 - 5x + 6$ by middle-term splitting:\n<br>$x^2 - 3x - 2x + 6 = x(x - 3) - 2(x - 3) = (x - 3)(x - 2)$.\n<br><strong>Answer:</strong> $(x - 1)(x - 2)(x - 3)$.</p>\n\n<h3>4. Common Exam Traps &amp; Misconceptions</h3>\n<ul>\n    <li><strong>Sign Confusion in Linear Divisors:</strong> When dividing by $(x + c)$, students often substitute $x = c$ instead of the correct value $x = -c$. Always equate the divisor expression to zero ($x + c = 0 \\implies x = -c$).</li>\n    <li><strong>Forgetting Coefficients on Fractional Divisors:</strong> When checking divisors of the form $(ax - b)$, students substitute $x = b$ instead of $x = \\frac{b}{a}$. Remember that the root of $ax - b = 0$ is $x = \\frac{b}{a}$.</li>\n    <li><strong>Incomplete Factorization of Cubic Expressions:</strong> Stopping after finding a single linear factor via the Factor Theorem. For a cubic polynomial, extracting $(x - c)$ leaves a quadratic expression that must be factored further into two linear factors (if real factors exist).</li>\n    <li><strong>Confusing Remainder with Quotient:</strong> Writing the quotient expression when the examiner specifically asks for the numerical remainder value. The remainder from a linear divisor is always a constant (a real number), not an expression containing $x$.</li>\n</ul>\n\n<h3>5. Quick Revision Summary &amp; Memory Aids</h3>\n<ul>\n    <li><strong>The Golden Rule:</strong> Divisor equals zero $\\to$ Find $x$ $\\to$ Substitute into $P(x)$ $\\to$ Result is the Remainder.</li>\n    <li><strong>Factor Check:</strong> If $P(c) = 0$, then $(x - c)$ locks in as a certified factor. Zero remainder implies exact divisibility.</li>\n    <li><strong>Cubic Polynomial Roadmap:</strong> \n        <ol>\n            <li>Find first factor by testing factors of the constant term.</li>\n            <li>Use algebraic adjustment or long division to reduce the cubic to a quadratic.</li>\n            <li>Factorize the quadratic using middle-term splitting to yield all three linear factors.</li>\n        </ol>\n    </li>\n</ul>\n</section><hr/>",
+  "formulas": [
+    {
+      "topic": "Polynomials Remainder Theorem and Factor Theorem",
+      "latex": "P(x) = (x - a)Q(x) + R",
+      "variables": [
+        {
+          "symbol": "P(x)",
+          "meaning": "Polynomial in variable x",
+          "unit": "Real coefficients"
+        },
+        {
+          "symbol": "x",
+          "meaning": "Independent variable",
+          "unit": "Real numbers"
+        },
+        {
+          "symbol": "a",
+          "meaning": "Constant value used for evaluation",
+          "unit": "Real number"
+        },
+        {
+          "symbol": "R",
+          "meaning": "Remainder obtained after division",
+          "unit": "Constant"
+        }
+      ],
+      "difficulty": "Intermediate",
+      "category": "Algebra"
+    }
+  ],
+  "publishedAt": "2026-12-09T11:56:02.083Z",
+  "content": "<h2>Mathematics: Real Numbers Algebra and Logarithms</h2>\n<div class=\"chapter-pack-toc\"><p><strong>Included Topics:</strong> Polynomials Remainder Theorem and Factor Theorem (Revision Notes) | Polynomials Remainder Theorem and Factor Theorem (Formula Sheet)</p></div>\n<section id=\"note-polynomials-remainder-theorem-and-factor-theorem\" data-kind=\"note\" data-topic=\"Polynomials Remainder Theorem and Factor Theorem\">\n<p class=\"section-kicker\"><strong>[Revision Notes] Polynomials Remainder Theorem and Factor Theorem</strong></p>\n<h2>Polynomials Remainder Theorem and Factor Theorem — Complete Revision Notes</h2>\n\n<h3>1. Core Concept &amp; Definition</h3>\n<p>In West Bengal Board (WBBSE) Class 9 Mathematics, the extension of algebraic operations leads us to the study of polynomials in a single variable. A deep comprehension of the <strong>Remainder Theorem</strong> and the <strong>Factor Theorem</strong> is crucial for factoring higher-degree polynomials and solving advanced algebraic equations.</p>\n\n<p><strong>Polynomial in One Variable:</strong> An algebraic expression of the form $P(x) = a_n x^n + a_{n-1} x^{n-1} + \\dots + a_1 x + a_0$, where $x$ is the variable, $n$ is a non-negative integer (called the degree of the polynomial), and $a_n, a_{n-1}, \\dots, a_0$ are real coefficients with $a_n \\neq 0$.</p>\n\n<ul>\n    <li><strong>Degree of a Polynomial:</strong> The highest power of the variable $x$ in a polynomial with a non-zero coefficient.</li>\n    <li><strong>Zero of a Polynomial:</strong> A real number $c$ is called a zero of the polynomial $P(x)$ if $P(c) = 0$.</li>\n    <li><strong>Remainder Theorem Foundation:</strong> When a polynomial $P(x)$ of degree $n \\ge 1$ is divided by a linear divisor $(x - c)$, the division process yields a quotient $Q(x)$ and a constant remainder $R$ (since the degree of the divisor is 1, the remainder must have degree 0).</li>\n</ul>\n\n<h3>2. High-Yield Mechanisms, Laws &amp; Classifications</h3>\n\n<p>The operational framework relies strictly on the Division Algorithm for polynomials. Let us break down the governing theorems and comparative traits evaluated in Summative Evaluations.</p>\n\n<ul>\n    <li><strong>The Remainder Theorem:</strong> If $P(x)$ is any polynomial of degree greater than or equal to 1 and $P(x)$ is divided by the linear binomial $(x - c)$, then the remainder is equal to $P(c)$. \n    <br><em>Generalization:</em> If divided by $(ax - b)$, the remainder is $P\\left(\\frac{b}{a}\\right)$.</li>\n    <li><strong>The Factor Theorem:</strong> If $P(x)$ is a polynomial of degree $n \\ge 1$ and $c$ is a real number, then:\n        <ul>\n            <li>$(x - c)$ is a factor of $P(x)$ if and only if $P(c) = 0$.</li>\n            <li>Conversely, if $(x - c)$ is a factor of $P(x)$, then $P(c) = 0$.</li>\n        </ul>\n    </li>\n</ul>\n\n<table>\n    <thead>\n        <tr>\n            <th>Theorem</th>\n            <th>Algebraic Condition</th>\n            <th>Primary Objective</th>\n            <th>WBBSE Exam Application</th>\n        </tr>\n    </thead>\n    <tbody>\n        <tr>\n            <td><strong>Remainder Theorem</strong></td>\n            <td>$P(x) = (x - c)Q(x) + R$</td>\n            <td>To find the leftover value when dividing without actual long division.</td>\n            <td>Finding unknown constants ($k, a, b$) inside polynomials given specific remainders.</td>\n        </tr>\n        <tr>\n            <td><strong>Factor Theorem</strong></td>\n            <td>$P(x) = (x - c)Q(x)$ (where $R = 0$)</td>\n            <td>To test and prove divisibility; factorizing cubic and quadratic expressions.</td>\n            <td>Splitting cubic polynomials into linear and quadratic factors using the Hit-and-Trial method.</td>\n        </tr>\n    </tbody>\n</table>\n\n<h3>3. Key Formulas, Normal Values &amp; Worked Examples</h3>\n\n<p>Mastery of step-by-step analytical execution is required to secure full marks in 3-mark and 5-mark WBBSE geometry/algebra construct questions. Review the core computational formulas and modeled problems below.</p>\n\n<ul>\n    <li><strong>Division Identity:</strong> $\\text{Dividend} = (\\text{Divisor} \\times \\text{Quotient}) + \\text{Remainder}$ $\\implies P(x) = D(x) \\cdot Q(x) + R(x)$</li>\n    <li><strong>Synthetic/Direct Evaluation Rule for $ax + b$:</strong> Set divisor to zero $\\to ax + b = 0 \\implies x = -\\frac{b}{a}$, then evaluate $P\\left(-\\frac{b}{a}\\right)$.</li>\n</ul>\n\n<h4>Worked Example 1: Direct Application of the Remainder Theorem (Medium)</h4>\n<p><strong>Problem:</strong> Find the remainder when $P(x) = x^3 - 3x^2 + 4x - 5$ is divided by $(x - 2)$.</p>\n<p><strong>Solution:</strong> \n<br>Step 1: Identify the zero of the divisor by equating $(x - 2) = 0 \\implies x = 2$.\n<br>Step 2: Substitute $x = 2$ into the polynomial $P(x)$:\n<br>$P(2) = (2)^3 - 3(2)^2 + 4(2) - 5$\n<br>$P(2) = 8 - 3(4) + 8 - 5$\n<br>$P(2) = 8 - 12 + 8 - 5 = -1$.\n<br><strong>Answer:</strong> The remainder is $-1$.</p>\n\n<h4>Worked Example 2: Finding an Unknown Constant Using the Remainder Theorem (Medium)</h4>\n<p><strong>Problem:</strong> If the polynomial $2x^3 + kx^2 + 3x - 5$ leaves a remainder of $7$ when divided by $(x - 2)$, find the value of $k$.</p>\n<p><strong>Solution:</strong>\n<br>Step 1: Let $P(x) = 2x^3 + kx^2 + 3x - 5$.\n<br>Step 2: According to the Remainder Theorem, dividing by $(x - 2)$ leaves a remainder of $P(2)$.\n<br>Step 3: Evaluate $P(2)$:\n<br>$P(2) = 2(2)^3 + k(2)^2 + 3(2) - 5 = 2(8) + 4k + 6 - 5 = 16 + 4k + 6 - 5 = 4k + 17$.\n<br>Step 4: Equate the calculated remainder to the given remainder ($7$):\n<br>$4k + 17 = 7 \\implies 4k = 7 - 17 \\implies 4k = -10 \\implies k = -\\frac{10}{4} = -\\frac{5}{2}$.\n<br><strong>Answer:</strong> $k = -2.5$ or $-\\frac{5}{2}$.</p>\n\n<h4>Worked Example 3: Factorization of a Cubic Polynomial (Hard - High Yield)</h4>\n<p><strong>Problem:</strong> Factorize completely: $P(x) = x^3 - 6x^2 + 11x - 6$.</p>\n<p><strong>Solution:</strong>\n<br>Step 1: Find a factor using the Hit-and-Trial method. The constant term is $-6$, whose factors are $\\pm 1, \\pm 2, \\pm 3, \\pm 6$.\n<br>Test $x = 1$: $P(1) = (1)^3 - 6(1)^2 + 11(1) - 6 = 1 - 6 + 11 - 6 = 12 - 12 = 0$.\n<br>Since $P(1) = 0$, by the Factor Theorem, $(x - 1)$ is a factor of $P(x)$.\n<br>Step 2: Perform algebraic manipulation or long division to find the remaining quadratic factor. \n<br>$x^3 - 6x^2 + 11x - 6 = x^3 - x^2 - 5x^2 + 5x + 6x - 6$\n<br>$= x^2(x - 1) - 5x(x - 1) + 6(x - 1)$\n<br>$= (x - 1)(x^2 - 5x + 6)$.\n<br>Step 3: Further factorize the quadratic expression $x^2 - 5x + 6$ by middle-term splitting:\n<br>$x^2 - 3x - 2x + 6 = x(x - 3) - 2(x - 3) = (x - 3)(x - 2)$.\n<br><strong>Answer:</strong> $(x - 1)(x - 2)(x - 3)$.</p>\n\n<h3>4. Common Exam Traps &amp; Misconceptions</h3>\n<ul>\n    <li><strong>Sign Confusion in Linear Divisors:</strong> When dividing by $(x + c)$, students often substitute $x = c$ instead of the correct value $x = -c$. Always equate the divisor expression to zero ($x + c = 0 \\implies x = -c$).</li>\n    <li><strong>Forgetting Coefficients on Fractional Divisors:</strong> When checking divisors of the form $(ax - b)$, students substitute $x = b$ instead of $x = \\frac{b}{a}$. Remember that the root of $ax - b = 0$ is $x = \\frac{b}{a}$.</li>\n    <li><strong>Incomplete Factorization of Cubic Expressions:</strong> Stopping after finding a single linear factor via the Factor Theorem. For a cubic polynomial, extracting $(x - c)$ leaves a quadratic expression that must be factored further into two linear factors (if real factors exist).</li>\n    <li><strong>Confusing Remainder with Quotient:</strong> Writing the quotient expression when the examiner specifically asks for the numerical remainder value. The remainder from a linear divisor is always a constant (a real number), not an expression containing $x$.</li>\n</ul>\n\n<h3>5. Quick Revision Summary &amp; Memory Aids</h3>\n<ul>\n    <li><strong>The Golden Rule:</strong> Divisor equals zero $\\to$ Find $x$ $\\to$ Substitute into $P(x)$ $\\to$ Result is the Remainder.</li>\n    <li><strong>Factor Check:</strong> If $P(c) = 0$, then $(x - c)$ locks in as a certified factor. Zero remainder implies exact divisibility.</li>\n    <li><strong>Cubic Polynomial Roadmap:</strong> \n        <ol>\n            <li>Find first factor by testing factors of the constant term.</li>\n            <li>Use algebraic adjustment or long division to reduce the cubic to a quadratic.</li>\n            <li>Factorize the quadratic using middle-term splitting to yield all three linear factors.</li>\n        </ol>\n    </li>\n</ul>\n</section><hr/>\n<section id=\"formula-polynomials-remainder-theorem-and-factor-theorem\" data-kind=\"formula\" data-topic=\"Polynomials Remainder Theorem and Factor Theorem\">\n<p class=\"section-kicker\"><strong>[Formula Sheet] Polynomials Remainder Theorem and Factor Theorem</strong></p>\n<div class=\"formula-katex-block\">$$ P(x) = (x - a)Q(x) + R $$</div>\n<table><thead><tr><th>Symbol</th><th>Meaning</th><th>Unit</th></tr></thead><tbody>\n<tr><td><code>P(x)</code></td><td>Polynomial in variable x</td><td>Real coefficients</td></tr>\n<tr><td><code>x</code></td><td>Independent variable</td><td>Real numbers</td></tr>\n<tr><td><code>a</code></td><td>Constant value used for evaluation</td><td>Real number</td></tr>\n<tr><td><code>R</code></td><td>Remainder obtained after division</td><td>Constant</td></tr>\n</tbody></table>\n<h2>Polynomials: Remainder Theorem and Factor Theorem</h2><h3>Key Formulas &amp; Reference Values</h3><p>Mastering the Remainder and Factor Theorems is crucial for WBBSE Class 9 Algebra. These theorems allow us to evaluate polynomials and find factors without performing long algebraic division.</p><ul><li><strong>Remainder Theorem:</strong> If a polynomial $P(x)$ of degree $\\ge 1$ is divided by a linear binomial $(x - a)$, the remainder is given by $P(a)$.</li><li><strong>Factor Theorem:</strong> If $(x - a)$ is a factor of the polynomial $P(x)$, then $P(a) = 0$. Conversely, if $P(a) = 0$, then $(x - a)$ is a factor of $P(x)$.</li><li><strong>Generalization for $(ax - b)$:</strong> If $P(x)$ is divided by $(ax - b)$, the remainder is $P\\left(\\frac{b}{a}\\right)$.</li></ul><h3>Mnemonics &amp; Shortcuts</h3><p>Remember the golden rule of roots: <em>'Set the divisor to zero, substitute the value into the polynomial.'</em> If the result is zero, it's a factor; otherwise, the result is your remainder!</p><h3>Worked Example &amp; Traps</h3><p><strong>Problem:</strong> Find the remainder when $P(x) = x^3 - 3x^2 + 4x - 5$ is divided by $(x - 2)$.</p><p><strong>Solution:</strong><br>1. Set the divisor to zero: $x - 2 = 0 \\implies x = 2$.<br>2. Substitute $x = 2$ into $P(x)$:<br>$P(2) = (2)^3 - 3(2)^2 + 4(2) - 5$<br>$P(2) = 8 - 3(4) + 8 - 5$<br>$P(2) = 8 - 12 + 8 - 5 = -1$.<br>The remainder is $-1$.</p><p><strong>Numerical Traps:</strong> Be extremely careful with signs when substituting negative values. For instance, dividing by $(x + 2)$ means substituting $x = -2$, not $2$. Another common mistake is forgetting that the remainder theorem only applies when dividing by a <em>linear</em> divisor.</p>\n</section><hr/>",
   "publishedBy": "69edeed60cbdb69536343b6b",
   "publishedByName": "Nitesh",
   "authorRole": "superadmin"
