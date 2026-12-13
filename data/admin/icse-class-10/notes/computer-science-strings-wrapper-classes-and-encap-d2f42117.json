@@ -54,19 +54,48 @@
       "difficulty": "Intermediate",
       "category": "String Handling & Wrapper Classes",
       "updatedAt": "2026-12-13T22:05:54.540979Z"
+    },
+    {
+      "id": "link-string-handling-methods-substring-indexof-comparet-3b7d4da6",
+      "kind": "link",
+      "topic": "String Handling Methods substring indexOf compareTo",
+      "title": "Computer Science — String Handling Methods substring indexOf compareTo | Study Resources",
+      "html": "<h2>Study Guide: String Handling Methods (substring, indexOf, compareTo)</h2><p>Mastering string manipulation is essential for securing top marks in ICSE Class 10 Computer Science. String methods like <code>substring()</code>, <code>indexOf()</code>, and <code>compareTo()</code> frequently appear in both Section A (MCQs) and Section B (Programming and Output-based questions). Remember that strings in Java are <strong>immutable</strong>; any modification returns a brand-new string object rather than altering the original.</p><h3>Recommended Study Strategy</h3><p>Begin by thoroughly understanding the index-based nature of Java strings, where valid indices range from <code>0</code> to <code>length() - 1</code>. Focus heavily on <code>indexOf()</code> to locate character sequences, <code>substring(beginIndex, endIndex)</code> to extract precise portions (noting that the end index is exclusive), and <code>compareTo()</code> for lexicographical comparisons based on Unicode values. Practice tracing code snippets manually on paper to avoid common traps like off-by-one errors and case-sensitivity confusions.</p><h3>Textbook &amp; Syllabus Checklist</h3><ul><li>Understand string immutability and the String Constant Pool.</li><li>Master <code>indexOf(String str)</code> and <code>indexOf(String str, int fromIndex)</code>.</li><li>Practice <code>substring(int beginIndex)</code> and <code>substring(int beginIndex, int endIndex)</code>.</li><li>Analyze <code>compareTo()</code> return values (negative, zero, positive).</li><li>Differentiate clearly between reference comparison (<code>==</code>) and content comparison (<code>.equals()</code>).</li></ul><h3>Practice Focus</h3><p>Focus on solving standard ICSE board patterns such as extracting initials from names, searching for specific substrings within larger texts, sorting strings lexicographically without built-in sorting arrays, and reversing strings using <code>charAt()</code> combined with loops. Pay close attention to potential <code>StringIndexOutOfBoundsException</code> pitfalls.</p>",
+      "latex": "",
+      "variables": [],
+      "links": [
+        {
+          "title": "Oracle Java Documentation - String Class",
+          "url": "https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html",
+          "type": "article"
+        },
+        {
+          "title": "GeeksforGeeks - Java String Methods",
+          "url": "https://www.geeksforgeeks.org/string-methods-in-java/",
+          "type": "article"
+        },
+        {
+          "title": "TutorialsPoint - Java String indexOf() Method",
+          "url": "https://www.tutorialspoint.com/java/java_string_indexof.htm",
+          "type": "article"
+        }
+      ],
+      "difficulty": "Intermediate",
+      "category": "Computer Science",
+      "updatedAt": "2026-12-13T22:06:14.509165Z"
     }
   ],
   "tags": [
     "strings",
     "formula",
+    "link",
     "handling",
     "icse-class-10",
     "indexof",
     "encapsulation",
     "chapterpack",
     "substring",
-    "icse10-computer",
-    "wrapper"
+    "icse10-computer"
   ],
   "createdBy": "admin",
   "createdByName": "PrepGuide Lite Admin",
@@ -74,9 +103,10 @@
   "isPublished": true,
   "isAdmin": true,
   "imageUrls": [],
-  "description": "Consolidated chapter pack for Strings Wrapper Classes and Encapsulation (Computer Science): 1 Formula Sheet(s) (Part 2 of 2).",
+  "description": "Consolidated chapter pack for Strings Wrapper Classes and Encapsulation (Computer Science): 1 Formula Sheet(s), 1 Study Guide(s) (Part 2 of 2).",
   "includedKinds": [
-    "formula"
+    "formula",
+    "link"
   ],
   "prevPartId": "a2593e18-0e83-5e7e-9a50-153cbac3f45d",
   "prevPartTitle": "Computer Science — Strings Wrapper Classes and Encapsulation | Chapter Notes, Formulas & Study Pack",
@@ -107,7 +137,23 @@
       "unit": "Non-negative integer"
     }
   ],
-  "links": [],
+  "links": [
+    {
+      "title": "Oracle Java Documentation - String Class",
+      "url": "https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html",
+      "type": "article"
+    },
+    {
+      "title": "GeeksforGeeks - Java String Methods",
+      "url": "https://www.geeksforgeeks.org/string-methods-in-java/",
+      "type": "article"
+    },
+    {
+      "title": "TutorialsPoint - Java String indexOf() Method",
+      "url": "https://www.tutorialspoint.com/java/java_string_indexof.htm",
+      "type": "article"
+    }
+  ],
   "formulas": [
     {
       "topic": "String Handling Methods substring indexOf compareTo",
@@ -138,8 +184,8 @@
       "category": "String Handling & Wrapper Classes"
     }
   ],
-  "publishedAt": "2026-12-13T22:06:04.467Z",
-  "content": "<h2>Computer Science: Strings Wrapper Classes and Encapsulation — Part 2 of 2</h2>\n<div class=\"chapter-pack-toc\"><p><strong>Included Topics:</strong> String Handling Methods substring indexOf compareTo (Formula Sheet)</p></div>\n<section id=\"formula-string-handling-methods-substring-indexof-compareto\" data-kind=\"formula\" data-topic=\"String Handling Methods substring indexOf compareTo\">\n<p class=\"section-kicker\"><strong>[Formula Sheet] String Handling Methods substring indexOf compareTo</strong></p>\n<div class=\"formula-katex-block\">$$ \\text{Index Range: } 0 \\le \\text{index} \\le \\text{length}() - 1 $$</div>\n<table><thead><tr><th>Symbol</th><th>Meaning</th><th>Unit</th></tr></thead><tbody>\n<tr><td><code>s</code></td><td>String reference variable</td><td>Object reference</td></tr>\n<tr><td><code>i</code></td><td>Character index in string</td><td>0 to length()-1</td></tr>\n<tr><td><code>val</code></td><td>ASCII / Unicode value of character</td><td>Integer (0-65535)</td></tr>\n<tr><td><code>n</code></td><td>Length of the string</td><td>Non-negative integer</td></tr>\n</tbody></table>\n<h2>ICSE Class 10 Computer Science: String Handling &amp; Wrapper Classes Quick-Reference</h2><h3>Key Methods &amp; Reference Values</h3><ul><li><b><code>length()</code></b>: Returns the number of characters in the string as an <code>int</code>.</li><li><b><code>charAt(int i)</code></b>: Returns the character at the specified index <code>i</code>. Throws <code>StringIndexOutOfBoundsException</code> if <code>i &lt; 0</code> or <code>i &gt;= length()</code>.</li><li><b><code>indexOf(String str)</code></b>: Returns the starting index of the first occurrence of <code>str</code>, or <code>-1</code> if not found.</li><li><b><code>substring(int beginIndex)</code></b>: Extracts characters from <code>beginIndex</code> to the end of the string.</li><li><b><code>substring(int beginIndex, int endIndex)</code></b>: Extracts characters from <code>beginIndex</code> up to <code>endIndex - 1</code>. Total length is <code>endIndex - beginIndex</code>.</li><li><b><code>compareTo(String anotherString)</code></b>: Performs lexicographical comparison. Returns <code>0</code> if equal, negative if caller precedes argument, positive otherwise.</li><li><b><code>equalsIgnoreCase(String anotherString)</code></b>: Compares two strings, ignoring case considerations.</li><li><b><code>trim()</code></b>: Returns a copy of the string with leading and trailing whitespace omitted.</li></ul><h3>Mnemonics &amp; Shortcuts</h3><ul><li><b>S-I-M (Strings Are Immutable):</b> Any modification method (like <code>toUpperCase()</code> or <code>replace()</code>) returns a <i>new</i> string object; it never alters the original string in place.</li><li><b>Sub-End Rule:</b> In <code>substring(beg, end)</code>, the <code>end</code> index is <b>exclusive</b>. Think of it as: <code>Characters = end - beg</code>.</li><li><b>== vs equals():</b> Use <code>==</code> for primitive values and checking exact object references, but <b>always</b> use <code>.equals()</code> or <code>compareTo()</code> for comparing string contents.</li></ul><h3>Worked Example &amp; Common Traps</h3><p><b>Question:</b> What is the output of the following code snippet?</p><pre><code>String s = \"ICSE 2025\";\nSystem.out.println(s.substring(2, 6) + s.indexOf('E'));</code></pre><p><b>Solution Step-by-Step:</b></p><ol><div><code>s.substring(2, 6)</code> extracts characters from index 2 up to 5 ('S', ' ', '2', '0'). Result: <code>\"SE 2\"</code>.</div><div><code>s.indexOf('E')</code> finds the first index of 'E', which is at index 3.</div><div>Concatenating them gives: <code>\"SE 2\" + 3</code> resulting in <code>\"SE 23\"</code>.</div></ol><p><b>Board Exam Trap:</b> Assuming <code>s.toUpperCase()</code> changes the original string <code>s</code>. Remember that Strings reside in the String Constant Pool and are immutable; you must reassign the result to a variable: <code>s = s.toUpperCase();</code>.</p>\n</section><hr/>",
+  "publishedAt": "2026-12-13T22:06:16.468Z",
+  "content": "<h2>Computer Science: Strings Wrapper Classes and Encapsulation — Part 2 of 2</h2>\n<div class=\"chapter-pack-toc\"><p><strong>Included Topics:</strong> String Handling Methods substring indexOf compareTo (Formula Sheet) | String Handling Methods substring indexOf compareTo (Study Guide & Links)</p></div>\n<section id=\"formula-string-handling-methods-substring-indexof-compareto\" data-kind=\"formula\" data-topic=\"String Handling Methods substring indexOf compareTo\">\n<p class=\"section-kicker\"><strong>[Formula Sheet] String Handling Methods substring indexOf compareTo</strong></p>\n<div class=\"formula-katex-block\">$$ \\text{Index Range: } 0 \\le \\text{index} \\le \\text{length}() - 1 $$</div>\n<table><thead><tr><th>Symbol</th><th>Meaning</th><th>Unit</th></tr></thead><tbody>\n<tr><td><code>s</code></td><td>String reference variable</td><td>Object reference</td></tr>\n<tr><td><code>i</code></td><td>Character index in string</td><td>0 to length()-1</td></tr>\n<tr><td><code>val</code></td><td>ASCII / Unicode value of character</td><td>Integer (0-65535)</td></tr>\n<tr><td><code>n</code></td><td>Length of the string</td><td>Non-negative integer</td></tr>\n</tbody></table>\n<h2>ICSE Class 10 Computer Science: String Handling &amp; Wrapper Classes Quick-Reference</h2><h3>Key Methods &amp; Reference Values</h3><ul><li><b><code>length()</code></b>: Returns the number of characters in the string as an <code>int</code>.</li><li><b><code>charAt(int i)</code></b>: Returns the character at the specified index <code>i</code>. Throws <code>StringIndexOutOfBoundsException</code> if <code>i &lt; 0</code> or <code>i &gt;= length()</code>.</li><li><b><code>indexOf(String str)</code></b>: Returns the starting index of the first occurrence of <code>str</code>, or <code>-1</code> if not found.</li><li><b><code>substring(int beginIndex)</code></b>: Extracts characters from <code>beginIndex</code> to the end of the string.</li><li><b><code>substring(int beginIndex, int endIndex)</code></b>: Extracts characters from <code>beginIndex</code> up to <code>endIndex - 1</code>. Total length is <code>endIndex - beginIndex</code>.</li><li><b><code>compareTo(String anotherString)</code></b>: Performs lexicographical comparison. Returns <code>0</code> if equal, negative if caller precedes argument, positive otherwise.</li><li><b><code>equalsIgnoreCase(String anotherString)</code></b>: Compares two strings, ignoring case considerations.</li><li><b><code>trim()</code></b>: Returns a copy of the string with leading and trailing whitespace omitted.</li></ul><h3>Mnemonics &amp; Shortcuts</h3><ul><li><b>S-I-M (Strings Are Immutable):</b> Any modification method (like <code>toUpperCase()</code> or <code>replace()</code>) returns a <i>new</i> string object; it never alters the original string in place.</li><li><b>Sub-End Rule:</b> In <code>substring(beg, end)</code>, the <code>end</code> index is <b>exclusive</b>. Think of it as: <code>Characters = end - beg</code>.</li><li><b>== vs equals():</b> Use <code>==</code> for primitive values and checking exact object references, but <b>always</b> use <code>.equals()</code> or <code>compareTo()</code> for comparing string contents.</li></ul><h3>Worked Example &amp; Common Traps</h3><p><b>Question:</b> What is the output of the following code snippet?</p><pre><code>String s = \"ICSE 2025\";\nSystem.out.println(s.substring(2, 6) + s.indexOf('E'));</code></pre><p><b>Solution Step-by-Step:</b></p><ol><div><code>s.substring(2, 6)</code> extracts characters from index 2 up to 5 ('S', ' ', '2', '0'). Result: <code>\"SE 2\"</code>.</div><div><code>s.indexOf('E')</code> finds the first index of 'E', which is at index 3.</div><div>Concatenating them gives: <code>\"SE 2\" + 3</code> resulting in <code>\"SE 23\"</code>.</div></ol><p><b>Board Exam Trap:</b> Assuming <code>s.toUpperCase()</code> changes the original string <code>s</code>. Remember that Strings reside in the String Constant Pool and are immutable; you must reassign the result to a variable: <code>s = s.toUpperCase();</code>.</p>\n</section><hr/>\n<section id=\"link-string-handling-methods-substring-indexof-compareto\" data-kind=\"link\" data-topic=\"String Handling Methods substring indexOf compareTo\">\n<p class=\"section-kicker\"><strong>[Study Guide &amp; Links] String Handling Methods substring indexOf compareTo</strong></p>\n<h2>Study Guide: String Handling Methods (substring, indexOf, compareTo)</h2><p>Mastering string manipulation is essential for securing top marks in ICSE Class 10 Computer Science. String methods like <code>substring()</code>, <code>indexOf()</code>, and <code>compareTo()</code> frequently appear in both Section A (MCQs) and Section B (Programming and Output-based questions). Remember that strings in Java are <strong>immutable</strong>; any modification returns a brand-new string object rather than altering the original.</p><h3>Recommended Study Strategy</h3><p>Begin by thoroughly understanding the index-based nature of Java strings, where valid indices range from <code>0</code> to <code>length() - 1</code>. Focus heavily on <code>indexOf()</code> to locate character sequences, <code>substring(beginIndex, endIndex)</code> to extract precise portions (noting that the end index is exclusive), and <code>compareTo()</code> for lexicographical comparisons based on Unicode values. Practice tracing code snippets manually on paper to avoid common traps like off-by-one errors and case-sensitivity confusions.</p><h3>Textbook &amp; Syllabus Checklist</h3><ul><li>Understand string immutability and the String Constant Pool.</li><li>Master <code>indexOf(String str)</code> and <code>indexOf(String str, int fromIndex)</code>.</li><li>Practice <code>substring(int beginIndex)</code> and <code>substring(int beginIndex, int endIndex)</code>.</li><li>Analyze <code>compareTo()</code> return values (negative, zero, positive).</li><li>Differentiate clearly between reference comparison (<code>==</code>) and content comparison (<code>.equals()</code>).</li></ul><h3>Practice Focus</h3><p>Focus on solving standard ICSE board patterns such as extracting initials from names, searching for specific substrings within larger texts, sorting strings lexicographically without built-in sorting arrays, and reversing strings using <code>charAt()</code> combined with loops. Pay close attention to potential <code>StringIndexOutOfBoundsException</code> pitfalls.</p>\n<h4>Recommended Study Links</h4><ul>\n<li><a href=\"https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html\" target=\"_blank\" rel=\"noopener noreferrer\">Oracle Java Documentation - String Class</a></li>\n<li><a href=\"https://www.geeksforgeeks.org/string-methods-in-java/\" target=\"_blank\" rel=\"noopener noreferrer\">GeeksforGeeks - Java String Methods</a></li>\n<li><a href=\"https://www.tutorialspoint.com/java/java_string_indexof.htm\" target=\"_blank\" rel=\"noopener noreferrer\">TutorialsPoint - Java String indexOf() Method</a></li>\n</ul>\n</section><hr/>",
   "publishedBy": "69edeed60cbdb69536343b6b",
   "publishedByName": "Nitesh",
   "authorRole": "superadmin"
