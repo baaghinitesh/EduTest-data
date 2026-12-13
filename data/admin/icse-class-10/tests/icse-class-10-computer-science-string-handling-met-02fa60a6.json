@@ -1,0 +1,2762 @@
+{
+  "id": "02fa60a6-664a-48e7-b4d2-119148a33707",
+  "title": "ICSE CLASS 10 — Computer Science | String Handling Methods substring indexOf compareTo",
+  "description": "Subject-wise test on String Handling Methods substring indexOf compareTo (Computer Science) for ICSE CLASS 10. 50Q.",
+  "board": "ICSE",
+  "classSlug": "icse-class-10",
+  "classNumber": 10,
+  "subjects": [
+    "icse10-computer"
+  ],
+  "subject": "icse10-computer",
+  "chapter": "Strings Wrapper Classes and Encapsulation",
+  "topic": "String Handling Methods substring indexOf compareTo",
+  "testType": "subject-wise",
+  "duration": 75,
+  "totalMarks": 50,
+  "passingMarks": 20,
+  "totalQuestions": 50,
+  "targetQuestions": 50,
+  "isPublic": true,
+  "isPublished": true,
+  "isAdmin": true,
+  "showCorrectAnswers": true,
+  "randomizeQuestions": false,
+  "unlimitedAttempts": true,
+  "allowedAttempts": 0,
+  "tags": [
+    "strings",
+    "handling",
+    "icse-class-10",
+    "indexof",
+    "encapsulation",
+    "substring",
+    "icse10-computer",
+    "wrapper",
+    "classes",
+    "compareto"
+  ],
+  "instructions": [
+    "Subject: Computer Science",
+    "Total Questions: 50",
+    "Total Marks: 50",
+    "Duration: 75 minutes",
+    "Correct answer: +1 mark",
+    "No negative marking",
+    "Topic: String Handling Methods substring indexOf compareTo"
+  ],
+  "createdBy": "admin",
+  "createdByName": "PrepGuide Lite Admin",
+  "publishedAt": "2026-12-13T22:08:58.278Z",
+  "questions": [
+    {
+      "id": "q-1797199736765-16751",
+      "order": 1,
+      "question": "What is the return type of the String method `indexOf()` in Java?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "char",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "int",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "boolean",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "String",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "The `indexOf()` method searches for a specified character or substring and returns its zero-based index as an `int`. If not found, it returns `-1`.",
+      "hint": "It returns the position of a character or substring.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797199736765-0e977",
+      "order": 2,
+      "question": "What will be the output of the following statement?\n`System.out.println(\"Application\".substring(2, 6));`",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "ppli",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "plic",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "plica",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "pplic",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "The `substring(2, 6)` method extracts characters from index 2 up to index 5 (exclusive of index 6). The characters at indices 2, 3, 4, 5 are 'p', 'l', 'i', 'c'.",
+      "hint": "The substring method extracts from startIndex to endIndex - 1.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797199736765-e322b",
+      "order": 3,
+      "question": "Which package is automatically imported into every Java program and contains both the `String` class and Wrapper classes?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "java.util",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "java.io",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "java.lang",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "java.text",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "C"
+      ],
+      "explanation": "The `java.lang` package contains core classes such as `String`, `Math`, and all primitive wrapper classes, and it is automatically imported into every compilation unit.",
+      "hint": "It provides fundamental classes for the Java language.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797199736765-7da5b",
+      "order": 4,
+      "question": "What value is returned by the expression `\"Computer\".indexOf('x')`?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "0",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "null",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "-1",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "8",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "C"
+      ],
+      "explanation": "If the character or substring specified in `indexOf()` is not found anywhere within the calling string, the method returns `-1`.",
+      "hint": "What does Java return when a searched character is absent?",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797199736765-2a39f",
+      "order": 5,
+      "question": "The automatic conversion of a primitive data type into its corresponding wrapper class object is known as:",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Unboxing",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Type Casting",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Autoboxing",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Encapsulation",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "C"
+      ],
+      "explanation": "Autoboxing is the automatic conversion made by the Java compiler between primitive types and their corresponding object wrapper classes (e.g., `int` to `Integer`).",
+      "hint": "Opposite of unboxing.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797199736765-e2fd1",
+      "order": 6,
+      "question": "Which of the following methods correctly checks whether a character `ch` is an uppercase letter?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "ch.isUpperCase()",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Character.isUpperCase(ch)",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "String.isUpper(ch)",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Character.toUpperCase(ch)",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "`Character.isUpperCase(char ch)` is a static method of the `Character` wrapper class that returns `true` if the passed character is uppercase.",
+      "hint": "Look for the static method inside the Character class.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797199736765-0c8e4",
+      "order": 7,
+      "question": "How is the principle of encapsulation primarily implemented in a Java class?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Declaring all variables and methods as public",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Declaring variables as private and methods as public",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Using global variables across multiple packages",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Making all methods static and private",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "Encapsulation is achieved by declaring instance variables as `private` (data hiding) and providing `public` getter and setter methods to access and modify them safely.",
+      "hint": "Think about access specifiers for data and methods.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797199736765-23940",
+      "order": 8,
+      "question": "What is the result of the method call `\"SUCCESS\".toLowerCase()` on the original string variable `s` if written as:\njava\nString s = \"SUCCESS\";\ns.toLowerCase();\nSystem.out.println(s);",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "success",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Success",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "SUCCESS",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Compilation Error",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "C"
+      ],
+      "explanation": "Strings in Java are immutable; calling `s.toLowerCase()` generates a new string object without modifying `s`. Since the returned value was not reassigned to `s`, `s` remains `\"SUCCESS\"`.",
+      "hint": "Recall that Strings in Java are immutable.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797199736765-8266b",
+      "order": 9,
+      "question": "What will be the output of the following code snippet?\njava\nString s1 = \"Apple\";\nString s2 = \"Apply\";\nSystem.out.println(s1.compareTo(s2));",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "-20",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "20",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "0",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "-1",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "Both strings share the prefix 'Appl'. The first differing character is at index 4: 'e' (ASCII 101) and 'y' (ASCII 121). The method returns `101 - 121 = -20`.",
+      "hint": "Compare the ASCII values of the first differing characters: 'e' and 'y'.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797199736765-8deb4",
+      "order": 10,
+      "question": "Consider the following code snippet:\njava\nString str = \"KOLKATA\";\nint p = str.indexOf('K');\nint q = str.lastIndexOf('K');\nSystem.out.println(str.substring(p, q));\n\nWhat is printed?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "KOLK",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "KOL",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "LK",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "OLK",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "The first 'K' is at index 0 (`p = 0`), and the last 'K' is at index 3 (`q = 3`). `str.substring(0, 3)` extracts characters from index 0 to 2, yielding `\"KOL\"`.",
+      "hint": "Find the first and last occurrence indices of 'K'.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797199736765-63474",
+      "order": 11,
+      "question": "What does `Integer.parseInt(\" 45 \")` produce when executed?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "45",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "0",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Throws NumberFormatException",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Compilation Error",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "C"
+      ],
+      "explanation": "`Integer.parseInt()` requires a string containing purely numeric characters (optional sign allowed). Un-trimmed spaces cause a `NumberFormatException` at runtime.",
+      "hint": "Does parseInt automatically ignore leading and trailing whitespace?",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797199736765-7ea6c",
+      "order": 12,
+      "question": "What is the output of the following Java code?\njava\nString s = \"  Board Exam 2024  \";\ns = s.trim();\nSystem.out.println(s.substring(6) + \"@\" + s.length());",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Exam 2024@15",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Exam 2024@19",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Board Exam@15",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Exam 2024@14",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "`s.trim()` yields `\"Board Exam 2024\"` (length 15). `s.substring(6)` starts at index 6 ('E') to the end, yielding `\"Exam 2024\"`. The result is `Exam 2024@15`.",
+      "hint": "trim() removes only leading and trailing whitespace, then check the length of the trimmed string.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797199736765-c6210",
+      "order": 13,
+      "question": "Which of the following statements correctly differentiates between `==` and `.equals()` when comparing two String variables?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "`==` checks lexicographical ordering while `.equals()` checks memory address.",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "`==` compares character content, whereas `.equals()` compares reference memory addresses.",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "`==` compares memory references, while `.equals()` compares the actual text content.",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Both `==` and `.equals()` perform the identical operation on String objects.",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "C"
+      ],
+      "explanation": "The `==` operator checks whether two reference variables point to the same memory location (object identity), whereas `.equals()` evaluates whether the actual character sequences (content) are identical.",
+      "hint": "One checks memory addresses, the other compares text character by character.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797199736765-a47b2",
+      "order": 14,
+      "question": "What is the output of the following code?\njava\nCharacter ch = 'm';\nchar res = Character.toUpperCase(ch);\nSystem.out.println(ch + \" \" + res);",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "M M",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "m M",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "m m",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "109 77",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "`Character.toUpperCase(ch)` returns the uppercase char `'M'`. It does not change the variable `ch`, so `ch` remains `'m'`. Printing `ch + \" \" + res` results in `m M`.",
+      "hint": "Character wrapper objects and primitive chars pass values without modifying the original variable.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797199736765-58b82",
+      "order": 15,
+      "question": "Consider the following statement:\n`Double d = 25.5; double val = d;`\nThe second operation `double val = d;` is an example of:",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Autoboxing",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Unboxing",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Downcasting",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Widening Conversion",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "Unboxing is the automatic extraction of the primitive value (here `double`) from its corresponding wrapper class object (`Double`).",
+      "hint": "Converting a wrapper object back to a primitive.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797199736765-be36b",
+      "order": 16,
+      "question": "What is the output of the following code snippet?\njava\nString s = \"MISSISSIPPI\";\nSystem.out.println(s.indexOf('S', 4));",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "2",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "3",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "5",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "6",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "C"
+      ],
+      "explanation": "The characters and indices of `\"MISSISSIPPI\"` are: M(0), I(1), S(2), S(3), I(4), S(5)... Searching for 'S' starting from index 4 finds the next 'S' at index 5.",
+      "hint": "The second parameter specifies the starting index from which the search begins.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797199736765-1d7ea",
+      "order": 17,
+      "question": "Given the following declarations:\njava\nString a = \"Java\";\nString b = new String(\"Java\");\nString c = \"Java\";\n\nWhich of the following evaluates to `true`?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "(a == b) && (a == c)",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "(a == c) && (a.equals(b))",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "(a == b) && (b.equals(c))",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "(a != c) && (a.equals(b))",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "`a` and `c` are literals pointing to the identical object in the String Constant Pool, so `a == c` is `true`. `b` is created on the general heap via `new`, so `a == b` is `false`. All have equal content via `.equals()`.",
+      "hint": "Literal strings are stored in the String Constant Pool; `new` allocates memory on the heap.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1797199736765-00ea9",
+      "order": 18,
+      "question": "What is the output of the following program segment?\njava\nString s1 = \"Book\";\nString s2 = \"Booklet\";\nSystem.out.println(s1.compareTo(s2));",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "-3",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "3",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "-108",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "0",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "When one string is a prefix of another, `compareTo()` returns `s1.length() - s2.length()`. Here, `4 - 7 = -3`.",
+      "hint": "When one string is an exact prefix of another, compareTo() compares their lengths.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1797199736765-8880a",
+      "order": 19,
+      "question": "Assertion (A): The `String` class in Java cannot be inherited, and its objects cannot be modified after creation.\nReason (R): The `String` class is declared as `final` and all String manipulation methods return a new `String` object rather than altering the original.",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "is true, but (R) is false.",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "is false, but (R) is true.",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "The `String` class is marked `final` in Java to prevent subclassing, and its internal state cannot be changed (immutability). Methods like `concat()` or `replace()` return new objects in memory.",
+      "hint": "Analyze the immutability and class declaration of String in Java.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1797199736765-ce3fa",
+      "order": 20,
+      "question": "A banking application manages an account using the following class design:\njava\nclass Account {\n    private double balance;\n    public void setBalance(double b) {\n        if (b >= 0) balance = b;\n    }\n    public double getBalance() {\n        return balance;\n    }\n}\n\nWhich statement best describes how encapsulation is preserved in this design?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Encapsulation is achieved because `balance` can still be accessed directly by any other class in the application.",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Data hiding prevents arbitrary external modification, while accessor and mutator methods control validation and reading.",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Encapsulation is violated because getter and setter methods expose class details directly without security.",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Encapsulation requires all methods to be declared `private` and variables to be `public`.",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "By declaring `balance` as `private`, direct unauthorized alteration is prevented. The `public` mutator `setBalance()` validates that negative values cannot corrupt the internal state.",
+      "hint": "Focus on data validation and variable visibility.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1797199736765-e31a7",
+      "order": 21,
+      "question": "What is the return type of the String method `compareTo(String anotherString)` in Java?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "boolean",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "int",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "char",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "void",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "The `compareTo()` method compares two strings lexicographically and returns a signed `int` value (negative, zero, or positive).",
+      "hint": "It returns a numerical difference.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797199736765-6967b",
+      "order": 22,
+      "question": "What will be the output of the expression `\"KNOWLEDGE\".substring(4)`?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "\"WLEDGE\"",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "\"LEDGE\"",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "\"KNOW\"",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "\"EDGE\"",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "Indices begin at 0 (K=0, N=1, O=2, W=3, L=4). Extraction starts from index 4 through the end of the string, yielding 'LEDGE'.",
+      "hint": "The single-argument substring extracts from the given index to the end.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797199736765-0d204",
+      "order": 23,
+      "question": "Which Character class method returns `true` if the passed argument is a blank space, tab, or newline character?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Character.isSpaceChar()",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Character.isWhitespace()",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Character.isBlank()",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Character.isEmpty()",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "`Character.isWhitespace(char ch)` determines whether the specified character is white space according to Java specifications.",
+      "hint": "It tests for whitespace characters.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797199736765-42ea3",
+      "order": 24,
+      "question": "What will the call `\"BLUE\".concat(\"BIRD\").length()` return?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "7",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "8",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "9",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "4",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "`\"BLUE\".concat(\"BIRD\")` results in `\"BLUEBIRD\"`, which contains 8 characters, so `length()` returns 8.",
+      "hint": "Count the total number of characters in the concatenated string.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797199736765-d61cc",
+      "order": 25,
+      "question": "What will be the output of `\"ENVIRONMENT\".replace('E', 'A')`?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "\"ANVIRONMENT\"",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "\"ANVIRONMANT\"",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "\"ENVIRONMENT\"",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "\"ANVIRONMNT\"",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "The `replace(char oldChar, char newChar)` method replaces every occurrence of the character, turning both 'E's into 'A's to form 'ANVIRONMANT'.",
+      "hint": "All occurrences of the target character are replaced.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797199736765-9973e",
+      "order": 26,
+      "question": "What is the primary benefit of wrapping primitive data types into Wrapper objects in Java?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "They occupy less memory than primitive data types",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "They allow primitive values to be handled as objects",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "They make numeric calculations execute twice as fast",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "They prevent primitive variables from being modified",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "Wrapper classes allow primitive types to be treated as objects, which is required for using them in standard utility data structures and collections.",
+      "hint": "Think about Java's object-oriented mechanisms and data structures.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797199736765-9465d",
+      "order": 27,
+      "question": "Which String method returns a string representation of any passed data type, such as an `int`, `float`, or `char`?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "String.toString()",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "String.valueOf()",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "String.convert()",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "String.parseString()",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "`String.valueOf()` is an overloaded static method used to convert various primitive data types and objects into their String representations.",
+      "hint": "It is a static method of the String class.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797199736765-01a84",
+      "order": 28,
+      "question": "Which of the following wrapper classes does NOT inherit from the `java.lang.Number` abstract class?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Float",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Short",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Character",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Long",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "C"
+      ],
+      "explanation": "Numeric wrappers like `Integer`, `Double`, and `Byte` inherit from `Number`, whereas `Character` and `Boolean` inherit directly from `Object`.",
+      "hint": "Look for the class that does not represent numeric values.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797199736765-5aaeb",
+      "order": 29,
+      "question": "What will be printed by the following code snippet?\njava\nString s = \"TECHNOLOGY\";\nSystem.out.println(s.substring(3, 7));",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "\"HNOL\"",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "\"HNOLO\"",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "\"ECHNO\"",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "\"NOLO\"",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "Index 3 is 'H' and index 7 is 'O' (exclusive). Characters extracted are at indices 3, 4, 5, and 6, which are 'H', 'N', 'O', 'L'.",
+      "hint": "Substring extracts from startIndex inclusive to endIndex exclusive.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797199736765-8f299",
+      "order": 30,
+      "question": "What is the output of the following statement?\njava\nSystem.out.println(\"Elephant\".compareTo(\"Electric\"));",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "-13",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "13",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "0",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "1",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "The first mismatch occurs at index 3: 'p' (ASCII 112) vs 'c' (ASCII 99). The difference is 112 - 99 = 13.",
+      "hint": "Compare character by character until the first difference: 'p' versus 'c'.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797199736765-3d6ca",
+      "order": 31,
+      "question": "Consider the following code snippet:\njava\nString str = \"MALAYALAM\";\nint idx = str.indexOf('A', 3);\nSystem.out.println(idx);\n\nWhat is printed?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "1",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "3",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "5",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "-1",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "Indices of 'A' are 1, 3, 5, 7. Searching with fromIndex = 3 finds 'A' right at index 3.",
+      "hint": "Search begins scanning from index 3 onward.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797199736765-b7822",
+      "order": 32,
+      "question": "What exception is thrown when executing the following statement?\njava\nint num = Integer.parseInt(\"12.34\");",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "IllegalArgumentException",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "NumberFormatException",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "ArithmeticException",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "ClassCastException",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "`Integer.parseInt()` expects purely integer digits; encountering a '.' causes a runtime `NumberFormatException`.",
+      "hint": "The string contains a decimal point which is invalid for an integer parser.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797199736765-14562",
+      "order": 33,
+      "question": "What will be the output of the following Java code?\njava\nString s = \"ICSE 2024\";\nSystem.out.println(s.startsWith(\"icse\"));",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "true",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "false",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "0",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Compilation Error",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "`startsWith()` is case-sensitive, so comparing uppercase \"ICSE\" with lowercase \"icse\" returns `false`.",
+      "hint": "String prefix matching is case-sensitive by default.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797199736765-46bed",
+      "order": 34,
+      "question": "Which of the following statements demonstrates **unboxing** in Java?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Integer x = 50;",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "int y = Integer.valueOf(50);",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "String s = Integer.toString(50);",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Double d = 4.5;",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "Unboxing is the automatic extraction of a primitive value (like `int`) from its wrapper object (like `Integer`).",
+      "hint": "Unboxing converts a Wrapper object to its primitive form.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797199736765-ab689",
+      "order": 35,
+      "question": "What is the output of the following code segment?\njava\nString s = \"Understanding\";\nSystem.out.println(s.substring(5, 5));",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "r",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "StringIndexOutOfBoundsException",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "An empty string",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "null",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "C"
+      ],
+      "explanation": "When `beginIndex` equals `endIndex`, Java returns an empty string `\"\"` with a length of 0.",
+      "hint": "When beginIndex equals endIndex in substring, what is extracted?",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797199736765-16629",
+      "order": 36,
+      "question": "Assertion (A): A class is said to be properly encapsulated if its instance variables are declared `private` and accessed only via `public` getter and setter methods.\nReason (R): Declaring variables `private` prevents unauthorized direct modification, enabling validation logic inside mutator methods.",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "is true, but (R) is false.",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "is false, but (R) is true.",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "Both statements are correct. Declaring variables `private` enforces data hiding, and public mutators allow controlled, validated modification, which is the definition of encapsulation.",
+      "hint": "Analyze how access modifiers facilitate data hiding and controlled mutation.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1797199736765-4036e",
+      "order": 37,
+      "question": "Case Study: A software module sanitizes user input by removing extra spaces and extracting an ID tag:\njava\nString tag = \" #REG994 \";\ntag = tag.trim();\nString code = tag.substring(1, tag.length() - 1);\nint num = Integer.parseInt(tag.substring(4));\nSystem.out.println(code + \":\" + (num + 6));\n\nWhat is printed to the console?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "REG994:1000",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "REG99:1000",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "#REG99:1000",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "REG9:1000",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "After trim, `tag` is '#REG994' (length 7). `substring(1, 6)` gives 'REG99'. `tag.substring(4)` extracts from index 4 to end ('994'). Adding 6 to 994 yields 1000. Output is 'REG99:1000'.",
+      "hint": "Trace each string operation on '#REG994' step by step.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1797199736765-a5052",
+      "order": 38,
+      "question": "What is the return type of the String method `indexOf(int ch)` in Java?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "char",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "int",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "boolean",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "void",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "The `indexOf()` method searches for a character or substring and returns its zero-based position as a primitive `int`, or -1 if not found.",
+      "hint": "It returns a position or index within the string.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797199736765-a9b0a",
+      "order": 39,
+      "question": "Which of the following methods of the `Character` class checks whether a given character is an alphabet or a number?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Character.isAlphaNumeric(ch)",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Character.isLetterOrDigit(ch)",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Character.isDigitOrLetter(ch)",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Character.checkAlphaDigit(ch)",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "`Character.isLetterOrDigit(char ch)` returns `true` if the specified character is a letter or a digit, and `false` otherwise.",
+      "hint": "Look for a method combining 'letter' and 'digit'.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797199736765-d9991",
+      "order": 40,
+      "question": "What will be the output of executing the following expression: `\"COMPUTER\".lastIndexOf('P')`?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "3",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "4",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "2",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "-1",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "In \"COMPUTER\", characters are at indices C(0), O(1), M(2), P(3), U(4), T(5), E(6), R(7). Thus, 'P' is at index 3.",
+      "hint": "Indices in Java start at 0.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797199736765-a306e",
+      "order": 41,
+      "question": "Which keyword is primarily used to restrict direct outside access to data members of a class, thereby implementing encapsulation?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "protected",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "static",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "private",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "final",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "C"
+      ],
+      "explanation": "The `private` access specifier hides class variables from direct access outside the class, enforcing data hiding.",
+      "hint": "This access specifier makes members accessible only within their own class.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797199736765-75f89",
+      "order": 42,
+      "question": "What will be printed when the following code snippet is executed?\njava\nString str = \"Artificial\";\nSystem.out.println(str.substring(2, 6));",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "rtifi",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "tific",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "tifi",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "artifi",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "C"
+      ],
+      "explanation": "The substring starts at index 2 ('t') and ends before index 6 ('i'), extracting characters at indices 2, 3, 4, and 5 to give \"tifi\".",
+      "hint": "The method extracts characters from beginIndex up to endIndex - 1.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797199736765-11a5a",
+      "order": 43,
+      "question": "Consider the following code snippet:\njava\nString s1 = \"Apple\";\nString s2 = \"Application\";\nint diff = s1.compareTo(s2);\n\nWhat is the value of `diff`?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "3",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "-3",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "-6",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "0",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "Indices 0, 1, 2 ('A', 'p', 'p') match. At index 3, s1 has 'l' (ASCII 108) and s2 has 'i' (ASCII 105). The difference is 108 - 105 = 3 (or positive).",
+      "hint": "Compare the first mismatched characters 'p' and 'i'.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797199736765-7ac06",
+      "order": 44,
+      "question": "What is the output of the following Java statements?\njava\nString word = \"  Board Exam  \";\nString res = word.trim().toLowerCase();\nSystem.out.println(res.endsWith(\"am\"));",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "false",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "true",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "board exam",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Board Exam",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "`trim()` produces \"Board Exam\", `toLowerCase()` produces \"board exam\", and checking `.endsWith(\"am\")` returns `true`.",
+      "hint": "Trim removes leading/trailing spaces, and endsWith checks the suffix.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797199736765-fe86b",
+      "order": 45,
+      "question": "What will be stored in variable `num` after executing the following statement?\njava\nint num = Integer.valueOf(\"456\") + 44;",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "45644",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "500",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Compilation Error",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "NumberFormatException",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "`Integer.valueOf(\"456\")` produces an `Integer` object with value 456, which unboxes and adds to 44 yielding 500.",
+      "hint": "`Integer.valueOf()` returns an Integer object which is then unboxed.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797199736765-8351d",
+      "order": 46,
+      "question": "What will be the output of the following code segment?\njava\nString s = \"abracadabra\";\nint p = s.indexOf('a', s.indexOf('c'));\nSystem.out.println(p);",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "0",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "4",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "5",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "7",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "C"
+      ],
+      "explanation": "`s.indexOf('c')` returns index 4. Then `s.indexOf('a', 4)` searches for 'a' starting from index 4, which immediately finds 'a' at index 5.",
+      "hint": "Find the index of 'c' first, then find the next 'a' from that index onward.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797199736765-9990c",
+      "order": 47,
+      "question": "Assertion (A): Invoking `s.concat(\" World\")` on a `String s = \"Hello\";` does not change the content stored in `s`.\nReason (R): String objects in Java are immutable; any method modifying a String returns a newly created String object.",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Both A and R are true, and R is the correct explanation of A.",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Both A and R are true, but R is NOT the correct explanation of A.",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "A is true, but R is false.",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "A is false, but R is true.",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "Because String objects are immutable in Java, calling `.concat()` creates and returns a new String without modifying the original object referenced by `s`.",
+      "hint": "Check whether Strings can be altered in-place.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797199736766-9abe3",
+      "order": 48,
+      "question": "What is the output of the following Java code?\njava\nString str = \"Pre-Board\";\nSystem.out.println(str.substring(4).indexOf('-'));",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "3",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "-1",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "0",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "StringIndexOutOfBoundsException",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "`str.substring(4)` extracts from index 4 to end, which is \"Board\". Since \"Board\" does not contain '-', `indexOf('-')` evaluates to -1.",
+      "hint": "Check the new string created by `substring(4)` and search for '-' within it.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1797199736766-11bee",
+      "order": 49,
+      "question": "What will be printed when the following program is executed?\njava\nString s1 = \"GREAT\";\nString s2 = \"gr\" + \"eat\";\nSystem.out.println(s1.equalsIgnoreCase(s2) + \" \" + (s1.compareToIgnoreCase(s2) == 0));",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "true false",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "false false",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "true true",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "false true",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "C"
+      ],
+      "explanation": "`equalsIgnoreCase()` returns boolean `true` because the letters match regardless of case. `compareToIgnoreCase()` returns 0 because they are lexicographically identical ignoring case; thus `0 == 0` is `true`. The printed output is `true true`.",
+      "hint": "Both methods compare character sequences ignoring case sensitivity.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1797199736766-2ea80",
+      "order": 50,
+      "question": "Case Study:\nA student grade processing system parses tokens formatted as `\"RollNo:Marks\"` (e.g., `\"104:88\"`). Study the code snippet below:\njava\nString record = \"104:88\";\nint colonIdx = record.indexOf(':');\nString marksStr = record.substring(colonIdx + 1);\nint marks = Integer.parseInt(marksStr);\nCharacter grade = (marks >= 80) ? 'A' : 'B';\nSystem.out.println(grade.getClass().getSimpleName() + \": \" + grade);\n\nWhat is printed upon executing this code?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "char: A",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Character: A",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "String: A",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Integer: 88",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "`marksStr` becomes \"88\", parsed to int 88. Since 88 >= 80, the char 'A' is autoboxed into a `Character` object, whose class name is `Character` and value is 'A'.",
+      "hint": "Notice that 'A' is autoboxed into a Character object.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "hard",
+      "hasError": false
+    }
+  ],
+  "chapters": [
+    "Strings Wrapper Classes and Encapsulation"
+  ],
+  "topics": [
+    "String Handling Methods substring indexOf compareTo"
+  ],
+  "publishedBy": "69edeed60cbdb69536343b6b",
+  "publishedByName": "Nitesh",
+  "authorRole": "superadmin"
+}
