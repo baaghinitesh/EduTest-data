@@ -1,0 +1,146 @@
+{
+  "id": "2b9daddc-2e39-5733-a80e-0beacb4b6d68",
+  "title": "Computer Science — OOP and Java Fundamentals | Chapter Notes, Formulas & Study Pack (Part 2)",
+  "type": "note",
+  "isChapterPack": true,
+  "partNumber": 2,
+  "totalParts": 2,
+  "board": "ICSE",
+  "classSlug": "icse-class-9",
+  "classNumber": 9,
+  "subject": "icse9-computer",
+  "subjects": [
+    "icse9-computer"
+  ],
+  "chapter": "OOP and Java Fundamentals",
+  "chapters": [
+    "OOP and Java Fundamentals"
+  ],
+  "topic": "Input in Java Scanner BufferedReader Math Class",
+  "topics": [
+    "Input in Java Scanner BufferedReader Math Class"
+  ],
+  "chapterSections": [
+    {
+      "id": "formula-input-in-java-scanner-bufferedreader-math-class-bbae066b",
+      "kind": "formula",
+      "topic": "Input in Java Scanner BufferedReader Math Class",
+      "title": "Computer Science — Input in Java Scanner BufferedReader Math Class | Formula & Quick Reference",
+      "html": "<h2>Input in Java and Math Class Quick-Reference</h2><h3>Key Formulas &amp; Reference Values</h3><ul><li><strong>Scanner Initialization:</strong> <code>Scanner sc = new Scanner(System.in);</code> requires <code>import java.util.*;</code> at the top of the program.</li><li><strong>Numeric Input Methods:</strong> <code>sc.nextInt()</code>, <code>sc.nextDouble()</code>, <code>sc.nextFloat()</code>, <code>sc.nextLong()</code>.</li><li><strong>String Input Methods:</strong> <code>sc.next()</code> reads a single word (stops at space/whitespace); <code>sc.nextLine()</code> reads the entire line.</li><li><strong>Math Class Methods (Static):</strong> <code>Math.sqrt(x)</code>, <code>Math.pow(x, y)</code>, <code>Math.abs(x)</code>, <code>Math.max(x, y)</code>, <code>Math.min(x, y)</code>, <code>Math.random()</code> (returns <code>double</code> between 0.0 and 1.0). All return <code>double</code> except where overloaded or explicitly cast.</li></ul><h3>Mnemonics &amp; Shortcuts</h3><ul><li><strong>\"Line vs Token\":</strong> Remember <em>\"Next reads a chunk, NextLine takes the hunk\"</em> (nextLine consumes the entire line, while next stops at whitespace).</li><li><strong>\"Buffer Trap\":</strong> When mixing numeric inputs (like <code>nextInt()</code>) with <code>nextLine()</code>, always clear the leftover newline buffer with an extra empty <code>sc.nextLine()</code>.</li></ul><h3>Worked Example &amp; Traps</h3><ul><li><strong>Trap:</strong> Using <code>sc.next()</code> for sentences. If input is \"Computer Science\", <code>sc.next()</code> only captures \"Computer\".</li><li><strong>Example Snippet:</strong><br><code>int a = sc.nextInt();</code><br><code>sc.nextLine(); // consumes leftover \\n</code><br><code>String s = sc.nextLine();</code></li></ul>",
+      "latex": "\\text{Scanner } sc = \\text{new Scanner}(System.in); \\quad \\text{int } x = sc.nextInt();",
+      "variables": [
+        {
+          "symbol": "sc",
+          "meaning": "Scanner object instance",
+          "unit": "Reference Variable"
+        },
+        {
+          "symbol": "System.in",
+          "meaning": "Standard input stream (keyboard)",
+          "unit": "InputStream"
+        },
+        {
+          "symbol": "nextInt()",
+          "meaning": "Reads integer token from input stream",
+          "unit": "Method"
+        },
+        {
+          "symbol": "nextLine()",
+          "meaning": "Reads entire line including spaces",
+          "unit": "Method"
+        }
+      ],
+      "links": [],
+      "difficulty": "Intermediate",
+      "category": "Input in Java & Library Classes",
+      "updatedAt": "2026-12-13T22:09:16.933244Z"
+    }
+  ],
+  "tags": [
+    "fundamentals",
+    "icse-class-9",
+    "formula",
+    "input",
+    "icse9-computer",
+    "class",
+    "java",
+    "math",
+    "chapterpack",
+    "bufferedreader"
+  ],
+  "createdBy": "admin",
+  "createdByName": "PrepGuide Lite Admin",
+  "isPublic": true,
+  "isPublished": true,
+  "isAdmin": true,
+  "imageUrls": [],
+  "description": "Consolidated chapter pack for OOP and Java Fundamentals (Computer Science): 1 Formula Sheet(s) (Part 2 of 2).",
+  "includedKinds": [
+    "formula"
+  ],
+  "prevPartId": "87532135-52b2-5066-a20c-e6f02a8c748f",
+  "prevPartTitle": "Computer Science — OOP and Java Fundamentals | Chapter Notes, Formulas & Study Pack",
+  "prevPartPath": "data/admin/icse-class-9/notes/computer-science-oop-and-java-fundamentals-chapter-87532135.json",
+  "nextPartId": null,
+  "nextPartTitle": null,
+  "nextPartPath": null,
+  "latex": "\\text{Scanner } sc = \\text{new Scanner}(System.in); \\quad \\text{int } x = sc.nextInt();",
+  "variables": [
+    {
+      "symbol": "sc",
+      "meaning": "Scanner object instance",
+      "unit": "Reference Variable"
+    },
+    {
+      "symbol": "System.in",
+      "meaning": "Standard input stream (keyboard)",
+      "unit": "InputStream"
+    },
+    {
+      "symbol": "nextInt()",
+      "meaning": "Reads integer token from input stream",
+      "unit": "Method"
+    },
+    {
+      "symbol": "nextLine()",
+      "meaning": "Reads entire line including spaces",
+      "unit": "Method"
+    }
+  ],
+  "links": [],
+  "formulas": [
+    {
+      "topic": "Input in Java Scanner BufferedReader Math Class",
+      "latex": "\\text{Scanner } sc = \\text{new Scanner}(System.in); \\quad \\text{int } x = sc.nextInt();",
+      "variables": [
+        {
+          "symbol": "sc",
+          "meaning": "Scanner object instance",
+          "unit": "Reference Variable"
+        },
+        {
+          "symbol": "System.in",
+          "meaning": "Standard input stream (keyboard)",
+          "unit": "InputStream"
+        },
+        {
+          "symbol": "nextInt()",
+          "meaning": "Reads integer token from input stream",
+          "unit": "Method"
+        },
+        {
+          "symbol": "nextLine()",
+          "meaning": "Reads entire line including spaces",
+          "unit": "Method"
+        }
+      ],
+      "difficulty": "Intermediate",
+      "category": "Input in Java & Library Classes"
+    }
+  ],
+  "publishedAt": "2026-12-13T22:09:24.970Z",
+  "content": "<h2>Computer Science: OOP and Java Fundamentals — Part 2 of 2</h2>\n<div class=\"chapter-pack-toc\"><p><strong>Included Topics:</strong> Input in Java Scanner BufferedReader Math Class (Formula Sheet)</p></div>\n<section id=\"formula-input-in-java-scanner-bufferedreader-math-class\" data-kind=\"formula\" data-topic=\"Input in Java Scanner BufferedReader Math Class\">\n<p class=\"section-kicker\"><strong>[Formula Sheet] Input in Java Scanner BufferedReader Math Class</strong></p>\n<div class=\"formula-katex-block\">$$ \\text{Scanner } sc = \\text{new Scanner}(System.in); \\quad \\text{int } x = sc.nextInt(); $$</div>\n<table><thead><tr><th>Symbol</th><th>Meaning</th><th>Unit</th></tr></thead><tbody>\n<tr><td><code>sc</code></td><td>Scanner object instance</td><td>Reference Variable</td></tr>\n<tr><td><code>System.in</code></td><td>Standard input stream (keyboard)</td><td>InputStream</td></tr>\n<tr><td><code>nextInt()</code></td><td>Reads integer token from input stream</td><td>Method</td></tr>\n<tr><td><code>nextLine()</code></td><td>Reads entire line including spaces</td><td>Method</td></tr>\n</tbody></table>\n<h2>Input in Java and Math Class Quick-Reference</h2><h3>Key Formulas &amp; Reference Values</h3><ul><li><strong>Scanner Initialization:</strong> <code>Scanner sc = new Scanner(System.in);</code> requires <code>import java.util.*;</code> at the top of the program.</li><li><strong>Numeric Input Methods:</strong> <code>sc.nextInt()</code>, <code>sc.nextDouble()</code>, <code>sc.nextFloat()</code>, <code>sc.nextLong()</code>.</li><li><strong>String Input Methods:</strong> <code>sc.next()</code> reads a single word (stops at space/whitespace); <code>sc.nextLine()</code> reads the entire line.</li><li><strong>Math Class Methods (Static):</strong> <code>Math.sqrt(x)</code>, <code>Math.pow(x, y)</code>, <code>Math.abs(x)</code>, <code>Math.max(x, y)</code>, <code>Math.min(x, y)</code>, <code>Math.random()</code> (returns <code>double</code> between 0.0 and 1.0). All return <code>double</code> except where overloaded or explicitly cast.</li></ul><h3>Mnemonics &amp; Shortcuts</h3><ul><li><strong>\"Line vs Token\":</strong> Remember <em>\"Next reads a chunk, NextLine takes the hunk\"</em> (nextLine consumes the entire line, while next stops at whitespace).</li><li><strong>\"Buffer Trap\":</strong> When mixing numeric inputs (like <code>nextInt()</code>) with <code>nextLine()</code>, always clear the leftover newline buffer with an extra empty <code>sc.nextLine()</code>.</li></ul><h3>Worked Example &amp; Traps</h3><ul><li><strong>Trap:</strong> Using <code>sc.next()</code> for sentences. If input is \"Computer Science\", <code>sc.next()</code> only captures \"Computer\".</li><li><strong>Example Snippet:</strong><br><code>int a = sc.nextInt();</code><br><code>sc.nextLine(); // consumes leftover \\n</code><br><code>String s = sc.nextLine();</code></li></ul>\n</section><hr/>",
+  "publishedBy": "69edeed60cbdb69536343b6b",
+  "publishedByName": "Nitesh",
+  "authorRole": "superadmin"
+}
