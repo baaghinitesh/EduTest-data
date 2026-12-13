@@ -33,6 +33,40 @@
       "difficulty": "Intermediate",
       "category": "Mathematics",
       "updatedAt": "2026-12-13T03:16:40.176227Z"
+    },
+    {
+      "id": "formula-constructions-division-of-line-segment-6f744f33",
+      "kind": "formula",
+      "topic": "Constructions Division of Line Segment",
+      "title": "Mathematics — Constructions Division of Line Segment | Formula & Quick Reference",
+      "html": "<h2>Constructions: Division of a Line Segment</h2><h3>Key Formulas &amp; Reference Values</h3><p>To divide a given line segment in a given ratio <strong>m : n</strong> (where both m and n are positive integers):</p><ul><li>Draw ray AX making an acute angle with AB.</li><li>Mark <strong>m + n</strong> equal points along ray AX ($A_1, A_2, \\dots, A_{m+n}$).</li><li>Join $A_{m+n}$ to B.</li><li>Draw a line parallel to $A_{m+n}B$ through $A_m$ intersecting AB at point P.</li><li>The point P divides AB internally in the ratio m : n.</li></ul><h3>Mnemonics &amp; Shortcuts</h3><p>Remember the rule <strong>'Sum and Parallel'</strong>: Add the ratio parts (m + n) to find total divisions on the ray, and always ensure the last point connects to the end of the line segment before drawing parallel projection.</p><h3>Worked Example &amp; Traps</h3><p><strong>Example:</strong> Divide a line segment of length 7.6 cm in the ratio 5 : 8.</p><p><strong>Steps:</strong> Draw AB = 7.6 cm. Draw acute angle at A. Mark 5 + 8 = 13 equal divisions on ray AX. Join $A_{13}$ to B. Through $A_5$, draw a line parallel to $A_{13}B$ meeting AB at P. AP : PB = 5 : 8.</p><p><strong>Common Traps:</strong> Measuring angles incorrectly, making unequal arc lengths on the acute ray, or parallel lines missing the exact division point due to thick pencil strokes.</p>",
+      "latex": "\\text{Ratio of Division: } \\frac{AP}{PB} = \\frac{m}{n}",
+      "variables": [
+        {
+          "symbol": "AB",
+          "meaning": "Given line segment to be divided",
+          "unit": "cm / units"
+        },
+        {
+          "symbol": "m",
+          "meaning": "First part ratio term",
+          "unit": "positive integer"
+        },
+        {
+          "symbol": "n",
+          "meaning": "Second part ratio term",
+          "unit": "positive integer"
+        },
+        {
+          "symbol": "x",
+          "meaning": "Acute angle drawn with line segment AB",
+          "unit": "degrees"
+        }
+      ],
+      "links": [],
+      "difficulty": "Intermediate",
+      "category": "Constructions",
+      "updatedAt": "2026-12-13T03:16:45.584938Z"
     }
   ],
   "tags": [
@@ -40,12 +74,12 @@
     "chapterpack",
     "division",
     "segment",
+    "formula",
     "cbse10-maths",
     "note",
     "cbse-class-10",
     "constructions",
-    "mensuration",
-    "line"
+    "mensuration"
   ],
   "createdBy": "admin",
   "createdByName": "PrepGuide Lite Admin",
@@ -53,8 +87,9 @@
   "isPublished": true,
   "isAdmin": true,
   "imageUrls": [],
-  "description": "Consolidated chapter pack for Geometry Mensuration (Mathematics): 1 Note(s).",
+  "description": "Consolidated chapter pack for Geometry Mensuration (Mathematics): 1 Note(s), 1 Formula Sheet(s).",
   "includedKinds": [
+    "formula",
     "note"
   ],
   "prevPartId": null,
@@ -63,12 +98,62 @@
   "nextPartId": null,
   "nextPartTitle": null,
   "nextPartPath": null,
-  "latex": "",
-  "variables": [],
+  "latex": "\\text{Ratio of Division: } \\frac{AP}{PB} = \\frac{m}{n}",
+  "variables": [
+    {
+      "symbol": "AB",
+      "meaning": "Given line segment to be divided",
+      "unit": "cm / units"
+    },
+    {
+      "symbol": "m",
+      "meaning": "First part ratio term",
+      "unit": "positive integer"
+    },
+    {
+      "symbol": "n",
+      "meaning": "Second part ratio term",
+      "unit": "positive integer"
+    },
+    {
+      "symbol": "x",
+      "meaning": "Acute angle drawn with line segment AB",
+      "unit": "degrees"
+    }
+  ],
   "links": [],
-  "formulas": [],
-  "publishedAt": "2026-12-13T03:16:41.210Z",
-  "content": "<h2>Mathematics: Geometry Mensuration</h2>\n<div class=\"chapter-pack-toc\"><p><strong>Included Topics:</strong> Constructions Division of Line Segment (Revision Notes)</p></div>\n<section id=\"note-constructions-division-of-line-segment\" data-kind=\"note\" data-topic=\"Constructions Division of Line Segment\">\n<p class=\"section-kicker\"><strong>[Revision Notes] Constructions Division of Line Segment</strong></p>\n<h2>Constructions Division of Line Segment — Complete Revision Notes</h2>\n\n<h3>1. Core Concept &amp; Definition</h3>\n<p>The geometric division of a line segment involves dividing a given line segment (e.g., $AB$) into a specified ratio $m:n$, where $m$ and $n$ are positive integers. In CBSE Class 10 Mathematics, this construction relies fundamentally on the <strong>Basic Proportionality Theorem (Thales's Theorem)</strong>, which states that if a line is drawn parallel to one side of a triangle intersecting the other two sides, then it divides the two sides in the same ratio.</p>\n<p>To divide a line segment $AB$ internally in the ratio $m:n$:</p>\n<ul>\n    <li>An arbitrary ray $AX$ making an acute angle $\\angle BAX$ with line segment $AB$ is drawn from point $A$.</li>\n    <li>Equal segments are marked off along ray $AX$ at regular intervals. The total number of divisions marked is equal to the sum of the ratio terms, i.e., $m + n$.</li>\n    <li>The last point (let's call it $A_{m+n}$) is joined to point $B$.</li>\n    <li>Through the point corresponding to ratio term $m$ (i.e., $A_m$), a line is constructed parallel to line segment $A_{m+n}B$, intersecting $AB$ at a specific point $P$. This point $P$ divides $AB$ such that $AP:PB = m:n$.</li>\n</ul>\n\n<h3>2. High-Yield Mechanisms, Laws &amp; Classifications</h3>\n<p>Board questions on line segment division frequently test underlying geometric principles and alternate configurations. The table below compares the two primary construction methodologies tested in examinations:</p>\n\n<table>\n    <thead>\n        <tr>\n            <th>Feature / Parameter</th>\n            <th>Type 1: Internal Division of Line Segment</th>\n            <th>Type 2: Construction of Similar Triangles (Scaling)</th>\n        </tr>\n    </thead>\n    <tbody>\n        <tr>\n            <td><strong>Core Objective</strong></td>\n            <td>Divide a single line segment $AB$ in ratio $m:n$.</td>\n            <td>Construct a triangle similar to a given triangle with a scale factor $\\frac{m}{n}$.</td>\n        </tr>\n        <tr>\n            <td><strong>Ray Setup</strong></td>\n            <td>Draw ray $AX$ making an acute angle with $AB$.</td>\n            <td>Draw ray $BX$ making an acute angle with side $BC$ of $\\triangle ABC$.</td>\n        </tr>\n        <tr>\n            <td><strong>Number of Divisions</strong></td>\n            <td>Mark $\\max(m, n)$ or $(m + n)$ points depending on the exact construction variant (for $m:n$ internal division, mark $m+n$ points on ray $AX$).</td>\n            <td>Mark $\\max(m, n)$ points on the acute ray, where scale factor is $\\frac{m}{n}$.</td>\n        </tr>\n        <tr>\n            <td><strong>Parallel Line Rule</strong></td>\n            <td>Join $A_{m+n}$ to $B$; construct a parallel line from $A_m$.</td>\n            <td>Join denominator point to the vertex; construct a parallel line from the numerator point.</td>\n        </tr>\n        <tr>\n            <td><strong>Underlying Theorem</strong></td>\n            <td>Basic Proportionality Theorem (BPT) / Thales's Theorem.</td>\n            <td>SAS Similarity Criterion and BPT.</td>\n        </tr>\n    </tbody>\n</table>\n\n<h4>Step-by-Step Construction Protocol for $m:n$ Internal Division:</h4>\n<ul>\n    <li><strong>Step 1:</strong> Draw the given line segment $AB$ of exact length using a ruler.</li>\n    <li><strong>Step 2:</strong> At point $A$, draw any ray $AX$ making an acute angle ($\\theta < 90^\\circ$) with $AB$ below the line segment.</li>\n    <li><strong>Step 3:</strong> With a compass of convenient radius, mark $(m + n)$ equidistant points on ray $AX$, labeled as $A_1, A_2, A_3, \\dots, A_{m+n}$ such that $AA_1 = A_1A_2 = A_2A_3 = \\dots = A_{m+n-1}A_{m+n}$.</li>\n    <li><strong>Step 4:</strong> Join the final point $A_{m+n}$ to $B$ using a sharp pencil and straightedge.</li>\n    <li><strong>Step 5:</strong> Through the point $A_m$ (where $m$ is the first term of the ratio), construct a line parallel to $A_{m+n}B$ by copying the corresponding angle $\\angle AA_{m+n}B$ at point $A_m$.</li>\n    <li><strong>Step 6:</strong> Let this parallel line intersect $AB$ at point $P$. The point $P$ is the required division point such that $\\frac{AP}{PB} = \\frac{m}{n}$.</li>\n</ul>\n\n<h3>3. Key Formulas, Normal Values &amp; Worked Examples</h3>\n<p>While constructions are graphical, numerical verification using coordinate geometry or analytical formulas guarantees accuracy in multi-part exam questions.</p>\n\n<ul>\n    <li><strong>Section Formula (Internal Division):</strong> If point $P(x, y)$ divides the line segment joining $A(x_1, y_1)$ and $B(x_2, y_2)$ in the ratio $m:n$, then:\n    $$x = \\frac{mx_2 + nx_1}{m + n}, \\quad y = \\frac{my_2 + ny_1}{m + n}$$</li>\n    <li><strong>Total Parts Calculation:</strong> Total number of arc divisions required on the acute ray for ratio $m:n$ is $\\mathbf{m + n}$.</li>\n</ul>\n\n<h4>Worked Example 1 (Standard Board Problem):</h4>\n<p><strong>Problem:</strong> Draw a line segment of length $7.6\\text{ cm}$ and divide it in the ratio $5:8$. Measure the two parts.</p>\n<p><strong>Solution:</strong></p>\n<ol>\n    <li>Draw line segment $AB = 7.6\\text{ cm}$.</li>\n    <li>Draw an acute ray $AX$ making any acute angle with $AB$.</li>\n    <li>Since the ratio is $5:8$, calculate the total number of divisions: $5 + 8 = 13$ parts.</li>\n    <li>Mark 13 equidistant points $A_1, A_2, A_3, \\dots, A_{13}$ on ray $AX$.</li>\n    <li>Join $A_{13}$ to $B$.</li>\n    <li>Through point $A_5$ ($m = 5$), draw a line parallel to $A_{13}B$ intersecting $AB$ at point $P$.</li>\n    <li>Measuring the lengths with a scale: $AP \\approx 2.9\\text{ cm}$ and $PB \\approx 4.7\\text{ cm}$. Verification: $2.9 + 4.7 = 7.6\\text{ cm}$ and $\\frac{2.9}{4.7} \\approx \\frac{5}{8}$ (exact analytical calculation: $\\frac{5}{13} \\times 7.6 = 2.92\\text{ cm}$).</li>\n</ol>\n\n<h3>4. Common Exam Traps &amp; Misconceptions</h3>\n<ul>\n    <li><strong>Trap 1: Forgetting to add ratio terms.</strong> Students often mark only $m$ or $n$ arcs on the acute ray instead of $(m + n)$ arcs. Remember: the last arc point must connect to the far end of the line segment ($B$).</li>\n    <li><strong>Trap 2: Incorrect angle placement.</strong> Drawing the acute ray $AX$ such that it forms an obtuse angle or coincides with the line segment makes parallel line construction invalid. Ensure $\\angle BAX$ is strictly acute ($< 90^\\circ$).</li>\n    <li><strong>Trap 3: Inaccurate parallel line construction.</strong> Using a freehand line instead of constructing equal corresponding angles using a compass leads to marks deduction. Always use a compass to copy the angle at $A_{m+n}$ onto point $A_m$.</li>\n    <li><strong>Trap 4: Fading construction arcs.</strong> CBSE examiners strictly penalize or cannot award marks if construction arcs and lines are erased. <em>Never erase construction lines, ray arcs, or intersection points.</em> Leave all construction work clearly visible.</li>\n</ul>\n\n<h3>5. Quick Revision Summary &amp; Memory Aids</h3>\n<ul>\n    <li><strong>Ratio $m:n$ Check:</strong> Total divisions on ray $AX$ = $m + n$.</li>\n    <li><strong>Connection Rule:</strong> Last point $A_{m+n}$ always connects to $B$.</li>\n    <li><strong>Parallel Transfer:</strong> Parallel line is drawn from point $A_m$ (numerator/first term).</li>\n    <li><strong>Golden Rule of Geometry Exams:</strong> Sharp pencil, clear compass, visible arcs, and zero erasure of construction markings guarantee full marks.</li>\n</ul>\n</section><hr/>",
+  "formulas": [
+    {
+      "topic": "Constructions Division of Line Segment",
+      "latex": "\\text{Ratio of Division: } \\frac{AP}{PB} = \\frac{m}{n}",
+      "variables": [
+        {
+          "symbol": "AB",
+          "meaning": "Given line segment to be divided",
+          "unit": "cm / units"
+        },
+        {
+          "symbol": "m",
+          "meaning": "First part ratio term",
+          "unit": "positive integer"
+        },
+        {
+          "symbol": "n",
+          "meaning": "Second part ratio term",
+          "unit": "positive integer"
+        },
+        {
+          "symbol": "x",
+          "meaning": "Acute angle drawn with line segment AB",
+          "unit": "degrees"
+        }
+      ],
+      "difficulty": "Intermediate",
+      "category": "Constructions"
+    }
+  ],
+  "publishedAt": "2026-12-13T03:16:46.602Z",
+  "content": "<h2>Mathematics: Geometry Mensuration</h2>\n<div class=\"chapter-pack-toc\"><p><strong>Included Topics:</strong> Constructions Division of Line Segment (Revision Notes) | Constructions Division of Line Segment (Formula Sheet)</p></div>\n<section id=\"note-constructions-division-of-line-segment\" data-kind=\"note\" data-topic=\"Constructions Division of Line Segment\">\n<p class=\"section-kicker\"><strong>[Revision Notes] Constructions Division of Line Segment</strong></p>\n<h2>Constructions Division of Line Segment — Complete Revision Notes</h2>\n\n<h3>1. Core Concept &amp; Definition</h3>\n<p>The geometric division of a line segment involves dividing a given line segment (e.g., $AB$) into a specified ratio $m:n$, where $m$ and $n$ are positive integers. In CBSE Class 10 Mathematics, this construction relies fundamentally on the <strong>Basic Proportionality Theorem (Thales's Theorem)</strong>, which states that if a line is drawn parallel to one side of a triangle intersecting the other two sides, then it divides the two sides in the same ratio.</p>\n<p>To divide a line segment $AB$ internally in the ratio $m:n$:</p>\n<ul>\n    <li>An arbitrary ray $AX$ making an acute angle $\\angle BAX$ with line segment $AB$ is drawn from point $A$.</li>\n    <li>Equal segments are marked off along ray $AX$ at regular intervals. The total number of divisions marked is equal to the sum of the ratio terms, i.e., $m + n$.</li>\n    <li>The last point (let's call it $A_{m+n}$) is joined to point $B$.</li>\n    <li>Through the point corresponding to ratio term $m$ (i.e., $A_m$), a line is constructed parallel to line segment $A_{m+n}B$, intersecting $AB$ at a specific point $P$. This point $P$ divides $AB$ such that $AP:PB = m:n$.</li>\n</ul>\n\n<h3>2. High-Yield Mechanisms, Laws &amp; Classifications</h3>\n<p>Board questions on line segment division frequently test underlying geometric principles and alternate configurations. The table below compares the two primary construction methodologies tested in examinations:</p>\n\n<table>\n    <thead>\n        <tr>\n            <th>Feature / Parameter</th>\n            <th>Type 1: Internal Division of Line Segment</th>\n            <th>Type 2: Construction of Similar Triangles (Scaling)</th>\n        </tr>\n    </thead>\n    <tbody>\n        <tr>\n            <td><strong>Core Objective</strong></td>\n            <td>Divide a single line segment $AB$ in ratio $m:n$.</td>\n            <td>Construct a triangle similar to a given triangle with a scale factor $\\frac{m}{n}$.</td>\n        </tr>\n        <tr>\n            <td><strong>Ray Setup</strong></td>\n            <td>Draw ray $AX$ making an acute angle with $AB$.</td>\n            <td>Draw ray $BX$ making an acute angle with side $BC$ of $\\triangle ABC$.</td>\n        </tr>\n        <tr>\n            <td><strong>Number of Divisions</strong></td>\n            <td>Mark $\\max(m, n)$ or $(m + n)$ points depending on the exact construction variant (for $m:n$ internal division, mark $m+n$ points on ray $AX$).</td>\n            <td>Mark $\\max(m, n)$ points on the acute ray, where scale factor is $\\frac{m}{n}$.</td>\n        </tr>\n        <tr>\n            <td><strong>Parallel Line Rule</strong></td>\n            <td>Join $A_{m+n}$ to $B$; construct a parallel line from $A_m$.</td>\n            <td>Join denominator point to the vertex; construct a parallel line from the numerator point.</td>\n        </tr>\n        <tr>\n            <td><strong>Underlying Theorem</strong></td>\n            <td>Basic Proportionality Theorem (BPT) / Thales's Theorem.</td>\n            <td>SAS Similarity Criterion and BPT.</td>\n        </tr>\n    </tbody>\n</table>\n\n<h4>Step-by-Step Construction Protocol for $m:n$ Internal Division:</h4>\n<ul>\n    <li><strong>Step 1:</strong> Draw the given line segment $AB$ of exact length using a ruler.</li>\n    <li><strong>Step 2:</strong> At point $A$, draw any ray $AX$ making an acute angle ($\\theta < 90^\\circ$) with $AB$ below the line segment.</li>\n    <li><strong>Step 3:</strong> With a compass of convenient radius, mark $(m + n)$ equidistant points on ray $AX$, labeled as $A_1, A_2, A_3, \\dots, A_{m+n}$ such that $AA_1 = A_1A_2 = A_2A_3 = \\dots = A_{m+n-1}A_{m+n}$.</li>\n    <li><strong>Step 4:</strong> Join the final point $A_{m+n}$ to $B$ using a sharp pencil and straightedge.</li>\n    <li><strong>Step 5:</strong> Through the point $A_m$ (where $m$ is the first term of the ratio), construct a line parallel to $A_{m+n}B$ by copying the corresponding angle $\\angle AA_{m+n}B$ at point $A_m$.</li>\n    <li><strong>Step 6:</strong> Let this parallel line intersect $AB$ at point $P$. The point $P$ is the required division point such that $\\frac{AP}{PB} = \\frac{m}{n}$.</li>\n</ul>\n\n<h3>3. Key Formulas, Normal Values &amp; Worked Examples</h3>\n<p>While constructions are graphical, numerical verification using coordinate geometry or analytical formulas guarantees accuracy in multi-part exam questions.</p>\n\n<ul>\n    <li><strong>Section Formula (Internal Division):</strong> If point $P(x, y)$ divides the line segment joining $A(x_1, y_1)$ and $B(x_2, y_2)$ in the ratio $m:n$, then:\n    $$x = \\frac{mx_2 + nx_1}{m + n}, \\quad y = \\frac{my_2 + ny_1}{m + n}$$</li>\n    <li><strong>Total Parts Calculation:</strong> Total number of arc divisions required on the acute ray for ratio $m:n$ is $\\mathbf{m + n}$.</li>\n</ul>\n\n<h4>Worked Example 1 (Standard Board Problem):</h4>\n<p><strong>Problem:</strong> Draw a line segment of length $7.6\\text{ cm}$ and divide it in the ratio $5:8$. Measure the two parts.</p>\n<p><strong>Solution:</strong></p>\n<ol>\n    <li>Draw line segment $AB = 7.6\\text{ cm}$.</li>\n    <li>Draw an acute ray $AX$ making any acute angle with $AB$.</li>\n    <li>Since the ratio is $5:8$, calculate the total number of divisions: $5 + 8 = 13$ parts.</li>\n    <li>Mark 13 equidistant points $A_1, A_2, A_3, \\dots, A_{13}$ on ray $AX$.</li>\n    <li>Join $A_{13}$ to $B$.</li>\n    <li>Through point $A_5$ ($m = 5$), draw a line parallel to $A_{13}B$ intersecting $AB$ at point $P$.</li>\n    <li>Measuring the lengths with a scale: $AP \\approx 2.9\\text{ cm}$ and $PB \\approx 4.7\\text{ cm}$. Verification: $2.9 + 4.7 = 7.6\\text{ cm}$ and $\\frac{2.9}{4.7} \\approx \\frac{5}{8}$ (exact analytical calculation: $\\frac{5}{13} \\times 7.6 = 2.92\\text{ cm}$).</li>\n</ol>\n\n<h3>4. Common Exam Traps &amp; Misconceptions</h3>\n<ul>\n    <li><strong>Trap 1: Forgetting to add ratio terms.</strong> Students often mark only $m$ or $n$ arcs on the acute ray instead of $(m + n)$ arcs. Remember: the last arc point must connect to the far end of the line segment ($B$).</li>\n    <li><strong>Trap 2: Incorrect angle placement.</strong> Drawing the acute ray $AX$ such that it forms an obtuse angle or coincides with the line segment makes parallel line construction invalid. Ensure $\\angle BAX$ is strictly acute ($< 90^\\circ$).</li>\n    <li><strong>Trap 3: Inaccurate parallel line construction.</strong> Using a freehand line instead of constructing equal corresponding angles using a compass leads to marks deduction. Always use a compass to copy the angle at $A_{m+n}$ onto point $A_m$.</li>\n    <li><strong>Trap 4: Fading construction arcs.</strong> CBSE examiners strictly penalize or cannot award marks if construction arcs and lines are erased. <em>Never erase construction lines, ray arcs, or intersection points.</em> Leave all construction work clearly visible.</li>\n</ul>\n\n<h3>5. Quick Revision Summary &amp; Memory Aids</h3>\n<ul>\n    <li><strong>Ratio $m:n$ Check:</strong> Total divisions on ray $AX$ = $m + n$.</li>\n    <li><strong>Connection Rule:</strong> Last point $A_{m+n}$ always connects to $B$.</li>\n    <li><strong>Parallel Transfer:</strong> Parallel line is drawn from point $A_m$ (numerator/first term).</li>\n    <li><strong>Golden Rule of Geometry Exams:</strong> Sharp pencil, clear compass, visible arcs, and zero erasure of construction markings guarantee full marks.</li>\n</ul>\n</section><hr/>\n<section id=\"formula-constructions-division-of-line-segment\" data-kind=\"formula\" data-topic=\"Constructions Division of Line Segment\">\n<p class=\"section-kicker\"><strong>[Formula Sheet] Constructions Division of Line Segment</strong></p>\n<div class=\"formula-katex-block\">$$ \\text{Ratio of Division: } \\frac{AP}{PB} = \\frac{m}{n} $$</div>\n<table><thead><tr><th>Symbol</th><th>Meaning</th><th>Unit</th></tr></thead><tbody>\n<tr><td><code>AB</code></td><td>Given line segment to be divided</td><td>cm / units</td></tr>\n<tr><td><code>m</code></td><td>First part ratio term</td><td>positive integer</td></tr>\n<tr><td><code>n</code></td><td>Second part ratio term</td><td>positive integer</td></tr>\n<tr><td><code>x</code></td><td>Acute angle drawn with line segment AB</td><td>degrees</td></tr>\n</tbody></table>\n<h2>Constructions: Division of a Line Segment</h2><h3>Key Formulas &amp; Reference Values</h3><p>To divide a given line segment in a given ratio <strong>m : n</strong> (where both m and n are positive integers):</p><ul><li>Draw ray AX making an acute angle with AB.</li><li>Mark <strong>m + n</strong> equal points along ray AX ($A_1, A_2, \\dots, A_{m+n}$).</li><li>Join $A_{m+n}$ to B.</li><li>Draw a line parallel to $A_{m+n}B$ through $A_m$ intersecting AB at point P.</li><li>The point P divides AB internally in the ratio m : n.</li></ul><h3>Mnemonics &amp; Shortcuts</h3><p>Remember the rule <strong>'Sum and Parallel'</strong>: Add the ratio parts (m + n) to find total divisions on the ray, and always ensure the last point connects to the end of the line segment before drawing parallel projection.</p><h3>Worked Example &amp; Traps</h3><p><strong>Example:</strong> Divide a line segment of length 7.6 cm in the ratio 5 : 8.</p><p><strong>Steps:</strong> Draw AB = 7.6 cm. Draw acute angle at A. Mark 5 + 8 = 13 equal divisions on ray AX. Join $A_{13}$ to B. Through $A_5$, draw a line parallel to $A_{13}B$ meeting AB at P. AP : PB = 5 : 8.</p><p><strong>Common Traps:</strong> Measuring angles incorrectly, making unequal arc lengths on the acute ray, or parallel lines missing the exact division point due to thick pencil strokes.</p>\n</section><hr/>",
   "publishedBy": "69edeed60cbdb69536343b6b",
   "publishedByName": "Nitesh",
   "authorRole": "superadmin"
