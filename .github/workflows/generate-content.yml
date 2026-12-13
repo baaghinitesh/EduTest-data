@@ -142,6 +142,9 @@ jobs:
             python -u scripts/generate.py || true
           fi
 
+      - name: Validate & update SEO catalog
+        run: python -u scripts/update_catalog_and_validate.py
+
       - name: Commit and push
         run: |
           git config --global user.name  "PrepGuide Lite Bot"

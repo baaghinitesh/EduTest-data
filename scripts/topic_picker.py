@@ -353,6 +353,7 @@ def load_topics(class_slug):
 
 def _load_topics_raw(class_slug):
     """Internal: load topic data without auto-generation fallback."""
+    class_slug = normalize_exam_slug(class_slug) or class_slug
     # 1. Check competitive directory modular
     comp_dir = os.path.join(TOPICS_DIR, "competitive", class_slug)
     if os.path.isdir(comp_dir):

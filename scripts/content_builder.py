@@ -106,13 +106,28 @@ def _slug(title, uid):
     return f"{s}-{uid.split('-')[0]}"
 
 def _admin_path(folder, uid, title, class_slug):
-    safe = re.sub(r"[^a-z0-9-]", "-", (class_slug or "general").lower())
+    canon = topic_picker.normalize_exam_slug(class_slug or "general") or (class_slug or "general")
+    safe = re.sub(r"[^a-z0-9-]", "-", canon.lower())
     safe = re.sub(r"-+", "-", safe).strip("-") or "general"
     return f"data/admin/{safe}/{folder}/{_slug(title, uid)}.json"
 
 def _save(path, data):
     full = os.path.join(ROOT, path)
     os.makedirs(os.path.dirname(full), exist_ok=True)
+    # Prevent duplicate files for the same UUID in the same folder
+    uid = str(data.get("id") or "").strip()
+    short_id = uid.split("-")[0] if uid else ""
+    if short_id and len(short_id) >= 6:
+        folder_dir = os.path.dirname(full)
+        for existing in glob.glob(os.path.join(folder_dir, f"*-{short_id}.json")):
+            if os.path.abspath(existing) != os.path.abspath(full):
+                try:
+                    with open(existing, "r", encoding="utf-8") as ef:
+                        ed = json.load(ef)
+                    if ed.get("id") == uid:
+                        os.remove(existing)
+                except Exception:
+                    pass
     with open(full, "w", encoding="utf-8") as f:
         json.dump(data, f, indent=2, ensure_ascii=False)
     print(f"  [Saved] {path}")
