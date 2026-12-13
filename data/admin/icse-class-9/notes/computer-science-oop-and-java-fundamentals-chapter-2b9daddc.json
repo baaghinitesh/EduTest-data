@@ -54,19 +54,48 @@
       "difficulty": "Intermediate",
       "category": "Input in Java & Library Classes",
       "updatedAt": "2026-12-13T22:09:16.933244Z"
+    },
+    {
+      "id": "link-input-in-java-scanner-bufferedreader-math-class-b7927d2f",
+      "kind": "link",
+      "topic": "Input in Java Scanner BufferedReader Math Class",
+      "title": "Computer Science — Input in Java Scanner BufferedReader Math Class | Study Resources",
+      "html": "<h2>Study Guide: Input in Java, Scanner, and Math Class</h2><p>Mastering user input and mathematical operations is crucial for scoring high in ICSE Class 9 Computer Science. This guide focuses on handling dynamic inputs using the <code>Scanner</code> class, understanding buffer management, and leveraging the built-in <code>Math</code> class for complex calculations.</p><h3>Recommended Study Strategy</h3><p>Begin by thoroughly understanding the package import mechanism (<code>import java.util.Scanner;</code>). Practice creating a <code>Scanner</code> object using <code>System.in</code>. Differentiate clearly between methods like <code>next()</code>, which reads single tokens up to a whitespace, and <code>nextLine()</code>, which consumes the entire line including spaces—a frequent trap in board exams. For mathematical operations, memorize standard <code>Math</code> class methods such as <code>Math.pow()</code>, <code>Math.sqrt()</code>, and <code>Math.abs()</code>, noting that their return types are typically <code>double</code>, requiring explicit type casting when assigned to integer variables.</p><h3>Textbook &amp; Syllabus Checklist</h3><ul><li>Importing and instantiating the <code>Scanner</code> class correctly.</li><li>Using appropriate input methods: nextInt(), nextDouble(), nextChar() (using <code>charAt(0)</code>), and nextLine().</li><li>Handling the input buffer newline issue when mixing <code>nextInt()</code> and <code>nextLine()</code>.</li><li>Exploring static methods of the <code>Math</code> class (<code>Math.max</code>, <code>Math.min</code>, <code>Math.random</code>, <code>Math.ceil</code>, <code>Math.floor</code>).</li><li>Understanding wrapper classes conceptually in relation to parsing inputs.</li></ul><h3>Practice Focus</h3><p>Focus heavily on writing snippet-based programs that accept user inputs, perform arithmetic operations using the <code>Math</code> library, and output formatted results. Pay special attention to compilation errors resulting from unimported packages or mismatched token types.</p>",
+      "latex": "",
+      "variables": [],
+      "links": [
+        {
+          "title": "Oracle Java Documentation - Scanner Class",
+          "url": "https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Scanner.html",
+          "type": "article"
+        },
+        {
+          "title": "Oracle Java Documentation - Math Class",
+          "url": "https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Math.html",
+          "type": "article"
+        },
+        {
+          "title": "GeeksforGeeks - Scanner Class in Java",
+          "url": "https://www.geeksforgeeks.org/scanner-class-in-java/",
+          "type": "article"
+        }
+      ],
+      "difficulty": "Intermediate",
+      "category": "Computer Science",
+      "updatedAt": "2026-12-13T22:09:30.362207Z"
     }
   ],
   "tags": [
     "fundamentals",
     "icse-class-9",
     "formula",
+    "link",
     "input",
     "icse9-computer",
     "class",
     "java",
     "math",
-    "chapterpack",
-    "bufferedreader"
+    "chapterpack"
   ],
   "createdBy": "admin",
   "createdByName": "PrepGuide Lite Admin",
@@ -74,9 +103,10 @@
   "isPublished": true,
   "isAdmin": true,
   "imageUrls": [],
-  "description": "Consolidated chapter pack for OOP and Java Fundamentals (Computer Science): 1 Formula Sheet(s) (Part 2 of 2).",
+  "description": "Consolidated chapter pack for OOP and Java Fundamentals (Computer Science): 1 Formula Sheet(s), 1 Study Guide(s) (Part 2 of 2).",
   "includedKinds": [
-    "formula"
+    "formula",
+    "link"
   ],
   "prevPartId": "87532135-52b2-5066-a20c-e6f02a8c748f",
   "prevPartTitle": "Computer Science — OOP and Java Fundamentals | Chapter Notes, Formulas & Study Pack",
@@ -107,7 +137,23 @@
       "unit": "Method"
     }
   ],
-  "links": [],
+  "links": [
+    {
+      "title": "Oracle Java Documentation - Scanner Class",
+      "url": "https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Scanner.html",
+      "type": "article"
+    },
+    {
+      "title": "Oracle Java Documentation - Math Class",
+      "url": "https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Math.html",
+      "type": "article"
+    },
+    {
+      "title": "GeeksforGeeks - Scanner Class in Java",
+      "url": "https://www.geeksforgeeks.org/scanner-class-in-java/",
+      "type": "article"
+    }
+  ],
   "formulas": [
     {
       "topic": "Input in Java Scanner BufferedReader Math Class",
@@ -138,8 +184,8 @@
       "category": "Input in Java & Library Classes"
     }
   ],
-  "publishedAt": "2026-12-13T22:09:24.970Z",
-  "content": "<h2>Computer Science: OOP and Java Fundamentals — Part 2 of 2</h2>\n<div class=\"chapter-pack-toc\"><p><strong>Included Topics:</strong> Input in Java Scanner BufferedReader Math Class (Formula Sheet)</p></div>\n<section id=\"formula-input-in-java-scanner-bufferedreader-math-class\" data-kind=\"formula\" data-topic=\"Input in Java Scanner BufferedReader Math Class\">\n<p class=\"section-kicker\"><strong>[Formula Sheet] Input in Java Scanner BufferedReader Math Class</strong></p>\n<div class=\"formula-katex-block\">$$ \\text{Scanner } sc = \\text{new Scanner}(System.in); \\quad \\text{int } x = sc.nextInt(); $$</div>\n<table><thead><tr><th>Symbol</th><th>Meaning</th><th>Unit</th></tr></thead><tbody>\n<tr><td><code>sc</code></td><td>Scanner object instance</td><td>Reference Variable</td></tr>\n<tr><td><code>System.in</code></td><td>Standard input stream (keyboard)</td><td>InputStream</td></tr>\n<tr><td><code>nextInt()</code></td><td>Reads integer token from input stream</td><td>Method</td></tr>\n<tr><td><code>nextLine()</code></td><td>Reads entire line including spaces</td><td>Method</td></tr>\n</tbody></table>\n<h2>Input in Java and Math Class Quick-Reference</h2><h3>Key Formulas &amp; Reference Values</h3><ul><li><strong>Scanner Initialization:</strong> <code>Scanner sc = new Scanner(System.in);</code> requires <code>import java.util.*;</code> at the top of the program.</li><li><strong>Numeric Input Methods:</strong> <code>sc.nextInt()</code>, <code>sc.nextDouble()</code>, <code>sc.nextFloat()</code>, <code>sc.nextLong()</code>.</li><li><strong>String Input Methods:</strong> <code>sc.next()</code> reads a single word (stops at space/whitespace); <code>sc.nextLine()</code> reads the entire line.</li><li><strong>Math Class Methods (Static):</strong> <code>Math.sqrt(x)</code>, <code>Math.pow(x, y)</code>, <code>Math.abs(x)</code>, <code>Math.max(x, y)</code>, <code>Math.min(x, y)</code>, <code>Math.random()</code> (returns <code>double</code> between 0.0 and 1.0). All return <code>double</code> except where overloaded or explicitly cast.</li></ul><h3>Mnemonics &amp; Shortcuts</h3><ul><li><strong>\"Line vs Token\":</strong> Remember <em>\"Next reads a chunk, NextLine takes the hunk\"</em> (nextLine consumes the entire line, while next stops at whitespace).</li><li><strong>\"Buffer Trap\":</strong> When mixing numeric inputs (like <code>nextInt()</code>) with <code>nextLine()</code>, always clear the leftover newline buffer with an extra empty <code>sc.nextLine()</code>.</li></ul><h3>Worked Example &amp; Traps</h3><ul><li><strong>Trap:</strong> Using <code>sc.next()</code> for sentences. If input is \"Computer Science\", <code>sc.next()</code> only captures \"Computer\".</li><li><strong>Example Snippet:</strong><br><code>int a = sc.nextInt();</code><br><code>sc.nextLine(); // consumes leftover \\n</code><br><code>String s = sc.nextLine();</code></li></ul>\n</section><hr/>",
+  "publishedAt": "2026-12-13T22:09:32.272Z",
+  "content": "<h2>Computer Science: OOP and Java Fundamentals — Part 2 of 2</h2>\n<div class=\"chapter-pack-toc\"><p><strong>Included Topics:</strong> Input in Java Scanner BufferedReader Math Class (Formula Sheet) | Input in Java Scanner BufferedReader Math Class (Study Guide & Links)</p></div>\n<section id=\"formula-input-in-java-scanner-bufferedreader-math-class\" data-kind=\"formula\" data-topic=\"Input in Java Scanner BufferedReader Math Class\">\n<p class=\"section-kicker\"><strong>[Formula Sheet] Input in Java Scanner BufferedReader Math Class</strong></p>\n<div class=\"formula-katex-block\">$$ \\text{Scanner } sc = \\text{new Scanner}(System.in); \\quad \\text{int } x = sc.nextInt(); $$</div>\n<table><thead><tr><th>Symbol</th><th>Meaning</th><th>Unit</th></tr></thead><tbody>\n<tr><td><code>sc</code></td><td>Scanner object instance</td><td>Reference Variable</td></tr>\n<tr><td><code>System.in</code></td><td>Standard input stream (keyboard)</td><td>InputStream</td></tr>\n<tr><td><code>nextInt()</code></td><td>Reads integer token from input stream</td><td>Method</td></tr>\n<tr><td><code>nextLine()</code></td><td>Reads entire line including spaces</td><td>Method</td></tr>\n</tbody></table>\n<h2>Input in Java and Math Class Quick-Reference</h2><h3>Key Formulas &amp; Reference Values</h3><ul><li><strong>Scanner Initialization:</strong> <code>Scanner sc = new Scanner(System.in);</code> requires <code>import java.util.*;</code> at the top of the program.</li><li><strong>Numeric Input Methods:</strong> <code>sc.nextInt()</code>, <code>sc.nextDouble()</code>, <code>sc.nextFloat()</code>, <code>sc.nextLong()</code>.</li><li><strong>String Input Methods:</strong> <code>sc.next()</code> reads a single word (stops at space/whitespace); <code>sc.nextLine()</code> reads the entire line.</li><li><strong>Math Class Methods (Static):</strong> <code>Math.sqrt(x)</code>, <code>Math.pow(x, y)</code>, <code>Math.abs(x)</code>, <code>Math.max(x, y)</code>, <code>Math.min(x, y)</code>, <code>Math.random()</code> (returns <code>double</code> between 0.0 and 1.0). All return <code>double</code> except where overloaded or explicitly cast.</li></ul><h3>Mnemonics &amp; Shortcuts</h3><ul><li><strong>\"Line vs Token\":</strong> Remember <em>\"Next reads a chunk, NextLine takes the hunk\"</em> (nextLine consumes the entire line, while next stops at whitespace).</li><li><strong>\"Buffer Trap\":</strong> When mixing numeric inputs (like <code>nextInt()</code>) with <code>nextLine()</code>, always clear the leftover newline buffer with an extra empty <code>sc.nextLine()</code>.</li></ul><h3>Worked Example &amp; Traps</h3><ul><li><strong>Trap:</strong> Using <code>sc.next()</code> for sentences. If input is \"Computer Science\", <code>sc.next()</code> only captures \"Computer\".</li><li><strong>Example Snippet:</strong><br><code>int a = sc.nextInt();</code><br><code>sc.nextLine(); // consumes leftover \\n</code><br><code>String s = sc.nextLine();</code></li></ul>\n</section><hr/>\n<section id=\"link-input-in-java-scanner-bufferedreader-math-class\" data-kind=\"link\" data-topic=\"Input in Java Scanner BufferedReader Math Class\">\n<p class=\"section-kicker\"><strong>[Study Guide &amp; Links] Input in Java Scanner BufferedReader Math Class</strong></p>\n<h2>Study Guide: Input in Java, Scanner, and Math Class</h2><p>Mastering user input and mathematical operations is crucial for scoring high in ICSE Class 9 Computer Science. This guide focuses on handling dynamic inputs using the <code>Scanner</code> class, understanding buffer management, and leveraging the built-in <code>Math</code> class for complex calculations.</p><h3>Recommended Study Strategy</h3><p>Begin by thoroughly understanding the package import mechanism (<code>import java.util.Scanner;</code>). Practice creating a <code>Scanner</code> object using <code>System.in</code>. Differentiate clearly between methods like <code>next()</code>, which reads single tokens up to a whitespace, and <code>nextLine()</code>, which consumes the entire line including spaces—a frequent trap in board exams. For mathematical operations, memorize standard <code>Math</code> class methods such as <code>Math.pow()</code>, <code>Math.sqrt()</code>, and <code>Math.abs()</code>, noting that their return types are typically <code>double</code>, requiring explicit type casting when assigned to integer variables.</p><h3>Textbook &amp; Syllabus Checklist</h3><ul><li>Importing and instantiating the <code>Scanner</code> class correctly.</li><li>Using appropriate input methods: nextInt(), nextDouble(), nextChar() (using <code>charAt(0)</code>), and nextLine().</li><li>Handling the input buffer newline issue when mixing <code>nextInt()</code> and <code>nextLine()</code>.</li><li>Exploring static methods of the <code>Math</code> class (<code>Math.max</code>, <code>Math.min</code>, <code>Math.random</code>, <code>Math.ceil</code>, <code>Math.floor</code>).</li><li>Understanding wrapper classes conceptually in relation to parsing inputs.</li></ul><h3>Practice Focus</h3><p>Focus heavily on writing snippet-based programs that accept user inputs, perform arithmetic operations using the <code>Math</code> library, and output formatted results. Pay special attention to compilation errors resulting from unimported packages or mismatched token types.</p>\n<h4>Recommended Study Links</h4><ul>\n<li><a href=\"https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Scanner.html\" target=\"_blank\" rel=\"noopener noreferrer\">Oracle Java Documentation - Scanner Class</a></li>\n<li><a href=\"https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Math.html\" target=\"_blank\" rel=\"noopener noreferrer\">Oracle Java Documentation - Math Class</a></li>\n<li><a href=\"https://www.geeksforgeeks.org/scanner-class-in-java/\" target=\"_blank\" rel=\"noopener noreferrer\">GeeksforGeeks - Scanner Class in Java</a></li>\n</ul>\n</section><hr/>",
   "publishedBy": "69edeed60cbdb69536343b6b",
   "publishedByName": "Nitesh",
   "authorRole": "superadmin"
