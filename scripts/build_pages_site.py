@@ -546,9 +546,9 @@ def render_shell(*, title, description, canonical_url, og_image, depth, active_n
       </div>
 
       <div class="partners-bar">
-        <a href="https://guidemyprep.com" target="_blank" rel="noopener" class="partner-pill" title="Guide My Prep — Classes 8–10 Coaching, Behala, Kolkata">
+        <a href="https://guidemyprep.com" target="_blank" rel="noopener" class="partner-pill" title="Guide My Prep — Cl 8–10 All Boards & Cl 11–12 Chemistry (Behala, Kolkata)">
           <img src="{p}assets/img/guide-my-prep-logo.png" alt="Guide My Prep" />
-          <span style="font-size:0.75rem;font-weight:700;">Classes 8–10 · Behala, Kolkata</span>
+          <span style="font-size:0.75rem;font-weight:700;">Cl 8–10 + Cl 11–12 Chem · Behala, Kolkata</span>
         </a>
         <a href="https://www.launchyourconcept.com" target="_blank" rel="noopener" class="partner-pill" title="Engineered & Maintained by Launch Your Concept">
           <img src="{p}assets/img/launch-your-concept-logo.png" alt="Launch Your Concept" />
@@ -973,9 +973,24 @@ def build_site(out_dir: str, pages_base: str = PAGES_BASE):
             gmp_banner = (
                 f'<div class="card" style="margin-bottom:1.5rem;border-color:rgba(14,165,233,0.4);background:linear-gradient(135deg,rgba(14,165,233,0.08),rgba(245,158,11,0.08));">'
                 f'<strong>Guide My Prep — Offline + Digital Coaching (Behala, Kolkata)</strong>'
-                f'<p class="muted" style="margin:0.35rem 0 0.7rem;font-size:0.86rem;">Classes 8, 9 &amp; 10 ({e(board)}) PCMB &amp; Computer in AC classrooms besides National James School, Chowrasta.</p>'
+                f'<p class="muted" style="margin:0.35rem 0 0.7rem;font-size:0.86rem;">Classes 8–10 ({e(board)}) PCMB &amp; Computer/AI in 25-student smart AC classrooms (20% Off Whole Combo + Free Printed Notes) — 4/5 Dr. A. K. Paul Rd, near National Gems School, Chowrasta.</p>'
+                f'<div style="display:flex;flex-wrap:wrap;gap:0.5rem;">'
                 f'<a href="{SITE_URL}/guide-my-prep" class="btn btn-sm" target="_blank" rel="noopener">Explore Guide My Prep ↗</a>'
-                f'</div>'
+                f'<a href="https://guidemyprep.com/courses" class="btn btn-sm" target="_blank" rel="noopener">Timetables &amp; Fees ↗</a>'
+                f'<a href="https://guidemyprep.com/calculators" class="btn btn-sm" target="_blank" rel="noopener">STEM Calculators ↗</a>'
+                f'<a href="https://guidemyprep.com/learn/formulas" class="btn btn-sm" target="_blank" rel="noopener">550+ Formulas ↗</a>'
+                f'</div></div>'
+            )
+        elif is_school and cnum in (11, 12) and board in ("ISC", "CBSE", "West Bengal"):
+            gmp_banner = (
+                f'<div class="card" style="margin-bottom:1.5rem;border-color:rgba(14,165,233,0.4);background:linear-gradient(135deg,rgba(14,165,233,0.08),rgba(245,158,11,0.08));">'
+                f'<strong>Guide My Prep — Classes 11 &amp; 12 ONLY Chemistry (The Legendary Sarat Bhandary Sir)</strong>'
+                f'<p class="muted" style="margin:0.35rem 0 0.7rem;font-size:0.86rem;">Dedicated {e(board)} Senior Secondary Physical, Organic &amp; Inorganic Chemistry (Thu Eve &amp; Sat AM · ₹1,000/mo fixed) + Computer &amp; AI batches in Behala, Kolkata.</p>'
+                f'<div style="display:flex;flex-wrap:wrap;gap:0.5rem;">'
+                f'<a href="https://guidemyprep.com/courses/senior-chemistry" class="btn btn-sm" target="_blank" rel="noopener">Senior Chemistry Batches ↗</a>'
+                f'<a href="https://guidemyprep.com/sarat-sir" class="btn btn-sm" target="_blank" rel="noopener">Sarat Bhandary Sir Hub ↗</a>'
+                f'<a href="https://guidemyprep.com/learn/formulas" class="btn btn-sm" target="_blank" rel="noopener">550+ Formulas ↗</a>'
+                f'</div></div>'
             )
 
         note_tab_cnt = sum(1 for m in m_items if m["type"] == "note")
@@ -1269,14 +1284,18 @@ def build_site(out_dir: str, pages_base: str = PAGES_BASE):
         <div class="grid grid-3" style="margin-bottom:2.75rem;">{latest_mats_html}</div>
 
         <div class="card" style="padding:1.6rem;border-color:rgba(14,165,233,0.35);background:linear-gradient(135deg,rgba(14,165,233,0.08),rgba(245,158,11,0.08));">
-          <div class="badges"><span class="badge badge-blue">Offline + Digital Coaching Partner</span><span class="badge badge-amber">Behala, Kolkata - 700034</span></div>
-          <h2 style="margin:0.25rem 0 0.5rem;">Guide My Prep — Classes 8, 9 &amp; 10 (ICSE · CBSE · WBBSE)</h2>
-          <p class="muted" style="margin:0 0 1rem;max-width:72ch;">
-            Located at Dr. A. K. Paul Road, besides National James School, Chowrasta. Air-conditioned (AC) classrooms, experienced teachers for Physics, Chemistry, Mathematics, Biology (PCMB) &amp; Computer, paired with full digital practice on PrepGuide Lite.
+          <div class="badges"><span class="badge badge-blue">Offline + STEM Digital Partner</span><span class="badge badge-amber">Behala, Kolkata - 700034</span></div>
+          <h2 style="margin:0.25rem 0 0.5rem;">Guide My Prep — Cl 8–10 (ICSE · CBSE · WBBSE) &amp; Cl 11–12 Chemistry (Sarat Sir)</h2>
+          <p class="muted" style="margin:0 0 1rem;max-width:76ch;">
+            Located at 4/5 Dr. A. K. Paul Road, Shimultala, Behala Chowrasta, near National Gems School. Smart AC classrooms (25-student batches), Classes 8–10 PCMB + Computer &amp; AI (20% Combo Off + Free Printed Notes) and Classes 11–12 ONLY Chemistry by The Legendary Sarat Bhandary Sir, plus STEM Calculators &amp; 550+ KaTeX Formulas synced with PrepGuide Lite.
           </p>
           <div style="display:flex;flex-wrap:wrap;gap:0.6rem;">
             <a href="https://guidemyprep.com" class="btn btn-primary btn-sm" target="_blank" rel="noopener">Visit guidemyprep.com ↗</a>
-            <a href="{SITE_URL}/guide-my-prep" class="btn btn-sm" target="_blank" rel="noopener">View Center Details ↗</a>
+            <a href="https://guidemyprep.com/courses/senior-chemistry" class="btn btn-sm" target="_blank" rel="noopener">Cl 11–12 Chemistry (Sarat Sir) ↗</a>
+            <a href="https://guidemyprep.com/calculators" class="btn btn-sm" target="_blank" rel="noopener">STEM Calculators ↗</a>
+            <a href="https://guidemyprep.com/learn/formulas" class="btn btn-sm" target="_blank" rel="noopener">550+ Formulas ↗</a>
+            <a href="https://guidemyprep.com/trial" class="btn btn-sm" target="_blank" rel="noopener">Book 1-Day Free Demo ↗</a>
+            <a href="{SITE_URL}/guide-my-prep" class="btn btn-sm" target="_blank" rel="noopener">Center Overview ↗</a>
           </div>
         </div>
       </div>
@@ -1288,7 +1307,14 @@ def build_site(out_dir: str, pages_base: str = PAGES_BASE):
             "@type": "EducationalOrganization",
             "name": "PrepGuide Lite",
             "url": SITE_URL,
-            "sameAs": [PAGES_BASE, "https://guidemyprep.com", "https://www.launchyourconcept.com"],
+            "sameAs": [
+                PAGES_BASE,
+                "https://guidemyprep.com",
+                "https://www.launchyourconcept.com",
+                "https://www.youtube.com/@GuideMyPrep",
+                "https://www.instagram.com/guidemyprep/",
+                "https://x.com/guidemyprep",
+            ],
         },
         {
             "@context": "https://schema.org",

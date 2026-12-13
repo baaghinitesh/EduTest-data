@@ -60,7 +60,7 @@
 
 ---
 
-### 2. Guide My Prep — New Coaching Center Opening (Behala, Kolkata)
+### 2. Guide My Prep — Behala Coaching Center & Enterprise STEM Platform
 
 <div align="center">
   <a href="https://guidemyprep.com">
@@ -78,15 +78,14 @@
       </a>
     </td>
     <td>
-      <strong><a href="https://guidemyprep.com">Guide My Prep</a></strong> is opening our new offline coaching center + digital study portal in Behala, Kolkata:<br/>
-      • <strong>Landmark:</strong> <strong>Besides National James School, Chowrasta</strong><br/>
-      • <strong>Address:</strong> Dr. A. K. Paul Road, Behala, near National James School, Kolkata - 700034<br/>
-      • <strong>Now Opening For:</strong> <strong>Classes 8, 9 &amp; 10</strong> <em>(higher &amp; other classes opening shortly!)</em><br/>
-      • <strong>Boards Covered:</strong> <strong>ICSE · CBSE · West Bengal Board (WBBSE)</strong><br/>
-      • <strong>Subjects:</strong> <strong>PCMB (Physics, Chemistry, Mathematics, Biology) &amp; Computer</strong><br/>
-      • <strong>Facilities:</strong> <strong>Air-Conditioned (AC) Classrooms</strong>, <strong>Highly Experienced Teachers</strong>, and a <strong>Full Digital &amp; Printable Notes Platform</strong><br/>
-      • <strong>Phone:</strong> <a href="tel:+917980621001"><strong>+91 79806 21001</strong></a> · <strong>Email:</strong> <a href="mailto:guidemyprep.edu@gmail.com"><strong>guidemyprep.edu@gmail.com</strong></a><br/>
-      • <strong>Website &amp; Quiz:</strong> <a href="https://guidemyprep.com"><strong>https://guidemyprep.com</strong></a> · <a href="https://prepguide.launchyourconcept.com/material/prepguide-institutions-intro-readiness-quiz-9e4c7a50"><strong>Take Guide My Prep Intro &amp; PCMB Quiz</strong></a>
+      <strong><a href="https://guidemyprep.com">Guide My Prep</a></strong> is South Kolkata's Focused Academic Sanctuary + 4-Portal LMS &amp; STEM Study Ecosystem:<br/>
+      • <strong>Address:</strong> 4/5, Dr. Akshay Kumar Paul Road (Dr. A. K. Paul Rd), Shimultala, Behala Chowrasta, near National Gems School, Kolkata - 700034<br/>
+      • <strong>Classes 8, 9 &amp; 10 (ICSE · CBSE · WBBSE):</strong> PCMB + Computer &amp; AI in 25-student smart AC micro-batches (from ₹600/subject/mo, 20% Off Whole Combo + FREE Printed DPPs &amp; OMR Tests, up to 40% Merit Waiver)<br/>
+      • <strong>Classes 11 &amp; 12 ONLY Chemistry (ISC · CBSE · WBCHSE HS):</strong> Taught by <strong><a href="https://guidemyprep.com/sarat-sir">The Legendary Sarat Bhandary Sir</a></strong> (<a href="https://guidemyprep.com/courses/senior-chemistry">Senior Chemistry</a> · Fixed ₹1,000/mo)<br/>
+      • <strong>Senior Faculty:</strong> <a href="https://guidemyprep.com/sarat-sir">Sarat Bhandary Sir</a> · <a href="https://guidemyprep.com/nitesh-jha">Prof. Nitesh Jha</a> · <a href="https://guidemyprep.com/mentors">Prof. Isika Sukul &amp; Prof. Kritika Rajbhar</a><br/>
+      • <strong>Digital STEM Tools:</strong> <a href="https://guidemyprep.com/calculators">STEM Calculators &amp; Simulators</a> · <a href="https://guidemyprep.com/learn/formulas">550+ KaTeX Formula Vault</a> · <a href="https://guidemyprep.com/learn/study-materials">Free DPPs</a> · OpenCV OMR Scanner<br/>
+      • <strong>Contact &amp; Trial:</strong> <a href="tel:+917980621001"><strong>+91 79806 21001</strong></a> · <a href="tel:+918274820374">+91 82748 20374</a> · <a href="mailto:guidemyprep.edu@gmail.com">guidemyprep.edu@gmail.com</a> · <a href="https://guidemyprep.com/trial"><strong>Book 1-Day Free Demo</strong></a><br/>
+      • <strong>Explore &amp; Quiz:</strong> <a href="https://guidemyprep.com"><strong>https://guidemyprep.com</strong></a> · <a href="https://prepguide.launchyourconcept.com/guide-my-prep"><strong>Guide My Prep Hub</strong></a> · <a href="https://prepguide.launchyourconcept.com/material/prepguide-institutions-intro-readiness-quiz-9e4c7a50"><strong>Intro &amp; PCMB Quiz</strong></a>
     </td>
   </tr>
 </table>

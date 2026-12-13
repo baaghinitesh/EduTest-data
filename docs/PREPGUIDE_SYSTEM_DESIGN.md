@@ -15,7 +15,7 @@ The **PrepGuide Ecosystem** connects a free, nationwide digital assessment and s
 | Pillar | Platform / Brand | Mission & Audience | URL |
 |---|---|---|---|
 | **Digital Practice & Creation** | **PrepGuide Lite** | 100% free public test creator, tabbed topic-wise mock exam engine, digital notes studio, interactive formula sheets, smart search engine & live leaderboards for **Classes 1–12** (7 Boards) and **28+ Competitive Exams**. | [prepguide.launchyourconcept.com](https://prepguide.launchyourconcept.com) |
-| **Classroom + Digital Coaching** | **Guide My Prep** | Opening at **Dr. A. K. Paul Road, Behala (besides National James School, Chowrasta), Kolkata - 700034** for **Classes 8, 9 & 10** across **ICSE, CBSE, and West Bengal Board** covering **PCMB & Computer** (*higher & other classes opening shortly*) featuring **AC classrooms**, **highly experienced teachers**, and a **full digital & printable notes platform** (+91 79806 21001 · guidemyprep.edu@gmail.com). | [guidemyprep.com](https://guidemyprep.com) |
+| **Classroom + Digital Coaching** | **Guide My Prep** | Behala Coaching Sanctuary (**4/5, Dr. A. K. Paul Rd, Behala Chowrasta, Kolkata - 700034**) + 4-Portal LMS & STEM Hub for **Classes 8–10** (**ICSE, CBSE, WBBSE** PCMB & Computer/AI) AND **Classes 11–12 ONLY Chemistry** (**ISC, CBSE, WBCHSE HS** by **The Legendary Sarat Bhandary Sir**), **550+ KaTeX Formulas**, **STEM Calculators**, OpenCV OMR scanner & printed DPPs (+91 79806 21001 · +91 82748 20374 · guidemyprep.edu@gmail.com). | [guidemyprep.com](https://guidemyprep.com) |
 | **Engineering & Maintenance** | **Launch Your Concept** | Product architecture, full-stack React + Node/Express + MongoDB development, Cloudflare Pages CDN infrastructure, SEO/pSEO automation, and continuous platform maintenance. | [www.launchyourconcept.com](https://www.launchyourconcept.com) |
 
 ---
@@ -66,9 +66,9 @@ flowchart LR
   <img src="../assets/diagrams/institutions-blended-model.png" alt="Guide My Prep Blended Learning Model" width="840" />
 </div>
 
-- **Target Cohorts (Phase 1 Admissions Open):** Classes **8, 9 & 10** across **ICSE**, **CBSE**, and **West Bengal Board (WBBSE)** *(higher classes & additional streams opening shortly)*.
-- **Subject Focus:** Complete **PCMB** (*Physics, Chemistry, Mathematics, Biology*) + **Computer** foundations aligned both with board scoring rubrics and future JEE/NEET/competitive aptitude.
-- **Infrastructure & Notes Ecosystem:** Air-conditioned classrooms, highly experienced subject teachers, and a synced **Digital & Printable Notes Platform** backed by PrepGuide Lite mock testing & live rank tracking ([Take Intro & Readiness Quiz](https://prepguide.launchyourconcept.com/material/prepguide-institutions-intro-readiness-quiz-9e4c7a50)).
+- **Classes 8–10 Cohorts (ICSE, CBSE & WBBSE):** 25-student smart AC micro-batches covering **PCMB** + **Computer & AI** (Java BlueJ, Python, SQL & AI), starting ₹600–700/subject/mo with **20% Whole Combo discount + Free Printed Notes & OMR Tests**, Early-Bird 2027–28, Merit Diagnostic Waivers & **1-Day Free Demo** ([Admissions](https://guidemyprep.com/admissions)).
+- **Classes 11–12 ONLY Chemistry (ISC, CBSE & WBCHSE HS):** Taught exclusively by **The Legendary Sarat Bhandary Sir** (fixed ₹1,000/mo, Thu Eve & Sat AM — [Senior Chemistry](https://guidemyprep.com/courses/senior-chemistry) · [Sarat Sir Hub](https://guidemyprep.com/sarat-sir)).
+- **Digital STEM Ecosystem & Backlinks:** [Enterprise STEM Calculators](https://guidemyprep.com/calculators), [550+ KaTeX Formula Vault](https://guidemyprep.com/learn/formulas), [Free Study Materials](https://guidemyprep.com/learn/study-materials), and synced **PrepGuide Lite** CBT tests ([Intro & PCMB Quiz](https://prepguide.launchyourconcept.com/material/prepguide-institutions-intro-readiness-quiz-9e4c7a50)).
 
 ---
 
