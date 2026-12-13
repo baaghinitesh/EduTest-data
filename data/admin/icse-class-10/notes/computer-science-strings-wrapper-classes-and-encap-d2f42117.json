@@ -1,0 +1,146 @@
+{
+  "id": "d2f42117-feee-5312-b9d7-cba92ec25e7e",
+  "title": "Computer Science — Strings Wrapper Classes and Encapsulation | Chapter Notes, Formulas & Study Pack (Part 2)",
+  "type": "note",
+  "isChapterPack": true,
+  "partNumber": 2,
+  "totalParts": 2,
+  "board": "ICSE",
+  "classSlug": "icse-class-10",
+  "classNumber": 10,
+  "subject": "icse10-computer",
+  "subjects": [
+    "icse10-computer"
+  ],
+  "chapter": "Strings Wrapper Classes and Encapsulation",
+  "chapters": [
+    "Strings Wrapper Classes and Encapsulation"
+  ],
+  "topic": "String Handling Methods substring indexOf compareTo",
+  "topics": [
+    "String Handling Methods substring indexOf compareTo"
+  ],
+  "chapterSections": [
+    {
+      "id": "formula-string-handling-methods-substring-indexof-comparet-cf4de826",
+      "kind": "formula",
+      "topic": "String Handling Methods substring indexOf compareTo",
+      "title": "Computer Science — String Handling Methods substring indexOf compareTo | Formula & Quick Reference",
+      "html": "<h2>ICSE Class 10 Computer Science: String Handling &amp; Wrapper Classes Quick-Reference</h2><h3>Key Methods &amp; Reference Values</h3><ul><li><b><code>length()</code></b>: Returns the number of characters in the string as an <code>int</code>.</li><li><b><code>charAt(int i)</code></b>: Returns the character at the specified index <code>i</code>. Throws <code>StringIndexOutOfBoundsException</code> if <code>i &lt; 0</code> or <code>i &gt;= length()</code>.</li><li><b><code>indexOf(String str)</code></b>: Returns the starting index of the first occurrence of <code>str</code>, or <code>-1</code> if not found.</li><li><b><code>substring(int beginIndex)</code></b>: Extracts characters from <code>beginIndex</code> to the end of the string.</li><li><b><code>substring(int beginIndex, int endIndex)</code></b>: Extracts characters from <code>beginIndex</code> up to <code>endIndex - 1</code>. Total length is <code>endIndex - beginIndex</code>.</li><li><b><code>compareTo(String anotherString)</code></b>: Performs lexicographical comparison. Returns <code>0</code> if equal, negative if caller precedes argument, positive otherwise.</li><li><b><code>equalsIgnoreCase(String anotherString)</code></b>: Compares two strings, ignoring case considerations.</li><li><b><code>trim()</code></b>: Returns a copy of the string with leading and trailing whitespace omitted.</li></ul><h3>Mnemonics &amp; Shortcuts</h3><ul><li><b>S-I-M (Strings Are Immutable):</b> Any modification method (like <code>toUpperCase()</code> or <code>replace()</code>) returns a <i>new</i> string object; it never alters the original string in place.</li><li><b>Sub-End Rule:</b> In <code>substring(beg, end)</code>, the <code>end</code> index is <b>exclusive</b>. Think of it as: <code>Characters = end - beg</code>.</li><li><b>== vs equals():</b> Use <code>==</code> for primitive values and checking exact object references, but <b>always</b> use <code>.equals()</code> or <code>compareTo()</code> for comparing string contents.</li></ul><h3>Worked Example &amp; Common Traps</h3><p><b>Question:</b> What is the output of the following code snippet?</p><pre><code>String s = \"ICSE 2025\";\nSystem.out.println(s.substring(2, 6) + s.indexOf('E'));</code></pre><p><b>Solution Step-by-Step:</b></p><ol><div><code>s.substring(2, 6)</code> extracts characters from index 2 up to 5 ('S', ' ', '2', '0'). Result: <code>\"SE 2\"</code>.</div><div><code>s.indexOf('E')</code> finds the first index of 'E', which is at index 3.</div><div>Concatenating them gives: <code>\"SE 2\" + 3</code> resulting in <code>\"SE 23\"</code>.</div></ol><p><b>Board Exam Trap:</b> Assuming <code>s.toUpperCase()</code> changes the original string <code>s</code>. Remember that Strings reside in the String Constant Pool and are immutable; you must reassign the result to a variable: <code>s = s.toUpperCase();</code>.</p>",
+      "latex": "\\text{Index Range: } 0 \\le \\text{index} \\le \\text{length}() - 1",
+      "variables": [
+        {
+          "symbol": "s",
+          "meaning": "String reference variable",
+          "unit": "Object reference"
+        },
+        {
+          "symbol": "i",
+          "meaning": "Character index in string",
+          "unit": "0 to length()-1"
+        },
+        {
+          "symbol": "val",
+          "meaning": "ASCII / Unicode value of character",
+          "unit": "Integer (0-65535)"
+        },
+        {
+          "symbol": "n",
+          "meaning": "Length of the string",
+          "unit": "Non-negative integer"
+        }
+      ],
+      "links": [],
+      "difficulty": "Intermediate",
+      "category": "String Handling & Wrapper Classes",
+      "updatedAt": "2026-12-13T22:05:54.540979Z"
+    }
+  ],
+  "tags": [
+    "strings",
+    "formula",
+    "handling",
+    "icse-class-10",
+    "indexof",
+    "encapsulation",
+    "chapterpack",
+    "substring",
+    "icse10-computer",
+    "wrapper"
+  ],
+  "createdBy": "admin",
+  "createdByName": "PrepGuide Lite Admin",
+  "isPublic": true,
+  "isPublished": true,
+  "isAdmin": true,
+  "imageUrls": [],
+  "description": "Consolidated chapter pack for Strings Wrapper Classes and Encapsulation (Computer Science): 1 Formula Sheet(s) (Part 2 of 2).",
+  "includedKinds": [
+    "formula"
+  ],
+  "prevPartId": "a2593e18-0e83-5e7e-9a50-153cbac3f45d",
+  "prevPartTitle": "Computer Science — Strings Wrapper Classes and Encapsulation | Chapter Notes, Formulas & Study Pack",
+  "prevPartPath": "data/admin/icse-class-10/notes/computer-science-strings-wrapper-classes-and-encap-a2593e18.json",
+  "nextPartId": null,
+  "nextPartTitle": null,
+  "nextPartPath": null,
+  "latex": "\\text{Index Range: } 0 \\le \\text{index} \\le \\text{length}() - 1",
+  "variables": [
+    {
+      "symbol": "s",
+      "meaning": "String reference variable",
+      "unit": "Object reference"
+    },
+    {
+      "symbol": "i",
+      "meaning": "Character index in string",
+      "unit": "0 to length()-1"
+    },
+    {
+      "symbol": "val",
+      "meaning": "ASCII / Unicode value of character",
+      "unit": "Integer (0-65535)"
+    },
+    {
+      "symbol": "n",
+      "meaning": "Length of the string",
+      "unit": "Non-negative integer"
+    }
+  ],
+  "links": [],
+  "formulas": [
+    {
+      "topic": "String Handling Methods substring indexOf compareTo",
+      "latex": "\\text{Index Range: } 0 \\le \\text{index} \\le \\text{length}() - 1",
+      "variables": [
+        {
+          "symbol": "s",
+          "meaning": "String reference variable",
+          "unit": "Object reference"
+        },
+        {
+          "symbol": "i",
+          "meaning": "Character index in string",
+          "unit": "0 to length()-1"
+        },
+        {
+          "symbol": "val",
+          "meaning": "ASCII / Unicode value of character",
+          "unit": "Integer (0-65535)"
+        },
+        {
+          "symbol": "n",
+          "meaning": "Length of the string",
+          "unit": "Non-negative integer"
+        }
+      ],
+      "difficulty": "Intermediate",
+      "category": "String Handling & Wrapper Classes"
+    }
+  ],
+  "publishedAt": "2026-12-13T22:06:04.467Z",
+  "content": "<h2>Computer Science: Strings Wrapper Classes and Encapsulation — Part 2 of 2</h2>\n<div class=\"chapter-pack-toc\"><p><strong>Included Topics:</strong> String Handling Methods substring indexOf compareTo (Formula Sheet)</p></div>\n<section id=\"formula-string-handling-methods-substring-indexof-compareto\" data-kind=\"formula\" data-topic=\"String Handling Methods substring indexOf compareTo\">\n<p class=\"section-kicker\"><strong>[Formula Sheet] String Handling Methods substring indexOf compareTo</strong></p>\n<div class=\"formula-katex-block\">$$ \\text{Index Range: } 0 \\le \\text{index} \\le \\text{length}() - 1 $$</div>\n<table><thead><tr><th>Symbol</th><th>Meaning</th><th>Unit</th></tr></thead><tbody>\n<tr><td><code>s</code></td><td>String reference variable</td><td>Object reference</td></tr>\n<tr><td><code>i</code></td><td>Character index in string</td><td>0 to length()-1</td></tr>\n<tr><td><code>val</code></td><td>ASCII / Unicode value of character</td><td>Integer (0-65535)</td></tr>\n<tr><td><code>n</code></td><td>Length of the string</td><td>Non-negative integer</td></tr>\n</tbody></table>\n<h2>ICSE Class 10 Computer Science: String Handling &amp; Wrapper Classes Quick-Reference</h2><h3>Key Methods &amp; Reference Values</h3><ul><li><b><code>length()</code></b>: Returns the number of characters in the string as an <code>int</code>.</li><li><b><code>charAt(int i)</code></b>: Returns the character at the specified index <code>i</code>. Throws <code>StringIndexOutOfBoundsException</code> if <code>i &lt; 0</code> or <code>i &gt;= length()</code>.</li><li><b><code>indexOf(String str)</code></b>: Returns the starting index of the first occurrence of <code>str</code>, or <code>-1</code> if not found.</li><li><b><code>substring(int beginIndex)</code></b>: Extracts characters from <code>beginIndex</code> to the end of the string.</li><li><b><code>substring(int beginIndex, int endIndex)</code></b>: Extracts characters from <code>beginIndex</code> up to <code>endIndex - 1</code>. Total length is <code>endIndex - beginIndex</code>.</li><li><b><code>compareTo(String anotherString)</code></b>: Performs lexicographical comparison. Returns <code>0</code> if equal, negative if caller precedes argument, positive otherwise.</li><li><b><code>equalsIgnoreCase(String anotherString)</code></b>: Compares two strings, ignoring case considerations.</li><li><b><code>trim()</code></b>: Returns a copy of the string with leading and trailing whitespace omitted.</li></ul><h3>Mnemonics &amp; Shortcuts</h3><ul><li><b>S-I-M (Strings Are Immutable):</b> Any modification method (like <code>toUpperCase()</code> or <code>replace()</code>) returns a <i>new</i> string object; it never alters the original string in place.</li><li><b>Sub-End Rule:</b> In <code>substring(beg, end)</code>, the <code>end</code> index is <b>exclusive</b>. Think of it as: <code>Characters = end - beg</code>.</li><li><b>== vs equals():</b> Use <code>==</code> for primitive values and checking exact object references, but <b>always</b> use <code>.equals()</code> or <code>compareTo()</code> for comparing string contents.</li></ul><h3>Worked Example &amp; Common Traps</h3><p><b>Question:</b> What is the output of the following code snippet?</p><pre><code>String s = \"ICSE 2025\";\nSystem.out.println(s.substring(2, 6) + s.indexOf('E'));</code></pre><p><b>Solution Step-by-Step:</b></p><ol><div><code>s.substring(2, 6)</code> extracts characters from index 2 up to 5 ('S', ' ', '2', '0'). Result: <code>\"SE 2\"</code>.</div><div><code>s.indexOf('E')</code> finds the first index of 'E', which is at index 3.</div><div>Concatenating them gives: <code>\"SE 2\" + 3</code> resulting in <code>\"SE 23\"</code>.</div></ol><p><b>Board Exam Trap:</b> Assuming <code>s.toUpperCase()</code> changes the original string <code>s</code>. Remember that Strings reside in the String Constant Pool and are immutable; you must reassign the result to a variable: <code>s = s.toUpperCase();</code>.</p>\n</section><hr/>",
+  "publishedBy": "69edeed60cbdb69536343b6b",
+  "publishedByName": "Nitesh",
+  "authorRole": "superadmin"
+}
