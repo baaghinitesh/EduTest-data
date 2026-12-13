@@ -441,10 +441,11 @@ def render_shell(*, title, description, canonical_url, og_image, depth, active_n
     kw_list = list(dict.fromkeys([k for k in (keywords or []) if k] + [
         "PrepGuide Lite", "free mock tests", "notes", "formula sheets", "CBSE", "ICSE", "WBBSE", "JEE", "NEET", "NORCET", "UPSC", "Guide My Prep", "Launch Your Concept"
     ]))
-    ld_html = "\n  ".join(
-        f'<script type="application/ld+json">{json.dumps(obj, ensure_ascii=False).replace("<", "\\u003c")}</script>'
-        for obj in (json_ld or [])
-    )
+    ld_items = []
+    for obj in (json_ld or []):
+        safe_json = json.dumps(obj, ensure_ascii=False).replace("<", "\\u003c")
+        ld_items.append(f'<script type="application/ld+json">{safe_json}</script>')
+    ld_html = "\n  ".join(ld_items)
 
     def nav_cls(key):
         return "nav-link active" if active_nav == key else "nav-link"
@@ -778,7 +779,9 @@ def render_test_body(item, data, related_tests, depth):
     """
 
 
-def build_site(out_dir: str):
+def build_site(out_dir: str, pages_base: str = PAGES_BASE):
+    global PAGES_BASE
+    PAGES_BASE = pages_base.rstrip("/")
     if os.path.exists(out_dir):
         shutil.rmtree(out_dir)
     os.makedirs(out_dir, exist_ok=True)
@@ -1353,8 +1356,9 @@ def build_site(out_dir: str):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--out", default=os.path.join(ROOT, "_site"), help="Output directory")
+    parser.add_argument("--base-url", default=PAGES_BASE, help="Public GitHub Pages base URL")
     args = parser.parse_args()
-    build_site(args.out)
+    build_site(args.out, pages_base=args.base_url)
 
 
 if __name__ == "__main__":
