@@ -15,7 +15,7 @@
 
 <p>
   <strong>100% Free Public Test Creation, Question Bank &amp; Digital Notes Ecosystem Powering <a href="https://prepguide.launchyourconcept.com">PrepGuide Lite</a></strong><br/>
-  <strong>1,656+ Mock Tests</strong> &amp; <strong>64,194+ MCQ/MSQ Questions</strong> across <strong>84 School Classes &amp; Competitive Exams</strong> — served worldwide on Cloudflare Pages CDN.<br/>
+  <strong>1,659+ Mock Tests</strong> &amp; <strong>64,269+ MCQ/MSQ Questions</strong> across <strong>84 School Classes &amp; Competitive Exams</strong> — served worldwide on Cloudflare Pages CDN.<br/>
   Built &amp; Maintained by <a href="https://www.launchyourconcept.com"><strong>Launch Your Concept</strong></a> · Classroom + Digital Institute: <a href="https://guidemyprep.com"><strong>Guide My Prep</strong></a>
 </p>
 
@@ -30,7 +30,7 @@
     <img src="https://img.shields.io/badge/CDN-Cloudflare_Pages-f38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare CDN" />
   </a>
   <a href="./CATALOG.md">
-    <img src="https://img.shields.io/badge/Browse-1656_Tests-Catalog-10b981?style=for-the-badge" alt="Master Catalog" />
+    <img src="https://img.shields.io/badge/Browse-1659_Tests-Catalog-10b981?style=for-the-badge" alt="Master Catalog" />
   </a>
   <a href="https://github.com/baaghinitesh/EduTest-data/actions/workflows/generate-content.yml">
     <img src="https://github.com/baaghinitesh/EduTest-data/actions/workflows/generate-content.yml/badge.svg" alt="Automated Test Generator" />
@@ -205,7 +205,7 @@ flowchart LR
 
 | Document | Contents |
 |---|---|
-| **[CATALOG.md](./CATALOG.md)** | **Full SEO-Indexable Catalog** of all **1,656+ Tests** &amp; **64,194+ Questions** with direct practice, preview &amp; CDN JSON links |
+| **[CATALOG.md](./CATALOG.md)** | **Full SEO-Indexable Catalog** of all **1,659+ Tests** &amp; **64,269+ Questions** with direct practice, preview &amp; CDN JSON links |
 | **[docs/PREPGUIDE_SYSTEM_DESIGN.md](./docs/PREPGUIDE_SYSTEM_DESIGN.md)** | Complete System Design, App Walkthrough, Search Index, Crawler SSR, OG Cards &amp; Guide My Prep Architecture |
 | **[docs/architecture.md](./docs/architecture.md)** | Hybrid MongoDB + GitHub + Cloudflare CDN + Offline IndexedDB Architecture |
 | **[docs/github-cdn.md](./docs/github-cdn.md)** | Static JSON Publishing Schema &amp; Cloudflare CDN Delivery Reference |
