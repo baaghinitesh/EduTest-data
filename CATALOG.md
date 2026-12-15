@@ -1,6 +1,6 @@
 # PrepGuide Lite — Master SEO Test & Curriculum Catalog
 
-> **1,674 Open Mock Tests**, **64,794+ MCQ/MSQ Questions**, and **119 Study Notes, Formulas & Guides** indexed across **84 school classes & competitive exam categories**.
+> **1,677 Open Mock Tests**, **64,894+ MCQ/MSQ Questions**, and **121 Study Notes, Formulas & Guides** indexed across **84 school classes & competitive exam categories**.
 > Live App: [prepguide.launchyourconcept.com](https://prepguide.launchyourconcept.com) · Open Archive: [baaghinitesh.github.io/EduTest-data](https://baaghinitesh.github.io/EduTest-data/) · Coaching Center: [guidemyprep.com](https://guidemyprep.com) · Built by [Launch Your Concept](https://www.launchyourconcept.com)
 
 ## Quick Category Index
@@ -9,7 +9,7 @@
 |---|---:|---:|---|
 | [`cat`](#cat) | 18 | 0 | [https://prepguide.launchyourconcept.com/exam/cat](https://prepguide.launchyourconcept.com/exam/cat) |
 | [`cbse-class-1`](#cbse-class-1) | 24 | 0 | [https://prepguide.launchyourconcept.com/class/1/CBSE](https://prepguide.launchyourconcept.com/class/1/CBSE) |
-| [`cbse-class-10`](#cbse-class-10) | 37 | 10 | [https://prepguide.launchyourconcept.com/class/10/CBSE](https://prepguide.launchyourconcept.com/class/10/CBSE) |
+| [`cbse-class-10`](#cbse-class-10) | 38 | 10 | [https://prepguide.launchyourconcept.com/class/10/CBSE](https://prepguide.launchyourconcept.com/class/10/CBSE) |
 | [`cbse-class-11`](#cbse-class-11) | 26 | 0 | [https://prepguide.launchyourconcept.com/class/11/CBSE](https://prepguide.launchyourconcept.com/class/11/CBSE) |
 | [`cbse-class-11-mathematics`](#cbse-class-11-mathematics) | 25 | 0 | [https://prepguide.launchyourconcept.com/class/11/CBSE](https://prepguide.launchyourconcept.com/class/11/CBSE) |
 | [`cbse-class-12`](#cbse-class-12) | 22 | 0 | [https://prepguide.launchyourconcept.com/class/12/CBSE](https://prepguide.launchyourconcept.com/class/12/CBSE) |
@@ -19,7 +19,7 @@
 | [`cbse-class-5`](#cbse-class-5) | 16 | 0 | [https://prepguide.launchyourconcept.com/class/5/CBSE](https://prepguide.launchyourconcept.com/class/5/CBSE) |
 | [`cbse-class-6`](#cbse-class-6) | 25 | 0 | [https://prepguide.launchyourconcept.com/class/6/CBSE](https://prepguide.launchyourconcept.com/class/6/CBSE) |
 | [`cbse-class-7`](#cbse-class-7) | 13 | 0 | [https://prepguide.launchyourconcept.com/class/7/CBSE](https://prepguide.launchyourconcept.com/class/7/CBSE) |
-| [`cbse-class-8`](#cbse-class-8) | 29 | 12 | [https://prepguide.launchyourconcept.com/class/8/CBSE](https://prepguide.launchyourconcept.com/class/8/CBSE) |
+| [`cbse-class-8`](#cbse-class-8) | 30 | 13 | [https://prepguide.launchyourconcept.com/class/8/CBSE](https://prepguide.launchyourconcept.com/class/8/CBSE) |
 | [`cbse-class-9`](#cbse-class-9) | 28 | 13 | [https://prepguide.launchyourconcept.com/class/9/CBSE](https://prepguide.launchyourconcept.com/class/9/CBSE) |
 | [`cds`](#cds) | 18 | 0 | [https://prepguide.launchyourconcept.com/exam/cds](https://prepguide.launchyourconcept.com/exam/cds) |
 | [`class-10-icse-math`](#class-10-icse-math) | 14 | 0 | [https://prepguide.launchyourconcept.com/class/10/ICSE](https://prepguide.launchyourconcept.com/class/10/ICSE) |
@@ -33,7 +33,7 @@
 | [`ibps-clerk`](#ibps-clerk) | 14 | 0 | [https://prepguide.launchyourconcept.com/exam/ibps-clerk](https://prepguide.launchyourconcept.com/exam/ibps-clerk) |
 | [`ibps-po`](#ibps-po) | 21 | 0 | [https://prepguide.launchyourconcept.com/exam/ibps-po](https://prepguide.launchyourconcept.com/exam/ibps-po) |
 | [`icse-class-1`](#icse-class-1) | 21 | 0 | [https://prepguide.launchyourconcept.com/class/1/ICSE](https://prepguide.launchyourconcept.com/class/1/ICSE) |
-| [`icse-class-10`](#icse-class-10) | 41 | 6 | [https://prepguide.launchyourconcept.com/class/10/ICSE](https://prepguide.launchyourconcept.com/class/10/ICSE) |
+| [`icse-class-10`](#icse-class-10) | 42 | 7 | [https://prepguide.launchyourconcept.com/class/10/ICSE](https://prepguide.launchyourconcept.com/class/10/ICSE) |
 | [`icse-class-11`](#icse-class-11) | 15 | 0 | [https://prepguide.launchyourconcept.com/class/11/ICSE](https://prepguide.launchyourconcept.com/class/11/ICSE) |
 | [`icse-class-12`](#icse-class-12) | 18 | 0 | [https://prepguide.launchyourconcept.com/class/12/ICSE](https://prepguide.launchyourconcept.com/class/12/ICSE) |
 | [`icse-class-2`](#icse-class-2) | 23 | 0 | [https://prepguide.launchyourconcept.com/class/2/ICSE](https://prepguide.launchyourconcept.com/class/2/ICSE) |
@@ -153,7 +153,7 @@
 ## cbse-class-10
 
 - **App Hub:** [https://prepguide.launchyourconcept.com/class/10/CBSE](https://prepguide.launchyourconcept.com/class/10/CBSE)
-- **Totals:** 37 tests (1,416 questions), 10 notes/formulas/resources
+- **Totals:** 38 tests (1,441 questions), 10 notes/formulas/resources
 
 | Test Title | Questions | Duration | Practice on App | Archive | Raw CDN JSON |
 |---|---:|---:|---|---|---|
@@ -176,6 +176,7 @@
 | CBSE CLASS 10 — Mathematics \| Constructions Division of Line Segment | 25Q | 38m | [Attempt Test](https://prepguide.launchyourconcept.com/material/cbse-class-10-mathematics-constructions-division-o-2f463bc7) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/cbse-class-10-mathematics-constructions-division-o-2f463bc7/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/cbse-class-10/tests/cbse-class-10-mathematics-constructions-division-o-2f463bc7.json) |
 | CBSE CLASS 10 — Mathematics \| Real Numbers Euclids Lemma | 25Q | 38m | [Attempt Test](https://prepguide.launchyourconcept.com/material/cbse-class-10-mathematics-real-numbers-euclids-lem-476bd9b7) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/cbse-class-10-mathematics-real-numbers-euclids-lem-476bd9b7/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/cbse-class-10/tests/cbse-class-10-mathematics-real-numbers-euclids-lem-476bd9b7.json) |
 | CBSE CLASS 10 — Mathematics \| Similarity Triangles BPT | 39Q | 58m | [Attempt Test](https://prepguide.launchyourconcept.com/material/cbse-class-10-mathematics-similarity-triangles-bpt-76a04367) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/cbse-class-10-mathematics-similarity-triangles-bpt-76a04367/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/cbse-class-10/tests/cbse-class-10-mathematics-similarity-triangles-bpt-76a04367.json) |
+| CBSE CLASS 10 — Mathematics \| Statistics Mean Median Mode Grouped Data | 25Q | 38m | [Attempt Test](https://prepguide.launchyourconcept.com/material/cbse-class-10-mathematics-statistics-mean-median-m-3012a9e9) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/cbse-class-10-mathematics-statistics-mean-median-m-3012a9e9/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/cbse-class-10/tests/cbse-class-10-mathematics-statistics-mean-median-m-3012a9e9.json) |
 | CBSE CLASS 10 — Mathematics \| Surface Areas Volumes Combination | 22Q | 33m | [Attempt Test](https://prepguide.launchyourconcept.com/material/cbse-class-10-mathematics-surface-areas-volumes-co-d832e38a) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/cbse-class-10-mathematics-surface-areas-volumes-co-d832e38a/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/cbse-class-10/tests/cbse-class-10-mathematics-surface-areas-volumes-co-d832e38a.json) |
 | CBSE CLASS 10 — Mathematics \| Trigonometric Identities | 50Q | 75m | [Attempt Test](https://prepguide.launchyourconcept.com/material/cbse-class-10-mathematics-trigonometric-identities-f7b6d9c2) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/cbse-class-10-mathematics-trigonometric-identities-f7b6d9c2/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/cbse-class-10/tests/cbse-class-10-mathematics-trigonometric-identities-f7b6d9c2.json) |
 | CBSE CLASS 10 — Physics \| Electricity Ohms Law Resistance | 49Q | 74m | [Attempt Test](https://prepguide.launchyourconcept.com/material/cbse-class-10-physics-electricity-ohms-law-resista-c22b2f85) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/cbse-class-10-physics-electricity-ohms-law-resista-c22b2f85/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/cbse-class-10/tests/cbse-class-10-physics-electricity-ohms-law-resista-c22b2f85.json) |
@@ -461,13 +462,14 @@
 ## cbse-class-8
 
 - **App Hub:** [https://prepguide.launchyourconcept.com/class/8/CBSE](https://prepguide.launchyourconcept.com/class/8/CBSE)
-- **Totals:** 29 tests (1,100 questions), 12 notes/formulas/resources
+- **Totals:** 30 tests (1,150 questions), 13 notes/formulas/resources
 
 | Test Title | Questions | Duration | Practice on App | Archive | Raw CDN JSON |
 |---|---:|---:|---|---|---|
 | CBSE CLASS 8 — Biology \| Cell Structure Functions | 47Q | 70m | [Attempt Test](https://prepguide.launchyourconcept.com/material/cbse-class-8-biology-cell-structure-functions-7b16b6d4) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/cbse-class-8-biology-cell-structure-functions-7b16b6d4/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/cbse-class-8/tests/cbse-class-8-biology-cell-structure-functions-7b16b6d4.json) |
 | CBSE CLASS 8 — Biology \| Conservation Plants Animals | 44Q | 66m | [Attempt Test](https://prepguide.launchyourconcept.com/material/cbse-class-8-biology-conservation-plants-animals-ad2f779e) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/cbse-class-8-biology-conservation-plants-animals-ad2f779e/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/cbse-class-8/tests/cbse-class-8-biology-conservation-plants-animals-ad2f779e.json) |
 | CBSE CLASS 8 — Biology \| Deforestation Effects | 38Q | 57m | [Attempt Test](https://prepguide.launchyourconcept.com/material/cbse-class-8-biology-deforestation-effects-48bf5805) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/cbse-class-8-biology-deforestation-effects-48bf5805/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/cbse-class-8/tests/cbse-class-8-biology-deforestation-effects-48bf5805.json) |
+| CBSE CLASS 8 — Biology \| Irrigation Harvesting | 50Q | 75m | [Attempt Test](https://prepguide.launchyourconcept.com/material/cbse-class-8-biology-irrigation-harvesting-4e733f60) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/cbse-class-8-biology-irrigation-harvesting-4e733f60/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/cbse-class-8/tests/cbse-class-8-biology-irrigation-harvesting-4e733f60.json) |
 | CBSE CLASS 8 — Chemistry \| Biodegradable Non-Biodegradable | 25Q | 38m | [Attempt Test](https://prepguide.launchyourconcept.com/material/cbse-class-8-chemistry-biodegradable-non-biodegrad-6b703498) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/cbse-class-8-chemistry-biodegradable-non-biodegrad-6b703498/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/cbse-class-8/tests/cbse-class-8-chemistry-biodegradable-non-biodegrad-6b703498.json) |
 | CBSE CLASS 8 — Chemistry \| Chemical Effects of Electric Current | 25Q | 38m | [Attempt Test](https://prepguide.launchyourconcept.com/material/cbse-class-8-chemistry-chemical-effects-of-electri-b51b0b10) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/cbse-class-8-chemistry-chemical-effects-of-electri-b51b0b10/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/cbse-class-8/tests/cbse-class-8-chemistry-chemical-effects-of-electri-b51b0b10.json) |
 | CBSE CLASS 8 — Chemistry \| Electroplating | 25Q | 38m | [Attempt Test](https://prepguide.launchyourconcept.com/material/cbse-class-8-chemistry-electroplating-e1ea6c58) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/cbse-class-8-chemistry-electroplating-e1ea6c58/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/cbse-class-8/tests/cbse-class-8-chemistry-electroplating-e1ea6c58.json) |
@@ -497,6 +499,7 @@
 
 | Study Material / Formula | Type | View on App | Archive | Raw CDN JSON |
 |---|---|---|---|---|
+| Biology — Crop Production and Microorganisms \| Chapter Notes, Formulas & Study Pack | note | [Open Material](https://prepguide.launchyourconcept.com/material/biology-crop-production-and-microorganisms-chapter-ee5ba8fa) | [Static View](https://baaghinitesh.github.io/EduTest-data/material/biology-crop-production-and-microorganisms-chapter-ee5ba8fa/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/cbse-class-8/notes/biology-crop-production-and-microorganisms-chapter-ee5ba8fa.json) |
 | Chemistry — Coal Petroleum Formation \| Formula & Quick Reference | formula | [Open Material](https://prepguide.launchyourconcept.com/material/chemistry-coal-petroleum-formation-formula-quick-r-b0ac0c91) | [Static View](https://baaghinitesh.github.io/EduTest-data/material/chemistry-coal-petroleum-formation-formula-quick-r-b0ac0c91/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/cbse-class-8/formulas/chemistry-coal-petroleum-formation-formula-quick-r-b0ac0c91.json) |
 | Chemistry — Combustion and Chemical Effects \| Chapter Notes, Formulas & Study Pack | note | [Open Material](https://prepguide.launchyourconcept.com/material/chemistry-combustion-and-chemical-effects-chapter--0368dc9c) | [Static View](https://baaghinitesh.github.io/EduTest-data/material/chemistry-combustion-and-chemical-effects-chapter--0368dc9c/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/cbse-class-8/notes/chemistry-combustion-and-chemical-effects-chapter--0368dc9c.json) |
 | Chemistry — Combustion and Chemical Effects \| Chapter Notes, Formulas & Study Pack (Part 2) | note | [Open Material](https://prepguide.launchyourconcept.com/material/chemistry-combustion-and-chemical-effects-chapter--a1cddfaf) | [Static View](https://baaghinitesh.github.io/EduTest-data/material/chemistry-combustion-and-chemical-effects-chapter--a1cddfaf/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/cbse-class-8/notes/chemistry-combustion-and-chemical-effects-chapter--a1cddfaf.json) |
@@ -854,7 +857,7 @@
 ## icse-class-10
 
 - **App Hub:** [https://prepguide.launchyourconcept.com/class/10/ICSE](https://prepguide.launchyourconcept.com/class/10/ICSE)
-- **Totals:** 41 tests (1,418 questions), 6 notes/formulas/resources
+- **Totals:** 42 tests (1,443 questions), 7 notes/formulas/resources
 
 | Test Title | Questions | Duration | Practice on App | Archive | Raw CDN JSON |
 |---|---:|---:|---|---|---|
@@ -880,6 +883,7 @@
 | ICSE CLASS 10 — Mathematics \| Areas Related to Circles Sector Segment | 48Q | 72m | [Attempt Test](https://prepguide.launchyourconcept.com/material/icse-class-10-mathematics-areas-related-to-circles-adcb6446) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/icse-class-10-mathematics-areas-related-to-circles-adcb6446/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-10/tests/icse-class-10-mathematics-areas-related-to-circles-adcb6446.json) |
 | ICSE CLASS 10 — Mathematics \| Arithmetic Progressions nth Term Sum | 34Q | 51m | [Attempt Test](https://prepguide.launchyourconcept.com/material/icse-class-10-mathematics-arithmetic-progressions--d05f6b9e) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/icse-class-10-mathematics-arithmetic-progressions--d05f6b9e/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-10/tests/icse-class-10-mathematics-arithmetic-progressions--d05f6b9e.json) |
 | ICSE CLASS 10 — Mathematics \| Circles Tangent Properties | 24Q | 36m | [Attempt Test](https://prepguide.launchyourconcept.com/material/icse-class-10-mathematics-circles-tangent-properties-2fba29a9) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/icse-class-10-mathematics-circles-tangent-properties-2fba29a9/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-10/tests/icse-class-10-mathematics-circles-tangent-properties-2fba29a9.json) |
+| ICSE CLASS 10 — Mathematics \| Coordinate Geometry Section Formula | 25Q | 38m | [Attempt Test](https://prepguide.launchyourconcept.com/material/icse-class-10-mathematics-coordinate-geometry-sect-66ecfc32) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/icse-class-10-mathematics-coordinate-geometry-sect-66ecfc32/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-10/tests/icse-class-10-mathematics-coordinate-geometry-sect-66ecfc32.json) |
 | ICSE CLASS 10 — Physics \| Domestic Electric Circuits | 49Q | 74m | [Attempt Test](https://prepguide.launchyourconcept.com/material/icse-class-10-physics-domestic-electric-circuits-181df9a2) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/icse-class-10-physics-domestic-electric-circuits-181df9a2/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-10/tests/icse-class-10-physics-domestic-electric-circuits-181df9a2.json) |
 | ICSE CLASS 10 — Physics \| Human Eye Defects Vision | 50Q | 75m | [Attempt Test](https://prepguide.launchyourconcept.com/material/icse-class-10-physics-human-eye-defects-vision-1a3ed416) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/icse-class-10-physics-human-eye-defects-vision-1a3ed416/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-10/tests/icse-class-10-physics-human-eye-defects-vision-1a3ed416.json) |
 | ICSE CLASS 10 — Physics \| Magnetic Effects Electric Current | 32Q | 48m | [Attempt Test](https://prepguide.launchyourconcept.com/material/icse-class-10-physics-magnetic-effects-electric-current-f5014b12) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/icse-class-10-physics-magnetic-effects-electric-current-f5014b12/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-10/tests/icse-class-10-physics-magnetic-effects-electric-current-f5014b12.json) |
@@ -908,6 +912,7 @@
 | Chemistry — Periodic Table \| Chapter Notes, Formulas & Study Pack | note | [Open Material](https://prepguide.launchyourconcept.com/material/chemistry-periodic-table-chapter-notes-formulas-st-b2664448) | [Static View](https://baaghinitesh.github.io/EduTest-data/material/chemistry-periodic-table-chapter-notes-formulas-st-b2664448/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-10/notes/chemistry-periodic-table-chapter-notes-formulas-st-b2664448.json) |
 | Computer Science — Strings Wrapper Classes and Encapsulation \| Chapter Notes, Formulas & Study Pack | note | [Open Material](https://prepguide.launchyourconcept.com/material/computer-science-strings-wrapper-classes-and-encap-a2593e18) | [Static View](https://baaghinitesh.github.io/EduTest-data/material/computer-science-strings-wrapper-classes-and-encap-a2593e18/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-10/notes/computer-science-strings-wrapper-classes-and-encap-a2593e18.json) |
 | Computer Science — Strings Wrapper Classes and Encapsulation \| Chapter Notes, Formulas & Study Pack (Part 2) | note | [Open Material](https://prepguide.launchyourconcept.com/material/computer-science-strings-wrapper-classes-and-encap-d2f42117) | [Static View](https://baaghinitesh.github.io/EduTest-data/material/computer-science-strings-wrapper-classes-and-encap-d2f42117/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-10/notes/computer-science-strings-wrapper-classes-and-encap-d2f42117.json) |
+| Mathematics — Geometry Mensuration \| Chapter Notes, Formulas & Study Pack | note | [Open Material](https://prepguide.launchyourconcept.com/material/mathematics-geometry-mensuration-chapter-notes-for-e28ee567) | [Static View](https://baaghinitesh.github.io/EduTest-data/material/mathematics-geometry-mensuration-chapter-notes-for-e28ee567/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-10/notes/mathematics-geometry-mensuration-chapter-notes-for-e28ee567.json) |
 
 ## icse-class-11
 
