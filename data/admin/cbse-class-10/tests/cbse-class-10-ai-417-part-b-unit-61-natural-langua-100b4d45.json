@@ -1,0 +1,2778 @@
+{
+  "title": "CBSE Class 10 AI (417) | Part B Unit 6.1: Natural Language Processing (Theory)",
+  "description": "Board-exam-ready 50-mark CBSE Class 10 AI (Code 417) chapter test (40 MCQ + 10 MSQ; 18 Easy, 20 Medium, 12 Hard) covering Natural Language & NLP Applications, 5 Stages of NLP, Script-bots vs Smart-bots, Text Normalisation (Segmentation, Tokenisation, Stopwords, Stemming vs Lemmatisation), Bag of Words, and TF-IDF.",
+  "board": "CBSE",
+  "classSlug": "cbse-class-10",
+  "classNumber": 10,
+  "subjects": [
+    "ai-artificial-intelligence"
+  ],
+  "chapters": [
+    "Unit-6.1 Natural Language Processing (Theory)"
+  ],
+  "topics": [
+    "Natural Language, NLP & Applications",
+    "5 Stages of NLP & Chatbots",
+    "Text Processing & Normalisation",
+    "NLP Techniques: Bag of Words & TF-IDF"
+  ],
+  "testType": "chapter",
+  "duration": 60,
+  "passingMarks": 33,
+  "marksPerQuestion": 1,
+  "negativeMarking": false,
+  "negativeMark": 0,
+  "tags": [
+    "cbse",
+    "class-10",
+    "ai-417",
+    "part-b",
+    "unit-6",
+    "nlp",
+    "bag-of-words",
+    "tf-idf"
+  ],
+  "instructions": [
+    "All 50 questions are compulsory. Each question carries 1 mark (Total: 50 marks).",
+    "This test contains 40 Single-Choice (MCQ) and 10 Multiple-Select (MSQ) questions aligned with the CBSE Class 10 Artificial Intelligence (Code 417) Board Exam.",
+    "For MSQ questions, select ALL correct options. There is no negative marking.",
+    "Use hints when needed and review the detailed CBSE-aligned explanation after submission."
+  ],
+  "questions": [
+    {
+      "id": "q-1797404498807-da4174",
+      "order": 1,
+      "question": "What is **Natural Language Processing (NLP)**?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Processing images and videos using cameras",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "An AI domain focused on enabling computers to understand, interpret, and generate human language",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Writing computer programs in binary 0s and 1s only",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Sorting numbers in a spreadsheet",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "**Natural Language Processing (NLP)** is a sub-field of AI that enables computers to understand, interpret, analyse, and generate human (natural) languages such as English or Hindi.",
+      "hint": "It bridges the gap between human communication and computers.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Natural Language, NLP & Applications",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404498807-547c1c",
+      "order": 2,
+      "question": "Which of the following is an example of a **Natural Language**?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Python",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "HTML",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Hindi",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "SQL",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "C"
+      ],
+      "explanation": "**English, Hindi, and Bengali** are natural languages spoken by humans, whereas Python, Java, and C++ are artificial programming languages.",
+      "hint": "Natural languages evolved organically for human-to-human communication.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Natural Language, NLP & Applications",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404498807-60ac46",
+      "order": 3,
+      "question": "Automatically categorizing incoming emails into **Inbox** or **Spam** by analysing the words in the email is an application of:",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Computer Vision",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Natural Language Processing",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Image Segmentation",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Convolution",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "**Email Spam Filters** use NLP to detect spam patterns, keywords, and suspicious phrasing.",
+      "hint": "It analyses text content.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Natural Language, NLP & Applications",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404498807-a92c4f",
+      "order": 4,
+      "question": "Determining whether a customer product review expresses a **Positive**, **Negative**, or **Neutral** opinion is called:",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Sentiment Analysis",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Object Detection",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Image Classification",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Clustering",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "**Sentiment Analysis** uses NLP to identify the emotional tone or attitude (positive, negative, neutral) in text such as reviews or social media posts.",
+      "hint": "It detects emotions and opinions in text.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Natural Language, NLP & Applications",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404498807-51c9e6",
+      "order": 5,
+      "question": "Generating a short, concise overview of a long news article automatically using AI is known as:",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Automatic Text Summarization",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Machine Translation",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Spell Checking",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Instance Segmentation",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "**Automatic Text Summarization** uses NLP to extract or generate the core meaning of long documents.",
+      "hint": "Condensing long text while preserving key meaning.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Natural Language, NLP & Applications",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404498807-589883",
+      "order": 6,
+      "question": "Why is **Natural Language** much harder for computers to understand than programming languages like Python?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Because human languages have no grammar at all",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Because human language contains ambiguity, idioms, sarcasm, and context-dependent meanings",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Because computers cannot store text characters",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Because natural languages only contain numbers",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "Human language is full of **ambiguity, multiple meanings, idioms, slang, sarcasm, and context-dependence**, whereas programming languages follow strict, unambiguous syntax.",
+      "hint": "Think about sarcasm, idioms, multiple meanings of the same word, and context.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Natural Language, NLP & Applications",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404498807-c60324",
+      "order": 7,
+      "question": "Match Column A (NLP Application) with Column B (Example):\n1. Machine Translation\n2. Sentiment Analysis\n3. Voice Assistant\n4. Text Summarization",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "1–Google Translate, 2–Review polarity, 3–Siri/Alexa, 4–Shortening long articles",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "1–Siri/Alexa, 2–Google Translate, 3–Shortening long articles, 4–Review polarity",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "1–Review polarity, 2–Google Translate, 3–Siri/Alexa, 4–Shortening long articles",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "1–Google Translate, 2–Shortening long articles, 3–Review polarity, 4–Siri/Alexa",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "1–Google Translate; 2–Classifying product reviews as Positive/Negative; 3–Siri/Alexa; 4–Shortening a 10-page report into 5 bullet points.",
+      "hint": "Match Google Translate, movie-review polarity, Alexa/Siri, and news digest.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Natural Language, NLP & Applications",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404498807-c39778",
+      "order": 8,
+      "question": "Select ALL real-world applications of **Natural Language Processing (NLP)**:",
+      "type": "msq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Voice Assistants (Alexa, Siri, Google Assistant)",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Sentiment Analysis of customer reviews",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Machine Translation (e.g., English to Hindi)",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Smartphone Face Unlock",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "**Voice assistants**, **Sentiment Analysis**, and **Machine Translation** are core NLP applications. Face unlock uses Computer Vision.",
+      "hint": "Choose every task involving human speech or written text.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Natural Language, NLP & Applications",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404498807-687eed",
+      "order": 9,
+      "question": "Autocorrect and smart-reply suggestions in messaging apps rely primarily on which AI domain?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Computer Vision",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Natural Language Processing",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Statistical Regression only",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Hardware Engineering",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "**Natural Language Processing (NLP)** powers predictive typing, autocorrect, and smart reply suggestions.",
+      "hint": "Predicting and correcting human text.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Natural Language, NLP & Applications",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404498807-4dcf11",
+      "order": 10,
+      "question": "Case-Based Question: Consider the sentence *\"The bank was steep and covered with wet mud.\"* Here, the word **\"bank\"** means a river edge, not a financial institution. Which challenge of human language does this illustrate for NLP?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Hardware limitation",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Contextual / lexical ambiguity (multiple meanings of the same word)",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Pixelation error",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Overfitting of numerical features",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "This illustrates **lexical/contextual ambiguity** — words in natural language can have multiple meanings that computers must resolve using surrounding context.",
+      "hint": "The same word has different meanings depending on surrounding context.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Natural Language, NLP & Applications",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404498807-301210",
+      "order": 11,
+      "question": "Select ALL reasons why **Human Language** is complex for machines to process:",
+      "type": "msq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A single word can carry multiple meanings depending on context.",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Different sentences with different words can express the exact same meaning.",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Sarcasm, idioms, and cultural references alter literal meaning.",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Human languages cannot be converted into binary ASCII/Unicode.",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "Human language complexity arises from **different syntax with the same meaning**, **same words with different meanings depending on context**, and **implied tone/sarcasm**.",
+      "hint": "Think about syntax vs. semantics, synonyms, and tone/sarcasm.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Natural Language, NLP & Applications",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404498807-5a445c",
+      "order": 12,
+      "question": "In the **5 Stages of Natural Language Processing**, which stage breaks a paragraph into sentences, phrases, and individual words (tokens) while analysing word structure?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Lexical Analysis",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Pragmatic Analysis",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Discourse Integration",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Semantic Analysis",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "**Lexical Analysis** is the first stage of NLP, dividing text into paragraphs, sentences, and words (lexemes/tokens).",
+      "hint": "It is the very first stage (Lexicon = vocabulary/words).",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "5 Stages of NLP & Chatbots",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404498807-e66bfa",
+      "order": 13,
+      "question": "Which stage of NLP checks **grammar, sentence structure, and word arrangement** (e.g., rejecting *\"School goes to boy\"*)?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Lexical Analysis",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Syntactic Analysis",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Semantic Analysis",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Pragmatic Analysis",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "**Syntactic Analysis (Parsing)** checks whether a sentence follows the grammatical rules of the language.",
+      "hint": "'Syntax' means grammar and sentence structure.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "5 Stages of NLP & Chatbots",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404498807-5ef5e5",
+      "order": 14,
+      "question": "Which stage of NLP checks the **literal meaning** of a sentence and rejects grammatically valid but meaningless sentences like *\"Hot ice-cream melted the stone\"*?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Syntactic Analysis",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Semantic Analysis",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Lexical Analysis",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Tokenization",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "**Semantic Analysis** checks the meaningfulness and dictionary meaning of words and phrases in a sentence.",
+      "hint": "'Semantics' means meaning.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "5 Stages of NLP & Chatbots",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404498807-9eb7c9",
+      "order": 15,
+      "question": "A **Chatbot** is a computer program designed to:",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Edit high-resolution images",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Simulate human conversation via text or voice to assist users",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Scan USB drives for boot sector viruses",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Compile HTML pages into PDF",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "A **Chatbot** simulates human conversation (via text or voice) to answer queries and assist users automatically.",
+      "hint": "Think of customer-service chat windows on banking or shopping sites.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "5 Stages of NLP & Chatbots",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404498807-d9b3ab",
+      "order": 16,
+      "question": "Which stage of NLP determines the meaning of a sentence by connecting it to the **preceding sentences** (for example, understanding who *\"he\"* refers to in *\"Rohan bought a book. He read it quickly.\"*)?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Lexical Analysis",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Syntactic Analysis",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Discourse Integration",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Semantic Analysis",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "C"
+      ],
+      "explanation": "**Discourse Integration** links the meaning of a sentence with the context of the sentences that came before it (such as resolving pronouns like *he* and *it*).",
+      "hint": "'Discourse' refers to connected multi-sentence conversation or text.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "5 Stages of NLP & Chatbots",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404498807-8c436a",
+      "order": 17,
+      "question": "Which is the **final (5th) stage of NLP** that interprets the **intended real-world meaning** of a sentence (such as understanding *\"Can you pass the salt?\"* as a polite request rather than a yes/no question about physical ability)?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Pragmatic Analysis",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Lexical Analysis",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Syntactic Analysis",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Stemming",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "**Pragmatic Analysis** uses real-world knowledge and social context to extract the speaker's true intended meaning.",
+      "hint": "Deals with practical, real-world intent beyond literal words.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "5 Stages of NLP & Chatbots",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404498807-25ed3e",
+      "order": 18,
+      "question": "Which of the following shows the **correct order of the 5 Stages of NLP**?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Lexical -> Syntactic -> Semantic -> Discourse Integration -> Pragmatic",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Syntactic -> Lexical -> Pragmatic -> Semantic -> Discourse Integration",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Semantic -> Lexical -> Syntactic -> Pragmatic -> Discourse Integration",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Lexical -> Semantic -> Syntactic -> Discourse Integration -> Pragmatic",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "The 5 stages in exact order are: **Lexical Analysis -> Syntactic Analysis -> Semantic Analysis -> Discourse Integration -> Pragmatic Analysis**.",
+      "hint": "Words -> Grammar -> Literal Meaning -> Multi-sentence Context -> Real-World Intent.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "5 Stages of NLP & Chatbots",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404498807-a0c33c",
+      "order": 19,
+      "question": "How does a **Script-bot** differ from a **Smart-bot**?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Script-bots learn automatically from huge data, whereas Smart-bots follow fixed scripts",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Script-bots follow fixed pre-written scripts with limited functionality, whereas Smart-bots use AI/NLP to learn and handle flexible queries",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Script-bots require complex coding and huge datasets, whereas Smart-bots need none",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Both are identical in every respect",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "A **Script-bot** is rule-based, easy to build, has limited functionality, and cannot learn on its own; a **Smart-bot** uses AI/ML/NLP, works with larger databases, handles flexible queries, and learns from interactions.",
+      "hint": "Script-bots follow fixed rules/scripts; Smart-bots use AI/NLP and learn from data.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "5 Stages of NLP & Chatbots",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404498807-bb1298",
+      "order": 20,
+      "question": "Select ALL characteristics of a **Smart-bot** (such as Google Assistant or Alexa):",
+      "type": "msq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Flexible, powerful, and capable of handling varied natural language queries",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Learns and improves over time with more data",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Works on large databases and AI/NLP models",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Strictly limited to clicking 3 hardcoded buttons with zero learning",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "**Smart-bots** are flexible and powerful, work on **bigger databases and AI/NLP**, and **learn with more data**, though they require more complex coding to build.",
+      "hint": "Compare Smart-bots against basic rule-based Script-bots.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "5 Stages of NLP & Chatbots",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404498807-136fd8",
+      "order": 21,
+      "question": "Case-Based Question: A sentence reads *\"The colourless green ideas sleep furiously.\"* It follows English grammar rules perfectly, yet makes no literal sense. Which stage of NLP will **pass** it, and which stage will **flag** it as invalid?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Passes Lexical, fails Syntactic",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Passes Syntactic Analysis, fails Semantic Analysis",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Passes Semantic Analysis, fails Syntactic Analysis",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Passes Pragmatic Analysis, fails Lexical Analysis",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "It passes **Syntactic Analysis** (valid grammar: Adjective + Noun + Verb + Adverb) but fails **Semantic Analysis** (contradictory/meaningless).",
+      "hint": "Grammar = Syntactic; Literal meaning = Semantic.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "5 Stages of NLP & Chatbots",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404498807-8d9c78",
+      "order": 22,
+      "question": "Match Column A (NLP Stage) with Column B (Example Check):\n1. Syntactic Analysis\n2. Semantic Analysis\n3. Discourse Integration\n4. Pragmatic Analysis",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "1–Grammar check, 2–Literal meaning check, 3–Pronoun reference across sentences, 4–Real-world intent/sarcasm",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "1–Literal meaning check, 2–Grammar check, 3–Real-world intent, 4–Pronoun reference",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "1–Pronoun reference, 2–Grammar check, 3–Literal meaning check, 4–Real-world intent",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "1–Grammar check, 2–Real-world intent, 3–Literal meaning check, 4–Pronoun reference",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "1–Checking grammar (*'She plays'* vs *'She play'*); 2–Checking literal meaning (*'Hot ice'*); 3–Resolving pronoun *'it'* from previous sentence; 4–Understanding sarcasm or polite requests.",
+      "hint": "Grammar -> literal meaning -> pronoun reference -> polite intent.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "5 Stages of NLP & Chatbots",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404498807-ed12c8",
+      "order": 23,
+      "question": "Select ALL **true** statements comparing **Script-bots** and **Smart-bots**:",
+      "type": "msq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Script-bots are easy to make and work around a fixed script.",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Script-bots have limited functionality and no self-learning capability.",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Smart-bots require coding and AI models to handle wide-ranging queries.",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Smart-bots cannot process natural language sentences.",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "Script-bots are **easy to build**, **rule-based**, and **cannot learn on their own**; Smart-bots have **wide functionality** and **learn from data**.",
+      "hint": "Recall the standard CBSE Script-bot vs. Smart-bot comparison table.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "5 Stages of NLP & Chatbots",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404498807-bb46a0",
+      "order": 24,
+      "question": "What is **Text Normalisation** in NLP?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Translating English into binary images",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Cleaning and simplifying raw text into a standardized form for machine processing",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Making all text bold and underlined in HTML",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Encrypting text with a virus",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "**Text Normalisation** is the process of cleaning and simplifying raw human text into a uniform, lower-complexity form before feeding it to an NLP model.",
+      "hint": "Computers need clean, simplified, standardized text before converting it to numbers.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Text Processing & Normalisation",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404498807-cfa9cf",
+      "order": 25,
+      "question": "In Text Normalisation, what is a **Corpus**?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A single punctuation mark",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "The entire collection of text documents used in an NLP project",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "A list of numbers from 0 to 255",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "A type of chatbot",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "A **Corpus** is the complete collection of all written text documents gathered for an NLP task.",
+      "hint": "Think of the entire collection of all documents being analysed.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Text Processing & Normalisation",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404498807-ec18d5",
+      "order": 26,
+      "question": "Dividing a large corpus into individual **sentences** is the first step of Text Normalisation, known as:",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Sentence Segmentation",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Lemmatisation",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Bag of Words",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "TF-IDF",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "**Sentence Segmentation** splits a whole corpus/paragraph into individual sentences.",
+      "hint": "Breaking text into sentence segments.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Text Processing & Normalisation",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404498807-eb599a",
+      "order": 27,
+      "question": "Splitting each sentence into individual words, numbers, and punctuation units (called **tokens**) is known as:",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Stemming",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Tokenisation",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Sentence Segmentation",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Case Conversion",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "**Tokenisation** breaks every sentence into smaller individual units called **tokens**.",
+      "hint": "Turning a sentence into tokens.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Text Processing & Normalisation",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404498807-172407",
+      "order": 28,
+      "question": "Frequently occurring common words like *\"the\"*, *\"is\"*, *\"and\"*, *\"in\"*, and *\"of\"* that add very little unique meaning to text analysis are called:",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Tokens",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Lemmas",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Stopwords",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Keywords",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "C"
+      ],
+      "explanation": "**Stopwords** are high-frequency grammatical words that carry minimal analytical value and are typically removed during Text Normalisation.",
+      "hint": "They are removed during Text Normalisation.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Text Processing & Normalisation",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404498807-ef1124",
+      "order": 29,
+      "question": "Why is **Case Conversion** (converting all text to lowercase) performed during Text Normalisation?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "To make the text look prettier for printing",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "So the computer treats differently capitalized versions of the same word (e.g., 'AI' and 'ai') as identical",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "To remove all vowels from the corpus",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "To increase the size of the vocabulary",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "Converting all text to **lowercase** ensures the machine treats `'Apple'`, `'apple'`, and `'APPLE'` as the **same word**, avoiding duplicate vocabulary entries.",
+      "hint": "Otherwise, a computer treats `'Hello'`, `'hello'`, and `'HELLO'` as three completely different words!",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Text Processing & Normalisation",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404498807-ce31cf",
+      "order": 30,
+      "question": "What is the key difference between **Stemming** and **Lemmatisation**?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Stemming always produces a valid dictionary word, while Lemmatisation does not",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Stemming chops off affixes (may not yield a real word) and is faster, while Lemmatisation produces a meaningful dictionary word (lemma) and takes longer",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Stemming converts text to uppercase, while Lemmatisation converts to lowercase",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Both produce identical outputs on every English word",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "**Stemming** simply chops off affixes (faster, but the root may **not** be a meaningful dictionary word, e.g., *'studi'*), whereas **Lemmatisation** ensures the resulting root (**lemma**) is a **valid, meaningful dictionary word** (e.g., *'study'*).",
+      "hint": "Compare `studies -> studi` (Stemming) vs. `studies -> study` (Lemmatisation).",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Text Processing & Normalisation",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404498807-927643",
+      "order": 31,
+      "question": "If the word **\"caring\"** is processed by a **Stemmer** vs. a **Lemmatiser**, what are their typical outputs respectively?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Stemmer: `care`; Lemmatiser: `car`",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Stemmer: `car`; Lemmatiser: `care`",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Stemmer: `caring`; Lemmatiser: `caring`",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Stemmer: `cared`; Lemmatiser: `cares`",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "A Stemmer crudely strips `-ing` to give **`car`** (changing/losing meaning), whereas a Lemmatiser returns the true meaningful dictionary root **`care`**.",
+      "hint": "Stemmer chops `-ing` -> `car`; Lemmatiser finds dictionary root -> `care`.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Text Processing & Normalisation",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404498807-fb22c4",
+      "order": 32,
+      "question": "Which sequence correctly represents the standard steps of **Text Normalisation**?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Sentence Segmentation -> Tokenisation -> Removing Stopwords -> Case Conversion -> Stemming/Lemmatisation",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Stemming -> Sentence Segmentation -> Tokenisation -> Removing Stopwords",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Case Conversion -> TF-IDF -> Sentence Segmentation -> Tokenisation",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Removing Stopwords -> Bag of Words -> Tokenisation -> Lemmatisation",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "Standard Text Normalisation order: **Sentence Segmentation -> Tokenisation -> Removing Stopwords/Special Characters/Numbers -> Converting to Lowercase -> Stemming / Lemmatisation**.",
+      "hint": "Split into sentences -> split into tokens -> remove stopwords/punctuation -> lowercase -> stem/lemmatise.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Text Processing & Normalisation",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404498807-f84c05",
+      "order": 33,
+      "question": "Select ALL items that are typically **removed** during the cleaning step of Text Normalisation (depending on the task):",
+      "type": "msq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Stopwords (e.g., 'the', 'is', 'and')",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Special characters and punctuation marks (e.g., '@', '#', '!')",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Irrelevant numbers (when not needed for analysis)",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "All meaningful nouns and verbs",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "During Text Normalisation, **stopwords** (`the`, `is`, `at`), **special characters/punctuation** (`@`, `#`, `!`), and irrelevant **numbers** are removed so the model focuses on meaningful words.",
+      "hint": "Stopwords, special symbols, and unnecessary punctuation/numbers.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Text Processing & Normalisation",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404498807-f3b3a4",
+      "order": 34,
+      "question": "Select ALL **correct** statements about **Stemming** and **Lemmatisation**:",
+      "type": "msq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Both reduce inflected words to a common root form.",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Stemming is faster than Lemmatisation.",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "The output of Lemmatisation (a lemma) is always a meaningful dictionary word.",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Stemming guarantees that the output is always a valid English dictionary word.",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "Both reduce words to a base/root form; **Stemming** is faster because it uses simple suffix-stripping rules; **Lemmatisation** is slower but returns a **meaningful dictionary lemma**.",
+      "hint": "Compare speed, accuracy, and output meaning.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Text Processing & Normalisation",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404498807-09c4a0",
+      "order": 35,
+      "question": "Case-Based Question: Apply Tokenisation, Stopword Removal, and Lowercasing to the sentence: *\"The quick brown fox jumps over the lazy dog!\"* (removing `'the'`, `'over'`, and `'!'`). How many meaningful tokens remain?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "9",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "6",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "7",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "5",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "Removing `'The'`, `'over'`, `'the'`, and `'!'` leaves 6 lowercase tokens: **`quick`, `brown`, `fox`, `jumps`, `lazy`, `dog`**.",
+      "hint": "Remaining words: `quick`, `brown`, `fox`, `jumps`, `lazy`, `dog`.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Text Processing & Normalisation",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404498807-f99a56",
+      "order": 36,
+      "question": "Assertion (A): Removing stopwords is useful in document topic classification, yet stopwords should NOT always be removed blindly in every NLP task.\nReason (R): In tasks like sentiment analysis or phrase search, removing words like `'not'` (e.g., turning *\"not good\"* into *\"good\"*) can completely reverse the meaning.",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Both A and R are true, and R is the correct explanation of A.",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Both A and R are true, but R is not the correct explanation of A.",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "A is true, but R is false.",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "A is false, but R is true.",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "Both A and R are true, and R explains why stopword removal must be applied thoughtfully depending on the NLP task.",
+      "hint": "Check both statements — negation words like 'not' are crucial for sentiment!",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Text Processing & Normalisation",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404498807-d360f7",
+      "order": 37,
+      "question": "Select ALL examples where **Stemming** produces a non-dictionary root while **Lemmatisation** produces the true dictionary lemma:",
+      "type": "msq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "`studies` -> Stem: `studi`, Lemma: `study`",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "`happily` -> Stem: `happili`, Lemma: `happy`",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "`caring` -> Stem: `car`, Lemma: `care`",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "`cat` -> Stem: `dog`, Lemma: `bird`",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "In classic CBSE examples: `studies` -> Stem: `studi` vs. Lemma: `study`; `happily` -> Stem: `happili` vs. Lemma: `happy`; `caring` -> Stem: `car` vs. Lemma: `care`.",
+      "hint": "Check textbook examples: `studies -> studi/study`, `healing -> heal`, `caring -> car/care`, `happily -> happili/happy`.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Text Processing & Normalisation",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404498807-9e66c3",
+      "order": 38,
+      "question": "What does the **Bag of Words (BoW)** algorithm return from a corpus of text documents?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A grammatical parse tree of each sentence",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "A vocabulary of unique words and the frequency (occurrence count) of each word in each document",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "A 3-channel RGB pixel matrix",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "A list of translated Hindi sentences",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "**Bag of Words (BoW)** extracts two things: (1) a **vocabulary of unique words** across the corpus, and (2) the **frequency (count)** of each word in every document.",
+      "hint": "It ignores grammar/word order and counts word occurrences.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "NLP Techniques: Bag of Words & TF-IDF",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404498807-4586dd",
+      "order": 39,
+      "question": "Why is the algorithm called **\"Bag\" of Words**?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Because it preserves exact grammar and sentence order",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Because it discards word order and sequence, keeping only unique words and their frequencies",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Because it only works on shopping websites",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Because it stores images inside zip folders",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "It is called a **Bag** of Words because **word order and grammar are discarded** — only which words appear and how many times they appear matter.",
+      "hint": "Imagine throwing all words of a document into a bag and shaking it.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "NLP Techniques: Bag of Words & TF-IDF",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404498807-529e65",
+      "order": 40,
+      "question": "What does the acronym **TF-IDF** stand for?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Text Format – Image Data Frequency",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Term Frequency – Inverse Document Frequency",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Token Filter – Internal Document Function",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Term Feature – Indexed Data File",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "**TF-IDF** stands for **Term Frequency – Inverse Document Frequency**.",
+      "hint": "TF = how often a term appears in a document; IDF = how rare it is across documents.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "NLP Techniques: Bag of Words & TF-IDF",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404498807-474b27",
+      "order": 41,
+      "question": "What is the main purpose of **TF-IDF** in NLP?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "To identify the most important and distinctive words in a document relative to a corpus",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "To draw bounding boxes around faces",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "To convert text to uppercase",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "To split paragraphs into sentences",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "**TF-IDF** assigns a numerical weight to each word showing **how important/valuable that word is** to a specific document relative to the entire corpus.",
+      "hint": "It tells us how important a word is to a specific document within a corpus.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "NLP Techniques: Bag of Words & TF-IDF",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404498807-0ac7f9",
+      "order": 42,
+      "question": "In **TF-IDF**, what happens to the **IDF (Inverse Document Frequency)** value of a word (like *'the'* or *'is'*) that appears in **every single document** of a corpus?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Its IDF becomes maximum (infinity)",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Its IDF becomes 0, giving it a TF-IDF weight of 0",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Its IDF doubles every time",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Its IDF equals 100",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "When a word appears in all $N$ documents ($DF = N$), $\\text{IDF} = \\log(N/N) = \\log(1) = 0$, giving it **zero TF-IDF weight** because it has no distinguishing value.",
+      "hint": "$\\text{IDF} = \\log\\left(\\frac{N}{DF}\\right)$; when $DF = N$, $\\log(1) = ?$",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "NLP Techniques: Bag of Words & TF-IDF",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404498807-2c6a01",
+      "order": 43,
+      "question": "In the **Bag of Words** algorithm, what are the **4 standard steps** in order?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Text Normalisation -> Create Dictionary -> Create Document Vectors -> Create Document Vector Table",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Create Document Vector Table -> Text Normalisation -> Create Dictionary -> Tokenisation",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Create Dictionary -> Remove Vowels -> Convolution -> Document Vector",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "TF-IDF -> Text Normalisation -> Create Dictionary -> Lemmatisation",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "The 4 steps of Bag of Words are: **1. Text Normalisation -> 2. Create Dictionary (unique words) -> 3. Create Document Vectors -> 4. Create Document Vector Table for all documents**.",
+      "hint": "Normalise -> Dictionary -> Document Vectors -> Document Vector Table.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "NLP Techniques: Bag of Words & TF-IDF",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404498807-fe8390",
+      "order": 44,
+      "question": "In the standard **Word Occurrence vs. Value** graph taught in CBSE Class 10 NLP, which words have the **highest occurrence** across a corpus but the **lowest value (importance)**?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Rare/valuable domain keywords",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Stopwords",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Frequent domain-specific words",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Lemmas",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "**Stopwords** have the **highest occurrence** in almost every document, yet contribute the **lowest value/information**.",
+      "hint": "Words like `the`, `is`, `and`, `of`.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "NLP Techniques: Bag of Words & TF-IDF",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404498807-de6377",
+      "order": 45,
+      "question": "Which mathematical formula represents **TF-IDF**?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "$\\text{TF}(W) + \\text{DF}(W)$",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "$\\text{TF}(W) \\times \\log\\left(\\frac{N}{DF(W)}\\right)$",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "$\\frac{\\text{DF}(W)}{\\text{TF}(W)}$",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "$\\text{TF}(W) - \\text{IDF}(W)$",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "$\\text{TF-IDF}(W) = \\text{TF}(W) \\times \\log\\left(\\frac{N}{DF(W)}\\right)$, where $N$ is the total number of documents and $DF(W)$ is the number of documents containing word $W$.",
+      "hint": "Multiply Term Frequency by the log of Inverse Document Frequency.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "NLP Techniques: Bag of Words & TF-IDF",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404498807-156364",
+      "order": 46,
+      "question": "Select ALL **applications of TF-IDF** taught in CBSE Class 10 AI:",
+      "type": "msq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Document Classification",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Topic Modelling and Keyword Extraction",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Information Retrieval Systems (Search Engines)",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Edge Detection in Grayscale Images",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "TF-IDF is widely used in **Document Classification**, **Topic Modelling**, **Information Retrieval (Search Engines)**, and **Keyword / Stopword Filtering**.",
+      "hint": "Think about search engines, document classification, topic modelling, and keyword extraction.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "NLP Techniques: Bag of Words & TF-IDF",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404498807-b69071",
+      "order": 47,
+      "question": "Numerical BoW (Hard): Consider 2 normalised documents:\nDoc 1: `ai helps humans`\nDoc 2: `humans build ai tools`\nUsing the alphabetical vocabulary `[ai, build, helps, humans, tools]`, what is the **Document Vector** for **Doc 1**?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "`[1, 1, 0, 1, 1]`",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "`[1, 0, 1, 1, 0]`",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "`[0, 1, 1, 1, 0]`",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "`[1, 0, 1, 0, 1]`",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "In Doc 1 (`ai helps humans`): `ai`=1, `build`=0, `helps`=1, `humans`=1, `tools`=0 -> **`[1, 0, 1, 1, 0]`**.",
+      "hint": "Count occurrences of `[ai, build, helps, humans, tools]` in Doc 1.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "NLP Techniques: Bag of Words & TF-IDF",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404498807-d4d007",
+      "order": 48,
+      "question": "Numerical TF-IDF (Hard): A corpus has $N = 10$ documents. The word **\"bioethics\"** appears $3$ times in Document 1 ($TF = 3$) and appears in only $1$ document across the entire corpus ($DF = 1$). Using base-10 logarithm ($\\log_{10}(10) = 1$), what is the **TF-IDF** score of \"bioethics\" in Document 1?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "0",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "1",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "3",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "30",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "C"
+      ],
+      "explanation": "$\\text{IDF} = \\log_{10}\\left(\\frac{10}{1}\\right) = \\log_{10}(10) = 1$. Therefore, $\\text{TF-IDF} = 3 \\times 1 = 3$.",
+      "hint": "Compute $\\text{TF} \\times \\log_{10}(N / DF) = 3 \\times \\log_{10}(10/1)$.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "NLP Techniques: Bag of Words & TF-IDF",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404498807-670484",
+      "order": 49,
+      "question": "Select ALL **true** statements about **TF-IDF** weights:",
+      "type": "msq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Words appearing frequently in a specific document and rarely in other documents get the highest TF-IDF score.",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Words appearing in every single document of the corpus have an IDF of 0 and TF-IDF of 0.",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "TF-IDF helps distinguish valuable domain keywords from common stopwords.",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Stopwords always receive the highest TF-IDF score.",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "A word gets a **high TF-IDF** when it appears **frequently in one specific document (high TF)** but **rarely across other documents (low DF / high IDF)**. A word appearing in every document gets **TF-IDF = 0**.",
+      "hint": "Think about high TF + low DF vs. high DF across all documents.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "NLP Techniques: Bag of Words & TF-IDF",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404498807-45d355",
+      "order": 50,
+      "question": "Select ALL **limitations of Bag of Words (BoW)** compared to advanced NLP models:",
+      "type": "msq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "It ignores word order and grammar.",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "It cannot capture context or semantic meaning of sentences.",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Raw BoW counts alone do not down-weight common words across documents the way TF-IDF does.",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "It cannot convert text into numerical vectors.",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "BoW **ignores word order and grammar** (so *'dog bites man'* and *'man bites dog'* produce identical vectors), **does not capture semantic meaning/context**, and **treats all words equally by raw count** (which TF-IDF improves upon).",
+      "hint": "Think about word order, semantic meaning, and equal weighting of common words.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "NLP Techniques: Bag of Words & TF-IDF",
+      "difficulty": "hard",
+      "hasError": false
+    }
+  ],
+  "id": "100b4d45-9cd1-4a0f-8012-ba20fd122f20",
+  "subject": "ai-artificial-intelligence",
+  "totalMarks": 50,
+  "totalQuestions": 50,
+  "showCorrectAnswers": true,
+  "randomizeQuestions": false,
+  "isPublic": true,
+  "publishedAt": "2026-12-16T07:01:39.042Z",
+  "publishedBy": "69edeed60cbdb69536343b6b",
+  "publishedByName": "Nitesh (via Gemini & Groq Autonomous Agent)",
+  "isAdmin": true,
+  "authorRole": "admin",
+  "aiGrantId": "d596c52b5597",
+  "aiAgentLabel": "Gemini & Groq Autonomous Agent",
+  "isAiGenerated": true
+}
