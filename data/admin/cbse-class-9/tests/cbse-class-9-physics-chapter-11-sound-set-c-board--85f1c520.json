@@ -1,6 +1,6 @@
 {
   "title": "CBSE Class 9 Physics — Chapter 11: Sound (Set C — Board-Ready All-Types & Numericals Test)",
-  "description": "Set C (Zero overlap with Sets A & B): 50 medium-to-hard questions (2 marks each = 100 marks) featuring ALL PrepGuide question types — MCQ, MSQ, True/False, One-Word, and Short-Answer Numericals — for complete CBSE Class 9 Sound board-ready revision.",
+  "description": "Set C (Zero overlap with Sets A & B): 50 medium-to-hard MCQ & MSQ questions (2 marks each = 100 marks) covering numericals, conceptual understanding, HOTS, application, assertion-reason, and case studies for CBSE Class 9 Sound.",
   "board": "CBSE",
   "classSlug": "cbse-class-9",
   "classNumber": 9,
@@ -30,17 +30,19 @@
     "sound",
     "set-c",
     "numericals",
-    "all-types",
+    "hots",
+    "mcq",
+    "msq",
     "100-marks"
   ],
   "instructions": [
     "Set C: All 50 questions are compulsory. Each question carries 2 marks (Total: 100 marks; Duration: 90 minutes).",
-    "Includes all question formats: MCQ, MSQ, True/False, One-Word, and Short-Answer Numericals at Medium and Hard levels.",
-    "No negative marking. For numericals, enter the exact value with or without units; review step-by-step explanations after submitting."
+    "All questions are strictly in Single-Choice (MCQ) and Multiple-Select (MSQ) format, covering numericals, conceptual understanding, HOTS, applications, assertion-reason, and case studies.",
+    "No negative marking. Use hints if needed and review detailed explanations after submitting."
   ],
   "questions": [
     {
-      "id": "q-1797432137114-ad365c",
+      "id": "q-1797432379026-2f6fd9",
       "order": 1,
       "question": "A tuning fork is struck against a rubber pad and held vertically over the mouth of an open glass jar filled partially with water. As the water level is adjusted, the sound suddenly becomes very loud. What is happening to the air column above the water?",
       "type": "mcq",
@@ -94,14 +96,14 @@
       "hasError": false
     },
     {
-      "id": "q-1797432137114-96ccee",
+      "id": "q-1797432379026-9ae04a",
       "order": 2,
-      "question": "True or False: In a longitudinal wave, particles of the medium move permanently from the region of compression to the listener's ear.",
-      "type": "true-false",
+      "question": "A student watches dust motes floating in air as a loud speaker plays a low-frequency note nearby. What motion of the dust motes would confirm the longitudinal nature of sound?",
+      "type": "mcq",
       "options": [
         {
           "letter": "A",
-          "text": "True",
+          "text": "The dust motes travel continuously from the speaker to the opposite wall.",
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
@@ -109,9 +111,25 @@
         },
         {
           "letter": "B",
-          "text": "False",
+          "text": "The dust motes oscillate back and forth parallel to the direction of sound propagation about their mean positions.",
           "isCorrect": true,
           "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "The dust motes move in circles perpendicular to the speaker cone.",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "The dust motes remain completely motionless.",
+          "isCorrect": false,
+          "index": 3,
           "imageUrl": "",
           "explanation": ""
         }
@@ -121,8 +139,8 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "False. Particles oscillate back and forth about their mean positions; only the disturbance (energy) travels forward.",
-      "hint": "Particles only oscillate about their mean positions.",
+      "explanation": "The dust motes oscillate back and forth parallel to the line connecting the speaker and the listener about fixed mean positions, rather than drifting permanently away.",
+      "hint": "Particles in a longitudinal wave oscillate parallel to wave propagation without net drift.",
       "marks": 2,
       "negativeMarking": false,
       "negativeMark": 0,
@@ -132,20 +150,53 @@
       "hasError": false
     },
     {
-      "id": "q-1797432137114-045ae4",
+      "id": "q-1797432379026-33d217",
       "order": 3,
-      "question": "What is the name of the region in a longitudinal sound wave where the particles of the medium are pushed closer together, resulting in higher density and pressure?",
-      "type": "one-word",
-      "options": [],
-      "answer": "Compression",
-      "alternateAnswers": [
-        "compression",
-        "compressions",
-        "Compressions"
+      "question": "Which of the following statements accurately contrast a 'compression' and a 'rarefaction' in a sound wave?",
+      "type": "msq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A compression is a region of high density and high pressure.",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "A rarefaction is a region of low density and low pressure.",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "A rarefaction occurs when the vibrating source moves forward and squeezes the medium.",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "The distance between a compression and the adjacent rarefaction is half a wavelength ($\\lambda/2$).",
+          "isCorrect": true,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
       ],
-      "correctAnswers": [],
-      "explanation": "A **compression** is a region of high density and high pressure formed when a vibrating object moves forward and pushes air in front of it.",
-      "hint": "Opposite of rarefaction.",
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A",
+        "B",
+        "D"
+      ],
+      "explanation": "Compressions are high-density, high-pressure regions formed when a vibrating prong pushes air forward; rarefactions are low-density, low-pressure regions formed when it pulls back.",
+      "hint": "Compare particle spacing, local pressure, and local density in both regions.",
       "marks": 2,
       "negativeMarking": false,
       "negativeMark": 0,
@@ -155,7 +206,7 @@
       "hasError": false
     },
     {
-      "id": "q-1797432137114-8ddbbf",
+      "id": "q-1797432379026-63134d",
       "order": 4,
       "question": "Why does sound travel nearly $15$ times faster in steel ($\\approx 5960\\text{ m/s}$) than in air ($\\approx 346\\text{ m/s}$), even though steel is thousands of times denser than air?",
       "type": "mcq",
@@ -198,7 +249,7 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "Although steel has higher density, its elasticity (bulk/Young's modulus) is millions of times greater than that of air, making the ratio of elasticity to density much larger.",
+      "explanation": "Although steel has higher density, its elasticity (Young's modulus) is millions of times greater than that of air, making the elasticity-to-density ratio much larger.",
       "hint": "Wave speed depends on both elasticity (stiffness) and density.",
       "marks": 2,
       "negativeMarking": false,
@@ -209,7 +260,7 @@
       "hasError": false
     },
     {
-      "id": "q-1797432137114-f5b21e",
+      "id": "q-1797432379026-93085d",
       "order": 5,
       "question": "Which of the following statements hold true when a sound wave propagates through a gas?",
       "type": "msq",
@@ -265,20 +316,50 @@
       "hasError": false
     },
     {
-      "id": "q-1797432137114-ce72cd",
+      "id": "q-1797432379026-15f4b3",
       "order": 6,
-      "question": "Calculate the time taken (in seconds) by a sound wave to travel $1.72\\text{ km}$ in air at $22^\\circ\\text{C}$, given the speed of sound is $344\\text{ m/s}$.",
-      "type": "short-answer",
-      "options": [],
-      "answer": "5 s",
-      "alternateAnswers": [
-        "5",
-        "5s",
-        "5.0 s",
-        "5 seconds"
+      "question": "Calculate the time taken by a sound wave to travel $1.72\\text{ km}$ in air at $22^\\circ\\text{C}$, given the speed of sound is $344\\text{ m/s}$.",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "$2.5\\text{ s}$",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "$5.0\\text{ s}$",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "$10.0\\text{ s}$",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "$0.5\\text{ s}$",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
       ],
-      "correctAnswers": [],
-      "explanation": "Distance $d = 1720\\text{ m}$, speed $v = 344\\text{ m/s}$. Time $t = \\frac{1720}{344} = 5\\text{ s}$.",
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "Distance $d = 1720\\text{ m}$, speed $v = 344\\text{ m/s}$. Time $t = \\frac{1720}{344} = 5.0\\text{ s}$.",
       "hint": "Convert $1.72\\text{ km}$ to metres ($1720\\text{ m}$) and use $t = d/v$.",
       "marks": 2,
       "negativeMarking": false,
@@ -289,7 +370,7 @@
       "hasError": false
     },
     {
-      "id": "q-1797432137114-35c4ee",
+      "id": "q-1797432379026-deb2c1",
       "order": 7,
       "question": "A lightning bolt strikes $2.04\\text{ km}$ away from an observer. If the speed of sound in air is $340\\text{ m/s}$ and the speed of light is $3 \\times 10^8\\text{ m/s}$, how much time after seeing the flash will the observer hear the thunder?",
       "type": "mcq",
@@ -343,24 +424,40 @@
       "hasError": false
     },
     {
-      "id": "q-1797432137114-f650d9",
+      "id": "q-1797432379026-c03afa",
       "order": 8,
-      "question": "True or False: Increasing the temperature of air from $0^\\circ\\text{C}$ to $22^\\circ\\text{C}$ increases the speed of sound in air.",
-      "type": "true-false",
+      "question": "At $0^\\circ\\text{C}$, sound travels at $331\\text{ m/s}$ in dry air, whereas at $22^\\circ\\text{C}$ it travels at $344\\text{ m/s}$. What is the primary physical reason for this increase?",
+      "type": "mcq",
       "options": [
         {
           "letter": "A",
-          "text": "True",
-          "isCorrect": true,
+          "text": "Air molecules become heavier at $22^\\circ\\text{C}$.",
+          "isCorrect": false,
           "index": 0,
           "imageUrl": "",
           "explanation": ""
         },
         {
           "letter": "B",
-          "text": "False",
-          "isCorrect": false,
+          "text": "Higher temperature increases molecular thermal speeds, transmitting pressure disturbances faster.",
+          "isCorrect": true,
           "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Atmospheric pressure doubles between $0^\\circ\\text{C}$ and $22^\\circ\\text{C}$.",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Sound waves become transverse at higher temperatures.",
+          "isCorrect": false,
+          "index": 3,
           "imageUrl": "",
           "explanation": ""
         }
@@ -368,10 +465,10 @@
       "answer": "",
       "alternateAnswers": [],
       "correctAnswers": [
-        "A"
+        "B"
       ],
-      "explanation": "True. Speed of sound in air increases with temperature by roughly $0.61\\text{ m/s}$ per $^\\circ\\text{C}$ rise.",
-      "hint": "At $0^\\circ\\text{C}$, $v = 331\\text{ m/s}$; at $22^\\circ\\text{C}$, $v = 344\\text{ m/s}$.",
+      "explanation": "Higher temperature increases the average thermal speed of air molecules, enabling pressure disturbances to pass from molecule to molecule faster.",
+      "hint": "How does higher temperature affect the kinetic energy and collision rate of air molecules?",
       "marks": 2,
       "negativeMarking": false,
       "negativeMark": 0,
@@ -381,9 +478,9 @@
       "hasError": false
     },
     {
-      "id": "q-1797432137114-babd7d",
+      "id": "q-1797432379026-bce12e",
       "order": 9,
-      "question": "Which of the following conditions will produce a sonic boom in air?",
+      "question": "Which of the following objects moving through air at $22^\\circ\\text{C}$ ($v_{\\text{sound}} = 344\\text{ m/s}$) will generate a sonic boom?",
       "type": "msq",
       "options": [
         {
@@ -425,8 +522,8 @@
         "A",
         "B"
       ],
-      "explanation": "Any object moving faster than the speed of sound in air ($> 344\\text{ m/s}$) generates shock waves and a sonic boom. $500\\text{ m/s}$ and $1500\\text{ km/h}$ ($\\approx 416.7\\text{ m/s}$) exceed $344\\text{ m/s}$.",
-      "hint": "Check speeds exceeding the speed of sound in air ($\\approx 344\\text{ m/s}$).",
+      "explanation": "Any object moving faster than $344\\text{ m/s}$ generates shock waves and a sonic boom. $500\\text{ m/s}$ and $1500\\text{ km/h}$ ($\\approx 416.7\\text{ m/s}$) exceed $344\\text{ m/s}$.",
+      "hint": "Check speeds exceeding $344\\text{ m/s}$ (remember $1\\text{ m/s} = 3.6\\text{ km/h}$).",
       "marks": 2,
       "negativeMarking": false,
       "negativeMark": 0,
@@ -436,45 +533,104 @@
       "hasError": false
     },
     {
-      "id": "q-1797432137114-ab1174",
+      "id": "q-1797432379026-d67333",
       "order": 10,
-      "question": "What is the SI unit of frequency of a sound wave?",
-      "type": "one-word",
-      "options": [],
-      "answer": "Hertz",
-      "alternateAnswers": [
-        "hertz",
-        "Hz",
-        "hz",
-        "s^-1",
-        "per second"
+      "question": "If a sound source vibrates $300$ times in $2\\text{ minutes}$, what is its frequency in SI units ($\\text{Hz}$), and can a human hear it?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "$150\\text{ Hz}$; audible to humans",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "$2.5\\text{ Hz}$; inaudible (infrasound)",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "$25\\text{ Hz}$; audible to humans",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "$600\\text{ Hz}$; audible to humans",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
       ],
-      "correctAnswers": [],
-      "explanation": "The SI unit of frequency is **Hertz (Hz)**, equal to $1$ oscillation per second ($1\\text{ s}^{-1}$).",
-      "hint": "Named after Heinrich Rudolf Hertz.",
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "$\\nu = \\frac{300}{120} = 2.5\\text{ Hz}$. Since $2.5\\text{ Hz} < 20\\text{ Hz}$, it is infrasound and inaudible to humans.",
+      "hint": "Convert $2\\text{ minutes}$ to $120\\text{ s}$, compute $\\nu = 300/120$, and check against $20\\text{ Hz}$.",
       "marks": 2,
       "negativeMarking": false,
       "negativeMark": 0,
       "imageUrl": "",
       "subject": "Production & Propagation of Sound",
-      "difficulty": "medium",
+      "difficulty": "hard",
       "hasError": false
     },
     {
-      "id": "q-1797432137114-76edac",
+      "id": "q-1797432379026-de4381",
       "order": 11,
-      "question": "A sound wave has a frequency of $2\\text{ kHz}$ and a wavelength of $35\\text{ cm}$. How long (in seconds) will it take to travel $1.4\\text{ km}$?",
-      "type": "short-answer",
-      "options": [],
-      "answer": "2 s",
-      "alternateAnswers": [
-        "2",
-        "2s",
-        "2.0 s",
-        "2 seconds"
+      "question": "A sound wave has a frequency of $2\\text{ kHz}$ and a wavelength of $35\\text{ cm}$. How long will it take to travel $1.4\\text{ km}$?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "$1.0\\text{ s}$",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "$2.0\\text{ s}$",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "$4.0\\text{ s}$",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "$0.5\\text{ s}$",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
       ],
-      "correctAnswers": [],
-      "explanation": "$\\nu = 2000\\text{ Hz}$, $\\lambda = 0.35\\text{ m} \\implies v = 2000 \\times 0.35 = 700\\text{ m/s}$. Time to travel $1400\\text{ m}$ is $t = \\frac{1400}{700} = 2\\text{ s}$.",
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "$\\nu = 2000\\text{ Hz}$, $\\lambda = 0.35\\text{ m} \\implies v = 2000 \\times 0.35 = 700\\text{ m/s}$. Time to travel $1400\\text{ m}$ is $t = \\frac{1400}{700} = 2.0\\text{ s}$.",
       "hint": "First find $v = \\lambda \\nu$ (converting $2\\text{ kHz}$ to $\\text{Hz}$ and $35\\text{ cm}$ to $\\text{m}$), then $t = d/v$.",
       "marks": 2,
       "negativeMarking": false,
@@ -485,19 +641,49 @@
       "hasError": false
     },
     {
-      "id": "q-1797432137114-08e77f",
+      "id": "q-1797432379026-b81849",
       "order": 12,
-      "question": "A vibrating object completes $1200$ oscillations in $1\\text{ minute}$. Calculate its time period (in seconds).",
-      "type": "short-answer",
-      "options": [],
-      "answer": "0.05 s",
-      "alternateAnswers": [
-        "0.05",
-        "0.05s",
-        "1/20 s",
-        "0.05 seconds"
+      "question": "A vibrating object completes $1200$ oscillations in $1\\text{ minute}$. What are its frequency and time period?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "$\\nu = 20\\text{ Hz},\\; T = 0.05\\text{ s}$",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "$\\nu = 1200\\text{ Hz},\\; T = 0.00083\\text{ s}$",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "$\\nu = 20\\text{ Hz},\\; T = 0.5\\text{ s}$",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "$\\nu = 60\\text{ Hz},\\; T = 0.017\\text{ s}$",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
       ],
-      "correctAnswers": [],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
       "explanation": "Frequency $\\nu = \\frac{1200}{60} = 20\\text{ Hz}$. Time period $T = \\frac{1}{20} = 0.05\\text{ s}$.",
       "hint": "Convert $1\\text{ minute}$ to $60\\text{ s}$, find $\\nu = N/t$, then $T = 1/\\nu$.",
       "marks": 2,
@@ -509,7 +695,7 @@
       "hasError": false
     },
     {
-      "id": "q-1797432137114-876709",
+      "id": "q-1797432379026-b19312",
       "order": 13,
       "question": "If the distance between a compression and the next-to-next rarefaction in a longitudinal wave is $4.5\\text{ m}$, and the wave travels at $360\\text{ m/s}$, what is the frequency of the wave?",
       "type": "mcq",
@@ -563,7 +749,7 @@
       "hasError": false
     },
     {
-      "id": "q-1797432137114-084445",
+      "id": "q-1797432379026-2a20fe",
       "order": 14,
       "question": "Two waves $P$ and $Q$ have amplitudes in the ratio $2 : 5$ and frequencies in the ratio $3 : 2$. What is the ratio of their intensities ($I_P : I_Q$) and which wave has a higher pitch?",
       "type": "mcq",
@@ -607,7 +793,7 @@
         "A"
       ],
       "explanation": "Ratio of squared amplitudes $= 2^2 : 5^2 = 4 : 25$. Since $\\nu_P : \\nu_Q = 3 : 2$, Wave $P$ has higher pitch.",
-      "hint": "Intensity $\\propto A^2$ (for same medium/frequency context in Class 9 comparison, or strictly $I_P:I_Q = A_P^2:A_Q^2 = 4:25$); pitch follows frequency.",
+      "hint": "Intensity $\\propto A^2$ ($I_P:I_Q = A_P^2:A_Q^2 = 4:25$); pitch follows frequency.",
       "marks": 2,
       "negativeMarking": false,
       "negativeMark": 0,
@@ -617,24 +803,40 @@
       "hasError": false
     },
     {
-      "id": "q-1797432137114-a18266",
+      "id": "q-1797432379026-14471c",
       "order": 15,
-      "question": "True or False: Two sounds of the same pitch and same loudness can still have different waveforms and therefore different quality (timbre).",
-      "type": "true-false",
+      "question": "Two instruments — a flute and a piano — play the exact same musical note at the exact same loudness. Which wave properties are identical and which differs?",
+      "type": "mcq",
       "options": [
         {
           "letter": "A",
-          "text": "True",
-          "isCorrect": true,
+          "text": "Same waveform, different fundamental frequency",
+          "isCorrect": false,
           "index": 0,
           "imageUrl": "",
           "explanation": ""
         },
         {
           "letter": "B",
-          "text": "False",
-          "isCorrect": false,
+          "text": "Same fundamental frequency and loudness, different waveform (quality/timbre)",
+          "isCorrect": true,
           "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Same speed in air, different time period",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Same timbre, different speed in air",
+          "isCorrect": false,
+          "index": 3,
           "imageUrl": "",
           "explanation": ""
         }
@@ -642,10 +844,10 @@
       "answer": "",
       "alternateAnswers": [],
       "correctAnswers": [
-        "A"
+        "B"
       ],
-      "explanation": "True. Quality (timbre) depends on the waveform (mixture of overtones), allowing us to distinguish instruments playing the same pitch and loudness.",
-      "hint": "Think of a flute and a guitar playing the exact same note at the same volume.",
+      "explanation": "Both notes have the same fundamental frequency (pitch) and overall amplitude (loudness), but they differ in waveform (overtone mix), giving different quality (timbre).",
+      "hint": "Same pitch and loudness means same fundamental frequency and amplitude; timbre/waveform differs.",
       "marks": 2,
       "negativeMarking": false,
       "negativeMark": 0,
@@ -655,7 +857,7 @@
       "hasError": false
     },
     {
-      "id": "q-1797432137114-8b7043",
+      "id": "q-1797432379026-17e5b1",
       "order": 16,
       "question": "A person is listening to a tone of $500\\text{ Hz}$ sitting at a distance of $450\\text{ m}$ from the source of the sound. What is the time interval between successive compressions reaching the person?",
       "type": "mcq",
@@ -709,7 +911,7 @@
       "hasError": false
     },
     {
-      "id": "q-1797432137114-bdcc8e",
+      "id": "q-1797432379026-e30af0",
       "order": 17,
       "question": "Which of the following changes will occur when a speaker turns up the volume knob on a music system while playing a steady $440\\text{ Hz}$ flute note?",
       "type": "msq",
@@ -765,21 +967,53 @@
       "hasError": false
     },
     {
-      "id": "q-1797432137114-047dfa",
+      "id": "q-1797432379026-1f94de",
       "order": 18,
-      "question": "What is the unit commonly used to express the loudness / sound level of everyday sounds (e.g., normal conversation is around $60$ of this unit)?",
-      "type": "one-word",
-      "options": [],
-      "answer": "Decibel",
-      "alternateAnswers": [
-        "decibel",
-        "dB",
-        "db",
-        "decibels"
+      "question": "Which of the following correctly pairs each physical quantity of a sound wave with its SI unit or standard measurement scale?",
+      "type": "msq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Frequency — Hertz ($\\text{Hz}$)",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Wavelength — Metre ($\\text{m}$)",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Sound Intensity — $\\text{W/m}^2$",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Time Period — $\\text{m/s}$",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
       ],
-      "correctAnswers": [],
-      "explanation": "Loudness level is commonly measured in **decibel (dB)**.",
-      "hint": "Abbreviated as dB.",
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "Frequency is measured in Hertz ($\\text{Hz}$), wavelength in metres ($\\text{m}$), and sound intensity in $\\text{W/m}^2$ (while loudness level is commonly expressed in decibels, $\\text{dB}$).",
+      "hint": "Check frequency ($\\text{Hz}$), wavelength ($\\text{m}$), intensity ($\\text{W/m}^2$), and loudness level ($\\text{dB}$).",
       "marks": 2,
       "negativeMarking": false,
       "negativeMark": 0,
@@ -789,7 +1023,7 @@
       "hasError": false
     },
     {
-      "id": "q-1797432137114-56a091",
+      "id": "q-1797432379026-5994fe",
       "order": 19,
       "question": "A hospital siren emits a wave of wavelength $0.68\\text{ m}$ in air ($v = 340\\text{ m/s}$). How many complete waves pass a stationary pedestrian in $5\\text{ seconds}$?",
       "type": "mcq",
@@ -843,7 +1077,7 @@
       "hasError": false
     },
     {
-      "id": "q-1797432137114-26dfd8",
+      "id": "q-1797432379026-c35475",
       "order": 20,
       "question": "Which of the following statements about 'Soft Sound' vs 'Loud Sound' of the same frequency are true?",
       "type": "msq",
@@ -899,18 +1133,49 @@
       "hasError": false
     },
     {
-      "id": "q-1797432137114-dead7a",
+      "id": "q-1797432379026-22b09b",
       "order": 21,
       "question": "A stone is dropped from a bridge into a river $122.5\\text{ m}$ below. Taking $g = 9.8\\text{ m/s}^2$ and speed of sound $= 350\\text{ m/s}$, after how many seconds is the splash heard on the bridge?",
-      "type": "short-answer",
-      "options": [],
-      "answer": "5.35 s",
-      "alternateAnswers": [
-        "5.35",
-        "5.35s",
-        "5.35 seconds"
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "$5.00\\text{ s}$",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "$5.35\\text{ s}$",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "$4.65\\text{ s}$",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "$5.70\\text{ s}$",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
       ],
-      "correctAnswers": [],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
       "explanation": "Fall time: $t_1^2 = \\frac{122.5}{4.9} = 25 \\implies t_1 = 5\\text{ s}$. Sound ascent: $t_2 = \\frac{122.5}{350} = 0.35\\text{ s}$. Total time $= 5 + 0.35 = 5.35\\text{ s}$.",
       "hint": "Find fall time from $122.5 = 4.9 t_1^2$, then add $t_2 = 122.5 / 350$.",
       "marks": 2,
@@ -922,14 +1187,14 @@
       "hasError": false
     },
     {
-      "id": "q-1797432137114-8932b7",
+      "id": "q-1797432379026-877f74",
       "order": 22,
-      "question": "True or False: A sound wave of high intensity always sounds equally loud to every person regardless of their age or ear sensitivity.",
-      "type": "true-false",
+      "question": "Why can two listeners standing at the same distance from a sound source perceive the same sound intensity as slightly different in loudness?",
+      "type": "mcq",
       "options": [
         {
           "letter": "A",
-          "text": "True",
+          "text": "Because sound speed changes differently for each listener",
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
@@ -937,9 +1202,25 @@
         },
         {
           "letter": "B",
-          "text": "False",
+          "text": "Because loudness is a subjective sensation depending on ear sensitivity, whereas intensity is objective",
           "isCorrect": true,
           "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Because frequency changes with ear size",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Because wavelength doubles at the ear",
+          "isCorrect": false,
+          "index": 3,
           "imageUrl": "",
           "explanation": ""
         }
@@ -949,8 +1230,8 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "False. Intensity is objective ($\\text{W/m}^2$), whereas loudness depends on the sensitivity of the human ear, which varies with age and frequency.",
-      "hint": "Loudness is subjective and depends on the listener's ear sensitivity.",
+      "explanation": "Intensity is an objective physical quantity ($\\text{W/m}^2$), whereas loudness is a physiological response that depends on the sensitivity of each listener's ear.",
+      "hint": "Distinguish objective intensity ($\\text{W/m}^2$) from subjective loudness.",
       "marks": 2,
       "negativeMarking": false,
       "negativeMark": 0,
@@ -960,19 +1241,49 @@
       "hasError": false
     },
     {
-      "id": "q-1797432137114-20595e",
+      "id": "q-1797432379026-ecd6f5",
       "order": 23,
-      "question": "A boy claps in front of a mountain and hears the echo after $2.5\\text{ s}$. If the speed of sound in air is $340\\text{ m/s}$, how far (in metres) is the mountain from the boy?",
-      "type": "short-answer",
-      "options": [],
-      "answer": "425 m",
-      "alternateAnswers": [
-        "425",
-        "425m",
-        "425 metres",
-        "425 meters"
+      "question": "A boy claps in front of a mountain and hears the echo after $2.5\\text{ s}$. If the speed of sound in air is $340\\text{ m/s}$, how far is the mountain from the boy?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "$212.5\\text{ m}$",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "$425\\text{ m}$",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "$850\\text{ m}$",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "$136\\text{ m}$",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
       ],
-      "correctAnswers": [],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
       "explanation": "$d = \\frac{340 \\times 2.5}{2} = 425\\text{ m}$.",
       "hint": "Use $d = \\frac{v \\times t}{2}$.",
       "marks": 2,
@@ -984,7 +1295,7 @@
       "hasError": false
     },
     {
-      "id": "q-1797432137114-41befd",
+      "id": "q-1797432379026-f8a572",
       "order": 24,
       "question": "A train approaches a stationary vertical tunnel wall at $30\\text{ m/s}$ and blows its whistle for a brief instant when it is $740\\text{ m}$ from the wall. Taking speed of sound $= 340\\text{ m/s}$, after how long does the train driver hear the echo?",
       "type": "mcq",
@@ -1027,7 +1338,7 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "Let echo be heard at time $t$. Train moves $30t$ toward wall, so sound travels $740 + (740 - 30t) = 1480 - 30t$. Equating to $340t$: $370t = 1480 \\implies t = 4\\text{ s}$.",
+      "explanation": "Let echo be heard at time $t$. Train moves $30t$ toward wall, so sound travels $740 + (740 - 30t) = 1480 - 30t$. Equating to $340t$: $370t = 1480 \\implies t = 4.0\\text{ s}$.",
       "hint": "Sound travels $740 + (740 - 30t) = 340t$.",
       "marks": 2,
       "negativeMarking": false,
@@ -1038,7 +1349,7 @@
       "hasError": false
     },
     {
-      "id": "q-1797432137114-b992b0",
+      "id": "q-1797432379026-c2266b",
       "order": 25,
       "question": "A man stands $d_1$ metres from Cliff A and $d_2$ metres from Cliff B ($d_2 > d_1$) in a canyon. He claps and hears the first echo at $1.5\\text{ s}$ and the second echo at $2.5\\text{ s}$. If $v = 340\\text{ m/s}$, what is $(d_2 - d_1)$?",
       "type": "mcq",
@@ -1092,19 +1403,51 @@
       "hasError": false
     },
     {
-      "id": "q-1797432137114-5c2f54",
+      "id": "q-1797432379026-159d83",
       "order": 26,
-      "question": "What is the persistence of sound in a big hall due to repeated multiple reflections from walls, ceiling, and floor called?",
-      "type": "one-word",
-      "options": [],
-      "answer": "Reverberation",
-      "alternateAnswers": [
-        "reverberation",
-        "Reverberations"
+      "question": "In a large empty cathedral, a speaker's voice remains audible as a lingering hum for $2\\text{ seconds}$ after they stop speaking. What is this phenomenon called, and what causes it?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Refraction; caused by temperature layers",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Reverberation; caused by repeated multiple reflections from walls, ceiling, and floor",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Diffraction; caused by narrow doors",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Resonance; caused by wooden benches",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
       ],
-      "correctAnswers": [],
-      "explanation": "**Reverberation** is the persistence of sound caused by repeated reflections arriving in quick succession ($< 0.1\\text{ s}$).",
-      "hint": "Excessive persistence makes speech muddy in auditoriums.",
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "This persistence of sound is called **reverberation**, caused by repeated multiple reflections from the walls, ceiling, and floor.",
+      "hint": "Repeated multiple reflections arriving within $< 0.1\\text{ s}$ of each other.",
       "marks": 2,
       "negativeMarking": false,
       "negativeMark": 0,
@@ -1114,7 +1457,7 @@
       "hasError": false
     },
     {
-      "id": "q-1797432137114-21f607",
+      "id": "q-1797432379026-50574c",
       "order": 27,
       "question": "Which of the following correctly explains why we hear an echo when standing $20\\text{ m}$ from a cliff, yet hear NO distinct echo inside a $4\\text{ m} \\times 4\\text{ m}$ bedroom?",
       "type": "mcq",
@@ -1168,14 +1511,14 @@
       "hasError": false
     },
     {
-      "id": "q-1797432137114-e5ae42",
+      "id": "q-1797432379026-f18799",
       "order": 28,
-      "question": "True or False: For a clear echo to be heard, the time interval between the original sound and the reflected sound must be at least $0.01\\text{ s}$.",
-      "type": "true-false",
+      "question": "Why is the minimum distance to hear a distinct echo in air at $22^\\circ\\text{C}$ equal to $17.2\\text{ m}$?",
+      "type": "mcq",
       "options": [
         {
           "letter": "A",
-          "text": "True",
+          "text": "Because sound dies out completely after $17.2\\text{ m}$",
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
@@ -1183,9 +1526,25 @@
         },
         {
           "letter": "B",
-          "text": "False",
+          "text": "Because sound travels $34.4\\text{ m}$ round-trip during the $0.1\\text{ s}$ persistence of hearing",
           "isCorrect": true,
           "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Because wavelength of speech is $17.2\\text{ m}$",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Because air density drops at $17.2\\text{ m}$",
+          "isCorrect": false,
+          "index": 3,
           "imageUrl": "",
           "explanation": ""
         }
@@ -1195,8 +1554,8 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "False. The sensation of sound persists in our brain for about $0.1\\text{ s}$ (one-tenth of a second), not $0.01\\text{ s}$.",
-      "hint": "Check the persistence of human hearing: is it $0.01\\text{ s}$ or $0.1\\text{ s}$?",
+      "explanation": "The human brain retains the sensation of sound for $0.1\\text{ s}$. In $0.1\\text{ s}$ at $344\\text{ m/s}$, sound travels $34.4\\text{ m}$ total (to the obstacle and back), so $d_{\\min} = \\frac{34.4}{2} = 17.2\\text{ m}$.",
+      "hint": "Relate $0.1\\text{ s}$ persistence of hearing and $v = 344\\text{ m/s}$ over a round trip $2d$.",
       "marks": 2,
       "negativeMarking": false,
       "negativeMark": 0,
@@ -1206,7 +1565,7 @@
       "hasError": false
     },
     {
-      "id": "q-1797432137114-7199a3",
+      "id": "q-1797432379026-bc9761",
       "order": 29,
       "question": "Which of the following statements about acoustic design of cinema halls and auditoriums are true?",
       "type": "msq",
@@ -1262,7 +1621,7 @@
       "hasError": false
     },
     {
-      "id": "q-1797432137114-6a0a54",
+      "id": "q-1797432379026-702129",
       "order": 30,
       "question": "During an experiment on reflection of sound using two long cardboard tubes and a metal plate, why is a vertical wooden screen placed between the two tubes perpendicular to the metal plate?",
       "type": "mcq",
@@ -1316,7 +1675,7 @@
       "hasError": false
     },
     {
-      "id": "q-1797432137114-aca5ab",
+      "id": "q-1797432379026-ce32ec",
       "order": 31,
       "question": "A ship's horn is blown $1020\\text{ m}$ from an iceberg in air ($v = 340\\text{ m/s}$). Simultaneously, an underwater pulse is sent toward the submerged part of the iceberg ($v_{\\text{water}} = 1530\\text{ m/s}$). What is the time difference between receiving the underwater echo and the airborne echo?",
       "type": "mcq",
@@ -1370,7 +1729,7 @@
       "hasError": false
     },
     {
-      "id": "q-1797432137114-0ab1bf",
+      "id": "q-1797432379026-9df1fe",
       "order": 32,
       "question": "Which of the following instruments work on the principle of multiple reflections of sound inside a hollow tube or horn?",
       "type": "msq",
@@ -1426,7 +1785,7 @@
       "hasError": false
     },
     {
-      "id": "q-1797432137114-9fe5eb",
+      "id": "q-1797432379026-06ea25",
       "order": 33,
       "question": "If the minimum distance to hear an echo in a certain gas at $20^\\circ\\text{C}$ is $25\\text{ m}$, what is the speed of sound in that gas?",
       "type": "mcq",
@@ -1480,19 +1839,49 @@
       "hasError": false
     },
     {
-      "id": "q-1797432137114-f42891",
+      "id": "q-1797432379026-1aeeb7",
       "order": 34,
-      "question": "A person hears an echo of their clap from a tall building after $0.6\\text{ s}$. If speed of sound is $340\\text{ m/s}$, find the distance (in metres) of the building from the person.",
-      "type": "short-answer",
-      "options": [],
-      "answer": "102 m",
-      "alternateAnswers": [
-        "102",
-        "102m",
-        "102 metres",
-        "102 meters"
+      "question": "A person hears an echo of their clap from a tall building after $0.6\\text{ s}$. If the speed of sound in air is $340\\text{ m/s}$, how far is the building from the person?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "$51\\text{ m}$",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "$102\\text{ m}$",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "$204\\text{ m}$",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "$170\\text{ m}$",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
       ],
-      "correctAnswers": [],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
       "explanation": "$d = \\frac{340 \\times 0.6}{2} = 102\\text{ m}$.",
       "hint": "Use $d = \\frac{v \\times t}{2}$.",
       "marks": 2,
@@ -1504,20 +1893,53 @@
       "hasError": false
     },
     {
-      "id": "q-1797432137114-db9dca",
+      "id": "q-1797432379026-a99b85",
       "order": 35,
-      "question": "What is the scientific name for sound waves having frequencies below $20\\text{ Hz}$?",
-      "type": "one-word",
-      "options": [],
-      "answer": "Infrasound",
-      "alternateAnswers": [
-        "infrasound",
-        "infrasonic",
-        "Infrasonic"
+      "question": "Which of the following natural phenomena and animal communications involve INFRASONIC waves ($< 20\\text{ Hz}$)?",
+      "type": "msq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Pre-shock waves produced before an earthquake",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Communication among rhinoceroses around $5\\text{ Hz}$",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Long-distance calls by whales and elephants",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Echolocation squeaks emitted by hunting bats",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
       ],
-      "correctAnswers": [],
-      "explanation": "**Infrasound** (or infrasonic waves) refers to sound frequencies below $20\\text{ Hz}$.",
-      "hint": "Produced by earthquakes, whales, and elephants.",
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "Earthquakes produce low-frequency infrasound before main shock waves; rhinoceroses ($\\sim 5\\text{ Hz}$), whales, and elephants communicate using infrasound.",
+      "hint": "Recall NCERT examples of infrasound.",
       "marks": 2,
       "negativeMarking": false,
       "negativeMark": 0,
@@ -1527,18 +1949,50 @@
       "hasError": false
     },
     {
-      "id": "q-1797432137114-15b77d",
+      "id": "q-1797432379027-e060d9",
       "order": 36,
-      "question": "What is the medical diagnostic technique that uses ultrasonic waves reflected from various parts of the heart to form an image of the heart?",
-      "type": "one-word",
-      "options": [],
-      "answer": "Echocardiography",
-      "alternateAnswers": [
-        "echocardiography",
-        "echo-cardiography"
+      "question": "Which medical diagnostic technique specifically uses ultrasonic waves reflected from various parts of the heart to form an image of the heart?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Electrocardiography (ECG)",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Echocardiography",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Lithotripsy",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Radiography",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
       ],
-      "correctAnswers": [],
-      "explanation": "**Echocardiography** uses reflected ultrasonic waves to image the heart.",
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "**Echocardiography** uses reflected ultrasonic waves to image the heart and diagnose cardiac conditions.",
       "hint": "Combines 'echo' + 'cardio' (heart) + 'graphy'.",
       "marks": 2,
       "negativeMarking": false,
@@ -1549,7 +2003,7 @@
       "hasError": false
     },
     {
-      "id": "q-1797432137114-dc49c0",
+      "id": "q-1797432379027-61f9c7",
       "order": 37,
       "question": "In an ultrasonic flaw-detection test on a bridge girder, why is a gel or coupling fluid applied between the ultrasonic transducer and the metal surface?",
       "type": "mcq",
@@ -1603,7 +2057,7 @@
       "hasError": false
     },
     {
-      "id": "q-1797432137114-003544",
+      "id": "q-1797432379027-ba959d",
       "order": 38,
       "question": "Which of the following statements about the human audible range and animal hearing are correct?",
       "type": "msq",
@@ -1659,7 +2113,7 @@
       "hasError": false
     },
     {
-      "id": "q-1797432137114-0e757d",
+      "id": "q-1797432379027-c0db7c",
       "order": 39,
       "question": "A technician cleans delicate watch gears and clogged syringe needles by immersing them in a liquid bath through which $40\\text{ kHz}$ waves are passed. Why is this method superior to manual brushing?",
       "type": "mcq",
@@ -1713,7 +2167,7 @@
       "hasError": false
     },
     {
-      "id": "q-1797432137114-8354b9",
+      "id": "q-1797432379027-9f7f2f",
       "order": 40,
       "question": "In a bat's echolocation system, if the bat emits an ultrasonic chirp and detects the echo from a moth $0.02\\text{ s}$ later in air ($v = 340\\text{ m/s}$), how far is the moth from the bat?",
       "type": "mcq",
@@ -1767,14 +2221,14 @@
       "hasError": false
     },
     {
-      "id": "q-1797432137114-f3a627",
+      "id": "q-1797432379027-463dc9",
       "order": 41,
-      "question": "True or False: Ultrasonic waves can bend easily around tiny hairline cracks in a metal block because of their very long wavelength.",
-      "type": "true-false",
+      "question": "Why do ultrasonic waves fail to bend (diffract) around tiny hairline cracks inside a thick metal block, making them ideal for flaw detection?",
+      "type": "mcq",
       "options": [
         {
           "letter": "A",
-          "text": "True",
+          "text": "Because ultrasound has a very long wavelength",
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
@@ -1782,9 +2236,25 @@
         },
         {
           "letter": "B",
-          "text": "False",
+          "text": "Because ultrasound has a very high frequency and therefore a very short wavelength",
           "isCorrect": true,
           "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Because ultrasound travels slower than audible sound in metals",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Because cracks attract ultrasonic waves magnetically",
+          "isCorrect": false,
+          "index": 3,
           "imageUrl": "",
           "explanation": ""
         }
@@ -1794,8 +2264,8 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "False. Ultrasound has a very high frequency and therefore a very *short* wavelength, so it does NOT bend easily around small cracks—it reflects back.",
-      "hint": "Check whether ultrasound has a *long* or *short* wavelength.",
+      "explanation": "Because ultrasound has a very high frequency, its wavelength is very short. Waves with very short wavelengths travel in straight narrow beams and reflect off small cracks instead of bending around them.",
+      "hint": "Compare the wavelength of ultrasound ($\\lambda = v/\\nu$) with the size of a crack.",
       "marks": 2,
       "negativeMarking": false,
       "negativeMark": 0,
@@ -1805,7 +2275,7 @@
       "hasError": false
     },
     {
-      "id": "q-1797432137114-c5f346",
+      "id": "q-1797432379027-fcd268",
       "order": 42,
       "question": "Which of the following medical procedures use ultrasound?",
       "type": "msq",
@@ -1861,7 +2331,7 @@
       "hasError": false
     },
     {
-      "id": "q-1797432137114-ee80b6",
+      "id": "q-1797432379027-0b37dd",
       "order": 43,
       "question": "An ultrasound scanner operates at $4.2\\text{ MHz}$. If the speed of sound in soft tissue is $1540\\text{ m/s}$, what is the approximate wavelength of the wave in tissue?",
       "type": "mcq",
@@ -1915,7 +2385,7 @@
       "hasError": false
     },
     {
-      "id": "q-1797432137114-d17801",
+      "id": "q-1797432379027-a81996",
       "order": 44,
       "question": "Which sequence correctly shows the signal path inside a battery-operated electronic hearing aid?",
       "type": "mcq",
@@ -1969,7 +2439,7 @@
       "hasError": false
     },
     {
-      "id": "q-1797432137114-a33db6",
+      "id": "q-1797432379027-e98215",
       "order": 45,
       "question": "Assertion (A): Sound waves cannot propagate through outer space.\nReason (R): Sound waves are mechanical waves that require an elastic material medium to travel.",
       "type": "mcq",
@@ -2023,7 +2493,7 @@
       "hasError": false
     },
     {
-      "id": "q-1797432137114-f626bd",
+      "id": "q-1797432379027-1e8ad6",
       "order": 46,
       "question": "Assertion (A): If you strike a tuning fork harder, the pitch of the sound increases.\nReason (R): Striking harder increases the amplitude of vibration of the prongs.",
       "type": "mcq",
@@ -2077,7 +2547,7 @@
       "hasError": false
     },
     {
-      "id": "q-1797432137114-d9a3b0",
+      "id": "q-1797432379027-17ff94",
       "order": 47,
       "question": "Assertion (A): Megaphones and stethoscopes both use multiple reflections of sound.\nReason (R): Multiple reflections inside a tube or conical horn prevent sound waves from spreading in all directions.",
       "type": "mcq",
@@ -2131,7 +2601,7 @@
       "hasError": false
     },
     {
-      "id": "q-1797432137114-ac3017",
+      "id": "q-1797432379027-39e7d9",
       "order": 48,
       "question": "Case Study: During a physics lab, a student generates a longitudinal wave on a long slinky with $25$ complete cycles in $5\\text{ s}$. The distance between the $1\\text{st}$ compression and the $6\\text{th}$ compression is $2.0\\text{ m}$. What are the frequency, wavelength, and wave speed?",
       "type": "mcq",
@@ -2185,7 +2655,7 @@
       "hasError": false
     },
     {
-      "id": "q-1797432137114-419cff",
+      "id": "q-1797432379027-c363fe",
       "order": 49,
       "question": "Case Study: A submarine sends an ultrasonic signal straight down to the ocean floor ($v = 1500\\text{ m/s}$) and receives the echo in $3.2\\text{ s}$. It then sails to a shallower trench where the echo returns in $1.4\\text{ s}$. Which conclusions are correct?",
       "type": "msq",
@@ -2241,18 +2711,49 @@
       "hasError": false
     },
     {
-      "id": "q-1797432137114-4d9482",
+      "id": "q-1797432379027-57fd50",
       "order": 50,
       "question": "A boy stands between two vertical cliffs separated by $510\\text{ m}$. He claps once and hears the first echo after $1.2\\text{ s}$. Taking speed of sound $= 340\\text{ m/s}$, after how many seconds from the clap will he hear the SECOND echo?",
-      "type": "short-answer",
-      "options": [],
-      "answer": "1.8 s",
-      "alternateAnswers": [
-        "1.8",
-        "1.8s",
-        "1.8 seconds"
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "$1.5\\text{ s}$",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "$1.8\\text{ s}$",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "$2.4\\text{ s}$",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "$3.0\\text{ s}$",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
       ],
-      "correctAnswers": [],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
       "explanation": "$d_1 = \\frac{340 \\times 1.2}{2} = 204\\text{ m}$. Remaining distance $d_2 = 510 - 204 = 306\\text{ m}$. Time for second echo $t_2 = \\frac{2 \\times 306}{340} = 1.8\\text{ s}$.",
       "hint": "Find $d_1 = \\frac{340 \\times 1.2}{2}$, subtract from $510\\text{ m}$ to get $d_2$, then find $t_2 = \\frac{2 d_2}{340}$.",
       "marks": 2,
@@ -2271,7 +2772,7 @@
   "showCorrectAnswers": true,
   "randomizeQuestions": false,
   "isPublic": true,
-  "publishedAt": "2026-12-16T14:42:17.349Z",
+  "publishedAt": "2026-12-16T14:46:19.261Z",
   "publishedBy": "69edeed60cbdb69536343b6b",
   "publishedByName": "Nitesh (via Gemini & Groq Autonomous Agent)",
   "isAdmin": true,
