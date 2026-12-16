@@ -1,0 +1,2779 @@
+{
+  "title": "CBSE Class 10 AI (417) | Part B Unit 5.1: Computer Vision (Theory)",
+  "description": "Board-exam-ready 50-mark CBSE Class 10 AI (Code 417) chapter test (40 MCQ + 10 MSQ; 18 Easy, 20 Medium, 12 Hard) covering Concept & Applications of Computer Vision, CV Tasks (Classification, Localization, Object Detection, Instance Segmentation), Image Basics (Pixels, Resolution, Grayscale, RGB), and Convolutions.",
+  "board": "CBSE",
+  "classSlug": "cbse-class-10",
+  "classNumber": 10,
+  "subjects": [
+    "ai-artificial-intelligence"
+  ],
+  "chapters": [
+    "Unit-5.1 Computer Vision (Theory)"
+  ],
+  "topics": [
+    "Concept & Applications of Computer Vision",
+    "Computer Vision Tasks",
+    "Basics of Images: Pixels, Resolution & Channels",
+    "How Computers See Images & Convolutions"
+  ],
+  "testType": "chapter",
+  "duration": 60,
+  "passingMarks": 33,
+  "marksPerQuestion": 1,
+  "negativeMarking": false,
+  "negativeMark": 0,
+  "tags": [
+    "cbse",
+    "class-10",
+    "ai-417",
+    "part-b",
+    "unit-5",
+    "computer-vision",
+    "pixels",
+    "convolutions"
+  ],
+  "instructions": [
+    "All 50 questions are compulsory. Each question carries 1 mark (Total: 50 marks).",
+    "This test contains 40 Single-Choice (MCQ) and 10 Multiple-Select (MSQ) questions aligned with the CBSE Class 10 Artificial Intelligence (Code 417) Board Exam.",
+    "For MSQ questions, select ALL correct options. There is no negative marking.",
+    "Use hints when needed and review the detailed CBSE-aligned explanation after submission."
+  ],
+  "questions": [
+    {
+      "id": "q-1797404493974-f804d4",
+      "order": 1,
+      "question": "What is **Computer Vision (CV)**?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "The study of computer monitor brightness",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "An AI domain that enables machines to inspect, analyse, and understand images and videos",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "A technique for translating spoken languages",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "A method of sorting numerical spreadsheets",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "**Computer Vision** is the domain of AI that enables machines to acquire, process, analyse, and extract meaningful information from digital images and videos.",
+      "hint": "It gives machines the ability to 'see' and understand visual inputs.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Concept & Applications of Computer Vision",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404493974-7c7d3f",
+      "order": 2,
+      "question": "Which everyday smartphone feature directly uses **Computer Vision** to unlock the device?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Alarm clock",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Facial Recognition (Face Lock)",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Calculator",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Airplane mode",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "**Facial Recognition (Face Lock / Face ID)** uses Computer Vision to map and verify unique facial landmarks.",
+      "hint": "It scans and verifies your facial features through the front camera.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Concept & Applications of Computer Vision",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404493974-32a556",
+      "order": 3,
+      "question": "Google Lens allowing you to point your phone camera at a plant or monument to search for information about it is an application of:",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Computer Vision",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Audio compression",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Spreadsheet macros",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Rule-based chatbots",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "**Google Lens / Reverse Image Search** uses **Computer Vision** to identify objects, text, and landmarks from camera images.",
+      "hint": "Visual search using image input.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Concept & Applications of Computer Vision",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404493974-f36e59",
+      "order": 4,
+      "question": "How do **self-driving (autonomous) cars** use Computer Vision?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "To play background music",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "To identify lanes, traffic lights, pedestrians, and obstacles from camera feeds",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "To print paper maps inside the car",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "To calculate fuel taxes",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "Self-driving cars use Computer Vision to detect **lanes, traffic signs, pedestrians, and other vehicles** in real time.",
+      "hint": "Cameras act as the car's eyes on the road.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Concept & Applications of Computer Vision",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404493974-475ff5",
+      "order": 5,
+      "question": "In **healthcare**, Computer Vision is widely used for:",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Analysing medical scans like X-rays, MRIs, and CT scans to detect abnormalities",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Translating prescription voice notes into Hindi",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Calculating hospital electricity bills",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Sending SMS appointment reminders",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "Computer Vision assists doctors in **medical imaging** — analysing X-rays, MRIs, and CT scans to detect tumours, fractures, and diseases accurately.",
+      "hint": "Think about X-rays, CT scans, and MRI images.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Concept & Applications of Computer Vision",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404493974-c728be",
+      "order": 6,
+      "question": "How is Computer Vision applied in **retail stores** (such as Amazon Go cashier-less stores)?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Tracking customer movement, shelf inventory, and automated item checkout via cameras",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Manufacturing cardboard boxes",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Sending promotional emails to customers",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Converting text into speech",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "In modern retail, Computer Vision tracks **customer movement, shelf inventory, and items picked up** for automated checkout.",
+      "hint": "Overhead cameras track shoppers and items picked from shelves.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Concept & Applications of Computer Vision",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404493974-99b79a",
+      "order": 7,
+      "question": "Which application of Computer Vision overlays digital filters, masks, or virtual furniture onto live camera views (e.g., Snapchat/Instagram filters)?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Augmented Reality (AR) Face Filters",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Bag of Words",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "TF-IDF",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Train-Test Split",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "**Face Filters / Augmented Reality (AR)** uses Computer Vision to detect facial features or surfaces in real time and overlay digital graphics accurately.",
+      "hint": "It detects facial landmarks or room surfaces to overlay virtual graphics.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Concept & Applications of Computer Vision",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404493974-ca7635",
+      "order": 8,
+      "question": "Select ALL real-world applications of **Computer Vision**:",
+      "type": "msq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Medical imaging (X-ray and MRI analysis)",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Autonomous vehicle lane and pedestrian detection",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Google Lens visual object search",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Email spam filtering using text keywords",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "**Medical imaging (MRI/X-ray analysis)**, **autonomous vehicle obstacle detection**, and **Google Lens visual search** are Computer Vision applications. Email spam filtering is NLP.",
+      "hint": "Pick every task that relies on visual image/video analysis.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Concept & Applications of Computer Vision",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404493974-b2e655",
+      "order": 9,
+      "question": "How does **Computer Vision** differ from **Image Processing**?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Image Processing understands objects, while Computer Vision only crops photos",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Image Processing enhances or transforms images, while Computer Vision extracts high-level meaning and understanding from images",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "They are completely unrelated and never used together",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Computer Vision works only on text files",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "**Image Processing** focuses on enhancing or transforming raw images (resizing, brightening, filtering), whereas **Computer Vision** goes further to **interpret and understand** what is inside the image.",
+      "hint": "Image processing enhances/transforms images (e.g., cropping, brightness); CV extracts meaning/understanding.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Concept & Applications of Computer Vision",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404493974-5885c1",
+      "order": 10,
+      "question": "Assertion (A): Image Processing is often used as a preprocessing step inside a Computer Vision pipeline.\nReason (R): Resizing, noise removal, and contrast adjustment prepare raw images so Computer Vision models can extract features and classify objects more accurately.",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Both A and R are true, and R is the correct explanation of A.",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Both A and R are true, but R is not the correct explanation of A.",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "A is true, but R is false.",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "A is false, but R is true.",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "Both A and R are true, and R explains why Image Processing supports Computer Vision.",
+      "hint": "Verify both A and R and whether R explains A.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Concept & Applications of Computer Vision",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404493974-368cc4",
+      "order": 11,
+      "question": "Select ALL industries where **Computer Vision** is actively deployed as taught in CBSE Class 10 AI:",
+      "type": "msq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Healthcare (medical scan diagnostics)",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Retail (inventory tracking and automated checkout)",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Automotive (self-driving navigation and sign recognition)",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Security and surveillance (facial recognition)",
+          "isCorrect": true,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "explanation": "Computer Vision is deployed across **Healthcare** (medical imaging), **Retail** (inventory & cashier-less checkout), **Automotive** (self-driving cars), and **Security** (facial recognition).",
+      "hint": "Consider Healthcare, Retail, Automotive, and Security/Surveillance.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Concept & Applications of Computer Vision",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404493974-8ab187",
+      "order": 12,
+      "question": "In CBSE Class 10 AI, Computer Vision tasks are broadly categorized into tasks for **Single Objects** and tasks for **Multiple Objects**. Which two tasks apply to a **Single Object**?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Object Detection and Instance Segmentation",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Classification and Classification + Localization",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Clustering and Association",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Stemming and Lemmatisation",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "For a **single object**, the two CV tasks are **Classification** and **Classification + Localization**.",
+      "hint": "One identifies 'what' the single object is; the other identifies 'what' AND 'where' it is.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Computer Vision Tasks",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404493974-d369ec",
+      "order": 13,
+      "question": "Which two Computer Vision tasks are designed for images containing **Multiple Objects**?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Classification and Regression",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Object Detection and Instance Segmentation",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Classification and Classification + Localization",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Tokenization and Normalization",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "For **multiple objects**, the two CV tasks are **Object Detection** and **Instance Segmentation**.",
+      "hint": "Detecting multiple bounding boxes OR tracing pixel-level masks of multiple objects.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Computer Vision Tasks",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404493974-e943f9",
+      "order": 14,
+      "question": "Assigning a single label (such as `'Cat'`) to an entire input image containing one cat is called:",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Image Classification",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Instance Segmentation",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Object Detection",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Convolution",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "**Image Classification** assigns a single class label from a fixed set of categories to an input image.",
+      "hint": "Only 'what' is in the image, without drawing a box.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Computer Vision Tasks",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404493974-8f73e0",
+      "order": 15,
+      "question": "Identifying **both** the class label of a single object **and** drawing a bounding box showing **where** it is located in the image is called:",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Classification only",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Classification + Localization",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Image Resizing",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Grayscale Conversion",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "**Classification + Localization** identifies the single object's category as well as its exact spatial location (bounding box).",
+      "hint": "Combines 'what' (Classification) + 'where' (Localization).",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Computer Vision Tasks",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404493974-dab78d",
+      "order": 16,
+      "question": "Drawing bounding boxes and labels around **every** car, pedestrian, and traffic sign in a busy street photo is an example of:",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Classification",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Classification + Localization",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Object Detection",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Text Normalization",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "C"
+      ],
+      "explanation": "**Object Detection** finds and labels **multiple** instances of real-world objects (cars, people, bicycles) in an image using bounding boxes.",
+      "hint": "Multiple objects localized with bounding boxes.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Computer Vision Tasks",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404493974-915aaa",
+      "order": 17,
+      "question": "Which Computer Vision task goes beyond bounding boxes to identify each individual object **at the exact pixel level** (assigning a distinct pixel mask to every instance)?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Classification",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Object Detection",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Instance Segmentation",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Grayscale Mapping",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "C"
+      ],
+      "explanation": "**Instance Segmentation** detects multiple objects and labels every pixel belonging to each individual object instance.",
+      "hint": "Each separate instance (e.g., Dog 1, Dog 2, Cat 1) gets its own pixel-accurate outline.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Computer Vision Tasks",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404493974-57f4ea",
+      "order": 18,
+      "question": "Match Column A (CV Task) with Column B (Output):\n1. Classification\n2. Classification + Localization\n3. Object Detection\n4. Instance Segmentation",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "1–Single label, 2–Single label + box, 3–Multiple boxes + labels, 4–Pixel-level masks for each object",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "1–Multiple boxes, 2–Single label, 3–Pixel-level masks, 4–Single label + box",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "1–Pixel-level masks, 2–Single label + box, 3–Multiple boxes, 4–Single label",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "1–Single label, 2–Multiple boxes, 3–Single label + box, 4–Pixel-level masks",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "1–Single label; 2–Single label + bounding box; 3–Multiple labels + bounding boxes; 4–Multiple objects with pixel-level masks.",
+      "hint": "Progress from single label -> single box -> multiple boxes -> pixel-level masks.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Computer Vision Tasks",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404493974-4696b5",
+      "order": 19,
+      "question": "In a photo containing **two dogs and one cat**, why is **Classification + Localization** NOT sufficient to label all three animals?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Because Classification + Localization only works on grayscale images",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Because Classification + Localization is meant for a single object, whereas multiple objects require Object Detection or Instance Segmentation",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Because dogs and cats cannot be detected by CV",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Because bounding boxes cannot be drawn around animals",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "**Classification + Localization** handles only a **single** main object; identifying multiple animals requires **Object Detection** or **Instance Segmentation**.",
+      "hint": "Classification + Localization is meant for a single object.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Computer Vision Tasks",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404493974-d3a892",
+      "order": 20,
+      "question": "Select ALL Computer Vision tasks that provide **spatial location information** (where objects are in the image):",
+      "type": "msq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Classification + Localization",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Object Detection",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Instance Segmentation",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Plain Image Classification",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "**Classification + Localization**, **Object Detection**, and **Instance Segmentation** all locate objects spatially in the image.",
+      "hint": "Plain Classification gives only a label; the other three give boxes or pixel masks.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Computer Vision Tasks",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404493974-8f33e4",
+      "order": 21,
+      "question": "Case-Based Question: A surgical robot needs to trace the **exact pixel boundary** of multiple overlapping tumours in an MRI scan so it cuts only tumour tissue and spares healthy tissue. Which CV task is required?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Image Classification",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Classification + Localization",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Object Detection",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Instance Segmentation",
+          "isCorrect": true,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "D"
+      ],
+      "explanation": "**Instance Segmentation** is required because it identifies the exact **pixel-by-pixel outline** of each individual tumour.",
+      "hint": "A rough rectangular bounding box is not precise enough for surgery!",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Computer Vision Tasks",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404493974-46499f",
+      "order": 22,
+      "question": "Assertion (A): Instance Segmentation is computationally more detailed than Object Detection.\nReason (R): While Object Detection draws rectangular bounding boxes around objects, Instance Segmentation classifies every individual pixel belonging to each distinct object instance.",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Both A and R are true, and R is the correct explanation of A.",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Both A and R are true, but R is not the correct explanation of A.",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "A is true, but R is false.",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "A is false, but R is true.",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "Both A and R are true, and R accurately explains why Instance Segmentation provides finer pixel-level detail than Object Detection.",
+      "hint": "Verify both statements and their logical connection.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Computer Vision Tasks",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404493974-4a116e",
+      "order": 23,
+      "question": "Select ALL **correct** comparisons among the four Computer Vision tasks:",
+      "type": "msq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Classification and Classification + Localization are Single-Object tasks.",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Object Detection and Instance Segmentation are Multiple-Object tasks.",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Object Detection uses bounding boxes, whereas Instance Segmentation uses pixel-level masks.",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Image Classification draws separate bounding boxes around every object in a crowd.",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "Classification & Classification+Localization target **single objects**; Object Detection & Instance Segmentation handle **multiple objects**; Instance Segmentation outputs **pixel masks** while Object Detection outputs **bounding boxes**.",
+      "hint": "Check single vs. multiple objects and box vs. pixel mask.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Computer Vision Tasks",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404493974-725e8d",
+      "order": 24,
+      "question": "What is a **Pixel**?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A type of camera lens",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "The smallest individual unit (picture element) that makes up a digital image",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "A Python library for NLP",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "The file extension of a video",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "A **Pixel** (Picture Element) is the **smallest unit** of a digital image arranged in a 2D grid.",
+      "hint": "Short for 'Picture Element'.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Basics of Images: Pixels, Resolution & Channels",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404493974-530e06",
+      "order": 25,
+      "question": "What does the **Resolution** of a digital image refer to?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "The colour of the camera body",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "The number of pixels in an image (typically expressed as width × height)",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "The brightness of a single pixel only",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "The number of words in an image caption",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "**Resolution** is the total number of pixels in an image, usually written as width × height (e.g., $1920 \\times 1080$). Higher resolution means sharper detail.",
+      "hint": "Often expressed as `width × height` (e.g., `1280 × 1024`) or in megapixels.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Basics of Images: Pixels, Resolution & Channels",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404493974-af25c5",
+      "order": 26,
+      "question": "In a standard **8-bit (1-byte)** digital image, what is the valid range of **pixel intensity values**?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "0 to 100",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "0 to 255",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "1 to 256",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "0 to 512",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "An 8-bit pixel stores $2^8 = 256$ possible values ranging from **$0$ to $255$**.",
+      "hint": "An 8-bit integer can represent $2^8 = 256$ distinct values starting from $0$.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Basics of Images: Pixels, Resolution & Channels",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404493974-aafa12",
+      "order": 27,
+      "question": "In a **Grayscale** image (values $0$ to $255$), what do the pixel values **$0$** and **$255$** represent respectively?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "0 = White, 255 = Black",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "0 = Black, 255 = White",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "0 = Red, 255 = Blue",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "0 = Grey, 255 = Transparent",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "In grayscale images, **$0$ represents pure Black** (no brightness) and **$255$ represents pure White** (full brightness), with shades of grey in between.",
+      "hint": "$0$ means zero light intensity; $255$ means full intensity.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Basics of Images: Pixels, Resolution & Channels",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404493974-20e0ab",
+      "order": 28,
+      "question": "How many colour channels does a standard **RGB** digital image have?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "1",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "2",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "3",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "4",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "C"
+      ],
+      "explanation": "An **RGB** image has **3 colour channels**: **Red, Green, and Blue**.",
+      "hint": "Count the letters R, G, B.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Basics of Images: Pixels, Resolution & Channels",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404493974-c50b17",
+      "order": 29,
+      "question": "How many colour channels does a **Grayscale** image have?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "1",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "2",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "3",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "8",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "A **Grayscale** image has only **1 channel** (a single 2D matrix of intensity values from $0$ to $255$).",
+      "hint": "Each pixel stores only a single brightness value from $0$ to $255$.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Basics of Images: Pixels, Resolution & Channels",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404493974-62b7c9",
+      "order": 30,
+      "question": "In an RGB image, what colour is represented by the pixel tuple **$(255, 0, 0)$**?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Pure Blue",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Pure Green",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Pure Red",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Pure White",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "C"
+      ],
+      "explanation": "$(R, G, B) = (255, 0, 0)$ has full Red intensity and zero Green/Blue, producing **pure Red**.",
+      "hint": "Red = 255 (full), Green = 0, Blue = 0.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Basics of Images: Pixels, Resolution & Channels",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404493974-7de96a",
+      "order": 31,
+      "question": "In an RGB image, what colours are represented by **$(0, 0, 0)$** and **$(255, 255, 255)$** respectively?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "White and Black",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Black and White",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Red and Cyan",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Grey and Yellow",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "**$(0, 0, 0)$** is **Black** (absence of light) and **$(255, 255, 255)$** is **White** (maximum R + G + B).",
+      "hint": "All channels off = Black; all channels at maximum = White.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Basics of Images: Pixels, Resolution & Channels",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404493974-9f62b4",
+      "order": 32,
+      "question": "Why does 1 byte (8 bits) give a maximum pixel value of **255** instead of 256?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Because 256 is an odd number",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Because $2^8 = 256$ values starting from $0$ end at $255$",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Because computers cannot store numbers above 250",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Because 1 byte has only 7 bits",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "$2^8 = 256$ total distinct values, and because counting starts at **$0$**, the values run from **$0$ to $255$**.",
+      "hint": "Count how many integers exist from $0$ through $255$ inclusive.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Basics of Images: Pixels, Resolution & Channels",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404493974-ed2652",
+      "order": 33,
+      "question": "Numerical: An image has a resolution of **$1000 \\times 500$ pixels**. How many total pixels (in megapixels) does it contain?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "5 megapixels",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "0.5 megapixels (500,000 pixels)",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "50,000 pixels",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "1.5 megapixels",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "$1000 \\times 500 = 500,000\\text{ pixels} = 0.5\\text{ megapixels}$.",
+      "hint": "$1000 \\times 500 = 500,000$ pixels; $1\\text{ megapixel} = 1,000,000$ pixels.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Basics of Images: Pixels, Resolution & Channels",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404493974-aab350",
+      "order": 34,
+      "question": "Select ALL **correct** RGB colour combinations (where each channel ranges from $0$ to $255$):",
+      "type": "msq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "$(255, 255, 0)$ produces Yellow",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "$(0, 255, 255)$ produces Cyan",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "$(255, 0, 255)$ produces Magenta",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "$(0, 255, 0)$ produces Pure Red",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "$(255, 255, 0)$ = **Yellow**, $(0, 255, 255)$ = **Cyan**, $(255, 0, 255)$ = **Magenta**. $(0, 255, 0)$ is Green, not Red.",
+      "hint": "Recall additive RGB mixing: R+G=Yellow, R+B=Magenta, G+B=Cyan.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Basics of Images: Pixels, Resolution & Channels",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404493974-e6ba08",
+      "order": 35,
+      "question": "Numerical (Hard): A grayscale image of size $100 \\times 100$ pixels stores 1 byte per pixel, whereas an RGB image of the same resolution ($100 \\times 100$) stores 3 bytes per pixel (1 byte per R, G, B channel). How many **total values (bytes)** are stored in the RGB image?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "10,000 bytes",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "20,000 bytes",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "30,000 bytes",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "3,000 bytes",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "C"
+      ],
+      "explanation": "Total pixels $= 100 \\times 100 = 10,000$. With 3 channels (R, G, B), total pixel values $= 10,000 \\times 3 = 30,000\\text{ bytes}$.",
+      "hint": "Multiply $100 \\times 100 \\times 3$.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Basics of Images: Pixels, Resolution & Channels",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404493974-f7ac85",
+      "order": 36,
+      "question": "Select ALL **true** statements about **Grayscale vs. RGB images**:",
+      "type": "msq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Grayscale images consist of a single 2D matrix of pixel intensities (0–255).",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "RGB images consist of three stacked 2D matrices (Red, Green, and Blue channels).",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Grayscale images require less memory and compute than RGB images of the same resolution.",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "RGB images cannot represent pure white or pure black.",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "Grayscale images have **1 channel** (smaller size, faster processing), RGB images have **3 channels** (Red, Green, Blue), and each channel in an 8-bit image uses values **$0$–$255$**.",
+      "hint": "Compare channels, memory size, and value ranges.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Basics of Images: Pixels, Resolution & Channels",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404493974-8d6ca2",
+      "order": 37,
+      "question": "Select ALL statements that are **true** regarding **Image Resolution and Quality**:",
+      "type": "msq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Higher resolution means more pixels and finer visual detail.",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Higher resolution images generally occupy more storage space.",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Enlarging a low-resolution image excessively causes visible pixelation.",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Resolution means the number of RGB channels in an image.",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "More pixels per inch / higher resolution produces **sharper, more detailed images** and **larger file sizes**, whereas stretching a low-resolution image causes **pixelation**.",
+      "hint": "Think about pixel density, sharpness, and file size.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Basics of Images: Pixels, Resolution & Channels",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404493974-cf011a",
+      "order": 38,
+      "question": "How does a computer internally 'see' and store a digital image?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "As a physical photograph printed inside the RAM",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "As a matrix (grid) of numerical pixel values",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "As a paragraph of English sentences",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "As a sound wave",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "A computer sees an image as a **2D grid (matrix) of numbers** representing pixel intensity values (1 matrix for grayscale, 3 matrices for RGB).",
+      "hint": "Computers only process numbers!",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "How Computers See Images & Convolutions",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404493974-d37b12",
+      "order": 39,
+      "question": "In Computer Vision, what is a **Kernel** (or **Filter**) in a Convolution operation?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "The operating system of a smartphone",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "A small numerical matrix slid over an image to extract features or apply effects",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "The final class label of an image",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "A list of stopwords",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "A **Kernel (Filter)** is a small matrix of numbers that slides over an input image to perform element-wise multiplication and summation, extracting features like edges or blur.",
+      "hint": "It is a small numerical matrix (like $3 \\times 3$) slid over the image.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "How Computers See Images & Convolutions",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404493974-940c6c",
+      "order": 40,
+      "question": "What is the mathematical operation of sliding a **kernel** over an image matrix, multiplying corresponding elements, and summing them up called?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Tokenization",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Convolution",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Lemmatisation",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Clustering",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "**Convolution** is the element-wise multiplication and summation of a kernel with overlapping regions of an image matrix.",
+      "hint": "It gives Convolutional Neural Networks (CNNs) their name.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "How Computers See Images & Convolutions",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404493974-7117c3",
+      "order": 41,
+      "question": "What is the output matrix produced after applying a **Convolution Kernel** to an input image called?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Confusion Matrix",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Feature Map",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Bag of Words",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Problem Canvas",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "Applying a kernel to an input image produces a **Feature Map** (or convolved feature) highlighting specific visual features.",
+      "hint": "It maps where specific features (like edges or corners) appear in the image.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "How Computers See Images & Convolutions",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404493974-a2373b",
+      "order": 42,
+      "question": "In Computer Vision, what is an **Image Feature**?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "The date when the photo was taken",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "A distinctive visual detail such as a corner, edge, or texture used to identify objects",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "The brand name of the camera",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "The price of the image file",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "An **Image Feature** is a distinct, measurable piece of visual information (such as **corners, edges, textures, or blobs**) that helps an AI identify and match objects.",
+      "hint": "Think of edges, corners, blobs, and textures that help distinguish objects.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "How Computers See Images & Convolutions",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404493974-7a87a7",
+      "order": 43,
+      "question": "Between **flat regions**, **edges**, and **corners** in an image, which are generally the **easiest and most unique features** for a Computer Vision algorithm to pinpoint and match?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Flat regions",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Corners",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Blank white backgrounds",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Single random pixels",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "**Corners** are the easiest and most distinctive features to locate accurately because pixel intensity changes sharply in **all directions** at a corner.",
+      "hint": "A flat patch looks identical everywhere; an edge looks the same along the line; a corner is unique in all directions!",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "How Computers See Images & Convolutions",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404493974-54103a",
+      "order": 44,
+      "question": "Why are different **kernels** (with different numbers inside them) applied to the same input image during image processing and CNNs?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Because each kernel extracts a different visual effect or feature (e.g., blur, sharpen, edge detection)",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Because a kernel can only be used once before it expires",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "To convert RGB images into audio files",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "To increase the number of stopwords",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "Different kernel values perform different operations — such as **blurring, sharpening, embossing, or detecting horizontal/vertical edges**.",
+      "hint": "One kernel can sharpen, another can blur, another can detect vertical edges.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "How Computers See Images & Convolutions",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404493974-400acc",
+      "order": 45,
+      "question": "In a **Convolutional Neural Network (CNN)**, what is the primary purpose of the **Convolution Layer**?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "To manually type captions for each image",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "To apply kernels to the image and extract visual features into Feature Maps",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "To delete all pixels with value 0",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "To split the dataset into train and test sets",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "The **Convolution Layer** applies filters/kernels across the input image to automatically extract **high-level visual features** (edges, colours, shapes) into Feature Maps.",
+      "hint": "It applies learnable kernels to extract high-level features.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "How Computers See Images & Convolutions",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404493974-6fa2f3",
+      "order": 46,
+      "question": "Select ALL visual effects or operations that can be achieved using **Convolution Kernels** on an image:",
+      "type": "msq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Edge detection (highlighting object outlines)",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Image blurring / smoothing",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Image sharpening",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Translating English paragraphs into French",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "Convolution kernels can perform **edge detection**, **image blurring (smoothing)**, and **image sharpening**. They do not translate English to French.",
+      "hint": "Think of standard image filters like blur, sharpen, and edge detection.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "How Computers See Images & Convolutions",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404493974-93c474",
+      "order": 47,
+      "question": "Numerical Convolution (Hard): Compute the single convolution output value when the $2 \\times 2$ image patch $\\begin{bmatrix} 2 & 3 \\\\ 4 & 1 \\end{bmatrix}$ is convolved with the $2 \\times 2$ kernel $\\begin{bmatrix} 1 & 0 \\\\ -1 & 2 \\end{bmatrix}$ (element-wise multiply and sum).",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "0",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "4",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "8",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "-2",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "$(2 \\times 1) + (3 \\times 0) + (4 \\times -1) + (1 \\times 2) = 2 + 0 - 4 + 2 = 0$.",
+      "hint": "Compute $(2\\times 1) + (3\\times 0) + (4\\times -1) + (1\\times 2)$.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "How Computers See Images & Convolutions",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404493974-565851",
+      "order": 48,
+      "question": "Numerical Convolution (Hard): Compute the convolution output when the $2 \\times 2$ image patch $\\begin{bmatrix} 5 & 2 \\\\ 1 & 3 \\end{bmatrix}$ is convolved with the kernel $\\begin{bmatrix} 2 & -1 \\\\ 0 & 1 \\end{bmatrix}$.",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "9",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "11",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "15",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "7",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "$(5 \\times 2) + (2 \\times -1) + (1 \\times 0) + (3 \\times 1) = 10 - 2 + 0 + 3 = 11$.",
+      "hint": "Compute $(5\\times 2) + (2\\times -1) + (1\\times 0) + (3\\times 1)$.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "How Computers See Images & Convolutions",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404493974-a957a3",
+      "order": 49,
+      "question": "Select ALL **true** statements about **How Computers See Images & Convolutions**:",
+      "type": "msq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A computer interprets every digital image as a matrix of pixel numbers.",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Convolution slides a small kernel over the image, multiplying and summing overlapping values.",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "The output of applying a kernel to an image is called a Feature Map.",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "A convolution kernel must always be larger than the entire input image.",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "Computers represent images as **numerical pixel matrices**, convolution performs **element-wise multiplication and summation** with a kernel, and the output is a **Feature Map**.",
+      "hint": "Review numerical matrices, convolution steps, and feature maps.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "How Computers See Images & Convolutions",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404493974-d11f68",
+      "order": 50,
+      "question": "Select ALL reasons why **Feature Extraction** (via corners, edges, and convolutions) is critical in Computer Vision:",
+      "type": "msq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "It focuses the AI on meaningful structures like edges and corners rather than raw background noise.",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "It reduces data dimensionality while retaining essential visual information.",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "It helps models recognize objects even when lighting or position changes slightly.",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "It converts all images into plain audio waveforms.",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "Feature extraction **reduces redundant raw pixel data**, **highlights distinctive shapes/edges/corners**, and **enables accurate classification and object detection**.",
+      "hint": "Think about reducing raw pixel complexity while preserving meaningful shapes.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "How Computers See Images & Convolutions",
+      "difficulty": "hard",
+      "hasError": false
+    }
+  ],
+  "id": "073dca5f-d4d1-40d5-add1-23ceb2993568",
+  "subject": "ai-artificial-intelligence",
+  "totalMarks": 50,
+  "totalQuestions": 50,
+  "showCorrectAnswers": true,
+  "randomizeQuestions": false,
+  "isPublic": true,
+  "publishedAt": "2026-12-16T07:01:34.207Z",
+  "publishedBy": "69edeed60cbdb69536343b6b",
+  "publishedByName": "Nitesh (via Gemini & Groq Autonomous Agent)",
+  "isAdmin": true,
+  "authorRole": "admin",
+  "aiGrantId": "d596c52b5597",
+  "aiAgentLabel": "Gemini & Groq Autonomous Agent",
+  "isAiGenerated": true
+}
