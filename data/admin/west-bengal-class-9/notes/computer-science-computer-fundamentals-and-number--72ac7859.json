@@ -33,6 +33,40 @@
       "difficulty": "Intermediate",
       "category": "Computer Science",
       "updatedAt": "2026-12-16T07:29:58.334049Z"
+    },
+    {
+      "id": "formula-computer-architecture-alu-control-unit-memory-hier-bcb5f145",
+      "kind": "formula",
+      "topic": "Computer Architecture ALU Control Unit Memory Hierarchy",
+      "title": "Computer Science — Computer Architecture ALU Control Unit Memory Hierarchy | Formula & Quick Reference",
+      "html": "<h2>Computer Architecture &amp; Memory Hierarchy Quick-Reference</h2><h3>Key Formulas &amp; Reference Values</h3><p>Understanding the internal organization of a computer system is vital for WBBSE Class 9 Computer Science. The CPU coordinates all operations via its core sub-components.</p><ul><li><strong>CPU Components:</strong> ALU (Arithmetic Operations &amp; Logic), CU (Instruction Interpretation &amp; Flow Control), and MU (Memory Unit / Registers).</li><li><strong>Memory Hierarchy (Speed vs. Capacity):</strong> Register &gt; Cache &gt; Primary Memory (RAM/ROM) &gt; Secondary Storage (HDD/SSD).</li><li><strong>Data Representation:</strong> 1 Nibble = 4 bits, 1 Byte = 8 bits, 1 Kilobyte (KB) = 1024 Bytes.</li></ul><h3>Mnemonics &amp; Shortcuts</h3><p><strong>RAM vs ROM:</strong> <br><em>'R-A-M is Read-And-Modify (Volatile)'</em> vs <em>'R-O-M is Read Only Mostly (Non-Volatile)'</em>.<br><strong>CPU Cycle Steps:</strong> <br><em>F-D-E</em> (First Do Exercise) $\rightarrow$ <strong>Fetch, Decode, Execute</strong>.</p><h3>Worked Example &amp; Traps</h3><p><strong>Trap:</strong> Students often confuse primary memory volatility. Remember, RAM loses data when power is turned off, whereas ROM retains its startup instructions (BIOS) permanently.</p>",
+      "latex": "\\text{Execution Cycle: Fetch} \\rightarrow \\text{Decode} \\rightarrow \\text{Execute}",
+      "variables": [
+        {
+          "symbol": "ALU",
+          "meaning": "Arithmetic Logic Unit",
+          "unit": "Hardware Component"
+        },
+        {
+          "symbol": "CU",
+          "meaning": "Control Unit",
+          "unit": "Hardware Component"
+        },
+        {
+          "symbol": "RAM",
+          "meaning": "Random Access Memory",
+          "unit": "Primary Storage"
+        },
+        {
+          "symbol": "Cache",
+          "meaning": "High-speed volatile CPU memory",
+          "unit": "Storage Hierarchy"
+        }
+      ],
+      "links": [],
+      "difficulty": "Intermediate",
+      "category": "Computer Architecture & Memory Hierarchy",
+      "updatedAt": "2026-12-16T07:30:12.318181Z"
     }
   ],
   "tags": [
@@ -40,12 +74,12 @@
     "wb9-computer",
     "fundamentals",
     "west-bengal-class-9",
+    "formula",
     "computer",
     "systems",
     "note",
     "control",
-    "unit",
-    "number"
+    "unit"
   ],
   "createdBy": "admin",
   "createdByName": "PrepGuide Lite Admin",
@@ -53,8 +87,9 @@
   "isPublished": true,
   "isAdmin": true,
   "imageUrls": [],
-  "description": "Consolidated chapter pack for Computer Fundamentals and Number Systems (Computer Science): 1 Note(s) (Part 2 of 2).",
+  "description": "Consolidated chapter pack for Computer Fundamentals and Number Systems (Computer Science): 1 Note(s), 1 Formula Sheet(s) (Part 2 of 2).",
   "includedKinds": [
+    "formula",
     "note"
   ],
   "prevPartId": "ea039e24-7397-5a7d-8b65-93b41e08c463",
@@ -63,12 +98,62 @@
   "nextPartId": null,
   "nextPartTitle": null,
   "nextPartPath": null,
-  "latex": "",
-  "variables": [],
+  "latex": "\\text{Execution Cycle: Fetch} \\rightarrow \\text{Decode} \\rightarrow \\text{Execute}",
+  "variables": [
+    {
+      "symbol": "ALU",
+      "meaning": "Arithmetic Logic Unit",
+      "unit": "Hardware Component"
+    },
+    {
+      "symbol": "CU",
+      "meaning": "Control Unit",
+      "unit": "Hardware Component"
+    },
+    {
+      "symbol": "RAM",
+      "meaning": "Random Access Memory",
+      "unit": "Primary Storage"
+    },
+    {
+      "symbol": "Cache",
+      "meaning": "High-speed volatile CPU memory",
+      "unit": "Storage Hierarchy"
+    }
+  ],
   "links": [],
-  "formulas": [],
-  "publishedAt": "2026-12-16T07:30:03.655Z",
-  "content": "<h2>Computer Science: Computer Fundamentals and Number Systems — Part 2 of 2</h2>\n<div class=\"chapter-pack-toc\"><p><strong>Included Topics:</strong> Computer Architecture ALU Control Unit Memory Hierarchy (Revision Notes)</p></div>\n<section id=\"note-computer-architecture-alu-control-unit-memory-hierarchy\" data-kind=\"note\" data-topic=\"Computer Architecture ALU Control Unit Memory Hierarchy\">\n<p class=\"section-kicker\"><strong>[Revision Notes] Computer Architecture ALU Control Unit Memory Hierarchy</strong></p>\n<h2>Computer Architecture ALU Control Unit Memory Hierarchy — Complete Revision Notes</h2>\n\n<h3>1. Core Concept &amp; Definition</h3>\n<p>Computer Architecture refers to the logical structure, functional design, and operational attributes of a computer system, determining how hardware components interact to execute instructions. At the heart of this design lies the <strong>Stored-Program Concept (Von Neumann Architecture)</strong>, which dictates that instructions and data are stored together in the same primary memory unit.</p>\n\n<p>The Central Processing Unit (CPU) acts as the \"brain\" of the computer and is structurally divided into three primary functional subunits:</p>\n<ul>\n    <li><strong>Arithmetic Logic Unit (ALU):</strong> The computational core responsible for all arithmetic operations (addition, subtraction, multiplication, division) and logical operations (AND, OR, NOT, comparisons like greater than or equal to).</li>\n    <li><strong>Control Unit (CU):</strong> The supervisor and coordinator of the CPU. It fetches instructions from memory, decodes them, and directs the operation of the entire processor by generating precise timing and control signals.</li>\n    <li><strong>Memory Unit / Registers:</strong> High-speed temporary storage locations inside the CPU (such as the Accumulator, Program Counter, and Instruction Register) that hold data, intermediate calculation results, and memory addresses currently being processed.</li>\n</ul>\n\n<p>Complementing the CPU is the <strong>Memory Hierarchy</strong>, a structured pyramid of storage types organized by speed, cost, and capacity. It bridges the speed gap between the ultra-fast CPU and slower mass storage devices by leveraging principles of locality of reference. The hierarchy descends from CPU Registers and Cache Memory (fastest, most expensive, lowest capacity) to Primary Memory (RAM/ROM) and finally Secondary Memory (Hard Disk Drives, Solid State Drives, and Optical Media—slowest, least expensive, highest capacity).</p>\n\n<h3>2. High-Yield Mechanisms, Laws &amp; Classifications</h3>\n\n<h4>A. Von Neumann Architecture Data Flow</h4>\n<p>The execution of any instruction follows the classic <strong>Fetch-Decode-Execute Cycle</strong>:</p>\n<ul>\n    <li><strong>Fetch Phase:</strong> The Control Unit fetches the instruction from the primary memory address held in the Program Counter (PC).</li>\n    <li><strong>Decode Phase:</strong> The CU decodes the instruction to determine which operation must be performed and identifies the required operands.</li>\n    <li><strong>Execute Phase:</strong> The ALU executes the operation (or data is transferred), and results are stored back in a register or memory location. The PC is then incremented to point to the next instruction.</li>\n</ul>\n\n<h4>B. Primary vs. Secondary Memory Classification</h4>\n<table>\n    <thead>\n        <tr>\n            <th>Feature</th>\n            <th>Primary Memory (RAM / ROM)</th>\n            <th>Secondary Memory (HDD / SSD)</th>\n        </tr>\n    </thead>\n    <tbody>\n        <tr>\n            <td><strong>Volatility</strong></td>\n            <td>RAM is Volatile (loses data on power loss); ROM is Non-Volatile.</td>\n            <td>Non-Volatile (retains data permanently without power).</td>\n        </tr>\n        <tr>\n            <td><strong>Speed</strong></td>\n            <td>Extremely fast access times (measured in nanoseconds).</td>\n            <td>Slower access times compared to RAM (measured in milliseconds).</td>\n        </tr>\n        <tr>\n            <td><strong>CPU Access</strong></td>\n            <td>Directly accessible by the CPU via the system bus.</td>\n            <td>Not directly accessible; data must be loaded into RAM first (I/O transfer).</td>\n        </tr>\n        <tr>\n            <td><strong>Capacity</strong></td>\n            <td>Typically lower (e.g., 4GB, 8GB, 16GB).</td>\n            <td>Significantly higher (e.g., 512GB, 1TB, 2TB).</td>\n        </tr>\n    </tbody>\n</table>\n\n<h4>C. RAM vs. ROM Types</h4>\n<ul>\n    <li><strong>RAM (Random Access Memory):</strong> Divided into <em>SRAM (Static RAM)</em> which uses flip-flops and is faster but expensive (used in Cache), and <em>DRAM (Dynamic RAM)</em> which uses capacitors and requires constant refreshing (used as main system memory).</li>\n    <li><strong>ROM (Read Only Memory):</strong> Non-volatile memory containing permanent boot firmware (BIOS/UEFI). Variants include <em>PROM</em> (Programmable), <em>EPROM</em> (Erasable Programmable via ultraviolet light), and <em>EEPROM</em> (Electrically Erasable Programmable).</li>\n</ul>\n\n<h3>3. Key Formulas, Normal Values &amp; Worked Examples</h3>\n\n<h4>A. Memory Unit Conversion Formulas</h4>\n<p>Students must memorize the standard computer memory scale based on powers of 2 (binary prefix) and decimal multipliers:</p>\n<ul>\n    <li>$1 \\text{ Nibble} = 4 \\text{ bits}$</li>\n    <li>$1 \\text{ Byte} = 8 \\text{ bits}$</li>\n    <li>$1 \\text{ Kilobyte (KB)} = 1024 \\text{ Bytes } (2^{10})$</li>\n    <li>$1 \\text{ Megabyte (MB)} = 1024 \\text{ KB } (2^{20} \\text{ Bytes})$</li>\n    <li>$1 \\text{ Gigabyte (GB)} = 1024 \\text{ MB } (2^{30} \\text{ Bytes})$</li>\n    <li>$1 \\text{ Terabyte (TB)} = 1024 \\text{ GB } (2^{40} \\text{ Bytes})$</li>\n</ul>\n\n<h4>B. Worked Example: Fractional Decimal to Binary Conversion</h4>\n<p><strong>Problem:</strong> Convert $(13.625)_{10}$ to base 2.</p>\n<p><strong>Step 1: Convert the Integer Part ($13$) using successive division by 2.</strong></p>\n<ul>\n    <li>$13 \\div 2 = 6$, Remainder = $1$ (LSB)</li>\n    <li>$6 \\div 2 = 3$, Remainder = $0$</li>\n    <li>$3 \\div 2 = 1$, Remainder = $1$</li>\n    <li>$1 \\div 2 = 0$, Remainder = $1$ (MSB)</li>\n    <li><em>Integer Result:</em> $1101_2$</li>\n</ul>\n\n<p><strong>Step 2: Convert the Fractional Part ($0.625$) using successive multiplication by 2.</strong></p>\n<ul>\n    <li>$0.625 \\times 2 = 1.250 \\rightarrow$ Integer part = $1$</li>\n    <li>$0.250 \\times 2 = 0.500 \\rightarrow$ Integer part = $0$</li>\n    <li>$0.500 \\times 2 = 1.000 \\rightarrow$ Integer part = $1$</li>\n    <li><em>Fractional Result (read top-to-bottom):</em> $.101_2$</li>\n</ul>\n\n<p><strong>Final Combined Answer:</strong> $(13.625)_{10} = (1101.101)_2$</p>\n\n<h3>4. Common Exam Traps &amp; Misconceptions</h3>\n<ul>\n    <li><strong>Dropping Base Subscripts:</strong> Writing $1011$ instead of $1011_2$. Examiners will deduct marks if the base is omitted because numbers change value completely depending on their base system.</li>\n    <li><strong>Confusing ALU and CU Functions:</strong> Students frequently write that the Control Unit performs calculations. Remember: The CU only *directs* traffic and decodes; the ALU performs the actual mathematical and logical execution.</li>\n    <li><strong>Misunderstanding Volatility:</strong> Stating that \"ROM stands for Read Only Memory, so it stores everything forever even when manufacturing changes.\" ROM is non-volatile for everyday users, but EEPROM/Flash ROM *can* be rewritten electronically (e.g., BIOS flashing).</li>\n    <li><strong>Fractional Conversion Direction Trap:</strong> Confusing the direction for reading remainders (Integer: bottom-up/MSB to LSB) with the direction for reading fractional integer outputs (Fraction: top-down).</li>\n</ul>\n\n<h3>5. Quick Revision Summary &amp; Memory Aids</h3>\n<ul>\n    <li><strong>CPU Subunits:</strong> <em>\"All Cats Understand\"</em> $\\rightarrow$ **A**LU, **C**ontrol Unit, **U**nit (Registers/Memory).</li>\n    <li><strong>Memory Hierarchy Rule of Thumb:</strong> As you move *up* the pyramid toward the CPU, speed increases, cost per byte increases, but physical capacity decreases.</li>\n    <li><strong>Integer Binary Reading:</strong> Bottom to Top (Remainder order: Last remainder is Most Significant Bit).</li>\n    <li><strong>Fractional Binary Reading:</strong> Top to Bottom (Integer multiplier order: First integer is Most Significant Fractional Bit).</li>\n    <li><strong>Bus Architecture:</strong> Data flows via the <em>Data Bus</em> (bidirectional), addresses travel via the <em>Address Bus</em> (unidirectional), and timing/control commands travel via the <em>Control Bus</em>.</li>\n</ul>\n</section><hr/>",
+  "formulas": [
+    {
+      "topic": "Computer Architecture ALU Control Unit Memory Hierarchy",
+      "latex": "\\text{Execution Cycle: Fetch} \\rightarrow \\text{Decode} \\rightarrow \\text{Execute}",
+      "variables": [
+        {
+          "symbol": "ALU",
+          "meaning": "Arithmetic Logic Unit",
+          "unit": "Hardware Component"
+        },
+        {
+          "symbol": "CU",
+          "meaning": "Control Unit",
+          "unit": "Hardware Component"
+        },
+        {
+          "symbol": "RAM",
+          "meaning": "Random Access Memory",
+          "unit": "Primary Storage"
+        },
+        {
+          "symbol": "Cache",
+          "meaning": "High-speed volatile CPU memory",
+          "unit": "Storage Hierarchy"
+        }
+      ],
+      "difficulty": "Intermediate",
+      "category": "Computer Architecture & Memory Hierarchy"
+    }
+  ],
+  "publishedAt": "2026-12-16T07:30:13.300Z",
+  "content": "<h2>Computer Science: Computer Fundamentals and Number Systems — Part 2 of 2</h2>\n<div class=\"chapter-pack-toc\"><p><strong>Included Topics:</strong> Computer Architecture ALU Control Unit Memory Hierarchy (Revision Notes) | Computer Architecture ALU Control Unit Memory Hierarchy (Formula Sheet)</p></div>\n<section id=\"note-computer-architecture-alu-control-unit-memory-hierarchy\" data-kind=\"note\" data-topic=\"Computer Architecture ALU Control Unit Memory Hierarchy\">\n<p class=\"section-kicker\"><strong>[Revision Notes] Computer Architecture ALU Control Unit Memory Hierarchy</strong></p>\n<h2>Computer Architecture ALU Control Unit Memory Hierarchy — Complete Revision Notes</h2>\n\n<h3>1. Core Concept &amp; Definition</h3>\n<p>Computer Architecture refers to the logical structure, functional design, and operational attributes of a computer system, determining how hardware components interact to execute instructions. At the heart of this design lies the <strong>Stored-Program Concept (Von Neumann Architecture)</strong>, which dictates that instructions and data are stored together in the same primary memory unit.</p>\n\n<p>The Central Processing Unit (CPU) acts as the \"brain\" of the computer and is structurally divided into three primary functional subunits:</p>\n<ul>\n    <li><strong>Arithmetic Logic Unit (ALU):</strong> The computational core responsible for all arithmetic operations (addition, subtraction, multiplication, division) and logical operations (AND, OR, NOT, comparisons like greater than or equal to).</li>\n    <li><strong>Control Unit (CU):</strong> The supervisor and coordinator of the CPU. It fetches instructions from memory, decodes them, and directs the operation of the entire processor by generating precise timing and control signals.</li>\n    <li><strong>Memory Unit / Registers:</strong> High-speed temporary storage locations inside the CPU (such as the Accumulator, Program Counter, and Instruction Register) that hold data, intermediate calculation results, and memory addresses currently being processed.</li>\n</ul>\n\n<p>Complementing the CPU is the <strong>Memory Hierarchy</strong>, a structured pyramid of storage types organized by speed, cost, and capacity. It bridges the speed gap between the ultra-fast CPU and slower mass storage devices by leveraging principles of locality of reference. The hierarchy descends from CPU Registers and Cache Memory (fastest, most expensive, lowest capacity) to Primary Memory (RAM/ROM) and finally Secondary Memory (Hard Disk Drives, Solid State Drives, and Optical Media—slowest, least expensive, highest capacity).</p>\n\n<h3>2. High-Yield Mechanisms, Laws &amp; Classifications</h3>\n\n<h4>A. Von Neumann Architecture Data Flow</h4>\n<p>The execution of any instruction follows the classic <strong>Fetch-Decode-Execute Cycle</strong>:</p>\n<ul>\n    <li><strong>Fetch Phase:</strong> The Control Unit fetches the instruction from the primary memory address held in the Program Counter (PC).</li>\n    <li><strong>Decode Phase:</strong> The CU decodes the instruction to determine which operation must be performed and identifies the required operands.</li>\n    <li><strong>Execute Phase:</strong> The ALU executes the operation (or data is transferred), and results are stored back in a register or memory location. The PC is then incremented to point to the next instruction.</li>\n</ul>\n\n<h4>B. Primary vs. Secondary Memory Classification</h4>\n<table>\n    <thead>\n        <tr>\n            <th>Feature</th>\n            <th>Primary Memory (RAM / ROM)</th>\n            <th>Secondary Memory (HDD / SSD)</th>\n        </tr>\n    </thead>\n    <tbody>\n        <tr>\n            <td><strong>Volatility</strong></td>\n            <td>RAM is Volatile (loses data on power loss); ROM is Non-Volatile.</td>\n            <td>Non-Volatile (retains data permanently without power).</td>\n        </tr>\n        <tr>\n            <td><strong>Speed</strong></td>\n            <td>Extremely fast access times (measured in nanoseconds).</td>\n            <td>Slower access times compared to RAM (measured in milliseconds).</td>\n        </tr>\n        <tr>\n            <td><strong>CPU Access</strong></td>\n            <td>Directly accessible by the CPU via the system bus.</td>\n            <td>Not directly accessible; data must be loaded into RAM first (I/O transfer).</td>\n        </tr>\n        <tr>\n            <td><strong>Capacity</strong></td>\n            <td>Typically lower (e.g., 4GB, 8GB, 16GB).</td>\n            <td>Significantly higher (e.g., 512GB, 1TB, 2TB).</td>\n        </tr>\n    </tbody>\n</table>\n\n<h4>C. RAM vs. ROM Types</h4>\n<ul>\n    <li><strong>RAM (Random Access Memory):</strong> Divided into <em>SRAM (Static RAM)</em> which uses flip-flops and is faster but expensive (used in Cache), and <em>DRAM (Dynamic RAM)</em> which uses capacitors and requires constant refreshing (used as main system memory).</li>\n    <li><strong>ROM (Read Only Memory):</strong> Non-volatile memory containing permanent boot firmware (BIOS/UEFI). Variants include <em>PROM</em> (Programmable), <em>EPROM</em> (Erasable Programmable via ultraviolet light), and <em>EEPROM</em> (Electrically Erasable Programmable).</li>\n</ul>\n\n<h3>3. Key Formulas, Normal Values &amp; Worked Examples</h3>\n\n<h4>A. Memory Unit Conversion Formulas</h4>\n<p>Students must memorize the standard computer memory scale based on powers of 2 (binary prefix) and decimal multipliers:</p>\n<ul>\n    <li>$1 \\text{ Nibble} = 4 \\text{ bits}$</li>\n    <li>$1 \\text{ Byte} = 8 \\text{ bits}$</li>\n    <li>$1 \\text{ Kilobyte (KB)} = 1024 \\text{ Bytes } (2^{10})$</li>\n    <li>$1 \\text{ Megabyte (MB)} = 1024 \\text{ KB } (2^{20} \\text{ Bytes})$</li>\n    <li>$1 \\text{ Gigabyte (GB)} = 1024 \\text{ MB } (2^{30} \\text{ Bytes})$</li>\n    <li>$1 \\text{ Terabyte (TB)} = 1024 \\text{ GB } (2^{40} \\text{ Bytes})$</li>\n</ul>\n\n<h4>B. Worked Example: Fractional Decimal to Binary Conversion</h4>\n<p><strong>Problem:</strong> Convert $(13.625)_{10}$ to base 2.</p>\n<p><strong>Step 1: Convert the Integer Part ($13$) using successive division by 2.</strong></p>\n<ul>\n    <li>$13 \\div 2 = 6$, Remainder = $1$ (LSB)</li>\n    <li>$6 \\div 2 = 3$, Remainder = $0$</li>\n    <li>$3 \\div 2 = 1$, Remainder = $1$</li>\n    <li>$1 \\div 2 = 0$, Remainder = $1$ (MSB)</li>\n    <li><em>Integer Result:</em> $1101_2$</li>\n</ul>\n\n<p><strong>Step 2: Convert the Fractional Part ($0.625$) using successive multiplication by 2.</strong></p>\n<ul>\n    <li>$0.625 \\times 2 = 1.250 \\rightarrow$ Integer part = $1$</li>\n    <li>$0.250 \\times 2 = 0.500 \\rightarrow$ Integer part = $0$</li>\n    <li>$0.500 \\times 2 = 1.000 \\rightarrow$ Integer part = $1$</li>\n    <li><em>Fractional Result (read top-to-bottom):</em> $.101_2$</li>\n</ul>\n\n<p><strong>Final Combined Answer:</strong> $(13.625)_{10} = (1101.101)_2$</p>\n\n<h3>4. Common Exam Traps &amp; Misconceptions</h3>\n<ul>\n    <li><strong>Dropping Base Subscripts:</strong> Writing $1011$ instead of $1011_2$. Examiners will deduct marks if the base is omitted because numbers change value completely depending on their base system.</li>\n    <li><strong>Confusing ALU and CU Functions:</strong> Students frequently write that the Control Unit performs calculations. Remember: The CU only *directs* traffic and decodes; the ALU performs the actual mathematical and logical execution.</li>\n    <li><strong>Misunderstanding Volatility:</strong> Stating that \"ROM stands for Read Only Memory, so it stores everything forever even when manufacturing changes.\" ROM is non-volatile for everyday users, but EEPROM/Flash ROM *can* be rewritten electronically (e.g., BIOS flashing).</li>\n    <li><strong>Fractional Conversion Direction Trap:</strong> Confusing the direction for reading remainders (Integer: bottom-up/MSB to LSB) with the direction for reading fractional integer outputs (Fraction: top-down).</li>\n</ul>\n\n<h3>5. Quick Revision Summary &amp; Memory Aids</h3>\n<ul>\n    <li><strong>CPU Subunits:</strong> <em>\"All Cats Understand\"</em> $\\rightarrow$ **A**LU, **C**ontrol Unit, **U**nit (Registers/Memory).</li>\n    <li><strong>Memory Hierarchy Rule of Thumb:</strong> As you move *up* the pyramid toward the CPU, speed increases, cost per byte increases, but physical capacity decreases.</li>\n    <li><strong>Integer Binary Reading:</strong> Bottom to Top (Remainder order: Last remainder is Most Significant Bit).</li>\n    <li><strong>Fractional Binary Reading:</strong> Top to Bottom (Integer multiplier order: First integer is Most Significant Fractional Bit).</li>\n    <li><strong>Bus Architecture:</strong> Data flows via the <em>Data Bus</em> (bidirectional), addresses travel via the <em>Address Bus</em> (unidirectional), and timing/control commands travel via the <em>Control Bus</em>.</li>\n</ul>\n</section><hr/>\n<section id=\"formula-computer-architecture-alu-control-unit-memory-hierarchy\" data-kind=\"formula\" data-topic=\"Computer Architecture ALU Control Unit Memory Hierarchy\">\n<p class=\"section-kicker\"><strong>[Formula Sheet] Computer Architecture ALU Control Unit Memory Hierarchy</strong></p>\n<div class=\"formula-katex-block\">$$ \\text{Execution Cycle: Fetch} \\rightarrow \\text{Decode} \\rightarrow \\text{Execute} $$</div>\n<table><thead><tr><th>Symbol</th><th>Meaning</th><th>Unit</th></tr></thead><tbody>\n<tr><td><code>ALU</code></td><td>Arithmetic Logic Unit</td><td>Hardware Component</td></tr>\n<tr><td><code>CU</code></td><td>Control Unit</td><td>Hardware Component</td></tr>\n<tr><td><code>RAM</code></td><td>Random Access Memory</td><td>Primary Storage</td></tr>\n<tr><td><code>Cache</code></td><td>High-speed volatile CPU memory</td><td>Storage Hierarchy</td></tr>\n</tbody></table>\n<h2>Computer Architecture &amp; Memory Hierarchy Quick-Reference</h2><h3>Key Formulas &amp; Reference Values</h3><p>Understanding the internal organization of a computer system is vital for WBBSE Class 9 Computer Science. The CPU coordinates all operations via its core sub-components.</p><ul><li><strong>CPU Components:</strong> ALU (Arithmetic Operations &amp; Logic), CU (Instruction Interpretation &amp; Flow Control), and MU (Memory Unit / Registers).</li><li><strong>Memory Hierarchy (Speed vs. Capacity):</strong> Register &gt; Cache &gt; Primary Memory (RAM/ROM) &gt; Secondary Storage (HDD/SSD).</li><li><strong>Data Representation:</strong> 1 Nibble = 4 bits, 1 Byte = 8 bits, 1 Kilobyte (KB) = 1024 Bytes.</li></ul><h3>Mnemonics &amp; Shortcuts</h3><p><strong>RAM vs ROM:</strong> <br><em>'R-A-M is Read-And-Modify (Volatile)'</em> vs <em>'R-O-M is Read Only Mostly (Non-Volatile)'</em>.<br><strong>CPU Cycle Steps:</strong> <br><em>F-D-E</em> (First Do Exercise) $\rightarrow$ <strong>Fetch, Decode, Execute</strong>.</p><h3>Worked Example &amp; Traps</h3><p><strong>Trap:</strong> Students often confuse primary memory volatility. Remember, RAM loses data when power is turned off, whereas ROM retains its startup instructions (BIOS) permanently.</p>\n</section><hr/>",
   "publishedBy": "69edeed60cbdb69536343b6b",
   "publishedByName": "Nitesh",
   "authorRole": "superadmin"
