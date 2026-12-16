@@ -1,0 +1,2776 @@
+{
+  "title": "CBSE Class 10 AI (417) | Part B Unit 3: Evaluating Models",
+  "description": "Board-exam-ready 50-mark CBSE Class 10 AI (Code 417) chapter test (40 MCQ + 10 MSQ; 18 Easy, 20 Medium, 12 Hard) covering Train-Test Split, Overfitting, Accuracy & Error Rate, Confusion Matrix (TP/TN/FP/FN), Precision, Recall, F1 Score numericals & trade-offs, and Ethical Concerns Around Model Evaluation.",
+  "board": "CBSE",
+  "classSlug": "cbse-class-10",
+  "classNumber": 10,
+  "subjects": [
+    "ai-artificial-intelligence"
+  ],
+  "chapters": [
+    "Unit-3 Evaluating Models"
+  ],
+  "topics": [
+    "Understanding Evaluation & Train-Test Split",
+    "Accuracy, Error & Confusion Matrix",
+    "Precision, Recall & F1 Score",
+    "Scenario Selection & Evaluation Ethics"
+  ],
+  "testType": "chapter",
+  "duration": 60,
+  "passingMarks": 33,
+  "marksPerQuestion": 1,
+  "negativeMarking": false,
+  "negativeMark": 0,
+  "tags": [
+    "cbse",
+    "class-10",
+    "ai-417",
+    "part-b",
+    "unit-3",
+    "evaluating-models",
+    "confusion-matrix",
+    "f1-score"
+  ],
+  "instructions": [
+    "All 50 questions are compulsory. Each question carries 1 mark (Total: 50 marks).",
+    "This test contains 40 Single-Choice (MCQ) and 10 Multiple-Select (MSQ) questions aligned with the CBSE Class 10 Artificial Intelligence (Code 417) Board Exam.",
+    "For MSQ questions, select ALL correct options. There is no negative marking.",
+    "Use hints when needed and review the detailed CBSE-aligned explanation after submission."
+  ],
+  "questions": [
+    {
+      "id": "q-1797404489099-9ef8e4",
+      "order": 1,
+      "question": "What is **Model Evaluation** in the AI Project Cycle?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Collecting raw images from the internet",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Measuring a trained AI model's performance and reliability using evaluation metrics on test data",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Deleting all training records",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Writing HTML code for a website",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "**Model Evaluation** is the process of systematically measuring a trained AI model's performance using test data and evaluation metrics to check how reliably it works before deployment.",
+      "hint": "It is like a school report card for an AI model.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Understanding Evaluation & Train-Test Split",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404489099-804c33",
+      "order": 2,
+      "question": "What is the **Train-Test Split** technique?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Combining two different models into one",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Dividing a dataset into separate training and testing subsets to evaluate model performance",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Removing all labels from a dataset",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Deleting half of the features randomly",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "**Train-Test Split** divides a labelled dataset into a **training set** (to train the model) and a separate **testing set** (unseen data to evaluate performance).",
+      "hint": "A dataset is divided into two separate subsets — one for learning and one for checking.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Understanding Evaluation & Train-Test Split",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404489099-310408",
+      "order": 3,
+      "question": "Why is it **NOT** recommended to evaluate an AI model using the **exact same data** that was used to train it?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Because it takes more electricity",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Because the model may simply memorize training examples (overfitting) and fail on unseen real-world data",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Because testing data cannot contain numbers",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Because accuracy becomes 0% automatically",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "Testing on training data leads to **overfitting** — the model simply memorizes training answers and appears highly accurate, yet fails on new, unseen real-world data.",
+      "hint": "Think of a student who memorizes exact textbook questions without understanding concepts.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Understanding Evaluation & Train-Test Split",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404489099-94f061",
+      "order": 4,
+      "question": "When a model memorizes the training dataset so closely that it scores near 100% on training data but performs poorly on unseen test data, this problem is called:",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Underfitting",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Overfitting",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Normalization",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Tokenization",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "**Overfitting** happens when a model learns noise and specific details of the training data rather than general patterns, causing poor generalization on unseen test data.",
+      "hint": "It 'fits' the training data too tightly.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Understanding Evaluation & Train-Test Split",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404489099-c03b2a",
+      "order": 5,
+      "question": "In a typical Train-Test Split of a dataset, which subset is generally **larger**?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "The testing set (80%) is larger than the training set (20%)",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "The training set (typically 70%–80%) is larger than the testing set (20%–30%)",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Both sets must always contain only 10 rows",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Neither set is used in supervised learning",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "The **training set** is kept larger (typically 70%–80%) so the model has enough examples to learn patterns, while 20%–30% is reserved as the unseen testing set.",
+      "hint": "Common ratios are 80:20 or 70:30.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Understanding Evaluation & Train-Test Split",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404489099-3aa7b0",
+      "order": 6,
+      "question": "A dataset has 1,000 labelled records and is split using an **80:20 train-test split**. How many records are used for training and how many for testing?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "200 training, 800 testing",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "800 training, 200 testing",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "500 training, 500 testing",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "900 training, 100 testing",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "$80\\%$ of $1000 = 800$ records for **training**, and $20\\%$ of $1000 = 200$ records for **testing**.",
+      "hint": "Compute $80\\%$ and $20\\%$ of $1000$.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Understanding Evaluation & Train-Test Split",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404489099-c7188e",
+      "order": 7,
+      "question": "In Machine Learning, what does **Error** represent during model evaluation?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "The number of hidden layers in a neural network",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "The discrepancy or mistake between a model's predicted value and the actual value",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "The time taken to download a dataset",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "The total number of columns in a CSV file",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "**Error** measures the difference or discrepancy between the model's **predicted value** and the **actual (true) value**; lower error indicates a better model.",
+      "hint": "Compare the model's prediction with the actual true value.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Understanding Evaluation & Train-Test Split",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404489099-ddbf7d",
+      "order": 8,
+      "question": "If a house-price prediction model predicts a house price of ₹48 lakhs while the actual price is ₹50 lakhs, what is the **Error** ($|\\text{Actual} - \\text{Predicted}|$) and **Error Rate** ($\\frac{\\text{Error}}{\\text{Actual}}$)?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Error = 2 lakhs; Error Rate = 0.04 (4%)",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Error = 2 lakhs; Error Rate = 0.40 (40%)",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Error = 48 lakhs; Error Rate = 0.96 (96%)",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Error = 50 lakhs; Error Rate = 0.02 (2%)",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "$\\text{Error} = 50 - 48 = 2\\text{ lakhs}$. $\\text{Error Rate} = \\frac{2}{50} = 0.04$ (or $4\\%$). Accuracy $= 1 - 0.04 = 0.96$ ($96\\%$).",
+      "hint": "$\\text{Error} = |50 - 48| = 2$; $\\text{Error Rate} = \\frac{2}{50}$.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Understanding Evaluation & Train-Test Split",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404489099-fbb84a",
+      "order": 9,
+      "question": "Select ALL **true** statements about Train-Test Split and Model Evaluation:",
+      "type": "msq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Train-Test Split evaluates how well a model generalizes to unseen data.",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Evaluating on training data alone can hide overfitting.",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Higher accuracy and lower error generally indicate better model performance.",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Testing data should always be included inside the training data.",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "Train-Test Split evaluates **generalization on unseen data**, helps **detect overfitting**, and is used in **supervised learning** workflows.",
+      "hint": "Think about preventing overfitting and measuring generalization.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Understanding Evaluation & Train-Test Split",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404489099-3b7bbb",
+      "order": 10,
+      "question": "A regression model predicts a car price of ₹380k when the actual price is ₹400k. Using $\\text{Accuracy} = (1 - \\text{Error Rate}) \\times 100\\%$, what is the percentage accuracy of this prediction?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "90%",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "95%",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "80%",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "98%",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "$\\text{Error} = 400 - 380 = 20$. $\\text{Error Rate} = \\frac{20}{400} = 0.05$. $\\text{Accuracy} = (1 - 0.05) \\times 100\\% = 95\\%$.",
+      "hint": "$\\text{Error} = 20$; $\\text{Error Rate} = 20/400 = 0.05$.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Understanding Evaluation & Train-Test Split",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404489099-18eba8",
+      "order": 11,
+      "question": "Select ALL reasons why **continuous model evaluation** is essential before deploying an AI model:",
+      "type": "msq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "It allows developers to compare multiple candidate models and pick the best one.",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "It exposes overfitting before the model reaches real users.",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "It verifies whether the model meets required safety and accuracy standards.",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "It eliminates the need to collect any data in the AI Project Cycle.",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "Model evaluation helps **compare multiple candidate models**, **detect overfitting or high error rates**, and **verify real-world reliability** before deployment.",
+      "hint": "Think about reliability, comparing candidate models, and catching errors before real-world harm.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Understanding Evaluation & Train-Test Split",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404489099-4a5d85",
+      "order": 12,
+      "question": "What is a **Confusion Matrix**?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A chart showing neural network weights",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "A table comparing predicted outcomes against actual (reality) outcomes for a classification model",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "A graph used only for unsupervised clustering",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "A list of stopwords removed in NLP",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "A **Confusion Matrix** is a tabular summary that compares a classification model's **predicted** outcomes against **actual (reality)** outcomes using TP, TN, FP, and FN.",
+      "hint": "It is a $2 \\times 2$ (or $n \\times n$) table comparing Prediction vs. Reality.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Accuracy, Error & Confusion Matrix",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404489099-15d1a5",
+      "order": 13,
+      "question": "In a Confusion Matrix, when both **Prediction = Yes** and **Reality = Yes**, the outcome is called a:",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "True Positive (TP)",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "True Negative (TN)",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "False Positive (FP)",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "False Negative (FN)",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "**True Positive (TP)** occurs when the model correctly predicts the Positive class (Prediction = Yes, Reality = Yes).",
+      "hint": "Prediction is Positive (Yes) and it is True (matches Reality).",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Accuracy, Error & Confusion Matrix",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404489099-f41121",
+      "order": 14,
+      "question": "In a Confusion Matrix, when **Prediction = No** and **Reality = No**, the outcome is called a:",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "True Positive (TP)",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "True Negative (TN)",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "False Positive (FP)",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "False Negative (FN)",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "**True Negative (TN)** occurs when the model correctly predicts the Negative class (Prediction = No, Reality = No).",
+      "hint": "Prediction is Negative (No) and it is True (matches Reality).",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Accuracy, Error & Confusion Matrix",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404489099-1d4bc2",
+      "order": 15,
+      "question": "In a Confusion Matrix, when **Prediction = Yes** but **Reality = No** (a false alarm), the outcome is called a:",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "True Positive (TP)",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "True Negative (TN)",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "False Positive (FP)",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "False Negative (FN)",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "C"
+      ],
+      "explanation": "**False Positive (FP)** occurs when the model predicts Positive (Yes) even though the actual reality is Negative (No).",
+      "hint": "The model falsely predicted Positive.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Accuracy, Error & Confusion Matrix",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404489099-1ee2eb",
+      "order": 16,
+      "question": "In a Confusion Matrix, when **Prediction = No** but **Reality = Yes** (a missed detection), the outcome is called a:",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "False Negative (FN)",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "False Positive (FP)",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "True Negative (TN)",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "True Positive (TP)",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "**False Negative (FN)** occurs when the model predicts Negative (No) even though the actual reality is Positive (Yes).",
+      "hint": "The model falsely predicted Negative.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Accuracy, Error & Confusion Matrix",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404489099-1fd081",
+      "order": 17,
+      "question": "Which formula correctly calculates **Classification Accuracy** from a Confusion Matrix?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "$\\frac{TP + FP}{TP + TN + FP + FN}$",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "$\\frac{TP + TN}{TP + TN + FP + FN}$",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "$\\frac{TP}{TP + FP}$",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "$\\frac{FP + FN}{TP + TN}$",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "$\\text{Accuracy} = \\frac{TP + TN}{TP + TN + FP + FN}$.",
+      "hint": "Correct predictions divided by total predictions.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Accuracy, Error & Confusion Matrix",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404489099-a52b27",
+      "order": 18,
+      "question": "Which sum represents the **total number of wrong predictions** made by a classification model in a Confusion Matrix?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "$TP + TN$",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "$FP + FN$",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "$TP + FP$",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "$TN + FN$",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "Total wrong predictions $= \\text{False Positives (FP)} + \\text{False Negatives (FN)}$.",
+      "hint": "Add the two 'False' cells.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Accuracy, Error & Confusion Matrix",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404489099-e70012",
+      "order": 19,
+      "question": "A medical test confusion matrix shows: $TP = 45$, $TN = 35$, $FP = 10$, $FN = 10$. What is the **Classification Accuracy** of the model?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "70%",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "80%",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "90%",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "45%",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "$\\text{Accuracy} = \\frac{45 + 35}{45 + 35 + 10 + 10} = \\frac{80}{100} = 0.80$ or **$80\\%$**.",
+      "hint": "Total $= 45 + 35 + 10 + 10 = 100$; Correct $= 45 + 35$.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Accuracy, Error & Confusion Matrix",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404489099-ed9cf0",
+      "order": 20,
+      "question": "A fire-alarm AI predicts **'No Fire'** even though a real fire has broken out in the warehouse. This prediction is classified as a:",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "True Positive (TP)",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "False Positive (FP)",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "False Negative (FN)",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "True Negative (TN)",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "C"
+      ],
+      "explanation": "Because Reality = Yes and Prediction = No, this dangerous miss is a **False Negative (FN)**.",
+      "hint": "Reality = Yes (Fire), Prediction = No.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Accuracy, Error & Confusion Matrix",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404489099-42825d",
+      "order": 21,
+      "question": "An email spam filter marks an important school admission email (which is **NOT** spam) as **'Spam'**. This error is a:",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "False Positive (FP)",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "False Negative (FN)",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "True Positive (TP)",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "True Negative (TN)",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "Predicting Positive ('Spam') when Reality is Negative ('Not Spam') is a **False Positive (FP)**.",
+      "hint": "Reality = No (Not Spam), Prediction = Yes (Spam).",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Accuracy, Error & Confusion Matrix",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404489099-3f2318",
+      "order": 22,
+      "question": "Select ALL cells in a Confusion Matrix that represent **correct predictions**:",
+      "type": "msq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "True Positive (TP)",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "True Negative (TN)",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "False Positive (FP)",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "False Negative (FN)",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A",
+        "B"
+      ],
+      "explanation": "**True Positive (TP)** and **True Negative (TN)** represent correct predictions; FP and FN represent errors.",
+      "hint": "Both cells starting with 'True' represent matches between Prediction and Reality.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Accuracy, Error & Confusion Matrix",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404489099-9fe3fd",
+      "order": 23,
+      "question": "Case-Based Numerical: In a dataset of 1,000 emails (950 Not Spam, 50 Spam), a lazy classifier predicts **'Not Spam'** for EVERY email ($TP = 0, TN = 950, FP = 0, FN = 50$). What is its Accuracy, and why is Accuracy misleading here?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Accuracy is 5%, so it clearly shows the model failed",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Accuracy is 95%, which is misleading because the dataset is imbalanced and the model caught 0 spam emails",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Accuracy is 50%, which means the model is balanced",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Accuracy is 100%, because TN = 950",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "Accuracy $= \\frac{0 + 950}{1000} = 95\\%$, which looks impressive even though the model caught **zero** spam emails ($TP = 0$). This demonstrates the **Accuracy Paradox on imbalanced datasets**.",
+      "hint": "Compute $(0 + 950)/1000$, and check how many spam emails it actually caught!",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Accuracy, Error & Confusion Matrix",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404489099-b49cb5",
+      "order": 24,
+      "question": "Select ALL **true** statements about a Confusion Matrix:",
+      "type": "msq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A Confusion Matrix records Prediction vs. Reality counts (TP, TN, FP, FN).",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Accuracy, Precision, Recall, and F1 Score are all derived from the Confusion Matrix.",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "A Confusion Matrix is mainly used for Classification models, not Regression.",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "A Confusion Matrix is only valid when $FP = 0$ and $FN = 0$.",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "A Confusion Matrix is **not an evaluation metric by itself**, but a **tabular record of Prediction vs. Reality** from which **Accuracy, Precision, Recall, and F1 Score** are calculated.",
+      "hint": "Check what a confusion matrix itself is (a table, not a single metric) and what it enables.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Accuracy, Error & Confusion Matrix",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404489099-ebbf25",
+      "order": 25,
+      "question": "Select ALL pairs that correctly match **Prediction & Reality** to the Confusion Matrix label:",
+      "type": "msq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Prediction = Yes, Reality = Yes -> True Positive (TP)",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Prediction = No, Reality = No -> True Negative (TN)",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Prediction = Yes, Reality = No -> False Positive (FP)",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Prediction = No, Reality = Yes -> False Positive (FP)",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "Yes/Yes = TP; No/No = TN; Yes/No = FP; No/Yes = FN.",
+      "hint": "Verify each of the four standard combinations.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Accuracy, Error & Confusion Matrix",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404489099-0f94c9",
+      "order": 26,
+      "question": "Which formula defines **Precision** in a classification model?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "$\\frac{TP}{TP + FN}$",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "$\\frac{TP}{TP + FP}$",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "$\\frac{TN}{TN + FP}$",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "$\\frac{TP + TN}{TP + TN + FP + FN}$",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "$\\text{Precision} = \\frac{TP}{TP + FP}$.",
+      "hint": "Out of all cases the model predicted as Positive, how many were truly Positive?",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Precision, Recall & F1 Score",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404489099-1ba80e",
+      "order": 27,
+      "question": "Which formula defines **Recall** (also called Sensitivity or True Positive Rate)?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "$\\frac{TP}{TP + FN}$",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "$\\frac{TP}{TP + FP}$",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "$\\frac{FP}{FP + TN}$",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "$\\frac{TP + TN}{TP + FP}$",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "$\\text{Recall} = \\frac{TP}{TP + FN}$.",
+      "hint": "Out of all actual Positive cases in reality, how many did the model correctly catch?",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Precision, Recall & F1 Score",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404489099-3984b4",
+      "order": 28,
+      "question": "Which formula defines the **F1 Score**?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "$\\frac{\\text{Precision} + \\text{Recall}}{2}$",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "$2 \\times \\frac{\\text{Precision} \\times \\text{Recall}}{\\text{Precision} + \\text{Recall}}$",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "$\\text{Precision} \\times \\text{Recall}$",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "$\\frac{\\text{Precision}}{\\text{Recall}}$",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "$\\text{F1 Score} = 2 \\times \\frac{\\text{Precision} \\times \\text{Recall}}{\\text{Precision} + \\text{Recall}}$.",
+      "hint": "It is the harmonic mean of Precision and Recall.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Precision, Recall & F1 Score",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404489099-b79caf",
+      "order": 29,
+      "question": "In simple words, what does **Precision** measure?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Out of all actual positive cases, how many were detected",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Out of all cases predicted as positive, how many are truly positive",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "The total number of negative cases in the dataset",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "The speed of training in seconds",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "**Precision** measures the percentage of **positive predictions** made by the model that are **actually correct**.",
+      "hint": "Denominator is $TP + FP$ = all predicted positives.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Precision, Recall & F1 Score",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404489099-20b6ba",
+      "order": 30,
+      "question": "In simple words, what does **Recall** measure?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Out of all actual positive cases, how many were correctly predicted as positive",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Out of all negative cases, how many were misclassified",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Out of all predicted positive cases, how many were false alarms",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "The average error of a regression model",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "**Recall** measures the fraction of **actual positive cases** in reality that the model successfully identified.",
+      "hint": "Denominator is $TP + FN$ = all actual positive cases in reality.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Precision, Recall & F1 Score",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404489099-ac8708",
+      "order": 31,
+      "question": "Numerical: A classifier has $TP = 40$, $FP = 10$, $FN = 20$, $TN = 30$. What is its **Precision**?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "0.67 (67%)",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "0.80 (80%)",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "0.70 (70%)",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "0.50 (50%)",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "$\\text{Precision} = \\frac{40}{40 + 10} = \\frac{40}{50} = 0.80$ ($80\\%$).",
+      "hint": "$\\text{Precision} = \\frac{TP}{TP + FP} = \\frac{40}{40 + 10}$.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Precision, Recall & F1 Score",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404489099-e016f5",
+      "order": 32,
+      "question": "Numerical: Using the same Confusion Matrix ($TP = 40, FP = 10, FN = 20, TN = 30$), what is its **Recall**?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "0.80 (80%)",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "0.67 (66.7%)",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "0.50 (50%)",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "0.75 (75%)",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "$\\text{Recall} = \\frac{40}{40 + 20} = \\frac{40}{60} = 0.667$ (approx. **$66.7\\%$**).",
+      "hint": "$\\text{Recall} = \\frac{TP}{TP + FN} = \\frac{40}{40 + 20}$.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Precision, Recall & F1 Score",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404489099-5dfc77",
+      "order": 33,
+      "question": "Numerical: If a model has $\\text{Precision} = 0.8$ and $\\text{Recall} = 0.8$, what is its **F1 Score**?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "0.64",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "0.80",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "1.60",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "0.40",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "$F1 = 2 \\times \\frac{0.64}{1.6} = 0.80$. Whenever Precision equals Recall, F1 equals that same value.",
+      "hint": "Use $F1 = 2 \\times \\frac{0.8 \\times 0.8}{0.8 + 0.8}$.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Precision, Recall & F1 Score",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404489099-f08e8f",
+      "order": 34,
+      "question": "What is the **ideal (best possible)** value of Precision, Recall, and F1 Score on a scale from $0$ to $1$?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "0",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "0.5",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "1 (or 100%)",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Infinity",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "C"
+      ],
+      "explanation": "When there are zero false positives and zero false negatives, $\\text{Precision} = 1$, $\\text{Recall} = 1$, and $\\text{F1 Score} = 1$ (or $100\\%$).",
+      "hint": "When $FP = 0$ and $FN = 0$, what do all three formulas equal?",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Precision, Recall & F1 Score",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404489099-6d4ad4",
+      "order": 35,
+      "question": "Select ALL conditions that are required for a classification model to achieve a **high F1 Score**:",
+      "type": "msq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Precision must be high (low False Positives).",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Recall must be high (low False Negatives).",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "It balances both Precision and Recall via their harmonic mean.",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Only Accuracy needs to be high while Recall can be 0.",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "A high F1 Score requires **both high Precision** (low FP) and **high Recall** (low FN), providing a balanced measure.",
+      "hint": "F1 Score is the harmonic mean — if either Precision or Recall is very low, F1 drops sharply.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Precision, Recall & F1 Score",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404489099-30f088",
+      "order": 36,
+      "question": "Numerical (Hard): A model achieves $\\text{Precision} = 0.6$ and $\\text{Recall} = 0.4$. What is its **F1 Score**?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "0.50",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "0.48",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "0.24",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "0.60",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "$F1 = 2 \\times \\frac{0.24}{1.0} = 0.48$. Notice it is slightly lower than the arithmetic average ($0.50$) because F1 penalizes imbalance.",
+      "hint": "$F1 = 2 \\times \\frac{0.6 \\times 0.4}{0.6 + 0.4}$.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Precision, Recall & F1 Score",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404489099-765adc",
+      "order": 37,
+      "question": "Numerical (Hard): For a fraud detector, $TP = 60$, $FP = 20$, $FN = 40$, $TN = 880$. Calculate its **Precision**, **Recall**, and **Accuracy** respectively.",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Precision = 75%, Recall = 60%, Accuracy = 94%",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Precision = 60%, Recall = 75%, Accuracy = 94%",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Precision = 75%, Recall = 60%, Accuracy = 88%",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Precision = 94%, Recall = 75%, Accuracy = 60%",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "Precision $= \\frac{60}{60+20} = 0.75$ ($75\\%$); Recall $= \\frac{60}{60+40} = 0.60$ ($60\\%$); Accuracy $= \\frac{60+880}{1000} = 0.94$ ($94\\%$).",
+      "hint": "Precision $= 60/80$; Recall $= 60/100$; Accuracy $= (60+880)/1000$.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Precision, Recall & F1 Score",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404489099-c3ea68",
+      "order": 38,
+      "question": "Select ALL **true** statements comparing Precision, Recall, and F1 Score:",
+      "type": "msq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "If $FP = 0$ and $TP > 0$, then $\\text{Precision} = 1.0$.",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "If $FN = 0$ and $TP > 0$, then $\\text{Recall} = 1.0$.",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "If $\\text{Precision} = 1.0$ and $\\text{Recall} = 0.0$, then $\\text{F1 Score} = 0$.",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "F1 Score is simply the arithmetic mean $(\\text{Precision} + \\text{Recall})/2$.",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "When $FP = 0$ (and $TP > 0$), $\\text{Precision} = 1$; when $FN = 0$ (and $TP > 0$), $\\text{Recall} = 1$; and if Precision $= 1.0$ but Recall $= 0.0$, the F1 Score drops to **$0$**.",
+      "hint": "Check what happens when FP = 0 or FN = 0, and how F1 reacts to extreme imbalance.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Precision, Recall & F1 Score",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404489099-925ac4",
+      "order": 39,
+      "question": "Select ALL metrics that **explicitly depend on True Negatives (TN)** in their formula:",
+      "type": "msq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Classification Accuracy",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Overall Classification Error Rate",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Precision",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Recall",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A",
+        "B"
+      ],
+      "explanation": "**Classification Accuracy** ($\\frac{TP+TN}{TP+TN+FP+FN}$) and **Overall Error Rate** ($\\frac{FP+FN}{TP+TN+FP+FN}$) both depend on $TN$. Neither Precision nor Recall includes $TN$.",
+      "hint": "Wait — check which metrics use TN! Accuracy uses TN, and Error Rate uses TN via total predictions!",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Precision, Recall & F1 Score",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404489099-939d32",
+      "order": 40,
+      "question": "In a **viral pandemic / cancer screening AI**, missing an infected patient (False Negative) can be life-threatening. Which evaluation metric should be prioritized?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Precision",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Recall",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Only Training Accuracy",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Error Rate only",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "**Recall** ($\\frac{TP}{TP + FN}$) must be prioritized because minimizing **False Negatives** ensures sick patients are not missed.",
+      "hint": "To minimize False Negatives ($FN$), maximize the metric with $FN$ in its denominator.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Scenario Selection & Evaluation Ethics",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404489099-1e5efe",
+      "order": 41,
+      "question": "In an **email spam filter**, blocking a critical job-offer or bank email as spam (False Positive) causes major frustration. Which metric should be prioritized?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Precision",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Recall",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "False Negative Rate",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Overfitting",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "**Precision** ($\\frac{TP}{TP + FP}$) is prioritized in spam filtering to keep **False Positives** (important emails wrongly marked as spam) as low as possible.",
+      "hint": "To minimize False Positives ($FP$), maximize the metric with $FP$ in its denominator.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Scenario Selection & Evaluation Ethics",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404489099-4e9408",
+      "order": 42,
+      "question": "In a **forest-fire early warning AI**, failing to detect an actual wildfire (False Negative) can destroy an entire forest. Which metric is **most critical**?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Precision",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Recall",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Training time",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Cluster count",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "**Recall** is critical in disaster/fire detection because a **False Negative** (missing a real fire) has catastrophic consequences.",
+      "hint": "Missing a real fire is a False Negative.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Scenario Selection & Evaluation Ethics",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404489099-f3fcfb",
+      "order": 43,
+      "question": "Which metric is best when **both** False Positives and False Negatives carry significant costs and you want a single balanced score?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "F1 Score",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "True Negative count alone",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Mean only",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Train-Test ratio",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "**F1 Score** balances both Precision and Recall when both FP and FN matter.",
+      "hint": "It combines Precision and Recall into one score.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Scenario Selection & Evaluation Ethics",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404489099-42ea17",
+      "order": 44,
+      "question": "Match Column A (Real-World AI Scenario) with Column B (Priority Metric):\n1. Cancer / Viral Disease Screening\n2. Spam Email Filtering\n3. Balanced Fraud & Customer-Experience System",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "1–Recall, 2–Precision, 3–F1 Score",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "1–Precision, 2–Recall, 3–F1 Score",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "1–F1 Score, 2–Precision, 3–Recall",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "1–Recall, 2–F1 Score, 3–Precision",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "1–**Recall** (do not miss sick patients); 2–**Precision** (do not mark genuine emails as spam); 3–**F1 Score** (balance catching fraud without blocking genuine customers).",
+      "hint": "High FN cost -> Recall; High FP cost -> Precision; Both high -> F1 Score.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Scenario Selection & Evaluation Ethics",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404489099-7d9aa7",
+      "order": 45,
+      "question": "In a **treasure-hunting or oil-drilling AI** where digging at a predicted site costs crores of rupees, a **False Positive** wastes enormous money. Which metric is most important?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Recall",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Precision",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "True Negative only",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Underfitting",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "When **False Positives** are extremely expensive, **Precision** is the most important metric.",
+      "hint": "Avoiding costly false alarms = maximizing Precision.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Scenario Selection & Evaluation Ethics",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404489099-33d280",
+      "order": 46,
+      "question": "What is a major **ethical concern around Model Evaluation** in CBSE Class 10 AI?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Evaluating a model on diverse demographic groups",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Using biased/unrepresentative test data or hiding subgroup errors behind high overall accuracy",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Reporting Precision, Recall, and F1 Score transparently",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Using a 80:20 train-test split",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "Using a **biased or unrepresentative test dataset**, hiding poor subgroup performance, or cherry-picking Accuracy on imbalanced data are major **ethical concerns in model evaluation**.",
+      "hint": "Think about biased test sets, cherry-picking metrics, and lack of transparency.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Scenario Selection & Evaluation Ethics",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404489099-0b286c",
+      "order": 47,
+      "question": "Select ALL **ethical best practices** during Model Evaluation:",
+      "type": "msq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Evaluating model performance separately across different demographic groups to check for bias",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Reporting Precision, Recall, and F1 Score transparently instead of cherry-picking Accuracy",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Ensuring test data respects user privacy and consent",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Deleting difficult test cases so the final accuracy looks higher",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "Ethical model evaluation requires **testing across diverse subgroups for fairness**, **reporting appropriate metrics transparently** (not hiding behind misleading accuracy), and **protecting privacy of test data**.",
+      "hint": "Fair, transparent, and representative evaluation.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Scenario Selection & Evaluation Ethics",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404489099-70d870",
+      "order": 48,
+      "question": "Case-Based Question: Two cancer-detection AI models are tested on 200 patients (20 actually have cancer). Model A has Accuracy = 92%, Precision = 85%, Recall = 45%. Model B has Accuracy = 88%, Precision = 70%, Recall = 95%. Which model should the hospital choose and why?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Model A, because its Accuracy (92%) is higher than Model B",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Model B, because its Recall (95%) minimizes life-threatening False Negatives",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Model A, because Precision is always more important than Recall in healthcare",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Neither model can be compared using a confusion matrix",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "The hospital should choose **Model B** because its **Recall is 95%** (catching almost all cancer patients), whereas Model A misses more than half of actual cancer cases despite higher overall accuracy.",
+      "hint": "In cancer detection, missing 55% of cancer patients (Model A) is unacceptable!",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Scenario Selection & Evaluation Ethics",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404489099-2ed436",
+      "order": 49,
+      "question": "Assertion (A): Relying solely on Classification Accuracy can be ethically irresponsible when evaluating a rare-disease detector.\nReason (R): On a highly imbalanced dataset where 99% of people are healthy, a model that predicts 'Healthy' for everyone gets 99% Accuracy while failing to detect a single sick patient (0% Recall).",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Both A and R are true, and R is the correct explanation of A.",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Both A and R are true, but R is not the correct explanation of A.",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "A is true, but R is false.",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "A is false, but R is true.",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "Both A and R are true, and R precisely explains why Accuracy fails on imbalanced high-stakes datasets.",
+      "hint": "Verify both A and R and their direct causal link.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Scenario Selection & Evaluation Ethics",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1797404489099-134f04",
+      "order": 50,
+      "question": "Select ALL real-world scenarios where **False Negatives (FN)** are MORE dangerous/costly than **False Positives (FP)** (meaning **Recall** should be prioritized):",
+      "type": "msq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Detecting malignant tumours in medical scans",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Early warning system for tsunamis or forest fires",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Airport X-ray baggage screening for prohibited weapons",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Filtering promotional newsletters into a spam folder",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "Missing a **malignant tumour**, missing a **tsunami/earthquake warning**, and missing a **weapon at airport X-ray screening** are all catastrophic False Negatives -> prioritize **Recall**. Marking a genuine promotional email as spam is a False Positive -> Precision.",
+      "hint": "Ask: In which cases is 'missing a real threat/event' far worse than a false alarm?",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "Scenario Selection & Evaluation Ethics",
+      "difficulty": "hard",
+      "hasError": false
+    }
+  ],
+  "id": "9298640b-38ae-4453-8fb8-9bfce1090d4a",
+  "subject": "ai-artificial-intelligence",
+  "totalMarks": 50,
+  "totalQuestions": 50,
+  "showCorrectAnswers": true,
+  "randomizeQuestions": false,
+  "isPublic": true,
+  "publishedAt": "2026-12-16T07:01:29.334Z",
+  "publishedBy": "69edeed60cbdb69536343b6b",
+  "publishedByName": "Nitesh (via Gemini & Groq Autonomous Agent)",
+  "isAdmin": true,
+  "authorRole": "admin",
+  "aiGrantId": "d596c52b5597",
+  "aiAgentLabel": "Gemini & Groq Autonomous Agent",
+  "isAiGenerated": true
+}
