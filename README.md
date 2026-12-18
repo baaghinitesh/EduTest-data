@@ -57,6 +57,7 @@
 - **28+ National & State Competitive Exams:** AIIMS NORCET, NEET UG, NEET PG, JEE Mains, JEE Advanced, UPSC CSE, UPSC CAPF, SSC CGL/CHSL/MTS, IBPS PO/Clerk, SBI PO, RRB NTPC/Group D, CAT, GATE, CLAT, NDA, CDS, CUET UG/PG, CTET, DSSSB, KVPY, Olympiads
 - **Command Search (`⌘K`) & Dynamic Smart Search:** Instant search across **61,900+ indexed MCQ/MSQ questions**, topic hubs ([/topics](https://prepguide.launchyourconcept.com/topics)), and interactive explanations ([/search](https://prepguide.launchyourconcept.com/search))
 - **Topic-Wise Tabbed Exam Studio:** Educators paste bulk papers with `Topic:` / `Section:` headers or assign manual per-question topics — automatically creating clean multi-section exam tabs
+- **Connect Any AI App (`OAuth 2.1 Remote MCP`):** Link **Gemini**, **ChatGPT**, **Claude**, **Perplexity**, **Cursor**, or **VS Code** at **[/connect-ai](https://prepguide.launchyourconcept.com/connect-ai)** (`/api/mcp` · [`/.well-known/agent-manifest.json`](https://prepguide.launchyourconcept.com/.well-known/agent-manifest.json)) so students can build private offline/pending tests, educators can peer-review, and admins can publish directly into this repository's CDN
 
 ---
 
@@ -190,11 +191,12 @@
 
 ```mermaid
 flowchart LR
-    Creator["Teachers, Students & 4x/Day AI Pipeline"] --> GitHub["GitHub Public Repo: EduTest-data"]
+    Creator["Teachers, Students, Connected AIs (MCP) & 4x/Day Pipeline"] --> API["Express API + OAuth 2.1 Remote MCP (/api/mcp)"]
+    API -->|Role-Gated Drafts / Pending / Live| GitHub["GitHub Public Repo: EduTest-data"]
     GitHub -->|Auto-Deploy| CDN["Cloudflare Pages Global CDN"]
     GitHub -->|Metadata & Slugs| Mongo["MongoDB Atlas + Express API"]
-    Mongo --> Search["61,900+ Question Search Index (/api/search)"]
-    Mongo --> SEO["Crawler SSR (/api/seo/render) + Dynamic Sitemap XML"]
+    Mongo --> Search["81,500+ Question Search Index (/api/search)"]
+    Mongo --> SEO["Crawler SSR (/api/seo/render) + Dynamic Sitemap XML + llms.txt"]
     CDN --> App["PrepGuide Lite App & Guide My Prep Portal"]
     Search --> App
 ```
@@ -206,6 +208,7 @@ flowchart LR
 | Document | Contents |
 |---|---|
 | **[CATALOG.md](./CATALOG.md)** | **Full SEO-Indexable Catalog** of all **1,729+ Tests** &amp; **67,264+ Questions** with direct practice, preview &amp; CDN JSON links |
+| **[docs/ai-connector-mcp.md](./docs/ai-connector-mcp.md)** | **AI Connector &amp; OAuth 2.1 Remote MCP Server** (`/connect-ai`, `/api/mcp`, `/.well-known/*`, role-gated test creation) |
 | **[docs/PREPGUIDE_SYSTEM_DESIGN.md](./docs/PREPGUIDE_SYSTEM_DESIGN.md)** | Complete System Design, App Walkthrough, Search Index, Crawler SSR, OG Cards &amp; Guide My Prep Architecture |
 | **[docs/architecture.md](./docs/architecture.md)** | Hybrid MongoDB + GitHub + Cloudflare CDN + Offline IndexedDB Architecture |
 | **[docs/github-cdn.md](./docs/github-cdn.md)** | Static JSON Publishing Schema &amp; Cloudflare CDN Delivery Reference |
@@ -228,6 +231,7 @@ EduTest-data/
 │   └── *.png                        # Brand logos & 1200x630 banners
 ├── docs/
 │   ├── PREPGUIDE_SYSTEM_DESIGN.md   # Deep architecture & product design documentation
+│   ├── ai-connector-mcp.md          # Remote MCP Server, OAuth 2.1 & AI Agent Integration
 │   ├── architecture.md
 │   ├── github-cdn.md
 │   └── classes-and-exams-reference.md

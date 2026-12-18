@@ -203,9 +203,18 @@ LaTeX math is rendered client-side using **KaTeX** (lazy-loaded).
 | POST /api/attempts/submit | Auth required |
 | POST /api/github/publish | Any logged-in user |
 | DELETE /api/github/delete | Own content or Admin |
+| GET /.well-known/*, /llms*.txt | Public AI/OAuth Discovery |
+| POST /api/mcp, /api/ai-actions/* | OAuth 2.1 + PKCE Bearer (role-scoped, rate-limited) |
+| POST /api/ai-bridge/import, /submit/* | Logged-in creator (rate-limited, SSRF-guarded) |
 | /admin/* routes | Admin/Superadmin only |
 | /dashboard, /workspace | Any logged-in user |
 | /take/:testId | Any logged-in user |
+
+---
+
+## AI Connector & Remote MCP Server Integration
+
+PrepGuide Lite provides an **OAuth 2.1 + PKCE Remote MCP Server** (`https://prepguide.launchyourconcept.com/api/mcp`) and **1-Click AI Connector Hub** (`/connect-ai`) supporting Gemini, ChatGPT, Claude, Perplexity, Cursor, and VS Code. Students can create private offline drafts or submit tests to Community Pending Review; Teachers can peer-review pending tests; Admins can publish approved or newly generated tests directly into `EduTest-data` and Cloudflare Pages CDN. Full details: [`docs/ai-connector-mcp.md`](./ai-connector-mcp.md).
 
 ---
 
