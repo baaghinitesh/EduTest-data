@@ -1,6 +1,6 @@
 # PrepGuide Lite — Master SEO Test & Curriculum Catalog
 
-> **1,745 Open Mock Tests**, **67,854+ MCQ/MSQ Questions**, and **189 Study Notes, Formulas & Guides** indexed across **84 school classes & competitive exam categories**.
+> **1,748 Open Mock Tests**, **67,954+ MCQ/MSQ Questions**, and **193 Study Notes, Formulas & Guides** indexed across **84 school classes & competitive exam categories**.
 > Live App: [prepguide.launchyourconcept.com](https://prepguide.launchyourconcept.com) · Open Archive: [baaghinitesh.github.io/EduTest-data](https://baaghinitesh.github.io/EduTest-data/) · Coaching Center: [guidemyprep.com](https://guidemyprep.com) · Built by [Launch Your Concept](https://www.launchyourconcept.com)
 
 ## Quick Category Index
@@ -20,7 +20,7 @@
 | [`cbse-class-6`](#cbse-class-6) | 25 | 0 | [https://prepguide.launchyourconcept.com/class/6/CBSE](https://prepguide.launchyourconcept.com/class/6/CBSE) |
 | [`cbse-class-7`](#cbse-class-7) | 13 | 0 | [https://prepguide.launchyourconcept.com/class/7/CBSE](https://prepguide.launchyourconcept.com/class/7/CBSE) |
 | [`cbse-class-8`](#cbse-class-8) | 37 | 21 | [https://prepguide.launchyourconcept.com/class/8/CBSE](https://prepguide.launchyourconcept.com/class/8/CBSE) |
-| [`cbse-class-9`](#cbse-class-9) | 40 | 23 | [https://prepguide.launchyourconcept.com/class/9/CBSE](https://prepguide.launchyourconcept.com/class/9/CBSE) |
+| [`cbse-class-9`](#cbse-class-9) | 40 | 24 | [https://prepguide.launchyourconcept.com/class/9/CBSE](https://prepguide.launchyourconcept.com/class/9/CBSE) |
 | [`cds`](#cds) | 18 | 0 | [https://prepguide.launchyourconcept.com/exam/cds](https://prepguide.launchyourconcept.com/exam/cds) |
 | [`class-10-icse-math`](#class-10-icse-math) | 14 | 0 | [https://prepguide.launchyourconcept.com/class/10/ICSE](https://prepguide.launchyourconcept.com/class/10/ICSE) |
 | [`class-8-icse`](#class-8-icse) | 6 | 0 | [https://prepguide.launchyourconcept.com/class/8/ICSE](https://prepguide.launchyourconcept.com/class/8/ICSE) |
@@ -41,9 +41,9 @@
 | [`icse-class-4`](#icse-class-4) | 21 | 3 | [https://prepguide.launchyourconcept.com/class/4/ICSE](https://prepguide.launchyourconcept.com/class/4/ICSE) |
 | [`icse-class-5`](#icse-class-5) | 17 | 0 | [https://prepguide.launchyourconcept.com/class/5/ICSE](https://prepguide.launchyourconcept.com/class/5/ICSE) |
 | [`icse-class-6`](#icse-class-6) | 31 | 0 | [https://prepguide.launchyourconcept.com/class/6/ICSE](https://prepguide.launchyourconcept.com/class/6/ICSE) |
-| [`icse-class-7`](#icse-class-7) | 22 | 0 | [https://prepguide.launchyourconcept.com/class/7/ICSE](https://prepguide.launchyourconcept.com/class/7/ICSE) |
-| [`icse-class-8`](#icse-class-8) | 65 | 19 | [https://prepguide.launchyourconcept.com/class/8/ICSE](https://prepguide.launchyourconcept.com/class/8/ICSE) |
-| [`icse-class-9`](#icse-class-9) | 39 | 18 | [https://prepguide.launchyourconcept.com/class/9/ICSE](https://prepguide.launchyourconcept.com/class/9/ICSE) |
+| [`icse-class-7`](#icse-class-7) | 22 | 1 | [https://prepguide.launchyourconcept.com/class/7/ICSE](https://prepguide.launchyourconcept.com/class/7/ICSE) |
+| [`icse-class-8`](#icse-class-8) | 66 | 21 | [https://prepguide.launchyourconcept.com/class/8/ICSE](https://prepguide.launchyourconcept.com/class/8/ICSE) |
+| [`icse-class-9`](#icse-class-9) | 40 | 18 | [https://prepguide.launchyourconcept.com/class/9/ICSE](https://prepguide.launchyourconcept.com/class/9/ICSE) |
 | [`isc-class-11`](#isc-class-11) | 19 | 5 | [https://prepguide.launchyourconcept.com/class/11/ISC](https://prepguide.launchyourconcept.com/class/11/ISC) |
 | [`isc-class-12`](#isc-class-12) | 10 | 0 | [https://prepguide.launchyourconcept.com/class/12/ISC](https://prepguide.launchyourconcept.com/class/12/ISC) |
 | [`jee-advanced`](#jee-advanced) | 20 | 0 | [https://prepguide.launchyourconcept.com/exam/jee-advanced](https://prepguide.launchyourconcept.com/exam/jee-advanced) |
@@ -88,7 +88,7 @@
 | [`up-board-class-9`](#up-board-class-9) | 16 | 0 | [https://prepguide.launchyourconcept.com/class/9/UP%20Board](https://prepguide.launchyourconcept.com/class/9/UP%20Board) |
 | [`upsc-capf`](#upsc-capf) | 19 | 3 | [https://prepguide.launchyourconcept.com/exam/upsc-capf](https://prepguide.launchyourconcept.com/exam/upsc-capf) |
 | [`upsc-cse`](#upsc-cse) | 19 | 0 | [https://prepguide.launchyourconcept.com/exam/upsc-cse](https://prepguide.launchyourconcept.com/exam/upsc-cse) |
-| [`west-bengal-class-10`](#west-bengal-class-10) | 12 | 14 | [https://prepguide.launchyourconcept.com/class/10/West%20Bengal](https://prepguide.launchyourconcept.com/class/10/West%20Bengal) |
+| [`west-bengal-class-10`](#west-bengal-class-10) | 13 | 14 | [https://prepguide.launchyourconcept.com/class/10/West%20Bengal](https://prepguide.launchyourconcept.com/class/10/West%20Bengal) |
 | [`west-bengal-class-8`](#west-bengal-class-8) | 11 | 12 | [https://prepguide.launchyourconcept.com/class/8/West%20Bengal](https://prepguide.launchyourconcept.com/class/8/West%20Bengal) |
 | [`west-bengal-class-9`](#west-bengal-class-9) | 18 | 21 | [https://prepguide.launchyourconcept.com/class/9/West%20Bengal](https://prepguide.launchyourconcept.com/class/9/West%20Bengal) |
 
@@ -557,7 +557,7 @@
 ## cbse-class-9
 
 - **App Hub:** [https://prepguide.launchyourconcept.com/class/9/CBSE](https://prepguide.launchyourconcept.com/class/9/CBSE)
-- **Totals:** 40 tests (1,616 questions), 23 notes/formulas/resources
+- **Totals:** 40 tests (1,616 questions), 24 notes/formulas/resources
 
 | Test Title | Questions | Duration | Practice on App | Archive | Raw CDN JSON |
 |---|---:|---:|---|---|---|
@@ -627,6 +627,7 @@
 | Physics — Gravitation and Work \| Chapter Notes, Formulas & Study Pack | note | [Open Material](https://prepguide.launchyourconcept.com/material/physics-gravitation-and-work-chapter-notes-formula-26cf4595) | [Static View](https://baaghinitesh.github.io/EduTest-data/material/physics-gravitation-and-work-chapter-notes-formula-26cf4595/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/cbse-class-9/notes/physics-gravitation-and-work-chapter-notes-formula-26cf4595.json) |
 | Physics — Motion \| Chapter Notes, Formulas & Study Pack | note | [Open Material](https://prepguide.launchyourconcept.com/material/physics-motion-chapter-notes-formulas-study-pack-ed797d48) | [Static View](https://baaghinitesh.github.io/EduTest-data/material/physics-motion-chapter-notes-formulas-study-pack-ed797d48/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/cbse-class-9/notes/physics-motion-chapter-notes-formulas-study-pack-ed797d48.json) |
 | Physics — Velocity Time Graphs \| Study Resources | link | [Open Material](https://prepguide.launchyourconcept.com/material/physics-velocity-time-graphs-study-resources-a8374767) | [Static View](https://baaghinitesh.github.io/EduTest-data/material/physics-velocity-time-graphs-study-resources-a8374767/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/cbse-class-9/resources/physics-velocity-time-graphs-study-resources-a8374767.json) |
+| Sound — Concept Clearing Guide (Class 9 CBSE) | note | [Open Material](https://prepguide.launchyourconcept.com/material/sound-concept-clearing-guide-class-9-cbse-842cbfff) | [Static View](https://baaghinitesh.github.io/EduTest-data/material/sound-concept-clearing-guide-class-9-cbse-842cbfff/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/cbse-class-9/notes/sound-concept-clearing-guide-class-9-cbse-842cbfff.json) |
 
 ## cds
 
@@ -1203,7 +1204,7 @@
 ## icse-class-7
 
 - **App Hub:** [https://prepguide.launchyourconcept.com/class/7/ICSE](https://prepguide.launchyourconcept.com/class/7/ICSE)
-- **Totals:** 22 tests (765 questions), 0 notes/formulas/resources
+- **Totals:** 22 tests (765 questions), 1 notes/formulas/resources
 
 | Test Title | Questions | Duration | Practice on App | Archive | Raw CDN JSON |
 |---|---:|---:|---|---|---|
@@ -1230,10 +1231,14 @@
 | ICSE CLASS 7 — Social Science \| Life in Temperate Grasslands | 45Q | 68m | [Attempt Test](https://prepguide.launchyourconcept.com/material/icse-class-7-social-science-life-in-temperate-grassland-b061e22d) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/icse-class-7-social-science-life-in-temperate-grassland-b061e22d/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-7/tests/icse-class-7-social-science-life-in-temperate-grassland-b061e22d.json) |
 | ICSE CLASS 7 — Social Science \| Water | 40Q | 60m | [Attempt Test](https://prepguide.launchyourconcept.com/material/icse-class-7-social-science-water-a41903ee) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/icse-class-7-social-science-water-a41903ee/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-7/tests/icse-class-7-social-science-water-a41903ee.json) |
 
+| Study Material / Formula | Type | View on App | Archive | Raw CDN JSON |
+|---|---|---|---|---|
+| Sound — Concept Clearing Guide (Class 7 ICSE) | note | [Open Material](https://prepguide.launchyourconcept.com/material/sound-concept-clearing-guide-class-7-icse-ff1770d4) | [Static View](https://baaghinitesh.github.io/EduTest-data/material/sound-concept-clearing-guide-class-7-icse-ff1770d4/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-7/notes/sound-concept-clearing-guide-class-7-icse-ff1770d4.json) |
+
 ## icse-class-8
 
 - **App Hub:** [https://prepguide.launchyourconcept.com/class/8/ICSE](https://prepguide.launchyourconcept.com/class/8/ICSE)
-- **Totals:** 65 tests (2,398 questions), 19 notes/formulas/resources
+- **Totals:** 66 tests (2,448 questions), 21 notes/formulas/resources
 
 | Test Title | Questions | Duration | Practice on App | Archive | Raw CDN JSON |
 |---|---:|---:|---|---|---|
@@ -1278,6 +1283,7 @@
 | ICSE CLASS 8 — Mathematics \| Probability Basics | 26Q | 39m | [Attempt Test](https://prepguide.launchyourconcept.com/material/icse-class-8-mathematics-probability-basics-1e7e0cb6) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/icse-class-8-mathematics-probability-basics-1e7e0cb6/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-8/tests/icse-class-8-mathematics-probability-basics-1e7e0cb6.json) |
 | ICSE CLASS 8 — Mathematics \| Understanding Quadrilaterals Properties | 25Q | 38m | [Attempt Test](https://prepguide.launchyourconcept.com/material/icse-class-8-mathematics-understanding-quadrilater-b0d04e9b) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/icse-class-8-mathematics-understanding-quadrilater-b0d04e9b/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-8/tests/icse-class-8-mathematics-understanding-quadrilater-b0d04e9b.json) |
 | ICSE CLASS 8 — Mathematics \| Visualising Solid Shapes | 46Q | 69m | [Attempt Test](https://prepguide.launchyourconcept.com/material/icse-class-8-mathematics-visualising-solid-shapes-c2ff12d4) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/icse-class-8-mathematics-visualising-solid-shapes-c2ff12d4/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-8/tests/icse-class-8-mathematics-visualising-solid-shapes-c2ff12d4.json) |
+| ICSE CLASS 8 — Physics \| Artificial Satellites | 50Q | 75m | [Attempt Test](https://prepguide.launchyourconcept.com/material/icse-class-8-physics-artificial-satellites-ce9640f3) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/icse-class-8-physics-artificial-satellites-ce9640f3/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-8/tests/icse-class-8-physics-artificial-satellites-ce9640f3.json) |
 | ICSE CLASS 8 — Physics \| Fluid Pressure Atmospheric | 42Q | 63m | [Attempt Test](https://prepguide.launchyourconcept.com/material/icse-class-8-physics-fluid-pressure-atmospheric-66c533e6) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/icse-class-8-physics-fluid-pressure-atmospheric-66c533e6/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-8/tests/icse-class-8-physics-fluid-pressure-atmospheric-66c533e6.json) |
 | ICSE CLASS 8 — Physics \| Force Types Contact Non-Contact | 19Q | 29m | [Attempt Test](https://prepguide.launchyourconcept.com/material/icse-class-8-physics-force-types-contact-non-contact-824cf477) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/icse-class-8-physics-force-types-contact-non-contact-824cf477/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-8/tests/icse-class-8-physics-force-types-contact-non-contact-824cf477.json) |
 | ICSE CLASS 8 — Physics \| Pressure Thrust Area | 28Q | 42m | [Attempt Test](https://prepguide.launchyourconcept.com/material/icse-class-8-physics-pressure-thrust-area-d304ca82) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/icse-class-8-physics-pressure-thrust-area-d304ca82/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-8/tests/icse-class-8-physics-pressure-thrust-area-d304ca82.json) |
@@ -1324,11 +1330,13 @@
 | ICSE Class 8 Physics — Master Formulas, Laws & Problem-Solving Compendium | note | [Open Material](https://prepguide.launchyourconcept.com/material/icse-class-8-physics-master-formulas-laws-problem--a3fc44e6) | [Static View](https://baaghinitesh.github.io/EduTest-data/material/icse-class-8-physics-master-formulas-laws-problem--a3fc44e6/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-8/notes/icse-class-8-physics-master-formulas-laws-problem--a3fc44e6.json) |
 | Mathematics — Number System Algebra \| Chapter Notes, Formulas & Study Pack | note | [Open Material](https://prepguide.launchyourconcept.com/material/mathematics-number-system-algebra-chapter-notes-fo-91a654ab) | [Static View](https://baaghinitesh.github.io/EduTest-data/material/mathematics-number-system-algebra-chapter-notes-fo-91a654ab/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-8/notes/mathematics-number-system-algebra-chapter-notes-fo-91a654ab.json) |
 | Mathematics — Number System Algebra \| Chapter Notes, Formulas & Study Pack (Part 2) | note | [Open Material](https://prepguide.launchyourconcept.com/material/mathematics-number-system-algebra-chapter-notes-fo-76d3e111) | [Static View](https://baaghinitesh.github.io/EduTest-data/material/mathematics-number-system-algebra-chapter-notes-fo-76d3e111/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-8/notes/mathematics-number-system-algebra-chapter-notes-fo-76d3e111.json) |
+| Physics — Stars and the Solar System \| Chapter Notes, Formulas & Study Pack | note | [Open Material](https://prepguide.launchyourconcept.com/material/physics-stars-and-the-solar-system-chapter-notes-f-633cb275) | [Static View](https://baaghinitesh.github.io/EduTest-data/material/physics-stars-and-the-solar-system-chapter-notes-f-633cb275/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-8/notes/physics-stars-and-the-solar-system-chapter-notes-f-633cb275.json) |
+| Sound — Concept Clearing Guide (Class 8 ICSE) | note | [Open Material](https://prepguide.launchyourconcept.com/material/sound-concept-clearing-guide-class-8-icse-3e2388bf) | [Static View](https://baaghinitesh.github.io/EduTest-data/material/sound-concept-clearing-guide-class-8-icse-3e2388bf/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-8/notes/sound-concept-clearing-guide-class-8-icse-3e2388bf.json) |
 
 ## icse-class-9
 
 - **App Hub:** [https://prepguide.launchyourconcept.com/class/9/ICSE](https://prepguide.launchyourconcept.com/class/9/ICSE)
-- **Totals:** 39 tests (1,502 questions), 18 notes/formulas/resources
+- **Totals:** 40 tests (1,527 questions), 18 notes/formulas/resources
 
 | Test Title | Questions | Duration | Practice on App | Archive | Raw CDN JSON |
 |---|---:|---:|---|---|---|
@@ -1365,6 +1373,7 @@
 | ICSE CLASS 9 — Mathematics \| Triangles Congruence Criteria | 48Q | 72m | [Attempt Test](https://prepguide.launchyourconcept.com/material/icse-class-9-mathematics-triangles-congruence-crit-92640a42) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/icse-class-9-mathematics-triangles-congruence-crit-92640a42/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-9/tests/icse-class-9-mathematics-triangles-congruence-crit-92640a42.json) |
 | ICSE CLASS 9 — Physics \| Applications of Ultrasound | 40Q | 60m | [Attempt Test](https://prepguide.launchyourconcept.com/material/icse-class-9-physics-applications-of-ultrasound-71446122) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/icse-class-9-physics-applications-of-ultrasound-71446122/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-9/tests/icse-class-9-physics-applications-of-ultrasound-71446122.json) |
 | ICSE CLASS 9 — Physics \| Pressure Thrust | 40Q | 60m | [Attempt Test](https://prepguide.launchyourconcept.com/material/icse-class-9-physics-pressure-thrust-3c9dc8ff) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/icse-class-9-physics-pressure-thrust-3c9dc8ff/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-9/tests/icse-class-9-physics-pressure-thrust-3c9dc8ff.json) |
+| ICSE CLASS 9 — Physics \| Range of Hearing | 25Q | 38m | [Attempt Test](https://prepguide.launchyourconcept.com/material/icse-class-9-physics-range-of-hearing-690797e8) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/icse-class-9-physics-range-of-hearing-690797e8/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-9/tests/icse-class-9-physics-range-of-hearing-690797e8.json) |
 | ICSE CLASS 9 — Physics \| Reflection of Sound Echo | 38Q | 57m | [Attempt Test](https://prepguide.launchyourconcept.com/material/icse-class-9-physics-reflection-of-sound-echo-582df1ca) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/icse-class-9-physics-reflection-of-sound-echo-582df1ca/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-9/tests/icse-class-9-physics-reflection-of-sound-echo-582df1ca.json) |
 | ICSE CLASS 9 — Physics \| Uniform Non-Uniform Motion | 40Q | 60m | [Attempt Test](https://prepguide.launchyourconcept.com/material/icse-class-9-physics-uniform-non-uniform-motion-ce79bedc) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/icse-class-9-physics-uniform-non-uniform-motion-ce79bedc/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-9/tests/icse-class-9-physics-uniform-non-uniform-motion-ce79bedc.json) |
 | ICSE CLASS 9 — Physics \| Velocity Time Graphs | 47Q | 70m | [Attempt Test](https://prepguide.launchyourconcept.com/material/icse-class-9-physics-velocity-time-graphs-ca949028) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/icse-class-9-physics-velocity-time-graphs-ca949028/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-9/tests/icse-class-9-physics-velocity-time-graphs-ca949028.json) |
@@ -2634,7 +2643,7 @@
 ## west-bengal-class-10
 
 - **App Hub:** [https://prepguide.launchyourconcept.com/class/10/West%20Bengal](https://prepguide.launchyourconcept.com/class/10/West%20Bengal)
-- **Totals:** 12 tests (400 questions), 14 notes/formulas/resources
+- **Totals:** 13 tests (425 questions), 14 notes/formulas/resources
 
 | Test Title | Questions | Duration | Practice on App | Archive | Raw CDN JSON |
 |---|---:|---:|---|---|---|
@@ -2643,6 +2652,7 @@
 | WEST BENGAL CLASS 10 — Biology \| Reproduction Asexual Sexual Vegetative Propagation | 40Q | 60m | [Attempt Test](https://prepguide.launchyourconcept.com/material/west-bengal-class-10-biology-reproduction-asexual--19f63926) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/west-bengal-class-10-biology-reproduction-asexual--19f63926/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/west-bengal-class-10/tests/west-bengal-class-10-biology-reproduction-asexual--19f63926.json) |
 | WEST BENGAL CLASS 10 — Computer Science \| C Programming Arrays Strings Functions Pointers | 40Q | 60m | [Attempt Test](https://prepguide.launchyourconcept.com/material/west-bengal-class-10-computer-science-c-programmin-92943d09) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/west-bengal-class-10-computer-science-c-programmin-92943d09/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/west-bengal-class-10/tests/west-bengal-class-10-computer-science-c-programmin-92943d09.json) |
 | WEST BENGAL CLASS 10 — Computer Science \| Computer Networks Topologies IP Addressing HTTP DNS | 25Q | 38m | [Attempt Test](https://prepguide.launchyourconcept.com/material/west-bengal-class-10-computer-science-computer-net-2d7569f1) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/west-bengal-class-10-computer-science-computer-net-2d7569f1/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/west-bengal-class-10/tests/west-bengal-class-10-computer-science-computer-net-2d7569f1.json) |
+| WEST BENGAL CLASS 10 — Computer Science \| Cyber Security Threats Encryption Digital Ethics | 25Q | 38m | [Attempt Test](https://prepguide.launchyourconcept.com/material/west-bengal-class-10-computer-science-cyber-securi-e6755ce6) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/west-bengal-class-10-computer-science-cyber-securi-e6755ce6/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/west-bengal-class-10/tests/west-bengal-class-10-computer-science-cyber-securi-e6755ce6.json) |
 | WEST BENGAL CLASS 10 — Computer Science \| HTML Forms Tables CSS Box Model and Layouts | 25Q | 38m | [Attempt Test](https://prepguide.launchyourconcept.com/material/west-bengal-class-10-computer-science-html-forms-t-f367151f) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/west-bengal-class-10-computer-science-html-forms-t-f367151f/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/west-bengal-class-10/tests/west-bengal-class-10-computer-science-html-forms-t-f367151f.json) |
 | WEST BENGAL CLASS 10 — Computer Science \| Logic Gates Combinational Circuits Half Adder Full Adder | 50Q | 75m | [Attempt Test](https://prepguide.launchyourconcept.com/material/west-bengal-class-10-computer-science-logic-gates--f02e5d24) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/west-bengal-class-10-computer-science-logic-gates--f02e5d24/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/west-bengal-class-10/tests/west-bengal-class-10-computer-science-logic-gates--f02e5d24.json) |
 | WEST BENGAL CLASS 10 — Mathematics \| Quadratic Equations in One Variable | 40Q | 60m | [Attempt Test](https://prepguide.launchyourconcept.com/material/west-bengal-class-10-mathematics-quadratic-equatio-5a3163f5) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/west-bengal-class-10-mathematics-quadratic-equatio-5a3163f5/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/west-bengal-class-10/tests/west-bengal-class-10-mathematics-quadratic-equatio-5a3163f5.json) |
