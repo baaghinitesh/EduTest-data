@@ -1,0 +1,2225 @@
+{
+  "id": "62909d36-4d7e-4452-ba3f-48b22767e184",
+  "title": "ICSE CLASS 9 — Computer Science | Conditional Constructs if else switch ternary",
+  "description": "Subject-wise test on Conditional Constructs if else switch ternary (Computer Science) for ICSE CLASS 9. 40Q.",
+  "board": "ICSE",
+  "classSlug": "icse-class-9",
+  "classNumber": 9,
+  "subjects": [
+    "icse9-computer"
+  ],
+  "subject": "icse9-computer",
+  "chapter": "Control Flow and Computing Ethics",
+  "topic": "Conditional Constructs if else switch ternary",
+  "testType": "subject-wise",
+  "duration": 60,
+  "totalMarks": 40,
+  "passingMarks": 16,
+  "totalQuestions": 40,
+  "targetQuestions": 40,
+  "isPublic": true,
+  "isPublished": true,
+  "isAdmin": true,
+  "showCorrectAnswers": true,
+  "randomizeQuestions": false,
+  "unlimitedAttempts": true,
+  "allowedAttempts": 0,
+  "tags": [
+    "computing",
+    "flow",
+    "switch",
+    "control",
+    "conditional",
+    "ethics",
+    "constructs",
+    "else",
+    "icse9-computer",
+    "ternary"
+  ],
+  "instructions": [
+    "Subject: Computer Science",
+    "Total Questions: 40",
+    "Total Marks: 40",
+    "Duration: 60 minutes",
+    "Correct answer: +1 mark",
+    "No negative marking",
+    "Topic: Conditional Constructs if else switch ternary"
+  ],
+  "createdBy": "admin",
+  "createdByName": "PrepGuide Lite Admin",
+  "publishedAt": "2026-12-20T05:33:17.423Z",
+  "questions": [
+    {
+      "id": "q-1797744795931-d7df4",
+      "order": 1,
+      "question": "Which of the following statements correctly describes the purpose of the `break` statement in a `switch` block?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "It skips the current iteration of the enclosing loop.",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "It exits the switch block after executing the matched case.",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "It restarts the switch evaluation from the first case.",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "It converts a `switch` into an `if‑else` chain.",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "`break` terminates the switch execution, preventing fall‑through to subsequent cases.",
+      "hint": "Think about flow after a case matches.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse9-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797744795931-901aa",
+      "order": 2,
+      "question": "What will be the output of the following code?\njava\nint x = 5;\nif (x > 3)\n    System.out.print(\"A\");\nelse if (x > 4)\n    System.out.print(\"B\");\nelse\n    System.out.print(\"C\");",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "B",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "C",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "AB",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "Since `x > 3` is true, \"A\" is printed and the remaining else‑ifs are ignored.",
+      "hint": "Only the first true condition executes.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse9-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797744795931-31e1a",
+      "order": 3,
+      "question": "In Java, which data type **cannot** be used as the expression in a `switch` statement?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "int",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "char",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "String",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "float",
+          "isCorrect": true,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "D"
+      ],
+      "explanation": "`float` and `double` are not permitted; only int, char, byte, short, enum, and String (since Java 7) are allowed.",
+      "hint": "Recall the allowed primitive types and String.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse9-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797744795931-dbf64",
+      "order": 4,
+      "question": "Which of the following best defines *software piracy*?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Using open‑source software without attribution.",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Copying and sharing software without the owner's permission.",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Installing software on a computer that does not meet system requirements.",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Modifying source code to add new features.",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "Software piracy is the unauthorized reproduction or distribution of copyrighted software.",
+      "hint": "Consider illegal copying.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse9-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797744795931-1608a",
+      "order": 5,
+      "question": "What is the output of the following snippet?\njava\nint i = 0;\nwhile (i < 3) {\n    System.out.print(i + \" \");\n    i++;\n    if (i == 2) break;\n}",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "0 1 2",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "0 1",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "1 2",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "0 1 2 3",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "Values printed are 0 and 1; when i becomes 2 the `break` exits the loop.",
+      "hint": "The loop stops when i becomes 2.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse9-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797744795931-37853",
+      "order": 6,
+      "question": "Consider the following code fragment:\njava\nfor (int i = 1; i <= 3; i++) {\n    for (int j = 1; j <= 2; j++) {\n        if (i == j) continue;\n        System.out.print(i + j + \" \");\n    }\n}\nWhat is the printed sequence?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "3 3 5 4 5",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "2 3 4 5 6",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "3 4 5 6 7",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "1 2 3 4 5",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "Pairs (i,j) where i≠j are (1,2),(2,1),(2,3),(3,1),(3,2); their sums are 3 3 5 4 5.",
+      "hint": "Skip iterations where i equals j.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse9-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797744795931-494d1",
+      "order": 7,
+      "question": "Which of the following is a correct conversion of the `for` loop below into an equivalent `while` loop?\njava\nfor (int k = 0; k < 5; k++) {\n    System.out.print(k);\n}",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "int k=0; while(k<5){ System.out.print(k); k++; }",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "int k=0; while(k<=5){ System.out.print(k); }",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "int k=0; do{ System.out.print(k); k++; }while(k<5);",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "int k=0; for(;k<5;){ System.out.print(k); }",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "The `while` version must initialize `k`, test `k<5`, print, then increment `k` inside the loop.",
+      "hint": "Initialize before the loop, test condition, then update at the end.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse9-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797744795931-464a3",
+      "order": 8,
+      "question": "Assertion: A `do‑while` loop executes its body at least once.\nReason: The loop condition is evaluated after the body.\nChoose the correct answer.",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Both true, Reason correct",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Both true, Reason incorrect",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Assertion true, Reason false",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Both false",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "Both the assertion and reason are true, and the reason correctly explains the assertion.",
+      "hint": "Both statements refer to the same property.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse9-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797744795932-db050",
+      "order": 9,
+      "question": "What will be the output of the following code?\njava\nint a = 2;\nswitch (a) {\n    case 1: System.out.print(\"One\");\n    case 2: System.out.print(\"Two\");\n    case 3: System.out.print(\"Three\");\n    default: System.out.print(\"Done\");\n}",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Two",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "TwoThreeDone",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "ThreeDone",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Done",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "Matching case 2 prints \"Two\" and then falls through to case 3 and default, producing \"TwoThreeDone\".",
+      "hint": "No `break` statements are present.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse9-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797744795932-862a0",
+      "order": 10,
+      "question": "Which of the following best describes *plagiarism* in computing?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Using software without a license key.",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Copying code and claiming it as original work.",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Running a program on an unauthorized computer.",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Modifying open‑source code without sharing changes.",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "Plagiarism is presenting someone else’s code or ideas as one’s own without proper attribution.",
+      "hint": "Think about credit for ideas.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse9-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797744795932-0dccc",
+      "order": 11,
+      "question": "Identify the logical error in the following snippet:\njava\nint n = 0;\nwhile (n = 5) {\n    System.out.println(n);\n    n--;\n}",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Missing semicolon after while condition.",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Using `=` instead of `==` in the condition.",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Decrement should be `n++`.",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "`while` cannot be used with integers.",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "The condition uses assignment (`=`) instead of equality (`==`), causing the loop to run indefinitely with n set to 5 each time.",
+      "hint": "Check the condition expression.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse9-computer",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1797744795932-0589b",
+      "order": 12,
+      "question": "What will be printed by the following program?\njava\nint i = 0;\nfor (; i < 3; ) {\n    System.out.print(i + \" \");\n    i += 2;\n}",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "0 1 2",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "0 2",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "1 2 3",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "0 1 2 3",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "i starts at 0, prints 0, becomes 2, prints 2, becomes 4 which fails the condition; output is \"0 2 \".",
+      "hint": "The increment is inside the loop body.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse9-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797744795932-71bd5",
+      "order": 13,
+      "question": "Which statement correctly distinguishes `continue` from `break` inside a loop?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "`continue` ends the loop; `break` skips to next iteration.",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "`continue` skips to next iteration; `break` ends the loop.",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Both behave the same inside a `switch`.",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "`continue` works only in `for` loops, `break` only in `while`.",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "`continue` skips the remaining statements of the current iteration and proceeds to the next test, while `break` exits the loop entirely.",
+      "hint": "Think about what each skips.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse9-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797744795932-d07fa",
+      "order": 14,
+      "question": "A student writes the following code to check a password:\njava\nString pwd = \"abc123\";\nif (pwd == \"abc123\")\n    System.out.println(\"Access granted\");\nelse\n    System.out.println(\"Access denied\");\nWhy might this code fail even when the password is correct?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "The semicolon after `if` makes the condition unconditional.",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "`==` compares references, not the actual string content.",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "The string literal must be declared as `final`.",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "`println` cannot be used inside an `if` block.",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "Using `==` compares object references, not content; `.equals()` should be used for value comparison.",
+      "hint": "String comparison operator.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse9-computer",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1797744795932-a4f23",
+      "order": 15,
+      "question": "Which of the following is a *entry‑controlled* loop?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "`do { … } while(condition);`",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "`while(condition) { … }`",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "`for(;;) { … }` without condition",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "`switch` statement",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "`while` checks its condition before each iteration, making it entry‑controlled.",
+      "hint": "Condition checked before body.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse9-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797744795932-0fbfa",
+      "order": 16,
+      "question": "Trace the output of the following nested loops:\njava\nfor (int i = 1; i <= 2; i++) {\n    for (int j = 1; j <= 2; j++) {\n        if (i * j == 2) continue;\n        System.out.print(i + j);\n    }\n}",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "22",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "24",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "34",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "44",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "Pairs (i,j): (1,1)->2, (1,2)->skip, (2,1)->skip, (2,2)->4; printed values are 2 and 4, so output \"24\".",
+      "hint": "Skip when product equals 2.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse9-computer",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1797744795932-8be5b",
+      "order": 17,
+      "question": "Which ethical principle encourages sharing source code under a license that allows modification and redistribution?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Proprietary software model",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Open source principle",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Software piracy",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Digital rights management",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "Open source licensing promotes collaborative development while respecting authors' rights.",
+      "hint": "Open collaboration model.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse9-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797744795932-96128",
+      "order": 18,
+      "question": "Convert the following `while` loop into a `do‑while` loop without changing its behavior:\njava\nint count = 0;\nwhile (count < 5) {\n    System.out.print(count);\n    count++;\n}",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "int count=0; do{ System.out.print(count); count++; } while(count<5);",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "int count=0; do{ System.out.print(count); } while(count<5);",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "int count=0; while(count<=5){ System.out.print(count); count++; }",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "int count=0; for(;count<5;){ System.out.print(count); count++; }",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "The `do‑while` must execute the body first, then test `count < 5`.",
+      "hint": "Initialize before the loop, test after body.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse9-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797744795932-1b400",
+      "order": 19,
+      "question": "What is the main difference between *Intellectual Property Rights* (IPR) and *Open Source* licensing?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "IPR prohibits any copying; open source allows unrestricted copying.",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "IPR provides exclusive control; open source grants permission to modify under conditions.",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Both are the same; they just use different terminology.",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Open source eliminates all legal rights.",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "IPR grants exclusive rights to the creator, whereas open‑source licenses voluntarily allow others to use, modify, and distribute the work under defined terms.",
+      "hint": "Consider permission to modify.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse9-computer",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1797744795932-32e22",
+      "order": 20,
+      "question": "Which of the following statements about the ternary operator is true?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "It can replace any `switch` statement.",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "It requires three operands: condition, true‑case, false‑case.",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "It is only valid inside `for` loops.",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "It always returns a boolean value.",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "The ternary operator evaluates a condition and returns one of two expressions based on its truth value.",
+      "hint": "Syntax: condition ? expr1 : expr2",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse9-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797744795932-147b1",
+      "order": 21,
+      "question": "What is the result of evaluating the expression: `int res = (15 > 20) ? 100 : (8 == 8) ? 200 : 300;`?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "100",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "200",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "300",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Compilation Error",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "Since `15 > 20` is false, execution branches to the second ternary expression `(8 == 8) ? 200 : 300`. Because `8 == 8` is true, `res` is assigned 200.",
+      "hint": "Evaluate the condition from left to right using nested ternary logic.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse9-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797744795932-9dd54",
+      "order": 22,
+      "question": "What will be printed when the following snippet executes?\njava\nint p = 12;\nif (p % 2 == 0);\n{\n    p += 5;\n}\nSystem.out.print(p);",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "12",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "17",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Compilation Error: unexpected semicolon",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "7",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "The semicolon right after the `if` condition terminates the conditional check, making the subsequent block `{ p += 5; }` execute unconditionally. Thus, `p` becomes 12 + 5 = 17.",
+      "hint": "Observe the punctuation immediately after the if condition.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse9-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797744795932-4ea3a",
+      "order": 23,
+      "question": "Which of the following forms of intellectual property protection safeguards a company's recognizable sign, design, or brand expression from being used by competitors?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Patent",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Copyright",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Trademark",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Trade Secret",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "C"
+      ],
+      "explanation": "A trademark protects signs, logos, names, and symbols that distinguish goods or services of one enterprise from those of others.",
+      "hint": "Think about brand logos, names, and slogans.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse9-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797744795932-3ae74",
+      "order": 24,
+      "question": "What is the output of the following Java code?\njava\nchar code = 'B';\nswitch (code) {\n    case 'A': System.out.print(\"Apple \");\n    case 'B': System.out.print(\"Ball \");\n    case 'C': System.out.print(\"Cat \");\n    default: System.out.print(\"Dog\");\n}",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Ball",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Ball Cat",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Ball Cat Dog",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Apple Ball Cat Dog",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "C"
+      ],
+      "explanation": "Matching starts at `case 'B'`, printing 'Ball '. Because there are no `break` statements, execution falls through `case 'C'` and `default`, outputting 'Ball Cat Dog'.",
+      "hint": "Check if there are any break statements after matching cases.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse9-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797744795932-4f6f9",
+      "order": 25,
+      "question": "What is the value of `y` after executing the given statement?\njava\nint x = 7;\nint y = (x++ > 7) ? (x * 2) : (++x * 3);",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "24",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "27",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "16",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "21",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "`x++ > 7` evaluates `7 > 7` which is false, and `x` becomes 8. The false branch `(++x * 3)` runs: `++x` increments `x` to 9, so `9 * 3 = 27`.",
+      "hint": "Track post-increment in the boolean test and pre-increment in the selected branch.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse9-computer",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1797744795932-326fc",
+      "order": 26,
+      "question": "Which of the following legal provisions grants an inventor exclusive legal rights to exclude others from commercially making, using, or selling a novel technical invention for a limited period?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Copyright",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Patent",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Digital Watermark",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "End-User License Agreement",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "A patent is an exclusive legal right granted for a novel, non-obvious, and industrially applicable invention.",
+      "hint": "This applies to technical processes, machinery, and physical inventions.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse9-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797744795932-05d18",
+      "order": 27,
+      "question": "What is the output of the following nested construct?\njava\nint a = 10, b = 20;\nif (a > 5) {\n    if (b < 15)\n        System.out.print(\"X \");\n    else\n        System.out.print(\"Y \");\n} else {\n    System.out.print(\"Z \");\n}",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "X",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Y",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Z",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Y Z",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "`a > 5` is true (10 > 5), so the inner `if` is reached. Since `b < 15` (20 < 15) is false, the inner `else` branch executes, printing 'Y '.",
+      "hint": "Check the outer condition first, then evaluate the inner branch.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse9-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797744795932-ed054",
+      "order": 28,
+      "question": "Assertion (A): In a Java `switch` construct, the `default` label must always appear as the last block.\nReason (R): The `default` block executes whenever no constant `case` matches the switch expression.",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Both A and R are true, and R is the correct explanation of A.",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Both A and R are true, but R is not the correct explanation of A.",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "A is true, but R is false.",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "A is false, but R is true.",
+          "isCorrect": true,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "D"
+      ],
+      "explanation": "The `default` label can technically appear anywhere within the `switch` block (at the beginning, middle, or end), making Assertion (A) false. Reason (R) correctly describes its purpose.",
+      "hint": "Is the position of the default block strictly enforced by the Java compiler?",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse9-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797744795932-5b04c",
+      "order": 29,
+      "question": "What is the output of the following code snippet?\njava\nint k = 2;\nswitch (k * 2 + 1) {\n    case 3: System.out.print(\"Three \"); break;\n    case 5: System.out.print(\"Five \");\n    case 7: System.out.print(\"Seven \"); break;\n    default: System.out.print(\"Other \");\n}",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Five",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Five Seven",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Three Five",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Five Seven Other",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "`k * 2 + 1` evaluates to 5. `case 5` matches and prints 'Five '. Without a break, it falls through to `case 7`, prints 'Seven ', and terminates.",
+      "hint": "Evaluate the switch expression `2 * 2 + 1` and trace until a break is encountered.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse9-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797744795932-69e6e",
+      "order": 30,
+      "question": "Which of the following is an example of cyberbullying?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Copying software without buying a valid license key",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Repeatedly posting defamatory remarks and threats against a classmate on social media",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Publishing source code under the GNU General Public License",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Submitting a research paper without citing the primary author",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "Cyberbullying involves using digital communication tools to repeatedly harass, threaten, demean, or intimidate another individual.",
+      "hint": "Identify the behavior that intentionally harasses or intimidates an individual online.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse9-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797744795932-663a6",
+      "order": 31,
+      "question": "Consider the following code:\njava\nint m = 4;\nint n = switch(m) {\n    case 4 -> 40;\n    default -> 0;\n};\n\nIn standard classic ICSE Class 9 Java (pre-Java 14/17 switch expressions), why does the following classic switch snippet fail to compile?\njava\nint val = 2;\nswitch (val) {\n    case 1 + 1: System.out.print(\"A\"); break;\n    case 2: System.out.print(\"B\"); break;\n}",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Expressions like `1 + 1` are not permitted in case labels.",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Duplicate case label value `2` causes a compilation error.",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "The switch block lacks a mandatory `default` label.",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "The variable `val` must be declared as `final`.",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "In Java, `1 + 1` is evaluated at compile time to constant `2`. Since `case 2` already exists, it causes a compilation error due to duplicate case labels.",
+      "hint": "Compare the values of the two case labels.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse9-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797744795932-58eff",
+      "order": 32,
+      "question": "What is the output of the following Java program?\njava\nint x = 0;\nboolean flag = false;\nif (flag = true)\n    x = 10;\nelse\n    x = 20;\nSystem.out.print(x);",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "20",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "10",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "0",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Compilation Error: Type mismatch in if condition",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "`flag = true` is an assignment expression that evaluates to `true`, causing the `if` branch to execute and assign `x = 10`.",
+      "hint": "Look closely at whether an assignment operator or an equality operator is used.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse9-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797744795932-bea7d",
+      "order": 33,
+      "question": "What will be printed by the following code snippet?\njava\nint num = 15;\nString type = (num % 3 == 0) ? (num % 5 == 0 ? \"Both\" : \"Three\") : \"None\";\nSystem.out.print(type);",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Both",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Three",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "None",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Compilation Error",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "`15 % 3 == 0` is true, so the inner ternary `(15 % 5 == 0 ? \"Both\" : \"Three\")` is evaluated. Since `15 % 5 == 0` is also true, the output is 'Both'.",
+      "hint": "Test divisibility for 3 and then for 5.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse9-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1797744795932-e684e",
+      "order": 34,
+      "question": "Assertion (A): The ternary operator `?:` can always replace any arbitrary `if-else` construct in Java.\nReason (R): The ternary operator is an expression that yields a value, whereas `if-else` is a control statement that can execute arbitrary code blocks.",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Both A and R are true, and R is the correct explanation of A.",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Both A and R are true, but R is not the correct explanation of A.",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "A is true, but R is false.",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "A is false, but R is true.",
+          "isCorrect": true,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "D"
+      ],
+      "explanation": "A ternary operator must evaluate to an expression that returns a value; it cannot enclose arbitrary statements or multiple block instructions without values, making (A) false and (R) true.",
+      "hint": "Can a ternary operator contain multiple variable declarations or complex loop statements?",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse9-computer",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1797744795932-b9cfc",
+      "order": 35,
+      "question": "A developer writes software and distributes it free of cost in executable form, but strictly keeps the source code hidden and prohibits modifying it. What classification does this software fall under?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Open Source Software (OSS)",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Freeware",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Shareware",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Public Domain Software",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "Freeware is distributed free of monetary charge for use, but its source code remains hidden/proprietary and users cannot modify or reverse-engineer it.",
+      "hint": "It is free to use, but closed source and proprietary.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse9-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797744795932-3fed3",
+      "order": 36,
+      "question": "What is the output of the following nested conditional code?\njava\nint score = 75;\nchar grade;\nif (score >= 90)\n    grade = 'A';\nelse if (score >= 70)\n    if (score >= 80)\n        grade = 'B';\n    else\n        grade = 'C';\nelse\n    grade = 'D';\nSystem.out.print(grade);",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "B",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "C",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "D",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "A",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "Since `score >= 90` is false, it enters the first `else if` (75 >= 70 is true). Then `score >= 80` is false (75 < 80), so the inner else executes, setting `grade = 'C'`.",
+      "hint": "75 is not >= 90, but >= 70. Now test if 75 >= 80.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse9-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797744795932-57c20",
+      "order": 37,
+      "question": "What is the output of the following code snippet?\njava\nint a = 1, b = 2;\nswitch (a) {\n    default:\n        System.out.print(\"Def \");\n    case 2:\n        System.out.print(\"Two \");\n        break;\n    case 3:\n        System.out.print(\"Three \");\n        break;\n}",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Def",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Def Two",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Two",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Def Two Three",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "Since `a = 1` matches neither 2 nor 3, control jumps to `default`, printing 'Def '. Because there is no `break` under `default`, execution falls through into `case 2`, printing 'Two ' before hitting `break`.",
+      "hint": "The default block is at the top and lacks a break statement.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse9-computer",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1797744795932-dce58",
+      "order": 38,
+      "question": "An employee copies a proprietary database module from their workplace and uploads it onto a public cloud server without authorization. Under computing ethics and law, this action directly violates which of the following?",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Net Neutrality guidelines",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Intellectual Property Rights and Confidentiality",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Open Source Copyleft requirements",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Fair Use Doctrine",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "Unauthorized exfiltration of proprietary company assets violates trade secrets, confidentiality agreements, and copyright protections.",
+      "hint": "This involves confidential business assets and intellectual property.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse9-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1797744795932-628bd",
+      "order": 39,
+      "question": "What will be printed when the following program is executed?\njava\nint a = 5, b = 10;\nboolean status = (a > 3) || (++b > 10);\nSystem.out.print(b);",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "11",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "10",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "true",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Compilation Error",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "The logical OR (`||`) operator short-circuits. Because `a > 3` (5 > 3) is true, the right-hand operand `(++b > 10)` is never evaluated, leaving `b` unchanged at 10.",
+      "hint": "Recall the short-circuit behavior of the logical OR operator.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse9-computer",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1797744795932-5bb02",
+      "order": 40,
+      "question": "What is the output of the following Java snippet?\njava\nint val = 65;\nswitch (val) {\n    case 'A':\n        System.out.print(\"Char Match \");\n        break;\n    case 65:\n        System.out.print(\"Int Match \");\n        break;\n}",
+      "type": "mcq",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Char Match",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Int Match",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Char Match Int Match",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Compilation Error: Duplicate case label",
+          "isCorrect": true,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "D"
+      ],
+      "explanation": "The character constant `'A'` has an integer ASCII/Unicode value of 65. Thus, `case 'A':` and `case 65:` have identical values, resulting in a duplicate case label compile-time error.",
+      "hint": "What is the ASCII/Unicode value of the character literal 'A'?",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse9-computer",
+      "difficulty": "hard",
+      "hasError": false
+    }
+  ],
+  "chapters": [
+    "Control Flow and Computing Ethics"
+  ],
+  "topics": [
+    "Conditional Constructs if else switch ternary"
+  ],
+  "publishedBy": "69edeed60cbdb69536343b6b",
+  "publishedByName": "PrepGuide Officials",
+  "authorRole": "superadmin",
+  "isAnonymous": false,
+  "githubPath": "data/admin/icse-class-9/tests/icse-class-9-computer-science-conditional-construc-62909d36.json",
+  "cdnUrl": "https://prepguidedata.launchyourconcept.com/data/admin/icse-class-9/tests/icse-class-9-computer-science-conditional-construc-62909d36.json"
+}
