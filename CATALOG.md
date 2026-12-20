@@ -1,6 +1,6 @@
 # PrepGuide Lite — Master SEO Test & Curriculum Catalog
 
-> **1,760 Open Mock Tests**, **68,409+ MCQ/MSQ Questions**, and **199 Study Notes, Formulas & Guides** indexed across **84 school classes & competitive exam categories**.
+> **1,763 Open Mock Tests**, **68,539+ MCQ/MSQ Questions**, and **199 Study Notes, Formulas & Guides** indexed across **84 school classes & competitive exam categories**.
 > Live App: [prepguide.launchyourconcept.com](https://prepguide.launchyourconcept.com) · Open Archive: [baaghinitesh.github.io/EduTest-data](https://baaghinitesh.github.io/EduTest-data/) · Coaching Center: [guidemyprep.com](https://guidemyprep.com) · Built by [Launch Your Concept](https://www.launchyourconcept.com)
 
 ## Quick Category Index
@@ -20,7 +20,7 @@
 | [`cbse-class-6`](#cbse-class-6) | 25 | 0 | [https://prepguide.launchyourconcept.com/class/6/CBSE](https://prepguide.launchyourconcept.com/class/6/CBSE) |
 | [`cbse-class-7`](#cbse-class-7) | 13 | 0 | [https://prepguide.launchyourconcept.com/class/7/CBSE](https://prepguide.launchyourconcept.com/class/7/CBSE) |
 | [`cbse-class-8`](#cbse-class-8) | 38 | 21 | [https://prepguide.launchyourconcept.com/class/8/CBSE](https://prepguide.launchyourconcept.com/class/8/CBSE) |
-| [`cbse-class-9`](#cbse-class-9) | 42 | 26 | [https://prepguide.launchyourconcept.com/class/9/CBSE](https://prepguide.launchyourconcept.com/class/9/CBSE) |
+| [`cbse-class-9`](#cbse-class-9) | 43 | 26 | [https://prepguide.launchyourconcept.com/class/9/CBSE](https://prepguide.launchyourconcept.com/class/9/CBSE) |
 | [`cds`](#cds) | 18 | 0 | [https://prepguide.launchyourconcept.com/exam/cds](https://prepguide.launchyourconcept.com/exam/cds) |
 | [`class-10-icse-math`](#class-10-icse-math) | 14 | 0 | [https://prepguide.launchyourconcept.com/class/10/ICSE](https://prepguide.launchyourconcept.com/class/10/ICSE) |
 | [`class-8-icse`](#class-8-icse) | 6 | 0 | [https://prepguide.launchyourconcept.com/class/8/ICSE](https://prepguide.launchyourconcept.com/class/8/ICSE) |
@@ -88,8 +88,8 @@
 | [`up-board-class-9`](#up-board-class-9) | 16 | 0 | [https://prepguide.launchyourconcept.com/class/9/UP%20Board](https://prepguide.launchyourconcept.com/class/9/UP%20Board) |
 | [`upsc-capf`](#upsc-capf) | 19 | 3 | [https://prepguide.launchyourconcept.com/exam/upsc-capf](https://prepguide.launchyourconcept.com/exam/upsc-capf) |
 | [`upsc-cse`](#upsc-cse) | 19 | 0 | [https://prepguide.launchyourconcept.com/exam/upsc-cse](https://prepguide.launchyourconcept.com/exam/upsc-cse) |
-| [`west-bengal-class-10`](#west-bengal-class-10) | 15 | 16 | [https://prepguide.launchyourconcept.com/class/10/West%20Bengal](https://prepguide.launchyourconcept.com/class/10/West%20Bengal) |
-| [`west-bengal-class-8`](#west-bengal-class-8) | 12 | 12 | [https://prepguide.launchyourconcept.com/class/8/West%20Bengal](https://prepguide.launchyourconcept.com/class/8/West%20Bengal) |
+| [`west-bengal-class-10`](#west-bengal-class-10) | 16 | 16 | [https://prepguide.launchyourconcept.com/class/10/West%20Bengal](https://prepguide.launchyourconcept.com/class/10/West%20Bengal) |
+| [`west-bengal-class-8`](#west-bengal-class-8) | 13 | 12 | [https://prepguide.launchyourconcept.com/class/8/West%20Bengal](https://prepguide.launchyourconcept.com/class/8/West%20Bengal) |
 | [`west-bengal-class-9`](#west-bengal-class-9) | 19 | 22 | [https://prepguide.launchyourconcept.com/class/9/West%20Bengal](https://prepguide.launchyourconcept.com/class/9/West%20Bengal) |
 
 ## cat
@@ -559,7 +559,7 @@
 ## cbse-class-9
 
 - **App Hub:** [https://prepguide.launchyourconcept.com/class/9/CBSE](https://prepguide.launchyourconcept.com/class/9/CBSE)
-- **Totals:** 42 tests (1,706 questions), 26 notes/formulas/resources
+- **Totals:** 43 tests (1,756 questions), 26 notes/formulas/resources
 
 | Test Title | Questions | Duration | Practice on App | Archive | Raw CDN JSON |
 |---|---:|---:|---|---|---|
@@ -586,6 +586,7 @@
 | CBSE CLASS 9 — Hindi \| Kshitij Gadya Do Bailon ki Katha | 48Q | 72m | [Attempt Test](https://prepguide.launchyourconcept.com/material/cbse-class-9-hindi-kshitij-gadya-do-bailon-ki-kath-ee0e6b9e) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/cbse-class-9-hindi-kshitij-gadya-do-bailon-ki-kath-ee0e6b9e/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/cbse-class-9/tests/cbse-class-9-hindi-kshitij-gadya-do-bailon-ki-kath-ee0e6b9e.json) |
 | CBSE CLASS 9 — Hindi \| Vismayadi Bodhak | 25Q | 38m | [Attempt Test](https://prepguide.launchyourconcept.com/material/cbse-class-9-hindi-vismayadi-bodhak-d8550aaf) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/cbse-class-9-hindi-vismayadi-bodhak-d8550aaf/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/cbse-class-9/tests/cbse-class-9-hindi-vismayadi-bodhak-d8550aaf.json) |
 | CBSE CLASS 9 — Mathematics \| Algebraic Identities | 50Q | 75m | [Attempt Test](https://prepguide.launchyourconcept.com/material/cbse-class-9-mathematics-algebraic-identities-63657e84) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/cbse-class-9-mathematics-algebraic-identities-63657e84/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/cbse-class-9/tests/cbse-class-9-mathematics-algebraic-identities-63657e84.json) |
+| CBSE CLASS 9 — Mathematics \| Constructions Bisectors Triangles | 50Q | 75m | [Attempt Test](https://prepguide.launchyourconcept.com/material/cbse-class-9-mathematics-constructions-bisectors-t-de628f25) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/cbse-class-9-mathematics-constructions-bisectors-t-de628f25/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/cbse-class-9/tests/cbse-class-9-mathematics-constructions-bisectors-t-de628f25.json) |
 | CBSE CLASS 9 — Mathematics \| Lines Angles Parallel Transversal | 43Q | 64m | [Attempt Test](https://prepguide.launchyourconcept.com/material/cbse-class-9-mathematics-lines-angles-parallel-transver-22f18927) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/cbse-class-9-mathematics-lines-angles-parallel-transver-22f18927/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/cbse-class-9/tests/cbse-class-9-mathematics-lines-angles-parallel-transver-22f18927.json) |
 | CBSE CLASS 9 — Mathematics \| Polynomials Degree Zeroes | 40Q | 60m | [Attempt Test](https://prepguide.launchyourconcept.com/material/cbse-class-9-mathematics-polynomials-degree-zeroes-6cb58b60) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/cbse-class-9-mathematics-polynomials-degree-zeroes-6cb58b60/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/cbse-class-9/tests/cbse-class-9-mathematics-polynomials-degree-zeroes-6cb58b60.json) |
 | CBSE CLASS 9 — Mathematics \| Statistics Mean Median Mode | 40Q | 60m | [Attempt Test](https://prepguide.launchyourconcept.com/material/cbse-class-9-mathematics-statistics-mean-median-mo-931cde4c) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/cbse-class-9-mathematics-statistics-mean-median-mo-931cde4c/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/cbse-class-9/tests/cbse-class-9-mathematics-statistics-mean-median-mo-931cde4c.json) |
@@ -2654,7 +2655,7 @@
 ## west-bengal-class-10
 
 - **App Hub:** [https://prepguide.launchyourconcept.com/class/10/West%20Bengal](https://prepguide.launchyourconcept.com/class/10/West%20Bengal)
-- **Totals:** 15 tests (490 questions), 16 notes/formulas/resources
+- **Totals:** 16 tests (530 questions), 16 notes/formulas/resources
 
 | Test Title | Questions | Duration | Practice on App | Archive | Raw CDN JSON |
 |---|---:|---:|---|---|---|
@@ -2664,6 +2665,7 @@
 | WEST BENGAL CLASS 10 — Chemistry \| Ionic and Covalent Chemical Bonding | 40Q | 60m | [Attempt Test](https://prepguide.launchyourconcept.com/material/west-bengal-class-10-chemistry-ionic-and-covalent--694ebd2b) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/west-bengal-class-10-chemistry-ionic-and-covalent--694ebd2b/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/west-bengal-class-10/tests/west-bengal-class-10-chemistry-ionic-and-covalent--694ebd2b.json) |
 | WEST BENGAL CLASS 10 — Computer Science \| C Programming Arrays Strings Functions Pointers | 40Q | 60m | [Attempt Test](https://prepguide.launchyourconcept.com/material/west-bengal-class-10-computer-science-c-programmin-92943d09) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/west-bengal-class-10-computer-science-c-programmin-92943d09/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/west-bengal-class-10/tests/west-bengal-class-10-computer-science-c-programmin-92943d09.json) |
 | WEST BENGAL CLASS 10 — Computer Science \| Computer Networks Topologies IP Addressing HTTP DNS | 25Q | 38m | [Attempt Test](https://prepguide.launchyourconcept.com/material/west-bengal-class-10-computer-science-computer-net-2d7569f1) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/west-bengal-class-10-computer-science-computer-net-2d7569f1/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/west-bengal-class-10/tests/west-bengal-class-10-computer-science-computer-net-2d7569f1.json) |
+| WEST BENGAL CLASS 10 — Computer Science \| Computer Networks Topologies IP Addressing HTTP DNS | 40Q | 60m | [Attempt Test](https://prepguide.launchyourconcept.com/material/west-bengal-class-10-computer-science-computer-net-f4dd4101) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/west-bengal-class-10-computer-science-computer-net-f4dd4101/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/west-bengal-class-10/tests/west-bengal-class-10-computer-science-computer-net-f4dd4101.json) |
 | WEST BENGAL CLASS 10 — Computer Science \| Cyber Security Threats Encryption Digital Ethics | 25Q | 38m | [Attempt Test](https://prepguide.launchyourconcept.com/material/west-bengal-class-10-computer-science-cyber-securi-e6755ce6) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/west-bengal-class-10-computer-science-cyber-securi-e6755ce6/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/west-bengal-class-10/tests/west-bengal-class-10-computer-science-cyber-securi-e6755ce6.json) |
 | WEST BENGAL CLASS 10 — Computer Science \| HTML Forms Tables CSS Box Model and Layouts | 25Q | 38m | [Attempt Test](https://prepguide.launchyourconcept.com/material/west-bengal-class-10-computer-science-html-forms-t-f367151f) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/west-bengal-class-10-computer-science-html-forms-t-f367151f/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/west-bengal-class-10/tests/west-bengal-class-10-computer-science-html-forms-t-f367151f.json) |
 | WEST BENGAL CLASS 10 — Computer Science \| Logic Gates Combinational Circuits Half Adder Full Adder | 50Q | 75m | [Attempt Test](https://prepguide.launchyourconcept.com/material/west-bengal-class-10-computer-science-logic-gates--f02e5d24) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/west-bengal-class-10-computer-science-logic-gates--f02e5d24/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/west-bengal-class-10/tests/west-bengal-class-10-computer-science-logic-gates--f02e5d24.json) |
@@ -2696,7 +2698,7 @@
 ## west-bengal-class-8
 
 - **App Hub:** [https://prepguide.launchyourconcept.com/class/8/West%20Bengal](https://prepguide.launchyourconcept.com/class/8/West%20Bengal)
-- **Totals:** 12 tests (510 questions), 12 notes/formulas/resources
+- **Totals:** 13 tests (550 questions), 12 notes/formulas/resources
 
 | Test Title | Questions | Duration | Practice on App | Archive | Raw CDN JSON |
 |---|---:|---:|---|---|---|
@@ -2710,6 +2712,7 @@
 | WEST BENGAL CLASS 8 — Mathematics \| Algebraic Identities Cubes and Factorisation | 40Q | 60m | [Attempt Test](https://prepguide.launchyourconcept.com/material/west-bengal-class-8-mathematics-algebraic-identiti-026a8ba4) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/west-bengal-class-8-mathematics-algebraic-identiti-026a8ba4/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/west-bengal-class-8/tests/west-bengal-class-8-mathematics-algebraic-identiti-026a8ba4.json) |
 | WEST BENGAL CLASS 8 — Mathematics \| Geometrical Constructions of Triangles and Parallelograms | 25Q | 38m | [Attempt Test](https://prepguide.launchyourconcept.com/material/west-bengal-class-8-mathematics-geometrical-constr-059f5dce) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/west-bengal-class-8-mathematics-geometrical-constr-059f5dce/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/west-bengal-class-8/tests/west-bengal-class-8-mathematics-geometrical-constr-059f5dce.json) |
 | WEST BENGAL CLASS 8 — Mathematics \| Pie Chart and Bar Graph Interpretation | 50Q | 75m | [Attempt Test](https://prepguide.launchyourconcept.com/material/west-bengal-class-8-mathematics-pie-chart-and-bar--546fd567) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/west-bengal-class-8-mathematics-pie-chart-and-bar--546fd567/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/west-bengal-class-8/tests/west-bengal-class-8-mathematics-pie-chart-and-bar--546fd567.json) |
+| WEST BENGAL CLASS 8 — Mathematics \| Ratio Proportion and Mixture Problems | 40Q | 60m | [Attempt Test](https://prepguide.launchyourconcept.com/material/west-bengal-class-8-mathematics-ratio-proportion-a-28c026d8) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/west-bengal-class-8-mathematics-ratio-proportion-a-28c026d8/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/west-bengal-class-8/tests/west-bengal-class-8-mathematics-ratio-proportion-a-28c026d8.json) |
 | WEST BENGAL CLASS 8 — Physics \| Sound Waves Amplitude Frequency Pitch | 25Q | 38m | [Attempt Test](https://prepguide.launchyourconcept.com/material/west-bengal-class-8-physics-sound-waves-amplitude--4d20806b) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/west-bengal-class-8-physics-sound-waves-amplitude--4d20806b/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/west-bengal-class-8/tests/west-bengal-class-8-physics-sound-waves-amplitude--4d20806b.json) |
 | WEST BENGAL CLASS 8 — Physics \| Static Electricity Charges and Lightning | 50Q | 75m | [Attempt Test](https://prepguide.launchyourconcept.com/material/west-bengal-class-8-physics-static-electricity-cha-1080f66c) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/west-bengal-class-8-physics-static-electricity-cha-1080f66c/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/west-bengal-class-8/tests/west-bengal-class-8-physics-static-electricity-cha-1080f66c.json) |
 
