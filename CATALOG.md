@@ -1,6 +1,6 @@
 # PrepGuide Lite — Master SEO Test & Curriculum Catalog
 
-> **1,769 Open Mock Tests**, **68,744+ MCQ/MSQ Questions**, and **201 Study Notes, Formulas & Guides** indexed across **84 school classes & competitive exam categories**.
+> **1,772 Open Mock Tests**, **68,859+ MCQ/MSQ Questions**, and **202 Study Notes, Formulas & Guides** indexed across **84 school classes & competitive exam categories**.
 > Live App: [prepguide.launchyourconcept.com](https://prepguide.launchyourconcept.com) · Open Archive: [baaghinitesh.github.io/EduTest-data](https://baaghinitesh.github.io/EduTest-data/) · Coaching Center: [guidemyprep.com](https://guidemyprep.com) · Built by [Launch Your Concept](https://www.launchyourconcept.com)
 
 ## Quick Category Index
@@ -9,7 +9,7 @@
 |---|---:|---:|---|
 | [`cat`](#cat) | 18 | 0 | [https://prepguide.launchyourconcept.com/exam/cat](https://prepguide.launchyourconcept.com/exam/cat) |
 | [`cbse-class-1`](#cbse-class-1) | 24 | 0 | [https://prepguide.launchyourconcept.com/class/1/CBSE](https://prepguide.launchyourconcept.com/class/1/CBSE) |
-| [`cbse-class-10`](#cbse-class-10) | 58 | 18 | [https://prepguide.launchyourconcept.com/class/10/CBSE](https://prepguide.launchyourconcept.com/class/10/CBSE) |
+| [`cbse-class-10`](#cbse-class-10) | 59 | 19 | [https://prepguide.launchyourconcept.com/class/10/CBSE](https://prepguide.launchyourconcept.com/class/10/CBSE) |
 | [`cbse-class-11`](#cbse-class-11) | 26 | 0 | [https://prepguide.launchyourconcept.com/class/11/CBSE](https://prepguide.launchyourconcept.com/class/11/CBSE) |
 | [`cbse-class-11-mathematics`](#cbse-class-11-mathematics) | 25 | 0 | [https://prepguide.launchyourconcept.com/class/11/CBSE](https://prepguide.launchyourconcept.com/class/11/CBSE) |
 | [`cbse-class-12`](#cbse-class-12) | 22 | 0 | [https://prepguide.launchyourconcept.com/class/12/CBSE](https://prepguide.launchyourconcept.com/class/12/CBSE) |
@@ -19,7 +19,7 @@
 | [`cbse-class-5`](#cbse-class-5) | 16 | 0 | [https://prepguide.launchyourconcept.com/class/5/CBSE](https://prepguide.launchyourconcept.com/class/5/CBSE) |
 | [`cbse-class-6`](#cbse-class-6) | 25 | 0 | [https://prepguide.launchyourconcept.com/class/6/CBSE](https://prepguide.launchyourconcept.com/class/6/CBSE) |
 | [`cbse-class-7`](#cbse-class-7) | 13 | 0 | [https://prepguide.launchyourconcept.com/class/7/CBSE](https://prepguide.launchyourconcept.com/class/7/CBSE) |
-| [`cbse-class-8`](#cbse-class-8) | 39 | 21 | [https://prepguide.launchyourconcept.com/class/8/CBSE](https://prepguide.launchyourconcept.com/class/8/CBSE) |
+| [`cbse-class-8`](#cbse-class-8) | 40 | 21 | [https://prepguide.launchyourconcept.com/class/8/CBSE](https://prepguide.launchyourconcept.com/class/8/CBSE) |
 | [`cbse-class-9`](#cbse-class-9) | 43 | 26 | [https://prepguide.launchyourconcept.com/class/9/CBSE](https://prepguide.launchyourconcept.com/class/9/CBSE) |
 | [`cds`](#cds) | 18 | 0 | [https://prepguide.launchyourconcept.com/exam/cds](https://prepguide.launchyourconcept.com/exam/cds) |
 | [`class-10-icse-math`](#class-10-icse-math) | 14 | 0 | [https://prepguide.launchyourconcept.com/class/10/ICSE](https://prepguide.launchyourconcept.com/class/10/ICSE) |
@@ -90,7 +90,7 @@
 | [`upsc-cse`](#upsc-cse) | 19 | 0 | [https://prepguide.launchyourconcept.com/exam/upsc-cse](https://prepguide.launchyourconcept.com/exam/upsc-cse) |
 | [`west-bengal-class-10`](#west-bengal-class-10) | 17 | 17 | [https://prepguide.launchyourconcept.com/class/10/West%20Bengal](https://prepguide.launchyourconcept.com/class/10/West%20Bengal) |
 | [`west-bengal-class-8`](#west-bengal-class-8) | 13 | 12 | [https://prepguide.launchyourconcept.com/class/8/West%20Bengal](https://prepguide.launchyourconcept.com/class/8/West%20Bengal) |
-| [`west-bengal-class-9`](#west-bengal-class-9) | 20 | 22 | [https://prepguide.launchyourconcept.com/class/9/West%20Bengal](https://prepguide.launchyourconcept.com/class/9/West%20Bengal) |
+| [`west-bengal-class-9`](#west-bengal-class-9) | 21 | 22 | [https://prepguide.launchyourconcept.com/class/9/West%20Bengal](https://prepguide.launchyourconcept.com/class/9/West%20Bengal) |
 
 ## cat
 
@@ -153,12 +153,13 @@
 ## cbse-class-10
 
 - **App Hub:** [https://prepguide.launchyourconcept.com/class/10/CBSE](https://prepguide.launchyourconcept.com/class/10/CBSE)
-- **Totals:** 58 tests (2,436 questions), 18 notes/formulas/resources
+- **Totals:** 59 tests (2,476 questions), 19 notes/formulas/resources
 
 | Test Title | Questions | Duration | Practice on App | Archive | Raw CDN JSON |
 |---|---:|---:|---|---|---|
 | AI CBSE Class 10 \| Revisiting Ai project cycle and ethics frameworks for ai | 50Q | 60m | [Attempt Test](https://prepguide.launchyourconcept.com/material/ai-cbse-class-10-revisiting-ai-project-cycle-and-e-1b3589d9) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/ai-cbse-class-10-revisiting-ai-project-cycle-and-e-1b3589d9/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/cbse-class-10/tests/ai-cbse-class-10-revisiting-ai-project-cycle-and-e-1b3589d9.json) |
 | Ai Class 10 \| CBSE \| Full Lenghth Test \| Complete Theory Syllabus \| (Subject Code: 417) | 100Q | 90m | [Attempt Test](https://prepguide.launchyourconcept.com/material/ai-class-10-cbse-full-lenghth-test-complete-theory-95ac1557) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/ai-class-10-cbse-full-lenghth-test-complete-theory-95ac1557/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/cbse-class-10/tests/ai-class-10-cbse-full-lenghth-test-complete-theory-95ac1557.json) |
+| CBSE CLASS 10 — Biology \| Autotrophic Heterotrophic Nutrition | 40Q | 60m | [Attempt Test](https://prepguide.launchyourconcept.com/material/cbse-class-10-biology-autotrophic-heterotrophic-nu-54176d02) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/cbse-class-10-biology-autotrophic-heterotrophic-nu-54176d02/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/cbse-class-10/tests/cbse-class-10-biology-autotrophic-heterotrophic-nu-54176d02.json) |
 | CBSE CLASS 10 — Biology \| Control Coordination Nervous Hormonal | 50Q | 75m | [Attempt Test](https://prepguide.launchyourconcept.com/material/cbse-class-10-biology-control-coordination-nervous-horm-8c61cb31) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/cbse-class-10-biology-control-coordination-nervous-horm-8c61cb31/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/cbse-class-10/tests/cbse-class-10-biology-control-coordination-nervous-horm-8c61cb31.json) |
 | CBSE CLASS 10 — Biology \| Heredity Evolution Mendel | 39Q | 58m | [Attempt Test](https://prepguide.launchyourconcept.com/material/cbse-class-10-biology-heredity-evolution-mendel-b78c2b85) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/cbse-class-10-biology-heredity-evolution-mendel-b78c2b85/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/cbse-class-10/tests/cbse-class-10-biology-heredity-evolution-mendel-b78c2b85.json) |
 | CBSE CLASS 10 — Biology \| Hormones Endocrine Glands | 25Q | 38m | [Attempt Test](https://prepguide.launchyourconcept.com/material/cbse-class-10-biology-hormones-endocrine-glands-9dac31c3) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/cbse-class-10-biology-hormones-endocrine-glands-9dac31c3/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/cbse-class-10/tests/cbse-class-10-biology-hormones-endocrine-glands-9dac31c3.json) |
@@ -219,6 +220,7 @@
 | Study Material / Formula | Type | View on App | Archive | Raw CDN JSON |
 |---|---|---|---|---|
 | Biology — Control and Reproduction \| Chapter Notes, Formulas & Study Pack | note | [Open Material](https://prepguide.launchyourconcept.com/material/biology-control-and-reproduction-chapter-notes-for-5260e82a) | [Static View](https://baaghinitesh.github.io/EduTest-data/material/biology-control-and-reproduction-chapter-notes-for-5260e82a/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/cbse-class-10/notes/biology-control-and-reproduction-chapter-notes-for-5260e82a.json) |
+| Biology — Life Processes \| Chapter Notes, Formulas & Study Pack | note | [Open Material](https://prepguide.launchyourconcept.com/material/biology-life-processes-chapter-notes-formulas-stud-8748f818) | [Static View](https://baaghinitesh.github.io/EduTest-data/material/biology-life-processes-chapter-notes-formulas-stud-8748f818/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/cbse-class-10/notes/biology-life-processes-chapter-notes-formulas-stud-8748f818.json) |
 | CBSE Class 10 Biology — Master Pathways, Genetics & Board Exam Compendium | note | [Open Material](https://prepguide.launchyourconcept.com/material/cbse-class-10-biology-master-pathways-genetics-boa-0dd33587) | [Static View](https://baaghinitesh.github.io/EduTest-data/material/cbse-class-10-biology-master-pathways-genetics-boa-0dd33587/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/cbse-class-10/notes/cbse-class-10-biology-master-pathways-genetics-boa-0dd33587.json) |
 | CBSE Class 10 Chemistry — Master Equations, Reactivity Series & Organic Compendium | note | [Open Material](https://prepguide.launchyourconcept.com/material/cbse-class-10-chemistry-master-equations-reactivit-17a5b694) | [Static View](https://baaghinitesh.github.io/EduTest-data/material/cbse-class-10-chemistry-master-equations-reactivit-17a5b694/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/cbse-class-10/notes/cbse-class-10-chemistry-master-equations-reactivit-17a5b694.json) |
 | CBSE Class 10 Mathematics — Master Formula, Theorems & Problem-Solving Compendium | note | [Open Material](https://prepguide.launchyourconcept.com/material/cbse-class-10-mathematics-master-formula-theorems--4e30541a) | [Static View](https://baaghinitesh.github.io/EduTest-data/material/cbse-class-10-mathematics-master-formula-theorems--4e30541a/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/cbse-class-10/notes/cbse-class-10-mathematics-master-formula-theorems--4e30541a.json) |
@@ -490,7 +492,7 @@
 ## cbse-class-8
 
 - **App Hub:** [https://prepguide.launchyourconcept.com/class/8/CBSE](https://prepguide.launchyourconcept.com/class/8/CBSE)
-- **Totals:** 39 tests (1,500 questions), 21 notes/formulas/resources
+- **Totals:** 40 tests (1,525 questions), 21 notes/formulas/resources
 
 | Test Title | Questions | Duration | Practice on App | Archive | Raw CDN JSON |
 |---|---:|---:|---|---|---|
@@ -530,6 +532,7 @@
 | CBSE CLASS 8 — Physics \| Force Types Contact Non-Contact | 50Q | 75m | [Attempt Test](https://prepguide.launchyourconcept.com/material/cbse-class-8-physics-force-types-contact-non-conta-97521af9) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/cbse-class-8-physics-force-types-contact-non-conta-97521af9/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/cbse-class-8/tests/cbse-class-8-physics-force-types-contact-non-conta-97521af9.json) |
 | CBSE CLASS 8 — Physics \| Light Reflection Laws | 25Q | 38m | [Attempt Test](https://prepguide.launchyourconcept.com/material/cbse-class-8-physics-light-reflection-laws-8b0b2aa7) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/cbse-class-8-physics-light-reflection-laws-8b0b2aa7/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/cbse-class-8/tests/cbse-class-8-physics-light-reflection-laws-8b0b2aa7.json) |
 | CBSE CLASS 8 — Physics \| Noise Pollution | 39Q | 58m | [Attempt Test](https://prepguide.launchyourconcept.com/material/cbse-class-8-physics-noise-pollution-0aa8cea0) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/cbse-class-8-physics-noise-pollution-0aa8cea0/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/cbse-class-8/tests/cbse-class-8-physics-noise-pollution-0aa8cea0.json) |
+| CBSE CLASS 8 — Physics \| Stars Solar System Planets | 25Q | 38m | [Attempt Test](https://prepguide.launchyourconcept.com/material/cbse-class-8-physics-stars-solar-system-planets-10f8a531) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/cbse-class-8-physics-stars-solar-system-planets-10f8a531/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/cbse-class-8/tests/cbse-class-8-physics-stars-solar-system-planets-10f8a531.json) |
 | CBSE CLASS 8 — Social Science \| From Trade to Territory Company | 48Q | 72m | [Attempt Test](https://prepguide.launchyourconcept.com/material/cbse-class-8-social-science-from-trade-to-territor-7d128b3b) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/cbse-class-8-social-science-from-trade-to-territor-7d128b3b/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/cbse-class-8/tests/cbse-class-8-social-science-from-trade-to-territor-7d128b3b.json) |
 | CBSE CLASS 8 — Social Science \| Judiciary System India | 48Q | 72m | [Attempt Test](https://prepguide.launchyourconcept.com/material/cbse-class-8-social-science-judiciary-system-india-0507e9aa) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/cbse-class-8-social-science-judiciary-system-india-0507e9aa/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/cbse-class-8/tests/cbse-class-8-social-science-judiciary-system-india-0507e9aa.json) |
 | CBSE CLASS 8 — Social Science \| Mineral Power Resources | 48Q | 72m | [Attempt Test](https://prepguide.launchyourconcept.com/material/cbse-class-8-social-science-mineral-power-resource-bc9f1658) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/cbse-class-8-social-science-mineral-power-resource-bc9f1658/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/cbse-class-8/tests/cbse-class-8-social-science-mineral-power-resource-bc9f1658.json) |
@@ -2741,7 +2744,7 @@
 ## west-bengal-class-9
 
 - **App Hub:** [https://prepguide.launchyourconcept.com/class/9/West%20Bengal](https://prepguide.launchyourconcept.com/class/9/West%20Bengal)
-- **Totals:** 20 tests (728 questions), 22 notes/formulas/resources
+- **Totals:** 21 tests (778 questions), 22 notes/formulas/resources
 
 | Test Title | Questions | Duration | Practice on App | Archive | Raw CDN JSON |
 |---|---:|---:|---|---|---|
@@ -2760,6 +2763,7 @@
 | WEST BENGAL CLASS 9 — Computer Science \| Computer Networks Internet TCP IP Protocols | 40Q | 60m | [Attempt Test](https://prepguide.launchyourconcept.com/material/west-bengal-class-9-computer-science-computer-netw-114f4877) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/west-bengal-class-9-computer-science-computer-netw-114f4877/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/west-bengal-class-9/tests/west-bengal-class-9-computer-science-computer-netw-114f4877.json) |
 | WEST BENGAL CLASS 9 — Computer Science \| Number Systems Binary Octal Decimal Hexadecimal | 40Q | 60m | [Attempt Test](https://prepguide.launchyourconcept.com/material/west-bengal-class-9-computer-science-number-system-7fee1e68) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/west-bengal-class-9-computer-science-number-system-7fee1e68/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/west-bengal-class-9/tests/west-bengal-class-9-computer-science-number-system-7fee1e68.json) |
 | WEST BENGAL CLASS 9 — Computer Science \| Operating Systems Windows Linux Process Memory | 48Q | 72m | [Attempt Test](https://prepguide.launchyourconcept.com/material/west-bengal-class-9-computer-science-operating-sys-3be11f54) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/west-bengal-class-9-computer-science-operating-sys-3be11f54/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/west-bengal-class-9/tests/west-bengal-class-9-computer-science-operating-sys-3be11f54.json) |
+| WEST BENGAL CLASS 9 — Computer Science \| Spreadsheets and Database Management Basics | 50Q | 75m | [Attempt Test](https://prepguide.launchyourconcept.com/material/west-bengal-class-9-computer-science-spreadsheets--ddba8ce1) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/west-bengal-class-9-computer-science-spreadsheets--ddba8ce1/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/west-bengal-class-9/tests/west-bengal-class-9-computer-science-spreadsheets--ddba8ce1.json) |
 | WEST BENGAL CLASS 9 — Mathematics \| Polynomials Remainder Theorem and Factor Theorem | 40Q | 60m | [Attempt Test](https://prepguide.launchyourconcept.com/material/west-bengal-class-9-mathematics-polynomials-remain-8cf9f616) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/west-bengal-class-9-mathematics-polynomials-remain-8cf9f616/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/west-bengal-class-9/tests/west-bengal-class-9-mathematics-polynomials-remain-8cf9f616.json) |
 | WEST BENGAL CLASS 9 — Mathematics \| Real Numbers Rational and Irrational Numbers | 40Q | 60m | [Attempt Test](https://prepguide.launchyourconcept.com/material/west-bengal-class-9-mathematics-real-numbers-ratio-f93d9250) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/west-bengal-class-9-mathematics-real-numbers-ratio-f93d9250/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/west-bengal-class-9/tests/west-bengal-class-9-mathematics-real-numbers-ratio-f93d9250.json) |
 | WEST BENGAL CLASS 9 — Physics \| Heat Specific Heat Capacity Latent Heat Calorimetry | 25Q | 38m | [Attempt Test](https://prepguide.launchyourconcept.com/material/west-bengal-class-9-physics-heat-specific-heat-cap-cdf5ce9b) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/west-bengal-class-9-physics-heat-specific-heat-cap-cdf5ce9b/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/west-bengal-class-9/tests/west-bengal-class-9-physics-heat-specific-heat-cap-cdf5ce9b.json) |
