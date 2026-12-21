@@ -56,8 +56,9 @@
 - **Classes 1–12 across 7 Boards:** CBSE, ICSE, ISC, West Bengal Board, Maharashtra Board, UP Board, Rajasthan Board
 - **28+ National & State Competitive Exams:** AIIMS NORCET, NEET UG, NEET PG, JEE Mains, JEE Advanced, UPSC CSE, UPSC CAPF, SSC CGL/CHSL/MTS, IBPS PO/Clerk, SBI PO, RRB NTPC/Group D, CAT, GATE, CLAT, NDA, CDS, CUET UG/PG, CTET, DSSSB, KVPY, Olympiads
 - **Command Search (`⌘K`) & Dynamic Smart Search:** Instant search across **61,900+ indexed MCQ/MSQ questions**, topic hubs ([/topics](https://prepguide.launchyourconcept.com/topics)), and interactive explanations ([/search](https://prepguide.launchyourconcept.com/search))
+- **Separated Study Hubs & PYQs Archive:** Dedicated pages & routes across **[/tests](https://prepguide.launchyourconcept.com/tests)**, **[/pyqs](https://prepguide.launchyourconcept.com/pyqs)**, **[/materials](https://prepguide.launchyourconcept.com/materials)**, **[/notes](https://prepguide.launchyourconcept.com/notes)**, **[/formulas](https://prepguide.launchyourconcept.com/formulas)**, **[/books](https://prepguide.launchyourconcept.com/books)**, **[/resources](https://prepguide.launchyourconcept.com/resources)**, and **[/mistakes](https://prepguide.launchyourconcept.com/mistakes)**
 - **Topic-Wise Tabbed Exam Studio:** Educators paste bulk papers with `Topic:` / `Section:` headers or assign manual per-question topics — automatically creating clean multi-section exam tabs
-- **Connect Any AI App (`OAuth 2.1 Remote MCP`):** Link **Gemini**, **ChatGPT**, **Claude**, **Perplexity**, **Cursor**, or **VS Code** at **[/connect-ai](https://prepguide.launchyourconcept.com/connect-ai)** (`/api/mcp` · [`/.well-known/agent-manifest.json`](https://prepguide.launchyourconcept.com/.well-known/agent-manifest.json)) so students can build private offline/pending tests, educators can peer-review, and admins can publish directly into this repository's CDN
+- **Enterprise Agentic GEO & Remote MCP (`OAuth 2.1 + PKCE`):** Link **Gemini**, **ChatGPT**, **Claude**, **Grok**, **Perplexity**, **Cursor**, or **VS Code** at **[/connect-ai](https://prepguide.launchyourconcept.com/connect-ai)** (`/api/mcp` · [`/.well-known/api-catalog`](https://prepguide.launchyourconcept.com/.well-known/api-catalog) · [`/.well-known/agent-card.json`](https://prepguide.launchyourconcept.com/.well-known/agent-card.json) · [`Accept: text/markdown`](https://prepguide.launchyourconcept.com/llms.txt)) so students can build private offline/pending tests, educators can peer-review, and admins can publish directly into this repository's CDN
 
 ---
 
@@ -195,8 +196,8 @@ flowchart LR
     API -->|Role-Gated Drafts / Pending / Live| GitHub["GitHub Public Repo: EduTest-data"]
     GitHub -->|Auto-Deploy| CDN["Cloudflare Pages Global CDN"]
     GitHub -->|Metadata & Slugs| Mongo["MongoDB Atlas + Express API"]
-    Mongo --> Search["81,500+ Question Search Index (/api/search)"]
-    Mongo --> SEO["Crawler SSR (/api/seo/render) + Dynamic Sitemap XML + llms.txt"]
+    Mongo --> Search["68,629+ Question Search Index (/api/search)"]
+    Mongo --> SEO["Crawler SSR + Markdown Negotiation + API Catalog + Agent Card + Sitemap XML + llms.txt"]
     CDN --> App["PrepGuide Lite App & Guide My Prep Portal"]
     Search --> App
 ```
@@ -212,7 +213,7 @@ flowchart LR
 | **[docs/PREPGUIDE_SYSTEM_DESIGN.md](./docs/PREPGUIDE_SYSTEM_DESIGN.md)** | Complete System Design, App Walkthrough, Search Index, Crawler SSR, OG Cards &amp; Guide My Prep Architecture |
 | **[docs/architecture.md](./docs/architecture.md)** | Hybrid MongoDB + GitHub + Cloudflare CDN + Offline IndexedDB Architecture |
 | **[docs/github-cdn.md](./docs/github-cdn.md)** | Static JSON Publishing Schema &amp; Cloudflare CDN Delivery Reference |
-| **[docs/classes-and-exams-reference.md](./docs/classes-and-exams-reference.md)** | Full Registry of 81 School Classes &amp; Competitive Exams |
+| **[docs/classes-and-exams-reference.md](./docs/classes-and-exams-reference.md)** | Full Registry of 84 School Classes &amp; Competitive Exams |
 | **[topics/](./topics/)** | Machine-Readable Curriculum &amp; Chapter Registry across all Boards &amp; Exams |
 
 ---
@@ -222,7 +223,7 @@ flowchart LR
 ```text
 EduTest-data/
 ├── README.md                        # Main SEO Hub (PrepGuide Lite, Institutions, Launch Your Concept)
-├── CATALOG.md                       # Complete SEO-indexed table of all tests across 81 curricula
+├── CATALOG.md                       # Complete SEO-indexed table of all tests across 84 curricula
 ├── _headers                         # Cloudflare CORS config (Access-Control-Allow-Origin: *)
 ├── test.json                        # CDN health-check endpoint
 ├── assets/

@@ -289,7 +289,7 @@ def update_readme_counts(test_count: int, q_count: int, mat_count: int, cat_coun
         txt,
     )
     updated = re.sub(
-        r"Browse-[\d,]+_Tests-Catalog",
+        r"Browse-\d+_Tests-Catalog",
         f"Browse-{test_count}_Tests-Catalog",
         updated,
     )

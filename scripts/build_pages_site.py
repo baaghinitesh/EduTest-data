@@ -463,6 +463,11 @@ def render_shell(*, title, description, canonical_url, og_image, depth, active_n
   <link rel="canonical" href="{e(canonical_url)}" />
   <link rel="alternate" hreflang="en-IN" href="{e(canonical_url)}" />
   <link rel="alternate" hreflang="x-default" href="{e(canonical_url)}" />
+  <link rel="api-catalog" type="application/linkset+json" href="{SITE_URL}/.well-known/api-catalog" />
+  <link rel="agent-card" type="application/json" href="{SITE_URL}/.well-known/agent-card.json" />
+  <link rel="service-desc" type="application/json" href="{SITE_URL}/api/ai-actions/openapi.json" />
+  <link rel="service-doc" type="text/html" href="{SITE_URL}/docs" />
+  <link rel="alternate" type="text/plain" title="LLMs Context" href="{SITE_URL}/llms.txt" />
   <link rel="icon" type="image/png" href="{p}assets/img/prepguide-icon.png" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="PrepGuide Lite" />
@@ -528,9 +533,10 @@ def render_shell(*, title, description, canonical_url, og_image, depth, active_n
         <div>
           <h3>Interactive App</h3>
           <ul>
-            <li><a href="{SITE_URL}/classes" target="_blank" rel="noopener">Attempt Timed Mock Tests ↗</a></li>
-            <li><a href="{SITE_URL}/create-test" target="_blank" rel="noopener">Free Test Studio ↗</a></li>
-            <li><a href="{SITE_URL}/create-note" target="_blank" rel="noopener">Free Notes Editor ↗</a></li>
+            <li><a href="{SITE_URL}/tests" target="_blank" rel="noopener">All Practice &amp; Mock Tests ↗</a></li>
+            <li><a href="{SITE_URL}/pyqs" target="_blank" rel="noopener">Previous Year Papers (PYQs) ↗</a></li>
+            <li><a href="{SITE_URL}/materials" target="_blank" rel="noopener">Notes, Formulas &amp; Books ↗</a></li>
+            <li><a href="{SITE_URL}/connect-ai" target="_blank" rel="noopener">Connect AI App (MCP) ↗</a></li>
             <li><a href="{SITE_URL}/leaderboard" target="_blank" rel="noopener">Live Leaderboards ↗</a></li>
           </ul>
         </div>
@@ -1365,8 +1371,77 @@ def build_site(out_dir: str, pages_base: str = PAGES_BASE):
         ),
     )
 
-    robots_txt = f"User-agent: *\nAllow: /\n\nSitemap: {PAGES_BASE}/sitemap.xml\n"
+    robots_txt = "\n".join([
+        "# PrepGuide Lite Open Archive — Agentic & Search Crawler Policy",
+        "User-agent: *",
+        "Content-Signal: search=yes, ai-input=yes, ai-train=yes",
+        "Allow: /",
+        "",
+        "User-agent: GPTBot",
+        "Content-Signal: search=yes, ai-input=yes, ai-train=yes",
+        "Allow: /",
+        "",
+        "User-agent: OAI-SearchBot",
+        "Content-Signal: search=yes, ai-input=yes, ai-train=yes",
+        "Allow: /",
+        "",
+        "User-agent: ClaudeBot",
+        "Content-Signal: search=yes, ai-input=yes, ai-train=yes",
+        "Allow: /",
+        "",
+        "User-agent: PerplexityBot",
+        "Content-Signal: search=yes, ai-input=yes, ai-train=yes",
+        "Allow: /",
+        "",
+        "User-agent: Google-Extended",
+        "Content-Signal: search=yes, ai-input=yes, ai-train=yes",
+        "Allow: /",
+        "",
+        "User-agent: GrokBot",
+        "Content-Signal: search=yes, ai-input=yes, ai-train=yes",
+        "Allow: /",
+        "",
+        f"Sitemap: {PAGES_BASE}/sitemap.xml",
+        f"# Primary Platform AI Manifest: {SITE_URL}/llms.txt",
+        f"# Archive AI Manifest: {PAGES_BASE}/llms.txt",
+        "",
+    ])
     write_page(out_dir, "robots.txt", robots_txt)
+
+    llms_txt = "\n".join([
+        "# PrepGuide Lite Open Question Bank Archive (EduTest-data)",
+        "",
+        f"> Static SEO & AI-accessible archive ({len(tests):,} tests, {total_q:,}+ questions, {len(materials)} study materials) hosted on GitHub Pages.",
+        f"> Canonical Interactive App: {SITE_URL}/",
+        f"> Separated Study Hubs: {SITE_URL}/tests | {SITE_URL}/pyqs | {SITE_URL}/materials | {SITE_URL}/notes | {SITE_URL}/formulas | {SITE_URL}/books",
+        f"> Remote MCP Server (OAuth 2.1): {SITE_URL}/api/mcp",
+        f"> Primary API Catalog: {SITE_URL}/.well-known/api-catalog",
+        f"> Agent Card (A2A): {SITE_URL}/.well-known/agent-card.json",
+        f"> OpenAPI Spec: {SITE_URL}/api/ai-actions/openapi.json",
+        f"> Raw JSON CDN: {CDN_BASE}/",
+        "",
+        "## Archive Entry Points",
+        f"- [Archive Home]({PAGES_BASE}/index.html)",
+        f"- [All Classes & Competitive Exams]({PAGES_BASE}/classes/index.html)",
+        f"- [Notes & Formula Sheets]({PAGES_BASE}/notes/index.html)",
+        f"- [Archive Search Index]({PAGES_BASE}/search/index.html)",
+        f"- [Sitemap XML]({PAGES_BASE}/sitemap.xml)",
+        "",
+    ])
+    write_page(out_dir, "llms.txt", llms_txt)
+
+    api_catalog = {
+        "linkset": [
+            {
+                "anchor": f"{PAGES_BASE}/",
+                "service-desc": [{"href": f"{SITE_URL}/api/ai-actions/openapi.json", "type": "application/json"}],
+                "service-doc": [{"href": f"{SITE_URL}/docs", "type": "text/html"}],
+                "service-meta": [{"href": f"{SITE_URL}/.well-known/mcp.json", "type": "application/json"}],
+                "describedby": [{"href": f"{PAGES_BASE}/llms.txt", "type": "text/plain"}],
+            }
+        ]
+    }
+    write_page(out_dir, ".well-known/api-catalog", json.dumps(api_catalog, indent=2))
 
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     sm_entries = "\n".join(

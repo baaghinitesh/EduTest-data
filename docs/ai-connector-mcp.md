@@ -14,7 +14,11 @@ External AI assistants — including **Google Gemini**, **ChatGPT**, **Anthropic
 | OAuth 2.1 Authorization Server Metadata | `https://prepguide.launchyourconcept.com/.well-known/oauth-authorization-server` |
 | Dynamic Client Registration (RFC 7591) | `https://serverprepguide.launchyourconcept.com/api/oauth/register` |
 | ChatGPT Custom GPT OpenAPI 3.1 Spec | `https://prepguide.launchyourconcept.com/api/ai-actions/openapi.json` |
+| API Catalog (RFC 9727 `linkset+json`) | `https://prepguide.launchyourconcept.com/.well-known/api-catalog` |
+| A2A Agent Card (v0.3 JSON) | `https://prepguide.launchyourconcept.com/.well-known/agent-card.json` |
+| MCP Server Card | `https://prepguide.launchyourconcept.com/.well-known/mcp.json` |
 | Agent & Bot Discovery Manifest | `https://prepguide.launchyourconcept.com/.well-known/agent-manifest.json` |
+| Markdown for Agents Negotiation | Send `Accept: text/markdown` on any public route or `?format=md` on `/api/seo/render` |
 | LLM Context Files | `https://prepguide.launchyourconcept.com/llms.txt` & `/llms-full.txt` |
 
 ---
