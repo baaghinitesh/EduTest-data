@@ -2839,3 +2839,12 @@
 | WBBSE Class 9 Life Science (Jiban Bigyan) — Master Classification & Physiology Compendium | note | [Open Material](https://prepguide.launchyourconcept.com/material/wbbse-class-9-life-science-jiban-bigyan-master-cla-623334f2) | [Static View](https://baaghinitesh.github.io/EduTest-data/material/wbbse-class-9-life-science-jiban-bigyan-master-cla-623334f2/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/west-bengal-class-9/notes/wbbse-class-9-life-science-jiban-bigyan-master-cla-623334f2.json) |
 | WBBSE Class 9 Mathematics (Ganit Prakash) — Master Formula, Theorems & Problem-Solving Compendium | note | [Open Material](https://prepguide.launchyourconcept.com/material/wbbse-class-9-mathematics-ganit-prakash-master-for-256d209a) | [Static View](https://baaghinitesh.github.io/EduTest-data/material/wbbse-class-9-mathematics-ganit-prakash-master-for-256d209a/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/west-bengal-class-9/notes/wbbse-class-9-mathematics-ganit-prakash-master-for-256d209a.json) |
 | WBBSE Class 9 Physical Science (Bhouto Bigyan) — Master Formulas, Equations & Numericals Compendium | note | [Open Material](https://prepguide.launchyourconcept.com/material/wbbse-class-9-physical-science-bhouto-bigyan-maste-66525311) | [Static View](https://baaghinitesh.github.io/EduTest-data/material/wbbse-class-9-physical-science-bhouto-bigyan-maste-66525311/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/west-bengal-class-9/notes/wbbse-class-9-physical-science-bhouto-bigyan-maste-66525311.json) |
+
+
+---
+
+## 2026 Storage & Edge Search Expansion
+- **Edge Search Worker:** `https://pgsearch.pgsearch.workers.dev` (Account #3 native 6-D1 FTS5 bindings)
+- **R2 Media & Compressed PDF Vault:** `https://pgfiles.launchyourconcept.com` (246 organized folders, SHA-256 deduplication, EduTest iLoveAPI compression)
+- **Automated Maintenance Workflow:** `.github/workflows/prepguide-maintenance.yml` runs `index_pdfs_and_books.py` (PyMuPDF), `scan_question_duplicates.py` (FastEmbed CPU ONNX), and `backfill_detailed_solutions.py` (resumable AI queue) on `ubuntu-latest`.
+- **Cold Attempt Archive:** `archive/attempts/YYYY-MM/*.json` stores anonymized >7-day attempt logs served via `prepguidedata.launchyourconcept.com` with zero user PII.
