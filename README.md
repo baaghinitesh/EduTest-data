@@ -15,7 +15,7 @@
 
 <p>
   <strong>100% Free Public Test Creation, Question Bank &amp; Digital Notes Ecosystem Powering <a href="https://prepguide.launchyourconcept.com">PrepGuide Lite</a></strong><br/>
-  <strong>1,796+ Mock Tests</strong> &amp; <strong>69,799+ MCQ/MSQ Questions</strong> across <strong>84 School Classes &amp; Competitive Exams</strong> — served worldwide on Cloudflare Pages CDN.<br/>
+  <strong>1,799+ Mock Tests</strong> &amp; <strong>69,949+ MCQ/MSQ Questions</strong> across <strong>84 School Classes &amp; Competitive Exams</strong> — served worldwide on Cloudflare Pages CDN.<br/>
   Built &amp; Maintained by <a href="https://www.launchyourconcept.com"><strong>Launch Your Concept</strong></a> · Classroom + Digital Institute: <a href="https://guidemyprep.com"><strong>Guide My Prep</strong></a>
 </p>
 
@@ -30,7 +30,7 @@
     <img src="https://img.shields.io/badge/CDN-Cloudflare_Pages-f38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare CDN" />
   </a>
   <a href="./CATALOG.md">
-    <img src="https://img.shields.io/badge/Browse-1796_Tests-Catalog-10b981?style=for-the-badge" alt="Master Catalog" />
+    <img src="https://img.shields.io/badge/Browse-1799_Tests-Catalog-10b981?style=for-the-badge" alt="Master Catalog" />
   </a>
   <a href="https://github.com/baaghinitesh/EduTest-data/actions/workflows/generate-content.yml">
     <img src="https://github.com/baaghinitesh/EduTest-data/actions/workflows/generate-content.yml/badge.svg" alt="Automated Test Generator" />
@@ -208,7 +208,7 @@ flowchart LR
 
 | Document | Contents |
 |---|---|
-| **[CATALOG.md](./CATALOG.md)** | **Full SEO-Indexable Catalog** of all **1,796+ Tests** &amp; **69,799+ Questions** with direct practice, preview &amp; CDN JSON links |
+| **[CATALOG.md](./CATALOG.md)** | **Full SEO-Indexable Catalog** of all **1,799+ Tests** &amp; **69,949+ Questions** with direct practice, preview &amp; CDN JSON links |
 | **[docs/ai-connector-mcp.md](./docs/ai-connector-mcp.md)** | **AI Connector &amp; OAuth 2.1 Remote MCP Server** (`/connect-ai`, `/api/mcp`, `/.well-known/*`, role-gated test creation) |
 | **[docs/PREPGUIDE_SYSTEM_DESIGN.md](./docs/PREPGUIDE_SYSTEM_DESIGN.md)** | Complete System Design, App Walkthrough, Search Index, Crawler SSR, OG Cards &amp; Guide My Prep Architecture |
 | **[docs/architecture.md](./docs/architecture.md)** | Hybrid MongoDB + GitHub + Cloudflare CDN + Offline IndexedDB Architecture |
