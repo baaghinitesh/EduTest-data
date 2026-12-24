@@ -9,7 +9,7 @@ on:
       backfill_batch_size:
         description: "Solution backfill batch size"
         required: false
-        default: "25"
+        default: "40"
 
 jobs:
   maintain:
@@ -51,9 +51,9 @@ jobs:
           CLOUDFLARE_D1_Q_COMP_GOVT_DB_ID: ${{ secrets.CLOUDFLARE_D1_Q_COMP_GOVT_DB_ID }}
         run: python scripts/scan_question_duplicates.py
 
-      - name: Resumable Detailed Solution Backfill
+      - name: Resumable Detailed Solution & SVG Diagram Backfill
         env:
-          BACKFILL_BATCH_SIZE: ${{ github.event.inputs.backfill_batch_size || '25' }}
+          BACKFILL_BATCH_SIZE: ${{ github.event.inputs.backfill_batch_size || '40' }}
           CLOUDFLARE_D1_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_D1_ACCOUNT_ID }}
           CLOUDFLARE_D1_API_TOKEN: ${{ secrets.CLOUDFLARE_D1_API_TOKEN }}
           CLOUDFLARE_D1_CORE_HUB_DB_ID: ${{ secrets.CLOUDFLARE_D1_CORE_HUB_DB_ID }}
@@ -66,4 +66,6 @@ jobs:
           GEMINI_API_KEY2: ${{ secrets.GEMINI_API_KEY2 }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           GROQ_API_KEY2: ${{ secrets.GROQ_API_KEY2 }}
+          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
         run: python scripts/backfill_detailed_solutions.py
