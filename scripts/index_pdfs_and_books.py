@@ -11,9 +11,12 @@ import urllib.request
 from typing import List, Dict
 
 try:
-    import fitz  # PyMuPDF
+    import pymupdf as fitz  # PyMuPDF
 except ImportError:
-    fitz = None
+    try:
+        import fitz  # Fallback for older PyMuPDF releases
+    except ImportError:
+        fitz = None
 
 from d1_rest import is_d1_configured, query_d1
 
@@ -61,8 +64,8 @@ def download_public_pdf(url: str) -> bytes:
 
 def main() -> int:
     if not is_d1_configured():
-        print("D1 credentials not configured; skipping PDF page indexing.")
-        return 0
+        print("ERROR: D1 credentials not configured; cannot index PDFs.", file=sys.stderr)
+        return 0 if os.environ.get("ALLOW_SKIP_NO_D1") == "1" else 1
     if fitz is None:
         print("PyMuPDF not installed; skipping PDF page indexing.")
         return 0

@@ -10,6 +10,14 @@ on:
         description: "Solution backfill batch size"
         required: false
         default: "40"
+      dry_run:
+        description: "Run secret/config check without modifying D1 or repo"
+        type: boolean
+        required: false
+        default: false
+
+permissions:
+  contents: write
 
 jobs:
   maintain:
@@ -20,7 +28,75 @@ jobs:
       - name: Checkout EduTest-data
         uses: actions/checkout@v7
         with:
+          token: ${{ secrets.GH_PAT || github.token }}
           fetch-depth: 1
+
+      - name: Preflight Check — Verify Required Cloudflare D1 & AI Secrets
+        env:
+          CLOUDFLARE_D1_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_D1_ACCOUNT_ID }}
+          CLOUDFLARE_D1_API_TOKEN: ${{ secrets.CLOUDFLARE_D1_API_TOKEN }}
+          CLOUDFLARE_D1_CORE_HUB_DB_ID: ${{ secrets.CLOUDFLARE_D1_CORE_HUB_DB_ID }}
+          CLOUDFLARE_D1_TESTS_MATERIALS_DB_ID: ${{ secrets.CLOUDFLARE_D1_TESTS_MATERIALS_DB_ID }}
+          CLOUDFLARE_D1_Q_SCHOOL_1_DB_ID: ${{ secrets.CLOUDFLARE_D1_Q_SCHOOL_1_DB_ID }}
+          CLOUDFLARE_D1_Q_SCHOOL_2_DB_ID: ${{ secrets.CLOUDFLARE_D1_Q_SCHOOL_2_DB_ID }}
+          CLOUDFLARE_D1_Q_COMP_STEM_DB_ID: ${{ secrets.CLOUDFLARE_D1_Q_COMP_STEM_DB_ID }}
+          CLOUDFLARE_D1_Q_COMP_GOVT_DB_ID: ${{ secrets.CLOUDFLARE_D1_Q_COMP_GOVT_DB_ID }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_1: ${{ secrets.GEMINI_API_KEY_1 }}
+          GEMINI_API_KEY2: ${{ secrets.GEMINI_API_KEY2 }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GROQ_API_KEY2: ${{ secrets.GROQ_API_KEY2 }}
+          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: |
+          MISSING=""
+          REQUIRED_VARS="CLOUDFLARE_D1_ACCOUNT_ID CLOUDFLARE_D1_API_TOKEN CLOUDFLARE_D1_CORE_HUB_DB_ID CLOUDFLARE_D1_Q_SCHOOL_1_DB_ID CLOUDFLARE_D1_Q_SCHOOL_2_DB_ID CLOUDFLARE_D1_Q_COMP_STEM_DB_ID CLOUDFLARE_D1_Q_COMP_GOVT_DB_ID"
+          {
+            echo "## PrepGuide D1 Maintenance Preflight"
+            echo "| Secret | Status |"
+            echo "| --- | --- |"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+          for VAR in $REQUIRED_VARS; do
+            VAL="${!VAR}"
+            if [ -z "$VAL" ]; then
+              echo "::error::Missing required GitHub Secret: $VAR"
+              echo "| \`$VAR\` | Missing |" >> "$GITHUB_STEP_SUMMARY"
+              MISSING="$MISSING $VAR"
+            else
+              echo "| \`$VAR\` | Set |" >> "$GITHUB_STEP_SUMMARY"
+            fi
+          done
+
+          if [ -z "$CLOUDFLARE_D1_TESTS_MATERIALS_DB_ID" ]; then
+            echo "::warning::Optional secret CLOUDFLARE_D1_TESTS_MATERIALS_DB_ID is not set."
+            echo "| \`CLOUDFLARE_D1_TESTS_MATERIALS_DB_ID\` | Optional (not set) |" >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "| \`CLOUDFLARE_D1_TESTS_MATERIALS_DB_ID\` | Set |" >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+          AI_SET=0
+          for AVAR in GEMINI_API_KEY GEMINI_API_KEY_1 GEMINI_API_KEY2 GROQ_API_KEY GROQ_API_KEY2 MISTRAL_API_KEY OPENROUTER_API_KEY; do
+            if [ -n "${!AVAR}" ]; then
+              AI_SET=$((AI_SET + 1))
+            fi
+          done
+          echo "| AI Provider Keys Configured | $AI_SET / 7 |" >> "$GITHUB_STEP_SUMMARY"
+
+          if [ -n "$MISSING" ]; then
+            {
+              echo ""
+              echo "### Action Required"
+              echo "Add the missing secrets in **Settings -> Secrets and variables -> Actions** for \`baaghinitesh/EduTest-data\`:"
+              for M in $MISSING; do echo "- \`$M\`"; done
+            } >> "$GITHUB_STEP_SUMMARY"
+            echo "::error::Aborting instead of silently succeeding because required D1 secrets are missing:$MISSING"
+            exit 1
+          fi
+
+          if [ "$AI_SET" -eq 0 ]; then
+            echo "::warning::No free AI API keys configured; solution backfill will be skipped."
+          fi
 
       - name: Set up Python
         uses: actions/setup-python@v7
@@ -33,6 +109,7 @@ jobs:
         run: pip install -r scripts/requirements.txt
 
       - name: Index Pending PDFs & Books (PyMuPDF — Zero LLM cost)
+        if: ${{ !inputs.dry_run }}
         env:
           CLOUDFLARE_D1_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_D1_ACCOUNT_ID }}
           CLOUDFLARE_D1_API_TOKEN: ${{ secrets.CLOUDFLARE_D1_API_TOKEN }}
@@ -40,6 +117,7 @@ jobs:
         run: python scripts/index_pdfs_and_books.py
 
       - name: CPU Semantic Duplicate Scan (FastEmbed ONNX)
+        if: ${{ !inputs.dry_run }}
         env:
           OMP_NUM_THREADS: "4"
           CLOUDFLARE_D1_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_D1_ACCOUNT_ID }}
@@ -52,6 +130,7 @@ jobs:
         run: python scripts/scan_question_duplicates.py
 
       - name: Resumable Detailed Solution & SVG Diagram Backfill
+        if: ${{ !inputs.dry_run }}
         env:
           BACKFILL_BATCH_SIZE: ${{ github.event.inputs.backfill_batch_size || '40' }}
           CLOUDFLARE_D1_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_D1_ACCOUNT_ID }}
@@ -68,4 +147,35 @@ jobs:
           GROQ_API_KEY2: ${{ secrets.GROQ_API_KEY2 }}
           MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
-        run: python scripts/backfill_detailed_solutions.py
+        run: python -u scripts/backfill_detailed_solutions.py
+
+      - name: Commit Enriched Test JSONs & Pending Recovery Buffer Back to Repo
+        if: ${{ !inputs.dry_run }}
+        run: |
+          git config --global user.name  "PrepGuide Lite Bot"
+          git config --global user.email "bot@launchyourconcept.com"
+          git add data/admin/ data/drafts/
+          if git diff --staged --quiet; then
+            echo "No test JSON or recovery buffer changes to commit."
+          else
+            TIMESTAMP=$(date -u +"%Y-%m-%d %H:%M UTC")
+            CHANGED=$(git diff --staged --name-only | wc -l | tr -d ' ')
+            git commit -m "chore(solutions): sync ${CHANGED} enriched test/buffer file(s) [$TIMESTAMP]"
+            if ! git pull --rebase origin master 2>/dev/null; then
+              git checkout --ours -- .
+              git add -A
+              GIT_EDITOR=true git rebase --continue || git rebase --skip
+            fi
+            git push origin HEAD:master || echo "::warning::Git push failed; enriched outputs preserved in uploaded artifact!"
+          fi
+
+      - name: Upload Durable Enrichment Backup Artifact (Zero Data Loss)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: prepguide-enrichment-backup-${{ github.run_id }}
+          path: |
+            artifacts/
+            data/drafts/enrichment_*.jsonl
+          if-no-files-found: ignore
+          retention-days: 30

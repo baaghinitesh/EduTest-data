@@ -172,5 +172,15 @@ jobs:
               # Use GIT_EDITOR=true to avoid --no-edit flag (not supported in all git versions)
               GIT_EDITOR=true git rebase --continue || git rebase --skip
             fi
-            git push origin HEAD:master
+            git push origin HEAD:master || echo "::warning::Git push failed — generated drafts preserved in uploaded workflow artifact."
           fi
+
+      - name: Upload Draft Safety Artifact (if push fails or run cancels)
+        if: failure() || cancelled()
+        uses: actions/upload-artifact@v4
+        with:
+          name: prepguide-drafts-backup-${{ github.run_id }}
+          path: |
+            data/drafts/
+          if-no-files-found: ignore
+          retention-days: 30

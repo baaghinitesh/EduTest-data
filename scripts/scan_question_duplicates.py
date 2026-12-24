@@ -93,8 +93,9 @@ def scan_shard_duplicates(shard_name: str, model, limit: int = 250) -> Tuple[int
 
 def main() -> int:
     if not is_d1_configured():
-        print("D1 credentials not configured; skipping duplicate scan.")
-        return 0
+        import sys
+        print("ERROR: D1 credentials not configured; cannot run duplicate scan.", file=sys.stderr)
+        return 0 if os.environ.get("ALLOW_SKIP_NO_D1") == "1" else 1
     if TextEmbedding is None:
         print("FastEmbed not installed; skipping semantic duplicate scan.")
         return 0
