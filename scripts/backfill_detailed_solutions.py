@@ -59,7 +59,7 @@ Return STRICT JSON ONLY (no markdown fences) with:
   "short_answer": "Concise direct final answer",
   "key_concept": "Core law, theorem, or concept name + 1-line definition",
   "formulas_used": ["KaTeX formula strings without outer $"],
-  "detailed_steps": ["Step 1: Given / Setup ...", "Step 2: Apply concept ...", "Step 3: Calculation / Reasoning ...", "Step 4: Final verification"],
+  "detailed_steps": ["Step 1: Given / Setup ...", "Step 2: Apply concept ...", "Step 3: Detailed derivation / calculation (be as thorough as needed for Maths, Physics & Chemistry — NO artificial brevity!) ...", "Step 4: Final verification"],
   "common_mistake": "Common exam trap students fall into and how to avoid it",
   "diagram_svg": "Optional clean inline <svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'>...</svg> ONLY if a visual diagram (circuit, ray optics, geometry, graph, reaction flow, anatomy schematic) clearly aids understanding; otherwise empty string"
 }
@@ -114,11 +114,11 @@ def compute_solution_quality(enriched: Dict[str, Any]) -> int:
 
 
 def _validate_enrichment(raw: Dict[str, Any], fallback_short: str = "") -> Dict[str, Any]:
-    short_ans = str(raw.get("short_answer") or fallback_short or "").strip()[:320]
-    key_concept = str(raw.get("key_concept") or "").strip()[:240]
-    formulas = [str(f).strip().strip("$").strip() for f in (raw.get("formulas_used") or []) if str(f).strip()][:8]
-    steps = [str(s).strip() for s in (raw.get("detailed_steps") or []) if str(s).strip()][:10]
-    mistake = str(raw.get("common_mistake") or "").strip()[:320]
+    short_ans = str(raw.get("short_answer") or fallback_short or "").strip()[:600]
+    key_concept = str(raw.get("key_concept") or "").strip()[:600]
+    formulas = [str(f).strip().strip("$").strip() for f in (raw.get("formulas_used") or []) if str(f).strip()][:16]
+    steps = [str(s).strip() for s in (raw.get("detailed_steps") or []) if str(s).strip()][:25]
+    mistake = str(raw.get("common_mistake") or "").strip()[:600]
     svg_code = _sanitize_svg(raw.get("diagram_svg"))
 
     if not steps and short_ans:
@@ -175,27 +175,57 @@ def _write_jsonl_atomic(path: str, records: List[Dict[str, Any]]) -> None:
     os.replace(tmp, path)
 
 
-def _build_test_slug_index() -> Dict[str, str]:
-    idx: Dict[str, str] = {}
-    if not os.path.isdir(ADMIN_DIR):
-        return idx
-    for fp in glob.glob(os.path.join(ADMIN_DIR, "*", "tests", "*.json")):
-        slug = os.path.splitext(os.path.basename(fp))[0].lower()
-        idx[slug] = fp
+def _build_test_slug_index() -> Dict[str, Any]:
+    """Map full test slug AND trailing 8-char UUID prefix to source test JSON paths."""
+    idx: Dict[str, List[str]] = {}
+    for bucket in ("admin", "teacher", "student"):
+        base_dir = os.path.join(ROOT, "data", bucket)
+        if not os.path.isdir(base_dir):
+            continue
+        for fp in glob.glob(os.path.join(base_dir, "*", "tests", "*.json")):
+            slug = os.path.splitext(os.path.basename(fp))[0].lower()
+            idx.setdefault(slug, []).append(fp)
+            # D1 stores source_test_slug as a full UUID while filenames end with -<8hex>
+            m = re.search(r"-([0-9a-f]{8})$", slug)
+            if m:
+                idx.setdefault(f"id8:{m.group(1)}", []).append(fp)
     return idx
 
 
+def _resolve_test_json_path(slug_index: Dict[str, Any], source_test_slug: str) -> Optional[str]:
+    slug_key = str(source_test_slug or "").strip().lower()
+    if not slug_key:
+        return None
+    candidates = list(slug_index.get(slug_key) or [])
+    if not candidates and re.fullmatch(r"[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}", slug_key):
+        candidates = list(slug_index.get(f"id8:{slug_key[:8]}") or [])
+    elif not candidates:
+        m = re.search(r"-([0-9a-f]{8})$", slug_key)
+        if m:
+            candidates = list(slug_index.get(f"id8:{m.group(1)}") or [])
+    if not candidates:
+        return None
+    if len(candidates) == 1:
+        return candidates[0] if os.path.exists(candidates[0]) else None
+    for fp in candidates:
+        try:
+            with open(fp, "r", encoding="utf-8") as fh:
+                data = json.load(fh)
+            if str(data.get("id") or "").strip().lower() == slug_key:
+                return fp
+        except Exception:
+            continue
+    return candidates[0] if os.path.exists(candidates[0]) else None
+
+
 def _write_back_to_source_json(
-    slug_index: Dict[str, str],
+    slug_index: Dict[str, Any],
     source_test_slug: str,
     stem: str,
     enriched: Dict[str, Any],
     used_slot: str,
 ) -> bool:
-    slug_key = str(source_test_slug or "").strip().lower()
-    if not slug_key:
-        return False
-    fp = slug_index.get(slug_key)
+    fp = _resolve_test_json_path(slug_index, source_test_slug)
     if not fp or not os.path.exists(fp):
         return False
 
@@ -273,11 +303,11 @@ def _push_enrichment_to_d1(record: Dict[str, Any]) -> None:
             "alternate_solutions_json = ?, solution_quality = MAX(solution_quality, ?), "
             "updated_at = CURRENT_TIMESTAMP WHERE question_uid = ?",
             [
-                str(enriched.get("short_answer", ""))[:320],
-                str(enriched.get("key_concept", ""))[:240],
+                str(enriched.get("short_answer", ""))[:600],
+                str(enriched.get("key_concept", ""))[:600],
                 json.dumps(enriched.get("formulas_used") or []),
                 json.dumps(enriched.get("detailed_steps") or []),
-                str(enriched.get("common_mistake", ""))[:320],
+                str(enriched.get("common_mistake", ""))[:600],
                 json.dumps([alt_extra]),
                 quality,
                 q_uid,
@@ -290,11 +320,11 @@ def _push_enrichment_to_d1(record: Dict[str, Any]) -> None:
             "key_concept = ?, formulas_used_json = ?, detailed_steps_json = ?, common_mistake = ?, "
             "solution_quality = MAX(solution_quality, ?), updated_at = CURRENT_TIMESTAMP WHERE question_uid = ?",
             [
-                str(enriched.get("short_answer", ""))[:320],
-                str(enriched.get("key_concept", ""))[:240],
+                str(enriched.get("short_answer", ""))[:600],
+                str(enriched.get("key_concept", ""))[:600],
                 json.dumps(enriched.get("formulas_used") or []),
                 json.dumps(enriched.get("detailed_steps") or []),
-                str(enriched.get("common_mistake", ""))[:320],
+                str(enriched.get("common_mistake", ""))[:600],
                 quality,
                 q_uid,
             ],
@@ -373,12 +403,13 @@ def _call_provider(provider: str, env_name: str, prompt: str) -> Dict[str, Any]:
         req = urllib.request.Request(
             "https://openrouter.ai/api/v1/chat/completions",
             data=json.dumps({
-                "model": "meta-llama/llama-3.3-70b-instruct:free",
+                "model": "openrouter/free",
                 "messages": [
                     {"role": "system", "content": SYSTEM_PROMPT},
                     {"role": "user", "content": prompt},
                 ],
                 "temperature": 0.2,
+                "max_tokens": 4096,
             }).encode("utf-8"),
             headers={
                 "Authorization": f"Bearer {api_key}",
