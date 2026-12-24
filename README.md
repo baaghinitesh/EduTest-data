@@ -80,13 +80,13 @@
       </a>
     </td>
     <td>
-      <strong><a href="https://guidemyprep.com">Guide My Prep</a></strong> is South Kolkata's Focused Academic Sanctuary + 4-Portal LMS &amp; STEM Study Ecosystem:<br/>
-      • <strong>Address:</strong> 4/5, Dr. Akshay Kumar Paul Road (Dr. A. K. Paul Rd), Shimultala, Behala Chowrasta, near National Gems School, Kolkata - 700034<br/>
-      • <strong>Classes 8, 9 &amp; 10 (ICSE · CBSE · WBBSE):</strong> PCMB + Computer &amp; AI in 25-student smart AC micro-batches (from ₹600/subject/mo, 20% Off Whole Combo + FREE Printed DPPs &amp; OMR Tests, up to 40% Merit Waiver)<br/>
-      • <strong>Classes 11 &amp; 12 ONLY Chemistry (ISC · CBSE · WBCHSE HS):</strong> Taught by <strong><a href="https://guidemyprep.com/sarat-sir">The Legendary Sarat Bhandary Sir</a></strong> (<a href="https://guidemyprep.com/courses/senior-chemistry">Senior Chemistry</a> · Fixed ₹1,000/mo)<br/>
-      • <strong>Senior Faculty:</strong> <a href="https://guidemyprep.com/sarat-sir">Sarat Bhandary Sir</a> · <a href="https://guidemyprep.com/nitesh-jha">Prof. Nitesh Jha</a> · <a href="https://guidemyprep.com/mentors">Prof. Isika Sukul &amp; Prof. Kritika Rajbhar</a><br/>
-      • <strong>Digital STEM Tools:</strong> <a href="https://guidemyprep.com/calculators">STEM Calculators &amp; Simulators</a> · <a href="https://guidemyprep.com/learn/formulas">550+ KaTeX Formula Vault</a> · <a href="https://guidemyprep.com/learn/study-materials">Free DPPs</a> · OpenCV OMR Scanner<br/>
-      • <strong>Contact &amp; Trial:</strong> <a href="tel:+917980621001"><strong>+91 79806 21001</strong></a> · <a href="tel:+918274820374">+91 82748 20374</a> · <a href="mailto:guidemyprep.edu@gmail.com">guidemyprep.edu@gmail.com</a> · <a href="https://guidemyprep.com/trial"><strong>Book 1-Day Free Demo</strong></a><br/>
+      <strong><a href="https://guidemyprep.com">Guide My Prep</a></strong> is South Kolkata's Coaching Center &amp; 1-on-1 Home Tuition Hub + 4-Portal LMS:<br/>
+      • <strong>Address:</strong> 4/5, Dr. Akshay Kumar Paul Road (Shimultala), Behala Chowrasta, beside National Gems Higher Secondary School, Kolkata - 700034<br/>
+      • <strong>Coaching Center (Classes 8–12):</strong> Classes 8–10 (ICSE, CBSE, WBBSE PCMB &amp; Computer/AI) in 25-student smart AC micro-batches + Classes 11–12 Chemistry by <strong><a href="https://guidemyprep.com/sarat-sir">The Legendary Sarat Bhandary Sir</a></strong> (Fixed ₹1,000/mo)<br/>
+      • <strong>1-on-1 Home Tuitions (All Levels):</strong> <a href="https://guidemyprep.com/home-tuition">Any Area, Any Board, Any Class (1–12), UG &amp; PG</a> (Qualified Male &amp; Female Teachers)<br/>
+      • <strong>Teachers Registration Open:</strong> Apply online for <a href="https://guidemyprep.com/home-tuition/register-teacher">Home Tuition Teachers</a> or <a href="https://guidemyprep.com/coaching-center-teacher">Coaching Center Faculty</a> (<a href="https://guidemyprep.com/register-teacher">Register Now</a>)<br/>
+      • <strong>Senior Faculty:</strong> <a href="https://guidemyprep.com/sarat-sir">Sarat Bhandary Sir</a> · <a href="https://guidemyprep.com/nitesh-jha">Prof. Nitesh Jha</a> · <a href="https://guidemyprep.com/mentors">Prof. Isika Sukul, Prof. Kritika Rajbhar &amp; Shyam Jha</a><br/>
+      • <strong>Contact &amp; Trial:</strong> Main <a href="tel:+917980621001"><strong>+91 79806 21001</strong></a> · Alt <a href="tel:+918274820374"><strong>+91 82748 20374</strong></a> · <a href="mailto:guidemyprep.edu@gmail.com">guidemyprep.edu@gmail.com</a> · <a href="https://guidemyprep.com/trial"><strong>Book 1-Day Free Demo</strong></a><br/>
       • <strong>Explore &amp; Quiz:</strong> <a href="https://guidemyprep.com"><strong>https://guidemyprep.com</strong></a> · <a href="https://prepguide.launchyourconcept.com/guide-my-prep"><strong>Guide My Prep Hub</strong></a> · <a href="https://prepguide.launchyourconcept.com/material/prepguide-institutions-intro-readiness-quiz-9e4c7a50"><strong>Intro &amp; PCMB Quiz</strong></a>
     </td>
   </tr>
@@ -100,7 +100,7 @@
     </td>
     <td width="33%" align="center">
       <img src="./assets/guide-my-prep/beside-national-james-school%20path%20to%20our%20center.jpeg" alt="Path Beside National James School" width="250" /><br/>
-      <sub>Besides National James School, Chowrasta</sub>
+      <sub>Path Beside National Gems Higher Secondary School, Behala Chowrasta</sub>
     </td>
     <td width="34%" align="center">
       <img src="./assets/guide-my-prep/outside-institute.jpeg" alt="Guide My Prep Coaching Center Exterior" width="250" /><br/>
@@ -192,14 +192,13 @@
 
 ```mermaid
 flowchart LR
-    Creator["Teachers, Students, Connected AIs (MCP) & 4x/Day Pipeline"] --> API["Express API + OAuth 2.1 Remote MCP (/api/mcp)"]
-    API -->|Role-Gated Drafts / Pending / Live| GitHub["GitHub Public Repo: EduTest-data"]
-    GitHub -->|Auto-Deploy| CDN["Cloudflare Pages Global CDN"]
-    GitHub -->|Metadata & Slugs| Mongo["MongoDB Atlas + Express API"]
-    Mongo --> Search["68,629+ Question Search Index (/api/search)"]
-    Mongo --> SEO["Crawler SSR + Markdown Negotiation + API Catalog + Agent Card + Sitemap XML + llms.txt"]
-    CDN --> App["PrepGuide Lite App & Guide My Prep Portal"]
-    Search --> App
+    Creator["Teachers, Students, Connected AIs (MCP) & 4x/Day Pipeline"] --> API["Express API + 6h Recs Cron + Option C SSO + OAuth 2.1 MCP (/api/mcp)"]
+    API -->|Role-Gated Drafts / Pending / >7d Archives| GitHub["GitHub Public Repo: EduTest-data"]
+    API -->|PDFs & Compressed Media| R2["Cloudflare R2 Vault (pgfiles.launchyourconcept.com)"]
+    GitHub -->|Auto-Deploy| CDN["Cloudflare Pages Global CDN (prepguidedata.launchyourconcept.com)"]
+    API -->|Index Questions & Content| D1["pgsearch Worker + 6 Cloudflare D1 Shards (<5ms FTS5)"]
+    CDN --> App["Next.js 16 SSR/ISR App (prepguide.launchyourconcept.com) & Guide My Prep"]
+    D1 --> App
 ```
 
 ---
@@ -298,7 +297,7 @@ curl https://prepguidedata.launchyourconcept.com/data/admin/norcet/tests/norcet-
         <img src="./assets/guide-my-prep-logo.png" alt="Guide My Prep" height="64" /><br/>
         <strong>Guide My Prep</strong>
       </a><br/>
-      <sub>Classes 8–10 · ICSE, CBSE, WBBSE · Behala, Kolkata</sub>
+      <sub>Classes 8–12 Coaching (Behala Chowrasta beside National Gems School) + Home Tuitions (UG/PG)</sub>
     </td>
     <td align="center" width="33%">
       <a href="https://www.launchyourconcept.com">

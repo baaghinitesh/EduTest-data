@@ -14,8 +14,8 @@ The **PrepGuide Ecosystem** connects a free, nationwide digital assessment and s
 
 | Pillar | Platform / Brand | Mission & Audience | URL |
 |---|---|---|---|
-| **Digital Practice & Creation** | **PrepGuide Lite** | 100% free public test creator, tabbed topic-wise mock exam engine, digital notes studio, interactive formula sheets, smart search engine & live leaderboards for **Classes 1–12** (7 Boards) and **28+ Competitive Exams**. | [prepguide.launchyourconcept.com](https://prepguide.launchyourconcept.com) |
-| **Classroom + Digital Coaching** | **Guide My Prep** | Behala Coaching Sanctuary (**4/5, Dr. A. K. Paul Rd, Behala Chowrasta, Kolkata - 700034**) + 4-Portal LMS & STEM Hub for **Classes 8–10** (**ICSE, CBSE, WBBSE** PCMB & Computer/AI) AND **Classes 11–12 ONLY Chemistry** (**ISC, CBSE, WBCHSE HS** by **The Legendary Sarat Bhandary Sir**), **550+ KaTeX Formulas**, **STEM Calculators**, OpenCV OMR scanner & printed DPPs (+91 79806 21001 · +91 82748 20374 · guidemyprep.edu@gmail.com). | [guidemyprep.com](https://guidemyprep.com) |
+| **Digital Practice & Creation** | **PrepGuide Lite** | 100% free Next.js 16 SSR/ISR test creator, tabbed topic-wise mock exam engine, separated study hubs (`/tests`, `/pyqs`, `/notes`, `/formulas`, `/books`), 6-shard D1 edge search (`pgsearch`), & 6h recommendation engine for **Classes 1–12** (7 Boards) and **28+ Competitive Exams**. | [prepguide.launchyourconcept.com](https://prepguide.launchyourconcept.com) |
+| **Coaching + Home Tuitions + Faculty** | **Guide My Prep** | Behala Chowrasta Coaching Sanctuary (**4/5, Dr. A. K. Paul Rd, beside National Gems Higher Secondary School, Kolkata - 700034**) + 4-Portal LMS for **Classes 8–12 Coaching** (`ICSE, CBSE, WBBSE, ISC, WBCHSE`), **Kolkata-Wide Home Tuitions (Any Area, Board, Class, UG & PG)**, and **Online Teacher Registration** (`Home Tutor` & `Coaching Faculty`). Main: `+91 79806 21001` · Alt: `+91 82748 20374` · `guidemyprep.edu@gmail.com`. | [guidemyprep.com](https://guidemyprep.com) |
 | **Engineering & Maintenance** | **Launch Your Concept** | Product architecture, full-stack React + Node/Express + MongoDB development, Cloudflare Pages CDN infrastructure, SEO/pSEO automation, and continuous platform maintenance. | [www.launchyourconcept.com](https://www.launchyourconcept.com) |
 
 ---
@@ -30,15 +30,14 @@ The **PrepGuide Ecosystem** connects a free, nationwide digital assessment and s
 
 ```mermaid
 flowchart LR
-    U[Student / Educator / Bot] --> V{Vercel Edge Rewrite}
-    V -- Crawler Bot --> SSR["/api/seo/render (Express SSR + JSON-LD + Custom OG)"]
-    V -- Browser User --> SPA["React 19 + Vite PWA (IndexedDB Offline + KaTeX)"]
-    SPA -- Command Search Ctrl+K / /search --> IDX["In-Memory Hybrid Search Index (61,900+ Qs)"]
-    SPA -- Test / Note JSON Fetch --> CDN["Cloudflare Pages Global CDN (300+ Edge POPs)"]
+    U[Student / Educator / Bot] --> NEXT["Next.js 16 SSR/ISR App Router (130+ SEO Routes) + IndexedDB Offline"]
+    NEXT -- Instant Search Ctrl+K / /search --> D1["pgsearch Worker + 6 Cloudflare D1 Shards (<5ms FTS5)"]
+    NEXT -- PDFs & Media --> R2["Cloudflare R2 Vault (pgfiles.launchyourconcept.com)"]
+    NEXT -- Test / Note JSON & Cold Archive --> CDN["Cloudflare Pages CDN (prepguidedata.launchyourconcept.com)"]
     CDN <-- Auto-Deploy on Push --> GH["GitHub Public Content Bank: EduTest-data"]
     GA["GitHub Actions (4x Daily AI Generator)"] --> GH
-    API["Express + MongoDB Atlas (Auth, Ranks, Metadata, Sitemap XML)"] --> SPA
-    API -- Octokit Publish / Delete --> GH
+    API["Express API + MongoDB Atlas (<512MB) + Option C SSO + 6h Recs Cron"] --> NEXT
+    API -- Octokit Publish / >7d Archive --> GH
 ```
 
 ---
@@ -66,8 +65,9 @@ flowchart LR
   <img src="../assets/diagrams/institutions-blended-model.png" alt="Guide My Prep Blended Learning Model" width="840" />
 </div>
 
-- **Classes 8–10 Cohorts (ICSE, CBSE & WBBSE):** 25-student smart AC micro-batches covering **PCMB** + **Computer & AI** (Java BlueJ, Python, SQL & AI), starting ₹600–700/subject/mo with **20% Whole Combo discount + Free Printed Notes & OMR Tests**, Early-Bird 2027–28, Merit Diagnostic Waivers & **1-Day Free Demo** ([Admissions](https://guidemyprep.com/admissions)).
-- **Classes 11–12 ONLY Chemistry (ISC, CBSE & WBCHSE HS):** Taught exclusively by **The Legendary Sarat Bhandary Sir** (fixed ₹1,000/mo, Thu Eve & Sat AM — [Senior Chemistry](https://guidemyprep.com/courses/senior-chemistry) · [Sarat Sir Hub](https://guidemyprep.com/sarat-sir)).
+- **Classes 8–12 Coaching Center (Behala Chowrasta, beside National Gems Higher Secondary School):** Micro-batches for **Classes 8–10** (`ICSE, CBSE, WBBSE` PCMB + Computer & AI) plus **Classes 11–12 Chemistry** (`ISC, CBSE, WBCHSE HS` by **The Legendary Sarat Bhandary Sir**) & Computer/AI ([Admissions](https://guidemyprep.com/admissions) · [Sarat Sir](https://guidemyprep.com/sarat-sir)).
+- **1-on-1 Home Tuitions (Any Area · Any Board · Any Class · UG & PG):** Verified Male & Female home tutors across Kolkata & Howrah for Classes 1–12, UG (`B.Sc, B.Tech, B.Com, BCA, BA`), and PG (`M.Sc, M.Com, MCA, MA`) ([Home Tuitions](https://guidemyprep.com/home-tuition) · [UG/PG](https://guidemyprep.com/home-tuition/ug-pg-college)).
+- **Teacher Registration (Home Tutors & Coaching Faculty):** Qualified teachers register online via `/register-teacher`, `/home-tuition/register-teacher`, `/coaching-center-teacher`, or call **Main `+91 79806 21001`** / **Alt `+91 82748 20374`**.
 - **Digital STEM Ecosystem & Backlinks:** [Enterprise STEM Calculators](https://guidemyprep.com/calculators), [550+ KaTeX Formula Vault](https://guidemyprep.com/learn/formulas), [Free Study Materials](https://guidemyprep.com/learn/study-materials), and synced **PrepGuide Lite** CBT tests ([Intro & PCMB Quiz](https://prepguide.launchyourconcept.com/material/prepguide-institutions-intro-readiness-quiz-9e4c7a50)).
 
 ---
