@@ -132,8 +132,43 @@ def _save(path, data):
         json.dump(data, f, indent=2, ensure_ascii=False)
     print(f"  [Saved] {path}")
 
+def _compute_official_rating(data):
+    """Deterministic PrepGuide Official content-quality rating (4.0..9.7 / 10)."""
+    qs = data.get("questions") or []
+    total_q = len(qs) or int(data.get("totalQuestions") or 0)
+    score = 5.5
+    if len(str(data.get("title") or "").strip()) >= 12:
+        score += 0.5
+    if len(str(data.get("description") or "").strip()) >= 20:
+        score += 0.4
+    if data.get("classSlug") or data.get("board"):
+        score += 0.35
+    if total_q >= 40:
+        score += 0.95
+    elif total_q >= 20:
+        score += 0.75
+    elif total_q >= 10:
+        score += 0.5
+    if qs:
+        exp_ok = sum(1 for q in qs if len(str(q.get("explanation") or "").strip()) >= 15)
+        hint_ok = sum(1 for q in qs if len(str(q.get("hint") or "").strip()) >= 5)
+        opt_exp_ok = sum(
+            1 for q in qs
+            if any(len(str(o.get("explanation") or "").strip()) >= 12 for o in (q.get("options") or []) if isinstance(o, dict))
+        )
+        n = max(len(qs), 1)
+        score += (exp_ok / n) * 1.15 + (hint_ok / n) * 0.35 + (opt_exp_ok / n) * 0.4
+    return round(min(9.7, max(4.0, score)), 1)
+
+
 def _save_and_publish(path, data):
-    """Save to CDN path AND publish to MongoDB. Only called for COMPLETE tests."""
+    """Save to CDN path (with deterministic official rating) AND publish to MongoDB."""
+    if isinstance(data, dict) and data.get("isAdmin", True):
+        r = _compute_official_rating(data)
+        data.setdefault("officialRating", r)
+        data.setdefault("ratingAverage", r)
+        data.setdefault("ratingCount", 1)
+        data.setdefault("ratingSource", "prepguide-official")
     _save(path, data)
     publish_to_server.publish_test(data, path)
 

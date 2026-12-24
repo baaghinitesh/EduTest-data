@@ -82,7 +82,7 @@
     <td>
       <strong><a href="https://guidemyprep.com">Guide My Prep</a></strong> is South Kolkata's Coaching Center &amp; 1-on-1 Home Tuition Hub + 4-Portal LMS:<br/>
       • <strong>Address:</strong> 4/5, Dr. Akshay Kumar Paul Road (Shimultala), Behala Chowrasta, beside National Gems Higher Secondary School, Kolkata - 700034<br/>
-      • <strong>Coaching Center (Classes 8–12):</strong> Classes 8–10 (ICSE, CBSE, WBBSE PCMB &amp; Computer/AI) in 25-student smart AC micro-batches + Classes 11–12 Chemistry by <strong><a href="https://guidemyprep.com/sarat-sir">The Legendary Sarat Bhandary Sir</a></strong> (Fixed ₹1,000/mo)<br/>
+      • <strong>Coaching Center (Classes 8–12):</strong> Classes 8–10 (ICSE, CBSE, WBBSE PCMB &amp; Computer/AI) in 25-student smart AC offline coaching batches + Classes 11–12 Chemistry by <strong><a href="https://guidemyprep.com/sarat-sir">The Legendary Sarat Bhandary Sir</a></strong> (Fixed ₹1,000/mo)<br/>
       • <strong>1-on-1 Home Tuitions (All Levels):</strong> <a href="https://guidemyprep.com/home-tuition">Any Area, Any Board, Any Class (1–12), UG &amp; PG</a> (Qualified Male &amp; Female Teachers)<br/>
       • <strong>Teachers Registration Open:</strong> Apply online for <a href="https://guidemyprep.com/home-tuition/register-teacher">Home Tuition Teachers</a> or <a href="https://guidemyprep.com/coaching-center-teacher">Coaching Center Faculty</a> (<a href="https://guidemyprep.com/register-teacher">Register Now</a>)<br/>
       • <strong>Senior Faculty:</strong> <a href="https://guidemyprep.com/sarat-sir">Sarat Bhandary Sir</a> · <a href="https://guidemyprep.com/nitesh-jha">Prof. Nitesh Jha</a> · <a href="https://guidemyprep.com/mentors">Prof. Isika Sukul, Prof. Kritika Rajbhar &amp; Shyam Jha</a><br/>
