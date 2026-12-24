@@ -34,6 +34,41 @@
       "category": "Mathematics",
       "updatedAt": "2026-12-24T17:54:07.669974Z",
       "formulas": []
+    },
+    {
+      "id": "formula-probability-classical-definition-deae63eb",
+      "kind": "formula",
+      "topic": "Probability Classical Definition",
+      "title": "Mathematics — Probability Classical Definition | Formula & Quick Reference",
+      "html": "<h2>Classical Definition of Probability (WBBSE Class 9)</h2><h3>Key Formulas &amp; Reference Values</h3><p>In classical or theoretical probability, we assume that all outcomes of an experiment are equally likely. The fundamental relation governing the probability of any event <em>E</em> is given by:</p><p><strong>P(E) = \\frac{\\text{Number of favorable outcomes for E}}{\\text{Total number of possible outcomes}} = \\frac{n(E)}{n(S)}</strong></p><ul><li><strong>Range of Probability:</strong> For any event E, $0 \\leq P(E) \\leq 1$. An impossible event has a probability of 0, and a certain event has a probability of 1.</li><li><strong>Complementary Events:</strong> The probability of the complement of an event E, denoted as P(E') or P(not E), is given by: <br><strong>P(E) + P(E') = 1</strong> &nbsp;\\Rightarrow&nbsp; <strong>P(E') = 1 - P(E)</strong></li></ul><h3>Mnemonics &amp; Shortcuts</h3><ul><li><strong>FAV over TOTAL:</strong> Remember <em>\"Favorable on Top, Total on Bottom\"</em> to never invert your fractions.</li><li><strong>Sum to One:</strong> The sum of probabilities of all elementary events of an experiment is always equal to 1. If you list all possible disjoint outcomes, their probabilities must add up to exactly 1.</li></ul><h3>Worked Example &amp; Traps</h3><p><strong>Problem:</strong> A box contains 3 red, 5 black, and 2 white balls. A ball is drawn at random from the box. What is the probability that the drawn ball is not black?</p><p><strong>Solution:</strong><br>1. Total number of balls, n(S) = 3 (red) + 5 (black) + 2 (white) = 10.<br>2. Let E be the event of drawing a black ball. Number of favorable outcomes for black, n(E) = 5.<br>3. Probability of drawing a black ball, P(E) = \\frac{5}{10} = \\frac{1}{2}.<br>4. We need the probability of drawing a ball that is <em>not</em> black, which is the complementary event P(E').<br>5. P(E') = 1 - P(E) = 1 - \\frac{1}{2} = \\frac{1}{2}.</p><p><strong>Common Traps to Avoid:</strong><br>- <em>Forgetting mutually exclusive totals:</em> Always ensure the denominator n(S) represents the true sum of all distinct items in the sample space.<br>- <em>Probability > 1:</em> If your final fraction evaluates to greater than 1 or is negative, recheck your numerator and denominator counts immediately!</p>",
+      "latex": "P(E) = \\frac{n(E)}{n(S)}",
+      "variables": [
+        {
+          "symbol": "P(E)",
+          "meaning": "Probability of occurrence of an event E",
+          "unit": "0 to 1"
+        },
+        {
+          "symbol": "n(E)",
+          "meaning": "Number of favorable outcomes for event E",
+          "unit": "Count (Integer)"
+        },
+        {
+          "symbol": "n(S)",
+          "meaning": "Total number of equally likely elementary events in sample space S",
+          "unit": "Count (Integer)"
+        },
+        {
+          "symbol": "P(E')",
+          "meaning": "Probability of non-occurrence of event E (complementary event)",
+          "unit": "0 to 1"
+        }
+      ],
+      "links": [],
+      "difficulty": "Basic",
+      "category": "Probability",
+      "updatedAt": "2026-12-24T17:54:17.722477Z",
+      "formulas": []
     }
   ],
   "tags": [
@@ -44,9 +79,9 @@
     "coordinate",
     "classical",
     "chapterpack",
+    "formula",
     "probability",
-    "wb9-maths",
-    "geometry"
+    "wb9-maths"
   ],
   "createdBy": "admin",
   "createdByName": "PrepGuide Lite Admin",
@@ -54,8 +89,9 @@
   "isPublished": true,
   "isAdmin": true,
   "imageUrls": [],
-  "description": "Consolidated chapter pack for Coordinate Geometry Mensuration and Statistics (Mathematics): 1 Note(s).",
+  "description": "Consolidated chapter pack for Coordinate Geometry Mensuration and Statistics (Mathematics): 1 Note(s), 1 Formula Sheet(s).",
   "includedKinds": [
+    "formula",
     "note"
   ],
   "prevPartId": null,
@@ -64,15 +100,68 @@
   "nextPartId": null,
   "nextPartTitle": null,
   "nextPartPath": null,
-  "latex": "",
-  "variables": [],
+  "latex": "P(E) = \\frac{n(E)}{n(S)}",
+  "variables": [
+    {
+      "symbol": "P(E)",
+      "meaning": "Probability of occurrence of an event E",
+      "unit": "0 to 1"
+    },
+    {
+      "symbol": "n(E)",
+      "meaning": "Number of favorable outcomes for event E",
+      "unit": "Count (Integer)"
+    },
+    {
+      "symbol": "n(S)",
+      "meaning": "Total number of equally likely elementary events in sample space S",
+      "unit": "Count (Integer)"
+    },
+    {
+      "symbol": "P(E')",
+      "meaning": "Probability of non-occurrence of event E (complementary event)",
+      "unit": "0 to 1"
+    }
+  ],
   "links": [],
-  "formulas": [],
-  "publishedAt": "2026-12-24T17:54:11.832Z",
-  "content": "<h2>Mathematics: Coordinate Geometry Mensuration and Statistics</h2>\n<div class=\"chapter-pack-toc\"><p><strong>Included Topics:</strong> Probability Classical Definition (Revision Notes)</p></div>\n<section id=\"note-probability-classical-definition\" data-kind=\"note\" data-topic=\"Probability Classical Definition\">\n<p class=\"section-kicker\"><strong>[Revision Notes] Probability Classical Definition</strong></p>\n<h2>Probability Classical Definition — Complete Revision Notes</h2>\n\n<h3>1. Core Concept &amp; Definition</h3>\n<p>Probability is the quantitative measure of the likelihood that a specific event will occur. In the West Bengal Board Class 9 curriculum, we primarily deal with the <strong>Classical (or Theoretical) Definition of Probability</strong>, which applies when all possible outcomes of an experiment are equally likely (also known as equiprobable outcomes).</p>\n<p>Let an experiment be performed, and let $n$ be the total number of equally likely, mutually exclusive, and exhaustive outcomes. Suppose $m$ of these outcomes are favorable to the occurrence of an event $E$. Then, the theoretical or classical probability of the event $E$, denoted by $P(E)$, is defined as:</p>\n<p>$$P(E) = \\frac{\\text{Number of favorable outcomes for } E}{\\text{Total number of possible outcomes}} = \\frac{m}{n}$$</p>\n<p><strong>Fundamental Postulates of Classical Probability:</strong></p>\n<ul>\n    <li>The probability of any event $E$ always lies between $0$ and $1$ inclusively: $0 \\le P(E) \\le 1$.</li>\n    <li>If $P(E) = 0$, $E$ is called an <strong>impossible event</strong>.</li>\n    <li>If $P(E) = 1$, $E$ is called a <strong>sure or certain event</strong>.</li>\n    <li>The sum of the probabilities of all possible elementary outcomes of a random experiment is always equal to $1$.</li>\n</ul>\n\n<h3>2. High-Yield Mechanisms, Laws &amp; Classifications</h3>\n<p>Understanding the terminology of set theory as applied to probability is crucial for solving short-answer (SA) and long-answer (LA) problems in WBBSE examinations.</p>\n<ul>\n    <li><strong>Random Experiment:</strong> An action or trial whose outcome cannot be predicted with certainty beforehand (e.g., tossing a fair coin, rolling an unbiased die).</li>\n    <li><strong>Sample Space ($S$):</strong> The set of all possible outcomes of a random experiment. For a single die roll, $S = \\{1, 2, 3, 4, 5, 6\\}$, so $n(S) = 6$.</li>\n    <li><strong>Event ($E$):</strong> A subset of the sample space $S$.</li>\n    <li><strong>Complementary Event ($\\bar{E}$ or $E'$):</strong> The event representing the non-occurrence of $E$. The sum of the probability of an event and its complement is always $1$:\n        <p>$$P(E) + P(\\bar{E}) = 1 \\implies P(\\bar{E}) = 1 - P(E)$$</p>\n    </li>\n</ul>\n\n<table>\n    <thead>\n        <tr>\n            <th>Term</th>\n            <th>Mathematical Notation</th>\n            <th>Description &amp; WBBSE Exam Context</th>\n        </tr>\n    </thead>\n    <tbody>\n        <tr>\n            <td>Sample Space</td>\n            <td>$S$ or $n(S)$</td>\n            <td>Total count of all distinct possible outcomes.</td>\n        </tr>\n        <tr>\n            <td>Favorable Outcomes</td>\n            <td>$n(E)$</td>\n            <td>Number of outcomes satisfying the given condition.</td>\n        </tr>\n        <tr>\n            <td>Complementary Event</td>\n            <td>$\\bar{E}$</td>\n            <td>\"Not getting $E$\". Calculated as $1 - P(E)$.</td>\n        </tr>\n        <tr>\n            <td>Equally Likely Outcomes</td>\n            <td>—</td>\n            <td>Outcomes that have the exact same chance of occurring (e.g., a fair coin).</td>\n        </tr>\n    </tbody>\n</table>\n\n<h3>3. Key Formulas, Normal Values &amp; Worked Examples</h3>\n<p>Mastery of standard sample spaces is mandatory for scoring full marks in WBBSE Class 9 probability assessments.</p>\n<ul>\n    <li><strong>Coin Tresses:</strong>\n        <ul>\n            <li>Single coin: $S = \\{H, T\\}$, $n(S) = 2$</li>\n            <li>Two coins (or one coin twice): $S = \\{HH, HT, TH, TT\\}$, $n(S) = 4$</li>\n            <li>Three coins: $n(S) = 2^3 = 8$</li>\n        </ul>\n    </li>\n    <li><strong>Die (Dice) Rolls:</strong>\n        <ul>\n            <li>Single die: $S = \\{1, 2, 3, 4, 5, 6\\}$, $n(S) = 6$</li>\n            <li>Two dice (or one die twice): $n(S) = 6 \\times 6 = 36$</li>\n        </ul>\n    </li>\n    <li><strong>Standard Deck of Playing Cards (52 Cards):</strong>\n        <ul>\n            <li>Total Cards: 52</li>\n            <li>Red Cards: 26 (13 Hearts ♥, 13 Diamonds ♦)</li>\n            <li>Black Cards: 26 (13 Spades ♠, 13 Clubs ♣)</li>\n            <li>Face Cards: 12 in total (4 Kings, 4 Queens, 4 Jacks)</li>\n        </ul>\n    </li>\n</ul>\n\n<p><strong>Worked Example 1 (Standard Die Roll):</strong></p>\n<p><em>Problem:</em> A fair die is rolled once. Find the probability of getting (i) a prime number, (ii) a number greater than 4.</p>\n<p><em>Solution:</em></p>\n<ol>\n    <li>Sample space $S = \\{1, 2, 3, 4, 5, 6\\}$, so $n(S) = 6$.</li>\n    <li>(i) Let $A$ be the event of getting a prime number. Prime numbers in $S$ are $\\{2, 3, 5\\}$. Thus, $n(A) = 3$.\n        <p>$$P(A) = \\frac{n(A)}{n(S)} = \\frac{3}{6} = \\frac{1}{2}$$</p>\n    </li>\n    <li>(ii) Let $B$ be the event of getting a number greater than 4. Numbers greater than 4 are $\\{5, 6\\}$. Thus, $n(B) = 2$.\n        <p>$$P(B) = \\frac{n(B)}{n(S)} = \\frac{2}{6} = \\frac{1}{3}$$</p>\n    </li>\n</ol>\n\n<p><strong>Worked Example 2 (Playing Cards):</strong></p>\n<p><em>Problem:</em> One card is drawn from a well-shuffled deck of 52 playing cards. Find the probability that the card is a red face card.</p>\n<p><em>Solution:kings, queens, and jacks. Each suit has 3 face cards (King, Queen, Jack). There are 2 red suits (Hearts and Diamonds).\n    <p>Number of red face cards $n(E) = 2 \\times 3 = 6$.</p>\n    <p>Total number of cards $n(S) = 52$.</p>\n    <p>$$P(\\text{Red Face Card}) = \\frac{6}{52} = \\frac{3}{26}$$</p>\n</em></p>\n\n<h3>4. Common Exam Traps &amp; Misconceptions</h3>\n<ul>\n    <li><strong>Misconception 1:</strong> Assuming probabilities can be negative or greater than 1. If your calculation yields $P(E) = \\frac{5}{4}$ or $P(E) = -0.2$, your answer is mathematically impossible and indicates an arithmetic error.</li>\n    <li><strong>Trap 2 (At least vs. Exactly):</strong> Misinterpreting phrases like \"at least one tail\" when tossing two coins. \"At least one tail\" means 1 tail OR 2 tails (i.e., $\\{HT, TH, TT\\}$), <em>not</em> just 1 tail.</li>\n    <li><strong>Trap 3 (Card Nomenclature):</strong> Confusing \"face cards\" with \"ace cards\". Aces (A) are <em>not</em> face cards (face cards strictly refer to Kings, Queens, and Jacks bearing pictures). Total face cards = 12; total Aces = 4.</li>\n    <li><strong>Trap 4 (Equally Likely Assumption):</strong> Applying classical probability formulas when outcomes are biased or not equally likely (e.g., a loaded die or a coin weighted on one side). WBBSE problems will explicitly state terms like \"fair coin\" or \"unbiased die\" to validate the use of classical probability.</li>\n</ul>\n\n<h3>5. Quick Revision Summary &amp; Memory Aids</h3>\n<ul>\n    <li><strong>Golden Rule:</strong> $0 \\le P(E) \\le 1$ for any event $E$.</li>\n    <li><strong>Complement Rule:</strong> $P(E) + P(\\bar{E}) = 1$. Always use this shortcut when a question asks for \"the probability that something <em>does not</em> happen\".</li>\n    <li><strong>Card Counting Trick:</strong> 52 cards = 4 suits of 13 cards each (2 Red: Hearts, Diamonds; 2 Black: Spades, Clubs). Each suit contains: 1 Ace, 2-10 (9 number cards), 3 Face cards (K, Q, J). Total = 13.</li>\n    <li><strong>Coin Power Rule:</strong> For $n$ coins tossed simultaneously (or 1 coin tossed $n$ times), total outcomes $n(S) = 2^n$.</li>\n    <li><strong>Die Power Rule:</strong> For $n$ dice rolled simultaneously (or 1 die rolled $n$ times), total outcomes $n(S) = 6^n$.</li>\n</ul>\n</section><hr/>",
+  "formulas": [
+    {
+      "topic": "Probability Classical Definition",
+      "latex": "P(E) = \\frac{n(E)}{n(S)}",
+      "variables": [
+        {
+          "symbol": "P(E)",
+          "meaning": "Probability of occurrence of an event E",
+          "unit": "0 to 1"
+        },
+        {
+          "symbol": "n(E)",
+          "meaning": "Number of favorable outcomes for event E",
+          "unit": "Count (Integer)"
+        },
+        {
+          "symbol": "n(S)",
+          "meaning": "Total number of equally likely elementary events in sample space S",
+          "unit": "Count (Integer)"
+        },
+        {
+          "symbol": "P(E')",
+          "meaning": "Probability of non-occurrence of event E (complementary event)",
+          "unit": "0 to 1"
+        }
+      ],
+      "difficulty": "Basic",
+      "category": "Probability",
+      "name": "",
+      "condition": "",
+      "note": ""
+    }
+  ],
+  "publishedAt": "2026-12-24T17:54:18.757Z",
+  "content": "<h2>Mathematics: Coordinate Geometry Mensuration and Statistics</h2>\n<div class=\"chapter-pack-toc\"><p><strong>Included Topics:</strong> Probability Classical Definition (Revision Notes) | Probability Classical Definition (Formula Sheet)</p></div>\n<section id=\"note-probability-classical-definition\" data-kind=\"note\" data-topic=\"Probability Classical Definition\">\n<p class=\"section-kicker\"><strong>[Revision Notes] Probability Classical Definition</strong></p>\n<h2>Probability Classical Definition — Complete Revision Notes</h2>\n\n<h3>1. Core Concept &amp; Definition</h3>\n<p>Probability is the quantitative measure of the likelihood that a specific event will occur. In the West Bengal Board Class 9 curriculum, we primarily deal with the <strong>Classical (or Theoretical) Definition of Probability</strong>, which applies when all possible outcomes of an experiment are equally likely (also known as equiprobable outcomes).</p>\n<p>Let an experiment be performed, and let $n$ be the total number of equally likely, mutually exclusive, and exhaustive outcomes. Suppose $m$ of these outcomes are favorable to the occurrence of an event $E$. Then, the theoretical or classical probability of the event $E$, denoted by $P(E)$, is defined as:</p>\n<p>$$P(E) = \\frac{\\text{Number of favorable outcomes for } E}{\\text{Total number of possible outcomes}} = \\frac{m}{n}$$</p>\n<p><strong>Fundamental Postulates of Classical Probability:</strong></p>\n<ul>\n    <li>The probability of any event $E$ always lies between $0$ and $1$ inclusively: $0 \\le P(E) \\le 1$.</li>\n    <li>If $P(E) = 0$, $E$ is called an <strong>impossible event</strong>.</li>\n    <li>If $P(E) = 1$, $E$ is called a <strong>sure or certain event</strong>.</li>\n    <li>The sum of the probabilities of all possible elementary outcomes of a random experiment is always equal to $1$.</li>\n</ul>\n\n<h3>2. High-Yield Mechanisms, Laws &amp; Classifications</h3>\n<p>Understanding the terminology of set theory as applied to probability is crucial for solving short-answer (SA) and long-answer (LA) problems in WBBSE examinations.</p>\n<ul>\n    <li><strong>Random Experiment:</strong> An action or trial whose outcome cannot be predicted with certainty beforehand (e.g., tossing a fair coin, rolling an unbiased die).</li>\n    <li><strong>Sample Space ($S$):</strong> The set of all possible outcomes of a random experiment. For a single die roll, $S = \\{1, 2, 3, 4, 5, 6\\}$, so $n(S) = 6$.</li>\n    <li><strong>Event ($E$):</strong> A subset of the sample space $S$.</li>\n    <li><strong>Complementary Event ($\\bar{E}$ or $E'$):</strong> The event representing the non-occurrence of $E$. The sum of the probability of an event and its complement is always $1$:\n        <p>$$P(E) + P(\\bar{E}) = 1 \\implies P(\\bar{E}) = 1 - P(E)$$</p>\n    </li>\n</ul>\n\n<table>\n    <thead>\n        <tr>\n            <th>Term</th>\n            <th>Mathematical Notation</th>\n            <th>Description &amp; WBBSE Exam Context</th>\n        </tr>\n    </thead>\n    <tbody>\n        <tr>\n            <td>Sample Space</td>\n            <td>$S$ or $n(S)$</td>\n            <td>Total count of all distinct possible outcomes.</td>\n        </tr>\n        <tr>\n            <td>Favorable Outcomes</td>\n            <td>$n(E)$</td>\n            <td>Number of outcomes satisfying the given condition.</td>\n        </tr>\n        <tr>\n            <td>Complementary Event</td>\n            <td>$\\bar{E}$</td>\n            <td>\"Not getting $E$\". Calculated as $1 - P(E)$.</td>\n        </tr>\n        <tr>\n            <td>Equally Likely Outcomes</td>\n            <td>—</td>\n            <td>Outcomes that have the exact same chance of occurring (e.g., a fair coin).</td>\n        </tr>\n    </tbody>\n</table>\n\n<h3>3. Key Formulas, Normal Values &amp; Worked Examples</h3>\n<p>Mastery of standard sample spaces is mandatory for scoring full marks in WBBSE Class 9 probability assessments.</p>\n<ul>\n    <li><strong>Coin Tresses:</strong>\n        <ul>\n            <li>Single coin: $S = \\{H, T\\}$, $n(S) = 2$</li>\n            <li>Two coins (or one coin twice): $S = \\{HH, HT, TH, TT\\}$, $n(S) = 4$</li>\n            <li>Three coins: $n(S) = 2^3 = 8$</li>\n        </ul>\n    </li>\n    <li><strong>Die (Dice) Rolls:</strong>\n        <ul>\n            <li>Single die: $S = \\{1, 2, 3, 4, 5, 6\\}$, $n(S) = 6$</li>\n            <li>Two dice (or one die twice): $n(S) = 6 \\times 6 = 36$</li>\n        </ul>\n    </li>\n    <li><strong>Standard Deck of Playing Cards (52 Cards):</strong>\n        <ul>\n            <li>Total Cards: 52</li>\n            <li>Red Cards: 26 (13 Hearts ♥, 13 Diamonds ♦)</li>\n            <li>Black Cards: 26 (13 Spades ♠, 13 Clubs ♣)</li>\n            <li>Face Cards: 12 in total (4 Kings, 4 Queens, 4 Jacks)</li>\n        </ul>\n    </li>\n</ul>\n\n<p><strong>Worked Example 1 (Standard Die Roll):</strong></p>\n<p><em>Problem:</em> A fair die is rolled once. Find the probability of getting (i) a prime number, (ii) a number greater than 4.</p>\n<p><em>Solution:</em></p>\n<ol>\n    <li>Sample space $S = \\{1, 2, 3, 4, 5, 6\\}$, so $n(S) = 6$.</li>\n    <li>(i) Let $A$ be the event of getting a prime number. Prime numbers in $S$ are $\\{2, 3, 5\\}$. Thus, $n(A) = 3$.\n        <p>$$P(A) = \\frac{n(A)}{n(S)} = \\frac{3}{6} = \\frac{1}{2}$$</p>\n    </li>\n    <li>(ii) Let $B$ be the event of getting a number greater than 4. Numbers greater than 4 are $\\{5, 6\\}$. Thus, $n(B) = 2$.\n        <p>$$P(B) = \\frac{n(B)}{n(S)} = \\frac{2}{6} = \\frac{1}{3}$$</p>\n    </li>\n</ol>\n\n<p><strong>Worked Example 2 (Playing Cards):</strong></p>\n<p><em>Problem:</em> One card is drawn from a well-shuffled deck of 52 playing cards. Find the probability that the card is a red face card.</p>\n<p><em>Solution:kings, queens, and jacks. Each suit has 3 face cards (King, Queen, Jack). There are 2 red suits (Hearts and Diamonds).\n    <p>Number of red face cards $n(E) = 2 \\times 3 = 6$.</p>\n    <p>Total number of cards $n(S) = 52$.</p>\n    <p>$$P(\\text{Red Face Card}) = \\frac{6}{52} = \\frac{3}{26}$$</p>\n</em></p>\n\n<h3>4. Common Exam Traps &amp; Misconceptions</h3>\n<ul>\n    <li><strong>Misconception 1:</strong> Assuming probabilities can be negative or greater than 1. If your calculation yields $P(E) = \\frac{5}{4}$ or $P(E) = -0.2$, your answer is mathematically impossible and indicates an arithmetic error.</li>\n    <li><strong>Trap 2 (At least vs. Exactly):</strong> Misinterpreting phrases like \"at least one tail\" when tossing two coins. \"At least one tail\" means 1 tail OR 2 tails (i.e., $\\{HT, TH, TT\\}$), <em>not</em> just 1 tail.</li>\n    <li><strong>Trap 3 (Card Nomenclature):</strong> Confusing \"face cards\" with \"ace cards\". Aces (A) are <em>not</em> face cards (face cards strictly refer to Kings, Queens, and Jacks bearing pictures). Total face cards = 12; total Aces = 4.</li>\n    <li><strong>Trap 4 (Equally Likely Assumption):</strong> Applying classical probability formulas when outcomes are biased or not equally likely (e.g., a loaded die or a coin weighted on one side). WBBSE problems will explicitly state terms like \"fair coin\" or \"unbiased die\" to validate the use of classical probability.</li>\n</ul>\n\n<h3>5. Quick Revision Summary &amp; Memory Aids</h3>\n<ul>\n    <li><strong>Golden Rule:</strong> $0 \\le P(E) \\le 1$ for any event $E$.</li>\n    <li><strong>Complement Rule:</strong> $P(E) + P(\\bar{E}) = 1$. Always use this shortcut when a question asks for \"the probability that something <em>does not</em> happen\".</li>\n    <li><strong>Card Counting Trick:</strong> 52 cards = 4 suits of 13 cards each (2 Red: Hearts, Diamonds; 2 Black: Spades, Clubs). Each suit contains: 1 Ace, 2-10 (9 number cards), 3 Face cards (K, Q, J). Total = 13.</li>\n    <li><strong>Coin Power Rule:</strong> For $n$ coins tossed simultaneously (or 1 coin tossed $n$ times), total outcomes $n(S) = 2^n$.</li>\n    <li><strong>Die Power Rule:</strong> For $n$ dice rolled simultaneously (or 1 die rolled $n$ times), total outcomes $n(S) = 6^n$.</li>\n</ul>\n</section><hr/>\n<section id=\"formula-probability-classical-definition\" data-kind=\"formula\" data-topic=\"Probability Classical Definition\">\n<p class=\"section-kicker\"><strong>[Formula Sheet] Probability Classical Definition</strong></p>\n<div class=\"formula-katex-block\">$$ P(E) = \\frac{n(E)}{n(S)} $$</div>\n<table><thead><tr><th>Symbol</th><th>Meaning</th><th>Unit</th></tr></thead><tbody>\n<tr><td><code>P(E)</code></td><td>Probability of occurrence of an event E</td><td>0 to 1</td></tr>\n<tr><td><code>n(E)</code></td><td>Number of favorable outcomes for event E</td><td>Count (Integer)</td></tr>\n<tr><td><code>n(S)</code></td><td>Total number of equally likely elementary events in sample space S</td><td>Count (Integer)</td></tr>\n<tr><td><code>P(E&#x27;)</code></td><td>Probability of non-occurrence of event E (complementary event)</td><td>0 to 1</td></tr>\n</tbody></table>\n<h2>Classical Definition of Probability (WBBSE Class 9)</h2><h3>Key Formulas &amp; Reference Values</h3><p>In classical or theoretical probability, we assume that all outcomes of an experiment are equally likely. The fundamental relation governing the probability of any event <em>E</em> is given by:</p><p><strong>P(E) = \\frac{\\text{Number of favorable outcomes for E}}{\\text{Total number of possible outcomes}} = \\frac{n(E)}{n(S)}</strong></p><ul><li><strong>Range of Probability:</strong> For any event E, $0 \\leq P(E) \\leq 1$. An impossible event has a probability of 0, and a certain event has a probability of 1.</li><li><strong>Complementary Events:</strong> The probability of the complement of an event E, denoted as P(E') or P(not E), is given by: <br><strong>P(E) + P(E') = 1</strong> &nbsp;\\Rightarrow&nbsp; <strong>P(E') = 1 - P(E)</strong></li></ul><h3>Mnemonics &amp; Shortcuts</h3><ul><li><strong>FAV over TOTAL:</strong> Remember <em>\"Favorable on Top, Total on Bottom\"</em> to never invert your fractions.</li><li><strong>Sum to One:</strong> The sum of probabilities of all elementary events of an experiment is always equal to 1. If you list all possible disjoint outcomes, their probabilities must add up to exactly 1.</li></ul><h3>Worked Example &amp; Traps</h3><p><strong>Problem:</strong> A box contains 3 red, 5 black, and 2 white balls. A ball is drawn at random from the box. What is the probability that the drawn ball is not black?</p><p><strong>Solution:</strong><br>1. Total number of balls, n(S) = 3 (red) + 5 (black) + 2 (white) = 10.<br>2. Let E be the event of drawing a black ball. Number of favorable outcomes for black, n(E) = 5.<br>3. Probability of drawing a black ball, P(E) = \\frac{5}{10} = \\frac{1}{2}.<br>4. We need the probability of drawing a ball that is <em>not</em> black, which is the complementary event P(E').<br>5. P(E') = 1 - P(E) = 1 - \\frac{1}{2} = \\frac{1}{2}.</p><p><strong>Common Traps to Avoid:</strong><br>- <em>Forgetting mutually exclusive totals:</em> Always ensure the denominator n(S) represents the true sum of all distinct items in the sample space.<br>- <em>Probability > 1:</em> If your final fraction evaluates to greater than 1 or is negative, recheck your numerator and denominator counts immediately!</p>\n</section><hr/>",
   "publishedBy": "69edeed60cbdb69536343b6b",
   "publishedByName": "PrepGuide Officials",
-  "authorRole": "superadmin",
+  "authorRole": "admin",
   "isAnonymous": false,
   "githubPath": "data/admin/west-bengal-class-9/notes/mathematics-coordinate-geometry-mensuration-and-st-ff5a1b86.json",
   "cdnUrl": "https://prepguidedata.launchyourconcept.com/data/admin/west-bengal-class-9/notes/mathematics-coordinate-geometry-mensuration-and-st-ff5a1b86.json"
