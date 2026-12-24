@@ -15,7 +15,7 @@
 
 <p>
   <strong>100% Free Public Test Creation, Question Bank &amp; Digital Notes Ecosystem Powering <a href="https://prepguide.launchyourconcept.com">PrepGuide Lite</a></strong><br/>
-  <strong>1,802+ Mock Tests</strong> &amp; <strong>70,054+ MCQ/MSQ Questions</strong> across <strong>84 School Classes &amp; Competitive Exams</strong> — served worldwide on Cloudflare Pages CDN.<br/>
+  <strong>2,267 Test JSON Files</strong> &amp; <strong>89,285 Questions</strong> (100% with explanations, options &amp; answers; 55,534 with hints) + <strong>227 Study Material Packs</strong> — served worldwide on Cloudflare Pages CDN, 6 D1 Shards &amp; R2 Vault.<br/>
   Built &amp; Maintained by <a href="https://www.launchyourconcept.com"><strong>Launch Your Concept</strong></a> · Classroom + Digital Institute: <a href="https://guidemyprep.com"><strong>Guide My Prep</strong></a>
 </p>
 

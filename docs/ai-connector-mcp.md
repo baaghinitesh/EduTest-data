@@ -34,8 +34,12 @@ Every authenticated user receives least-privilege OAuth 2.1 scopes synced dynami
    - Only tests passing daily automated quality checks or **Admin Approval** are promoted live into `data/student/{classSlug}/` in `EduTest-data` and served globally via Cloudflare Pages CDN.
 3. **Teachers / Educators (`+ mcp:educator`)**:
    - Everything Students can do plus peer-reviewing pending Community tests with structured quality ratings/opinions.
-4. **Admins (`mcp:admin`, `mcp:publish_live`, `mcp:moderate`)**:
-   - Full curriculum gap auditing across all 81 classes/exams plus direct live publishing into `data/admin/{classSlug}/` in `EduTest-data` and Community approval/rejection/deletion moderation (preserving GitHub storage hygiene).
+4. **Admins & SuperAdmins (`mcp:admin`, `mcp:superadmin`, `mcp:publish_live`, `mcp:moderate`)**:
+   - Full curriculum gap auditing across all 81+ classes/exams plus direct live publishing into `data/admin/{classSlug}/` in `EduTest-data`, Cloudflare D1 shards, and Guide My Prep (`admin_cross_app_publish` + `manage_guidemyprep_notices` + `manage_guidemyprep_tests` + `get_guidemyprep_admin_overview`).
+   - Always confirm `targetApp` (`prepguide` | `guidemyprep` | `both`) with the user before cross-app edits.
+5. **Eventual Consistency & Detailed Solution Queue**:
+   - Newly published content across GitHub CDN (`prepguidedata.launchyourconcept.com`), Cloudflare R2 (`prepguide-edutest-vault`), and D1 FTS5 may take **5–30 seconds** (cached public feeds **1–5 min**) to propagate. Call `verify_content_propagation` before reporting missing items.
+   - `EduTest-data` currently holds **2,267** test files (**89,285** questions; 100% with options, correct answers & explanations, 55,534 with hints) and **227** material packs (`0` broken JSON files). Structured step-by-step derivations (`detailedSteps[]`, `formulasUsed[]`, `keyConcept`) are enriched asynchronously via `scripts/backfill_detailed_solutions.py` draining `pg_core_hub.ai_jobs_queue`.
 
 ---
 
