@@ -1,6 +1,6 @@
 # PrepGuide Lite — Master SEO Test & Curriculum Catalog
 
-> **1,823 Open Mock Tests**, **70,874+ MCQ/MSQ Questions**, and **237 Study Notes, Formulas & Guides** indexed across **84 school classes & competitive exam categories**.
+> **1,826 Open Mock Tests**, **70,964+ MCQ/MSQ Questions**, and **237 Study Notes, Formulas & Guides** indexed across **84 school classes & competitive exam categories**.
 > Live App: [prepguide.launchyourconcept.com](https://prepguide.launchyourconcept.com) · Open Archive: [baaghinitesh.github.io/EduTest-data](https://baaghinitesh.github.io/EduTest-data/) · Coaching Center: [guidemyprep.com](https://guidemyprep.com) · Built by [Launch Your Concept](https://www.launchyourconcept.com)
 
 ## Quick Category Index
@@ -33,7 +33,7 @@
 | [`ibps-clerk`](#ibps-clerk) | 14 | 0 | [https://prepguide.launchyourconcept.com/exam/ibps-clerk](https://prepguide.launchyourconcept.com/exam/ibps-clerk) |
 | [`ibps-po`](#ibps-po) | 21 | 0 | [https://prepguide.launchyourconcept.com/exam/ibps-po](https://prepguide.launchyourconcept.com/exam/ibps-po) |
 | [`icse-class-1`](#icse-class-1) | 21 | 0 | [https://prepguide.launchyourconcept.com/class/1/ICSE](https://prepguide.launchyourconcept.com/class/1/ICSE) |
-| [`icse-class-10`](#icse-class-10) | 57 | 22 | [https://prepguide.launchyourconcept.com/class/10/ICSE](https://prepguide.launchyourconcept.com/class/10/ICSE) |
+| [`icse-class-10`](#icse-class-10) | 58 | 22 | [https://prepguide.launchyourconcept.com/class/10/ICSE](https://prepguide.launchyourconcept.com/class/10/ICSE) |
 | [`icse-class-11`](#icse-class-11) | 15 | 0 | [https://prepguide.launchyourconcept.com/class/11/ICSE](https://prepguide.launchyourconcept.com/class/11/ICSE) |
 | [`icse-class-12`](#icse-class-12) | 18 | 0 | [https://prepguide.launchyourconcept.com/class/12/ICSE](https://prepguide.launchyourconcept.com/class/12/ICSE) |
 | [`icse-class-2`](#icse-class-2) | 23 | 0 | [https://prepguide.launchyourconcept.com/class/2/ICSE](https://prepguide.launchyourconcept.com/class/2/ICSE) |
@@ -42,7 +42,7 @@
 | [`icse-class-5`](#icse-class-5) | 17 | 0 | [https://prepguide.launchyourconcept.com/class/5/ICSE](https://prepguide.launchyourconcept.com/class/5/ICSE) |
 | [`icse-class-6`](#icse-class-6) | 31 | 0 | [https://prepguide.launchyourconcept.com/class/6/ICSE](https://prepguide.launchyourconcept.com/class/6/ICSE) |
 | [`icse-class-7`](#icse-class-7) | 22 | 1 | [https://prepguide.launchyourconcept.com/class/7/ICSE](https://prepguide.launchyourconcept.com/class/7/ICSE) |
-| [`icse-class-8`](#icse-class-8) | 72 | 26 | [https://prepguide.launchyourconcept.com/class/8/ICSE](https://prepguide.launchyourconcept.com/class/8/ICSE) |
+| [`icse-class-8`](#icse-class-8) | 73 | 26 | [https://prepguide.launchyourconcept.com/class/8/ICSE](https://prepguide.launchyourconcept.com/class/8/ICSE) |
 | [`icse-class-9`](#icse-class-9) | 49 | 21 | [https://prepguide.launchyourconcept.com/class/9/ICSE](https://prepguide.launchyourconcept.com/class/9/ICSE) |
 | [`isc-class-11`](#isc-class-11) | 19 | 5 | [https://prepguide.launchyourconcept.com/class/11/ISC](https://prepguide.launchyourconcept.com/class/11/ISC) |
 | [`isc-class-12`](#isc-class-12) | 10 | 0 | [https://prepguide.launchyourconcept.com/class/12/ISC](https://prepguide.launchyourconcept.com/class/12/ISC) |
@@ -90,7 +90,7 @@
 | [`upsc-cse`](#upsc-cse) | 19 | 0 | [https://prepguide.launchyourconcept.com/exam/upsc-cse](https://prepguide.launchyourconcept.com/exam/upsc-cse) |
 | [`west-bengal-class-10`](#west-bengal-class-10) | 21 | 19 | [https://prepguide.launchyourconcept.com/class/10/West%20Bengal](https://prepguide.launchyourconcept.com/class/10/West%20Bengal) |
 | [`west-bengal-class-8`](#west-bengal-class-8) | 19 | 16 | [https://prepguide.launchyourconcept.com/class/8/West%20Bengal](https://prepguide.launchyourconcept.com/class/8/West%20Bengal) |
-| [`west-bengal-class-9`](#west-bengal-class-9) | 25 | 25 | [https://prepguide.launchyourconcept.com/class/9/West%20Bengal](https://prepguide.launchyourconcept.com/class/9/West%20Bengal) |
+| [`west-bengal-class-9`](#west-bengal-class-9) | 26 | 25 | [https://prepguide.launchyourconcept.com/class/9/West%20Bengal](https://prepguide.launchyourconcept.com/class/9/West%20Bengal) |
 
 ## cat
 
@@ -959,7 +959,7 @@
 ## icse-class-10
 
 - **App Hub:** [https://prepguide.launchyourconcept.com/class/10/ICSE](https://prepguide.launchyourconcept.com/class/10/ICSE)
-- **Totals:** 57 tests (2,033 questions), 22 notes/formulas/resources
+- **Totals:** 58 tests (2,058 questions), 22 notes/formulas/resources
 
 | Test Title | Questions | Duration | Practice on App | Archive | Raw CDN JSON |
 |---|---:|---:|---|---|---|
@@ -969,6 +969,7 @@
 | ICSE CLASS 10 — Biology \| How Do Organisms Reproduce | 50Q | 75m | [Attempt Test](https://prepguide.launchyourconcept.com/material/icse-class-10-biology-how-do-organisms-reproduce-922f3057) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/icse-class-10-biology-how-do-organisms-reproduce-922f3057/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-10/tests/icse-class-10-biology-how-do-organisms-reproduce-922f3057.json) |
 | ICSE CLASS 10 — Biology \| Our Environment Ecosystem Food Chain | 25Q | 38m | [Attempt Test](https://prepguide.launchyourconcept.com/material/icse-class-10-biology-our-environment-ecosystem-fo-9db3e968) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/icse-class-10-biology-our-environment-ecosystem-fo-9db3e968/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-10/tests/icse-class-10-biology-our-environment-ecosystem-fo-9db3e968.json) |
 | ICSE CLASS 10 — Biology \| Respiration Aerobic Anaerobic | 40Q | 60m | [Attempt Test](https://prepguide.launchyourconcept.com/material/icse-class-10-biology-respiration-aerobic-anaerobi-17ca013c) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/icse-class-10-biology-respiration-aerobic-anaerobi-17ca013c/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-10/tests/icse-class-10-biology-respiration-aerobic-anaerobi-17ca013c.json) |
+| ICSE CLASS 10 — Chemistry \| Carbon Compounds Organic | 25Q | 38m | [Attempt Test](https://prepguide.launchyourconcept.com/material/icse-class-10-chemistry-carbon-compounds-organic-bc746900) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/icse-class-10-chemistry-carbon-compounds-organic-bc746900/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-10/tests/icse-class-10-chemistry-carbon-compounds-organic-bc746900.json) |
 | ICSE CLASS 10 — Chemistry \| Chemical Reactions Equations Types | 50Q | 75m | [Attempt Test](https://prepguide.launchyourconcept.com/material/icse-class-10-chemistry-chemical-reactions-equatio-023d23dc) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/icse-class-10-chemistry-chemical-reactions-equatio-023d23dc/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-10/tests/icse-class-10-chemistry-chemical-reactions-equatio-023d23dc.json) |
 | ICSE CLASS 10 — Chemistry \| Combination Decomposition Reactions | 50Q | 75m | [Attempt Test](https://prepguide.launchyourconcept.com/material/icse-class-10-chemistry-combination-decomposition--5cc5562e) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/icse-class-10-chemistry-combination-decomposition--5cc5562e/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-10/tests/icse-class-10-chemistry-combination-decomposition--5cc5562e.json) |
 | ICSE CLASS 10 — Chemistry \| Metals Non Metals Reactivity | 50Q | 75m | [Attempt Test](https://prepguide.launchyourconcept.com/material/icse-class-10-chemistry-metals-non-metals-reactivi-566ff128) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/icse-class-10-chemistry-metals-non-metals-reactivi-566ff128/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-10/tests/icse-class-10-chemistry-metals-non-metals-reactivi-566ff128.json) |
@@ -1298,7 +1299,7 @@
 ## icse-class-8
 
 - **App Hub:** [https://prepguide.launchyourconcept.com/class/8/ICSE](https://prepguide.launchyourconcept.com/class/8/ICSE)
-- **Totals:** 72 tests (2,668 questions), 26 notes/formulas/resources
+- **Totals:** 73 tests (2,708 questions), 26 notes/formulas/resources
 
 | Test Title | Questions | Duration | Practice on App | Archive | Raw CDN JSON |
 |---|---:|---:|---|---|---|
@@ -1324,6 +1325,7 @@
 | ICSE CLASS 8 — Chemistry \| Plastics Properties Uses | 50Q | 75m | [Attempt Test](https://prepguide.launchyourconcept.com/material/icse-class-8-chemistry-plastics-properties-uses-fe0983c8) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/icse-class-8-chemistry-plastics-properties-uses-fe0983c8/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-8/tests/icse-class-8-chemistry-plastics-properties-uses-fe0983c8.json) |
 | ICSE CLASS 8 — Chemistry \| Pollution from Fuels | 40Q | 60m | [Attempt Test](https://prepguide.launchyourconcept.com/material/icse-class-8-chemistry-pollution-from-fuels-a44bbe8f) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/icse-class-8-chemistry-pollution-from-fuels-a44bbe8f/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-8/tests/icse-class-8-chemistry-pollution-from-fuels-a44bbe8f.json) |
 | ICSE CLASS 8 — Chemistry \| Synthetic Fibres Types | 25Q | 38m | [Attempt Test](https://prepguide.launchyourconcept.com/material/icse-class-8-chemistry-synthetic-fibres-types-c68abb82) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/icse-class-8-chemistry-synthetic-fibres-types-c68abb82/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-8/tests/icse-class-8-chemistry-synthetic-fibres-types-c68abb82.json) |
+| ICSE CLASS 8 — Computer Science \| Algorithms and Flowcharts Loops and Decisions | 40Q | 60m | [Attempt Test](https://prepguide.launchyourconcept.com/material/icse-class-8-computer-science-algorithms-and-flowc-b58945c4) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/icse-class-8-computer-science-algorithms-and-flowc-b58945c4/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-8/tests/icse-class-8-computer-science-algorithms-and-flowc-b58945c4.json) |
 | ICSE CLASS 8 — Computer Science \| HTML Dynamic Webpages Tables Forms CSS | 40Q | 60m | [Attempt Test](https://prepguide.launchyourconcept.com/material/icse-class-8-computer-science-html-dynamic-webpage-c39ea27a) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/icse-class-8-computer-science-html-dynamic-webpage-c39ea27a/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-8/tests/icse-class-8-computer-science-html-dynamic-webpage-c39ea27a.json) |
 | ICSE CLASS 8 — Computer Science \| Introduction to Java JVM Bytecode OOP | 40Q | 60m | [Attempt Test](https://prepguide.launchyourconcept.com/material/icse-class-8-computer-science-introduction-to-java-812e362a) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/icse-class-8-computer-science-introduction-to-java-812e362a/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-8/tests/icse-class-8-computer-science-introduction-to-java-812e362a.json) |
 | ICSE CLASS 8 — Computer Science \| Operating System Functions GUI vs CUI | 25Q | 38m | [Attempt Test](https://prepguide.launchyourconcept.com/material/icse-class-8-computer-science-operating-system-fun-275ffef3) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/icse-class-8-computer-science-operating-system-fun-275ffef3/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-8/tests/icse-class-8-computer-science-operating-system-fun-275ffef3.json) |
@@ -2823,11 +2825,12 @@
 ## west-bengal-class-9
 
 - **App Hub:** [https://prepguide.launchyourconcept.com/class/9/West%20Bengal](https://prepguide.launchyourconcept.com/class/9/West%20Bengal)
-- **Totals:** 25 tests (958 questions), 25 notes/formulas/resources
+- **Totals:** 26 tests (983 questions), 25 notes/formulas/resources
 
 | Test Title | Questions | Duration | Practice on App | Archive | Raw CDN JSON |
 |---|---:|---:|---|---|---|
 | WEST BENGAL CLASS 9 — Biology \| Cell Organelles Mitochondria Chloroplast Nucleus | 25Q | 38m | [Attempt Test](https://prepguide.launchyourconcept.com/material/west-bengal-class-9-biology-cell-organelles-mitoch-1cf24ce2) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/west-bengal-class-9-biology-cell-organelles-mitoch-1cf24ce2/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/west-bengal-class-9/tests/west-bengal-class-9-biology-cell-organelles-mitoch-1cf24ce2.json) |
+| WEST BENGAL CLASS 9 — Biology \| Human Digestive System Enzymes and Absorption | 25Q | 38m | [Attempt Test](https://prepguide.launchyourconcept.com/material/west-bengal-class-9-biology-human-digestive-system-485796d2) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/west-bengal-class-9-biology-human-digestive-system-485796d2/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/west-bengal-class-9/tests/west-bengal-class-9-biology-human-digestive-system-485796d2.json) |
 | WEST BENGAL CLASS 9 — Biology \| Photosynthesis Light and Dark Reactions | 40Q | 60m | [Attempt Test](https://prepguide.launchyourconcept.com/material/west-bengal-class-9-biology-photosynthesis-light-a-b55bc2a8) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/west-bengal-class-9-biology-photosynthesis-light-a-b55bc2a8/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/west-bengal-class-9/tests/west-bengal-class-9-biology-photosynthesis-light-a-b55bc2a8.json) |
 | WEST BENGAL CLASS 9 — Biology \| Respiration and Circulation Blood Heart | 40Q | 60m | [Attempt Test](https://prepguide.launchyourconcept.com/material/west-bengal-class-9-biology-respiration-and-circul-4453e0e5) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/west-bengal-class-9-biology-respiration-and-circul-4453e0e5/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/west-bengal-class-9/tests/west-bengal-class-9-biology-respiration-and-circul-4453e0e5.json) |
 | WEST BENGAL CLASS 9 — Chemistry \| Mole Concept Avogadro Number Molar Mass | 25Q | 38m | [Attempt Test](https://prepguide.launchyourconcept.com/material/west-bengal-class-9-chemistry-mole-concept-avogadr-0d1f1b53) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/west-bengal-class-9-chemistry-mole-concept-avogadr-0d1f1b53/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/west-bengal-class-9/tests/west-bengal-class-9-chemistry-mole-concept-avogadr-0d1f1b53.json) |
