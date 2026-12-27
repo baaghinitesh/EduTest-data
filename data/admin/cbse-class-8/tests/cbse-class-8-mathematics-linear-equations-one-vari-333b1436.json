@@ -2420,7 +2420,7 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Plugging x=5 gives (2·5‑3)/k = 4 → (10‑3)/k = 4 → 7/k = 4 → k = 7/4.",
+      "explanation": "Step 1: Given / Setup ... The given equation is \\(\\frac{2x - 3}{k} = 4\\) and the given solution is \\(x = 5\\).\nStep 2: Apply concept ... Substitute the value \\(x = 5\\) into the given equation to replace every instance of \\(x\\).\nStep 3: Detailed derivation / calculation ... Substituting \\(x = 5\\), we get \\(\\frac{2(5) - 3}{k} = 4\\). Simplifying the numerator: \\(2 \\times 5 = 10\\), so \\(10 - 3 = 7\\). Thus, the equation becomes \\(\\frac{7}{k} = 4\\). Now, cross-multiply to solve for \\(k\\): \\(7 = 4k\\), which gives \\(k = \\frac{7}{4}\\).\nStep 4: Final verification ... Substitute \\(k = \\frac{7}{4}\\) and \\(x = 5\\) back into the original expression: \\(\\frac{2(5)-3}{7/4} = \\frac{7}{7/4} = 7 \\times \\frac{4}{7} = 4\\), which matches the right-hand side. Hence, the answer is verified.",
       "hint": "Substitute x=5 first.",
       "marks": 1,
       "negativeMarking": false,
@@ -2428,7 +2428,22 @@
       "imageUrl": "",
       "subject": "cbse8-maths",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "\\(\\frac{7}{4}\\)",
+      "keyConcept": "Linear Equation in One Variable + Solution Substitution: A solution to an equation is a value of the variable that makes the equation a true statement when substituted into it.",
+      "formulasUsed": [
+        "\\frac{2x - 3}{k} = 4"
+      ],
+      "detailedSteps": [
+        "Step 1: Given / Setup ... The given equation is \\(\\frac{2x - 3}{k} = 4\\) and the given solution is \\(x = 5\\).",
+        "Step 2: Apply concept ... Substitute the value \\(x = 5\\) into the given equation to replace every instance of \\(x\\).",
+        "Step 3: Detailed derivation / calculation ... Substituting \\(x = 5\\), we get \\(\\frac{2(5) - 3}{k} = 4\\). Simplifying the numerator: \\(2 \\times 5 = 10\\), so \\(10 - 3 = 7\\). Thus, the equation becomes \\(\\frac{7}{k} = 4\\). Now, cross-multiply to solve for \\(k\\): \\(7 = 4k\\), which gives \\(k = \\frac{7}{4}\\).",
+        "Step 4: Final verification ... Substitute \\(k = \\frac{7}{4}\\) and \\(x = 5\\) back into the original expression: \\(\\frac{2(5)-3}{7/4} = \\frac{7}{7/4} = 7 \\times \\frac{4}{7} = 4\\), which matches the right-hand side. Hence, the answer is verified."
+      ],
+      "commonMistake": "Students often misinterpret where to substitute the given solution, mistakenly substituting it for \\(k\\) instead of \\(x\\), or making arithmetic errors while cross-multiplying fractions.",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY2",
+      "solutionUpdatedAt": "2026-12-27T08:45:43.177943Z"
     },
     {
       "id": "q-1798095252395-6db1b",
@@ -2477,7 +2492,7 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "p = (2/3)q. Then (2/3)q + q = 15 → (5/3)q = 15 → q = 9 → p = 6.",
+      "explanation": "Step 1: Given / Setup: We are provided with two algebraic equations relating the variables $p$ and $q$: (1) \\(\\frac{p}{q} = \\frac{2}{3}\\) and (2) \\(p + q = 15\\).\nStep 2: Apply concept: From equation (1), apply cross-multiplication to express $q$ in terms of $p$: \\(3p = 2q\\), which gives \\(q = \\frac{3p}{2}\\). Alternatively, from equation (2), express \\(q = 15 - p\\).\nStep 3: Detailed derivation / calculation: Substitute \\(q = 15 - p\\) from equation (2) into equation (1): \\(\\frac{p}{15 - p} = \\frac{2}{3}\\). Cross-multiplying gives \\(3p = 2(15 - p)\\). Expanding the right-hand side yields \\(3p = 30 - 2p\\). Adding \\(2p\\) to both sides results in \\(3p + 2p = 30\\), which simplifies to \\(5p = 30\\). Dividing both sides by 5 yields \\(p = \\frac{30}{5} = 6\\).\nStep 4: Final verification: Substitute \\(p = 6\\) back into \\(p + q = 15\\) to find \\(q = 15 - 6 = 9\\). Now check the ratio \\(\\frac{p}{q} = \\frac{6}{9} = \\frac{2}{3}\\), which matches the given condition perfectly.",
       "hint": "Express p as \\(\\frac{2}{3}q\\).",
       "marks": 1,
       "negativeMarking": false,
@@ -2485,7 +2500,23 @@
       "imageUrl": "",
       "subject": "cbse8-maths",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "6",
+      "keyConcept": "Linear Equations in Two Variables + Ratio and Proportion Method + Substitution method for simultaneous equations.",
+      "formulasUsed": [
+        "\\frac{p}{q} = \\frac{2}{3} \\implies 3p = 2q",
+        "p + q = 15 \\implies q = 15 - p"
+      ],
+      "detailedSteps": [
+        "Step 1: Given / Setup: We are provided with two algebraic equations relating the variables $p$ and $q$: (1) \\(\\frac{p}{q} = \\frac{2}{3}\\) and (2) \\(p + q = 15\\).",
+        "Step 2: Apply concept: From equation (1), apply cross-multiplication to express $q$ in terms of $p$: \\(3p = 2q\\), which gives \\(q = \\frac{3p}{2}\\). Alternatively, from equation (2), express \\(q = 15 - p\\).",
+        "Step 3: Detailed derivation / calculation: Substitute \\(q = 15 - p\\) from equation (2) into equation (1): \\(\\frac{p}{15 - p} = \\frac{2}{3}\\). Cross-multiplying gives \\(3p = 2(15 - p)\\). Expanding the right-hand side yields \\(3p = 30 - 2p\\). Adding \\(2p\\) to both sides results in \\(3p + 2p = 30\\), which simplifies to \\(5p = 30\\). Dividing both sides by 5 yields \\(p = \\frac{30}{5} = 6\\).",
+        "Step 4: Final verification: Substitute \\(p = 6\\) back into \\(p + q = 15\\) to find \\(q = 15 - 6 = 9\\). Now check the ratio \\(\\frac{p}{q} = \\frac{6}{9} = \\frac{2}{3}\\), which matches the given condition perfectly."
+      ],
+      "commonMistake": "Students often directly assume p = 2 and q = 3 without realizing these are only ratios and not the actual absolute values, failing to use the proportionality constant or substitution.",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY_1",
+      "solutionUpdatedAt": "2026-12-27T08:45:49.224117Z"
     },
     {
       "id": "q-1798095252395-cd443",
@@ -2534,7 +2565,7 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Selling price = 1.2 × cost price. So cost price = 150 / 1.2 = 125.",
+      "explanation": "Step 1: Given / Setup - Let the Cost Price of the article be \\(CP\\). The Selling Price (SP) is given as \\$150, and the relationship between SP and CP is given as \\(SP = \\frac{6}{5} \\times CP\\).\nStep 2: Apply concept - Substitute the known value of the Selling Price into the equation: \\(150 = \\frac{6}{5} \\times CP\\).\nStep 3: Detailed derivation / calculation - To solve for \\(CP\\), multiply both sides of the equation by the reciprocal of \\(\\frac{6}{5}\\), which is \\(\\frac{5}{6}\\). Therefore, \\(CP = 150 \\times \\frac{5}{6}\\). Calculating this gives \\(CP = 25 \\times 5 = 125\\).\nStep 4: Final verification - Check if a Cost Price of \\$125 with a 20% profit yields a Selling Price of \\$150. Profit = 20% of \\$125 = 0.20 \\times 125 = \\$25. Thus, SP = CP + Profit = \\$125 + \\$25 = \\$150, which matches the given data.",
       "hint": "Use the profit relation.",
       "marks": 1,
       "negativeMarking": false,
@@ -2542,7 +2573,24 @@
       "imageUrl": "",
       "subject": "cbse8-maths",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "$125",
+      "keyConcept": "Profit and Loss: The relationship between Selling Price (SP), Cost Price (CP), and Profit percentage where SP = CP + Profit.",
+      "formulasUsed": [
+        "SP = CP + \\text{Profit}",
+        "\\text{Profit} = 20\\% \\text{ of } CP = 0.20 \\times CP",
+        "SP = \\frac{6}{5} \\times CP"
+      ],
+      "detailedSteps": [
+        "Step 1: Given / Setup - Let the Cost Price of the article be \\(CP\\). The Selling Price (SP) is given as \\$150, and the relationship between SP and CP is given as \\(SP = \\frac{6}{5} \\times CP\\).",
+        "Step 2: Apply concept - Substitute the known value of the Selling Price into the equation: \\(150 = \\frac{6}{5} \\times CP\\).",
+        "Step 3: Detailed derivation / calculation - To solve for \\(CP\\), multiply both sides of the equation by the reciprocal of \\(\\frac{6}{5}\\), which is \\(\\frac{5}{6}\\). Therefore, \\(CP = 150 \\times \\frac{5}{6}\\). Calculating this gives \\(CP = 25 \\times 5 = 125\\).",
+        "Step 4: Final verification - Check if a Cost Price of \\$125 with a 20% profit yields a Selling Price of \\$150. Profit = 20% of \\$125 = 0.20 \\times 125 = \\$25. Thus, SP = CP + Profit = \\$125 + \\$25 = \\$150, which matches the given data."
+      ],
+      "commonMistake": "Calculating 20% of the Selling Price instead of the Cost Price, or incorrectly applying the fraction by multiplying SP by 5/6 to find SP again instead of dividing.",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY",
+      "solutionUpdatedAt": "2026-12-27T08:45:55.201865Z"
     },
     {
       "id": "q-1798095252395-620c3",
@@ -2591,7 +2639,7 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "The sum \\(a+b\\) is always rational because rational numbers are closed under addition.",
+      "explanation": "Step 1: Given any two rational numbers a and b, express them as fractions of integers: a = p/q, b = r/s, where p,q,r,s ∈ ℤ, q,s ≠ 0.\nStep 2: Apply the definition of addition for rational numbers: a + b = p/q + r/s = (ps + qr)/(qs).\nStep 3: Since p,q,r,s are integers, ps + qr and qs are also integers. Moreover, qs ≠ 0 because q,s ≠ 0. Therefore, (ps + qr)/(qs) is a ratio of two integers with non-zero denominator, which by definition is a rational number.\nStep 4: Conclusion: The sum of any two rational numbers is always rational, confirming the statement in option A.",
       "hint": "Consider closure under operations.",
       "marks": 1,
       "negativeMarking": false,
@@ -2599,7 +2647,22 @@
       "imageUrl": "",
       "subject": "cbse8-maths",
       "difficulty": "easy",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "a+b is rational",
+      "keyConcept": "Closure Property of Rational Numbers: The sum of any two rational numbers is always a rational number.",
+      "formulasUsed": [
+        "a+b \\in \\mathbb{Q}"
+      ],
+      "detailedSteps": [
+        "Step 1: Given any two rational numbers a and b, express them as fractions of integers: a = p/q, b = r/s, where p,q,r,s ∈ ℤ, q,s ≠ 0.",
+        "Step 2: Apply the definition of addition for rational numbers: a + b = p/q + r/s = (ps + qr)/(qs).",
+        "Step 3: Since p,q,r,s are integers, ps + qr and qs are also integers. Moreover, qs ≠ 0 because q,s ≠ 0. Therefore, (ps + qr)/(qs) is a ratio of two integers with non-zero denominator, which by definition is a rational number.",
+        "Step 4: Conclusion: The sum of any two rational numbers is always rational, confirming the statement in option A."
+      ],
+      "commonMistake": "Students often mistakenly believe that a−b or a×b always yield integers, or that a/b is always rational without verifying b≠0. Remember: rational numbers are closed under +, −, ×, and ÷ (except division by zero), but the result is not always an integer.",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "openrouter:OPENROUTER_API_KEY",
+      "solutionUpdatedAt": "2026-12-27T08:46:59.102602Z"
     },
     {
       "id": "q-1798095252395-d276a",
