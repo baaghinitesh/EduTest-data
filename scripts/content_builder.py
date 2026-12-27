@@ -107,7 +107,7 @@ def _cdn(path):
 def _slug(title, uid):
     s = re.sub(r"[^a-z0-9\s-]", "", title.lower())
     s = re.sub(r"\s+", "-", s.strip())
-    s = re.sub(r"-+", "-", s).strip("-")[:50]
+    s = re.sub(r"-+", "-", s).strip("-")[:50].rstrip("-")
     return f"{s}-{uid.split('-')[0]}"
 
 def _admin_path(folder, uid, title, class_slug):
