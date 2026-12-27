@@ -1,0 +1,2921 @@
+{
+  "id": "e0b78474-e886-4448-83a0-bfccf0578798",
+  "title": "ICSE CLASS 10 — Computer Science | Method Overloading Static vs Instance Methods",
+  "description": "Subject-wise test on Method Overloading Static vs Instance Methods (Computer Science) for ICSE CLASS 10. 50Q.",
+  "board": "ICSE",
+  "classSlug": "icse-class-10",
+  "classNumber": 10,
+  "subjects": [
+    "icse10-computer"
+  ],
+  "subject": "icse10-computer",
+  "chapter": "Java Classes Methods and Arrays",
+  "topic": "Method Overloading Static vs Instance Methods",
+  "testType": "subject-wise",
+  "duration": 75,
+  "totalMarks": 50,
+  "passingMarks": 20,
+  "totalQuestions": 50,
+  "targetQuestions": 50,
+  "isPublic": true,
+  "isPublished": true,
+  "isAdmin": true,
+  "showCorrectAnswers": true,
+  "randomizeQuestions": false,
+  "unlimitedAttempts": true,
+  "allowedAttempts": 0,
+  "tags": [
+    "icse-class-10",
+    "method",
+    "instance",
+    "classes",
+    "icse10-computer",
+    "methods",
+    "static",
+    "overloading",
+    "arrays",
+    "java"
+  ],
+  "instructions": [
+    "Subject: Computer Science",
+    "Total Questions: 50",
+    "Total Marks: 50",
+    "Duration: 75 minutes",
+    "Correct answer: +1 mark",
+    "No negative marking",
+    "Topic: Method Overloading Static vs Instance Methods"
+  ],
+  "createdBy": "admin",
+  "createdByName": "PrepGuide Lite Admin",
+  "publishedAt": "2026-12-27T20:02:04.062Z",
+  "questions": [
+    {
+      "id": "q-1798401722333-5110d",
+      "order": 1,
+      "question": "Which of the following correctly describes method overloading in Java?",
+      "type": "mcq",
+      "section": "",
+      "rubric": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "Methods having the same name but different parameter lists within the same class",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Methods having the same name and identical parameter lists but different return types",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Methods having different names but identical parameter lists",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Redefining a superclass method in a subclass with the same signature",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "tolerance": 0,
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "Method overloading requires methods in the same class to share the same name while having distinct parameter lists (different count, type, or sequence). Return type alone is insufficient.",
+      "hint": "Focus on the method signature components.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1798401722334-01e83",
+      "order": 2,
+      "question": "What is the correct syntax to find the total number of elements in a 1D array named 'scores'?",
+      "type": "mcq",
+      "section": "",
+      "rubric": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "scores.length()",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "scores.size()",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "scores.length",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "scores.capacity()",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "tolerance": 0,
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "C"
+      ],
+      "explanation": "In Java, 'length' is a built-in final attribute/field of an array, so it is accessed without parentheses.",
+      "hint": "Recall whether length is a field or a method for arrays.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1798401722334-dae1b",
+      "order": 3,
+      "question": "What are the default values assigned to elements of an uninitialized int array and a boolean array of size 5?",
+      "type": "mcq",
+      "section": "",
+      "rubric": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "0 and true respectively",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "0 and false respectively",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "null and false respectively",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Garbage value and false respectively",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "tolerance": 0,
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "In Java, numeric primitive array elements default to 0, and boolean array elements default to false upon allocation.",
+      "hint": "Consider the default primitive values in Java.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1798401722334-2af15",
+      "order": 4,
+      "question": "Which keyword is used by an instance method to refer to the current invoking object?",
+      "type": "mcq",
+      "section": "",
+      "rubric": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "super",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "this",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "current",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "self",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "tolerance": 0,
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "The 'this' keyword in Java is a reference variable that points directly to the current executing object instance.",
+      "hint": "It resolves shadowing between instance variables and local parameters.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1798401722334-d204f",
+      "order": 5,
+      "question": "Which statement is true regarding a static method in Java?",
+      "type": "mcq",
+      "section": "",
+      "rubric": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "It can access instance variables directly without creating an object",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "It can be called using the class name without instantiating an object",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "It can refer to the 'this' keyword to access caller properties",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "It cannot accept any arguments or return values",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "tolerance": 0,
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "Static methods belong to the class rather than any instance, meaning they can be invoked directly using the class name without instantiation.",
+      "hint": "Static members belong to the class, not individual objects.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1798401722334-d7e27",
+      "order": 6,
+      "question": "What is the return type of a constructor in Java?",
+      "type": "mcq",
+      "section": "",
+      "rubric": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "void",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "int",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "No return type at all",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Same as the class return type",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "tolerance": 0,
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "C"
+      ],
+      "explanation": "Constructors do not have any return type, not even void. Specifying a return type turns them into ordinary methods.",
+      "hint": "Check if constructors have an explicit return type.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1798401722334-663dc",
+      "order": 7,
+      "question": "What is the value of 'arr.length' and 'arr[0].length' for the array: int[][] arr = new int[4][6];?",
+      "type": "mcq",
+      "section": "",
+      "rubric": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "4 and 6 respectively",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "6 and 4 respectively",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "24 and 4 respectively",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "4 and 24 respectively",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "tolerance": 0,
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "For a 2D array, arr.length gives the number of rows (4), while arr[0].length gives the number of columns in row 0 (6).",
+      "hint": "The first dimension specifies rows; the second specifies columns.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1798401722334-fd484",
+      "order": 8,
+      "question": "Which of the following array declarations causes a compilation error in Java?",
+      "type": "mcq",
+      "section": "",
+      "rubric": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "int[] a = new int[5];",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "int a[] = new int[5];",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "int a[5] = new int[];",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "int[] a = {1, 2, 3, 4, 5};",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "tolerance": 0,
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "C"
+      ],
+      "explanation": "In Java, specifying array dimensions inside the square brackets of the reference variable declaration (left-hand side) is illegal syntax.",
+      "hint": "Array size must not be specified on the left-hand reference side.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1798401722334-04a91",
+      "order": 9,
+      "question": "Consider the following class definition:\nclass Demo {\n    void show(int a, double b) {}\n    void show(double a, int b) {}\n}\nWhat happens if the call 'new Demo().show(5, 4.5);' is made?",
+      "type": "mcq",
+      "section": "",
+      "rubric": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "It executes show(int a, double b) successfully",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "It executes show(double a, int b) by automatic type promotion",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Compilation error due to method ambiguity",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Runtime error indicating method not found",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "tolerance": 0,
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "The call matches exactly with show(int, double) because 5 is an integer and 4.5 is a double literal, resolving the call unambiguously.",
+      "hint": "Check parameter data types during argument matching.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1798401722334-09381",
+      "order": 10,
+      "question": "What is the output of the following code snippet?\nint[] p = {10, 20, 30};\nint[] q = p;\nq[1] = 99;\nSystem.out.println(p[1]);",
+      "type": "mcq",
+      "section": "",
+      "rubric": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "20",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "99",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "0",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Compilation Error",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "tolerance": 0,
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "Assigning 'q = p' copies the memory reference, meaning both p and q point to the same array object in the heap. Mutating q[1] directly affects p[1].",
+      "hint": "Arrays are reference types in Java.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1798401722334-7e3f9",
+      "order": 11,
+      "question": "Consider the following method:\npublic static void update(int[] a, int x) {\n    a[0] = 50;\n    x = 100;\n}\nWhat will be printed by the following code?\nint[] arr = {10, 20};\nint val = 5;\nupdate(arr, val);\nSystem.out.println(arr[0] + \" \" + val);",
+      "type": "mcq",
+      "section": "",
+      "rubric": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "10 5",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "50 100",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "50 5",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "10 100",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "tolerance": 0,
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "C"
+      ],
+      "explanation": "Java passes all arguments by value. For primitives, 'val' remains unchanged (5). For arrays, the reference value is passed, allowing elements inside the heap object to be mutated (arr[0] becomes 50).",
+      "hint": "Object references pass values pointing to heap data; primitives pass copies.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1798401722334-38e6b",
+      "order": 12,
+      "question": "What will occur if this code is compiled and run?\nclass Test {\n    int count = 10;\n    public static void main(String[] args) {\n        System.out.println(count);\n    }\n}",
+      "type": "mcq",
+      "section": "",
+      "rubric": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "Prints 10",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Prints 0",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Compile-time error: non-static variable cannot be referenced from a static context",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Runtime NullPointerException",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "tolerance": 0,
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "C"
+      ],
+      "explanation": "A static method (like main) cannot directly access an instance variable (non-static) without an object reference, resulting in a compile-time error.",
+      "hint": "Can a static context directly access non-static members?",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1798401722334-99dd9",
+      "order": 13,
+      "question": "Which of the following pairs of method signatures demonstrates INVALID method overloading in Java?",
+      "type": "mcq",
+      "section": "",
+      "rubric": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "void compute(int a) and int compute(int a)",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "void compute(int a, double b) and void compute(double a, int b)",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "void compute(int a) and void compute(int a, int b)",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "void compute(float a) and void compute(double a)",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "tolerance": 0,
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "Overloading requires differing parameter types, counts, or sequences. Two methods with identical parameter lists cannot be overloaded solely based on return types.",
+      "hint": "Remember the role of return type in determining method signatures.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1798401722334-bb86a",
+      "order": 14,
+      "question": "What is the output of the following code snippet?\nint[][] m = {{1, 2}, {3, 4, 5}};\nSystem.out.print(m.length + \" \" + m[1].length);",
+      "type": "mcq",
+      "section": "",
+      "rubric": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "2 2",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "2 3",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "5 3",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "3 2",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "tolerance": 0,
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "The outer array m has 2 elements (rows). The row at index 1 is {3, 4, 5}, which contains 3 elements.",
+      "hint": "Check the number of rows and elements in row index 1.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1798401722334-2f646",
+      "order": 15,
+      "question": "Assertion (A): A static method can be called using an instance reference or directly via the class name.\nReason (R): Static methods are tied to individual class instances and hold separate copies of instance variables.",
+      "type": "mcq",
+      "section": "",
+      "rubric": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "is true, but (R) is false",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "is false, but (R) is true",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "tolerance": 0,
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "C"
+      ],
+      "explanation": "Assertion A is true because Java allows accessing static methods via both class names and object instances. Reason R is false because static methods belong to the class as a whole and do not hold individual copies per instance.",
+      "hint": "Evaluate the correctness of the assertion and reason concerning static scope.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1798401722334-97395",
+      "order": 16,
+      "question": "What is the output of the following code?\nint[] list = {4, 8, 12, 16};\nfor (int i = 0; i < list.length - 1; i++) {\n    list[i + 1] += list[i];\n}\nSystem.out.println(list[2]);",
+      "type": "mcq",
+      "section": "",
+      "rubric": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "12",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "20",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "24",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "28",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "tolerance": 0,
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "C"
+      ],
+      "explanation": "At i = 0: list[1] = 8 + 4 = 12. At i = 1: list[2] = 12 + list[1] = 12 + 12 = 24. Thus, list[2] equals 24.",
+      "hint": "Trace through i = 0 and i = 1 step by step.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1798401722334-16a12",
+      "order": 17,
+      "question": "Consider the overloaded methods in class MathOp:\nstatic void calc(int x, double y) { System.out.print(\"ID \"); }\nstatic void calc(double x, int y) { System.out.print(\"DI \"); }\nWhat is the result when compiling and executing 'MathOp.calc(10, 20);'?",
+      "type": "mcq",
+      "section": "",
+      "rubric": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "Prints ID",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Prints DI",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Compile-time error: reference to calc is ambiguous",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Runtime AmbiguousMethodException",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "tolerance": 0,
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "C"
+      ],
+      "explanation": "Both arguments are ints (10, 20). Either argument could be promoted to double, matching either (int, double) or (double, int). Because neither is more specific, Java reports a compile-time ambiguity error.",
+      "hint": "Both integer literals can be widened to double.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1798401722334-e799e",
+      "order": 18,
+      "question": "What is the output of the following program?\nclass Box {\n    int val;\n    Box(int val) {\n        this.val = val;\n    }\n}\npublic class Main {\n    static void swap(Box b1, Box b2) {\n        Box temp = b1;\n        b1 = b2;\n        b2 = temp;\n    }\n    public static void main(String[] args) {\n        Box x = new Box(10);\n        Box y = new Box(20);\n        swap(x, y);\n        System.out.println(x.val + \", \" + y.val);\n    }\n}",
+      "type": "mcq",
+      "section": "",
+      "rubric": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "20, 10",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "10, 20",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "20, 20",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "10, 10",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "tolerance": 0,
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "The method swap receives copies of the reference variables x and y. Reassigning b1 and b2 inside swap modifies only local copies, leaving original references x and y in main pointing to their initial objects.",
+      "hint": "References themselves are passed by value in Java.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1798401722334-1bea6",
+      "order": 19,
+      "question": "Case Study: A 2D matrix transformation is applied on an N x N matrix as follows:\nint sum = 0;\nfor (int i = 0; i < N; i++) {\n    for (int j = 0; j < N; j++) {\n        if (i == j || i + j == N - 1)\n            sum += mat[i][j];\n    }\n}\nWhat does this algorithm calculate for any square matrix 'mat'?",
+      "type": "mcq",
+      "section": "",
+      "rubric": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "Sum of all four boundary elements of the matrix",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Sum of elements on both primary and secondary diagonals",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Sum of upper triangular matrix elements only",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Sum of non-diagonal elements of the matrix",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "tolerance": 0,
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "The condition 'i == j' identifies the primary (left-to-right) diagonal, while 'i + j == N - 1' identifies the secondary (right-to-left) diagonal. Together, they sum all diagonal elements without double counting the center.",
+      "hint": "Observe which cell coordinates satisfy i == j and i + j == N - 1.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1798401722334-6a383",
+      "order": 20,
+      "question": "What is the output of the following Java code?\nclass Sample {\n    static int a = 5;\n    int b = 10;\n    void process() {\n        a += 2;\n        b += 2;\n    }\n}\npublic class Main {\n    public static void main(String[] args) {\n        Sample s1 = new Sample();\n        Sample s2 = new Sample();\n        s1.process();\n        s2.process();\n        System.out.println(Sample.a + \" \" + s1.b + \" \" + s2.b);\n    }\n}",
+      "type": "mcq",
+      "section": "",
+      "rubric": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "9 12 12",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "7 12 12",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "9 14 12",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "5 10 10",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "tolerance": 0,
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "Static variable 'a' starts at 5 and is incremented twice (+2 then +2), ending at 9. Each instance has its own copy of 'b' (starting at 10), so each is incremented once to 12.",
+      "hint": "Static variables are shared across all instances; instance variables are unique to each object.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1798401722334-18c2f",
+      "order": 21,
+      "question": "Which of the following components must be different for two methods in the same class to be correctly overloaded?",
+      "type": "mcq",
+      "section": "",
+      "rubric": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "Return type of the method",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Access specifier of the method",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Parameter list of the method",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Names of parameter variables",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "tolerance": 0,
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "C"
+      ],
+      "explanation": "Method overloading requires a different method signature, which is determined by the number, types, or sequence of parameters. Return type alone does not contribute to method signature differentiation.",
+      "hint": "Check parameter list components, not return modifiers.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1798401722334-93162",
+      "order": 22,
+      "question": "Which keyword must be used to declare a variable that is shared across all instances of a class?",
+      "type": "mcq",
+      "section": "",
+      "rubric": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "final",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "static",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "public",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "transient",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "tolerance": 0,
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "The 'static' keyword allocates memory once for the variable at the class level, allowing all instances to share that single copy.",
+      "hint": "It creates class-level members.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1798401722334-d756d",
+      "order": 23,
+      "question": "What is the index of the last element in an array declared as `double[] rates = new double[15];`?",
+      "type": "mcq",
+      "section": "",
+      "rubric": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "15",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "14",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "0",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "16",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "tolerance": 0,
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "Java arrays are zero-indexed, meaning an array of length N spans from index 0 to N - 1. For length 15, the last valid index is 14.",
+      "hint": "Java arrays are 0-indexed.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1798401722334-fdc1e",
+      "order": 24,
+      "question": "What happens if a programmer does not define any constructor in a Java class?",
+      "type": "mcq",
+      "section": "",
+      "rubric": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "The program results in a compile-time error",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "The compiler automatically provides a no-argument default constructor",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Objects of that class cannot be instantiated using the new keyword",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "A runtime exception is thrown when an object is declared",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "tolerance": 0,
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "When no constructor is explicitly provided, the Java compiler injects a default no-argument constructor that initializes instance variables to their standard defaults.",
+      "hint": "The Java compiler provides one automatically.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1798401722334-14e24",
+      "order": 25,
+      "question": "What is the default value of elements in an object reference array declared as `String[] words = new String[4];`?",
+      "type": "mcq",
+      "section": "",
+      "rubric": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "\"\"",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "0",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "null",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "undefined",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "tolerance": 0,
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "C"
+      ],
+      "explanation": "In Java, uninitialized elements of reference types (including String and user-defined objects) are automatically assigned the default value null.",
+      "hint": "Reference types have an empty state literal.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1798401722334-50b20",
+      "order": 26,
+      "question": "Which of the following correctly describes a copy constructor in Java?",
+      "type": "mcq",
+      "section": "",
+      "rubric": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "A constructor that accepts another object of the same class to initialize a new instance",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "A built-in JVM function that duplicates arrays in heap memory",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "A static method designed to duplicate class files on disk",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "A constructor that takes no parameters and returns an object clone",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "tolerance": 0,
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "A copy constructor creates a new object by copying fields from an existing object of the same class passed as an argument.",
+      "hint": "It clones state from an existing object.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1798401722334-e0dd2",
+      "order": 27,
+      "question": "What exception is raised at runtime if code attempts to read index -1 of an array?",
+      "type": "mcq",
+      "section": "",
+      "rubric": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "NullPointerException",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "ArrayIndexOutOfBoundsException",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "NegativeArraySizeException",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "ArrayStoreException",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "tolerance": 0,
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "Accessing any array index outside the range 0 to length - 1 triggers an ArrayIndexOutOfBoundsException at runtime.",
+      "hint": "Standard index out of limits exception.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1798401722334-3c845",
+      "order": 28,
+      "question": "Which memory location stores instance variables when an object is instantiated?",
+      "type": "mcq",
+      "section": "",
+      "rubric": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "Heap Memory",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Java Stack",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Method Area",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Register Stack",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "tolerance": 0,
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "In Java, all objects and their respective instance fields are allocated dynamically on the heap memory.",
+      "hint": "Dynamic memory allocation zone.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1798401722334-2ce16",
+      "order": 29,
+      "question": "What is the output of the following code snippet?\njava\nint[] arr = {5, 10, 15, 20};\nfor (int i = 0; i < arr.length; i += 2) {\n    arr[i] += 2;\n}\nSystem.out.print(arr[0] + \" \" + arr[2]);",
+      "type": "mcq",
+      "section": "",
+      "rubric": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "7 17",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "5 15",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "7 12",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "10 20",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "tolerance": 0,
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "The loop visits index 0 (5 + 2 = 7) and index 2 (15 + 2 = 17). Printing arr[0] and arr[2] outputs 7 17.",
+      "hint": "Only indices 0 and 2 are modified.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1798401722334-b724e",
+      "order": 30,
+      "question": "Given the overloaded methods:\njava\nvoid compute(int a, float b) { System.out.print(\"IF \"); }\nvoid compute(float a, int b) { System.out.print(\"FI \"); }\n\nWhat occurs when calling `compute(10, 20);`?",
+      "type": "mcq",
+      "section": "",
+      "rubric": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "Prints \"IF \"",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Prints \"FI \"",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Compilation error due to ambiguous method call",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Runtime error indicating no matching signature",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "tolerance": 0,
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "C"
+      ],
+      "explanation": "An integer literal can be implicitly widened to float. The call compute(10, 20) matches both compute(int, float) and compute(float, int) equally, creating ambiguity and causing a compilation error.",
+      "hint": "Both integer literals can be widened to float symmetrically.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1798401722334-275fa",
+      "order": 31,
+      "question": "What will be printed when the following program executes?\njava\nclass Counter {\n    static int count = 0;\n    Counter() {\n        count++;\n    }\n}\npublic class Test {\n    public static void main(String[] args) {\n        Counter c1 = new Counter();\n        Counter c2 = new Counter();\n        Counter c3 = c2;\n        System.out.println(Counter.count);\n    }\n}",
+      "type": "mcq",
+      "section": "",
+      "rubric": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "1",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "2",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "3",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "0",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "tolerance": 0,
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "The constructor runs only when the new operator is used. Since 'new Counter()' is called twice (for c1 and c2), 'count' increments to 2. 'c3 = c2' assigns a reference without invoking the constructor.",
+      "hint": "How many times is 'new Counter()' called?",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1798401722334-a8161",
+      "order": 32,
+      "question": "What is the output of the following code snippet?\njava\nint[][] grid = new int[3][3];\nfor (int i = 0; i < 3; i++) {\n    grid[i][i] = i + 1;\n}\nSystem.out.print(grid[0][0] + grid[1][1] + grid[2][2]);",
+      "type": "mcq",
+      "section": "",
+      "rubric": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "3",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "6",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "123",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "9",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "tolerance": 0,
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "The loop assigns grid[0][0] = 1, grid[1][1] = 2, and grid[2][2] = 3. Their sum is 1 + 2 + 3 = 6.",
+      "hint": "Sum the diagonal values (1 + 2 + 3).",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1798401722334-cf297",
+      "order": 33,
+      "question": "Consider the following method:\njava\npublic static int[] transform(int[] data) {\n    int[] result = new int[data.length];\n    for (int i = 0; i < data.length; i++) {\n        result[i] = data[data.length - 1 - i];\n    }\n    return result;\n}\n\nIf `orig = {2, 4, 6}`, what is the value of `orig[0]` and `transform(orig)[0]`?",
+      "type": "mcq",
+      "section": "",
+      "rubric": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "orig[0] is 6, transform(orig)[0] is 6",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "orig[0] is 2, transform(orig)[0] is 6",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "orig[0] is 6, transform(orig)[0] is 2",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "orig[0] is 2, transform(orig)[0] is 2",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "tolerance": 0,
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "The transform method creates and populates a new array in reverse order, leaving 'orig' unmodified. Thus, orig[0] remains 2, while the reversed result's first element is 6.",
+      "hint": "Does transform modify the original array or a new array?",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1798401722334-56a9b",
+      "order": 34,
+      "question": "What is the output of the following code?\njava\nclass Person {\n    int age;\n    Person(int age) {\n        age = age;\n    }\n}\npublic class Test {\n    public static void main(String[] args) {\n        Person p = new Person(25);\n        System.out.println(p.age);\n    }\n}",
+      "type": "mcq",
+      "section": "",
+      "rubric": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "25",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "0",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "null",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Compilation error",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "tolerance": 0,
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "Because 'this.age' was not used, the parameter shadows the instance field, assigning the parameter to itself. The instance variable 'p.age' remains uninitialized at its default value 0.",
+      "hint": "Check parameter variable shadowing without the 'this' keyword.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1798401722334-95efc",
+      "order": 35,
+      "question": "Assertion (A): A static method cannot use the `this` keyword.\nReason (R): The `this` keyword refers to the current object instance, but static methods belong to the class and are invoked without an instance.",
+      "type": "mcq",
+      "section": "",
+      "rubric": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "Both A and R are true, and R is the correct explanation of A",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Both A and R are true, but R is not the correct explanation of A",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "A is true, but R is false",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "A is false, but R is true",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "tolerance": 0,
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "Static methods are loaded with the class and do not operate on an implicit instance. Therefore, 'this' has no meaning in a static context, making both statements true and R the correct explanation.",
+      "hint": "Static methods are context-independent of objects.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1798401722334-b6fee",
+      "order": 36,
+      "question": "Assertion (A): Overloaded methods must have different return types.\nReason (R): Method overloading is resolved during compilation using the method signature.",
+      "type": "mcq",
+      "section": "",
+      "rubric": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "Both A and R are true, and R is the correct explanation of A",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Both A and R are true, but R is not the correct explanation of A",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "A is true, but R is false",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "A is false, but R is true",
+          "isCorrect": true,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "tolerance": 0,
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "D"
+      ],
+      "explanation": "Assertion (A) is false because return types do not determine valid overloading; the parameter list must vary. Reason (R) is true because overloading is compile-time polymorphism based on signature.",
+      "hint": "Recall what defines a method signature in Java.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1798401722334-33e1d",
+      "order": 37,
+      "question": "What is the output of the following Java program?\njava\nclass Point {\n    int x, y;\n    Point() {\n        this(5, 10);\n    }\n    Point(int x, int y) {\n        this.x = x;\n        this.y = y;\n    }\n}\npublic class Main {\n    public static void main(String[] args) {\n        Point pt = new Point();\n        System.out.print(pt.x * pt.y);\n    }\n}",
+      "type": "mcq",
+      "section": "",
+      "rubric": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "0",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "50",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "15",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Compilation error due to circular call",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "tolerance": 0,
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "Calling new Point() invokes the no-arg constructor, which chains to Point(5, 10) via this(5, 10). This sets x = 5 and y = 10. The product is 5 * 10 = 50.",
+      "hint": "Constructor chaining via this().",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1798401722334-f4a53",
+      "order": 38,
+      "question": "What will be printed by the following code?\njava\nint[][] matrix = {\n    {1, 2, 3},\n    {4, 5, 6},\n    {7, 8, 9}\n};\nint sum = 0;\nfor (int i = 0; i < matrix.length; i++) {\n    sum += matrix[i][matrix.length - 1 - i];\n}\nSystem.out.println(sum);",
+      "type": "mcq",
+      "section": "",
+      "rubric": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "15",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "18",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "12",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "25",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "tolerance": 0,
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "For i = 0, matrix[0][2] = 3. For i = 1, matrix[1][1] = 5. For i = 2, matrix[2][0] = 7. The total secondary diagonal sum is 3 + 5 + 7 = 15.",
+      "hint": "This calculates the secondary (anti-) diagonal sum.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1798401722334-cfb79",
+      "order": 39,
+      "question": "Consider the following code snippet:\njava\npublic class Dispatcher {\n    static void printValue(Integer n) { System.out.print(\"Boxed \"); }\n    static void printValue(long n) { System.out.print(\"Widened \"); }\n    public static void main(String[] args) {\n        int val = 10;\n        printValue(val);\n    }\n}\n\nWhat is printed?",
+      "type": "mcq",
+      "section": "",
+      "rubric": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "Boxed",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Widened",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Compilation error due to ambiguous call",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Runtime error",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "tolerance": 0,
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "Java's method resolution prioritizes primitive type widening (int to long) over boxing conversion (int to Integer). Thus, printValue(long) is invoked, outputting 'Widened '.",
+      "hint": "In Java overload resolution, primitive widening takes precedence over autoboxing.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1798401722334-0ea07",
+      "order": 40,
+      "question": "Case Study: An image filter swaps the boundary values of a 2D matrix.\njava\nint[][] b = {\n    {1, 2},\n    {3, 4}\n};\nint temp = b[0][0];\nb[0][0] = b[1][1];\nb[1][1] = temp;\ntemp = b[0][1];\nb[0][1] = b[1][0];\nb[1][0] = temp;\n\nAfter executing this routine, what are the elements in row 0 of matrix `b`?",
+      "type": "mcq",
+      "section": "",
+      "rubric": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "{4, 3}",
+          "isCorrect": true,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "{3, 4}",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "{2, 1}",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "{1, 2}",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "tolerance": 0,
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "A"
+      ],
+      "explanation": "b[0][0] swaps with b[1][1], so b[0][0] becomes 4 and b[1][1] becomes 1. b[0][1] swaps with b[1][0], so b[0][1] becomes 3 and b[1][0] becomes 2. Row 0 consists of {4, 3}.",
+      "hint": "Trace each exchange of diagonal and off-diagonal elements.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1798401722334-a1fbb",
+      "order": 41,
+      "question": "Which of the following method signatures can overload the method `void display(int a, double b)` in the same class?",
+      "type": "mcq",
+      "section": "",
+      "rubric": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "void display(int a, double b)",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "void display(double a, int b)",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "void display(int a, double b, char c)",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "void display(int a)",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "tolerance": 0,
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "Overloading requires a different parameter list; changing the type or count creates a distinct signature.",
+      "hint": "Change number or type of parameters",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1798401722334-7be29",
+      "order": 42,
+      "question": "Consider the class below:\njava\nclass Box{\n    int length;\n    static int count;\n    Box(){\n        count++;\n    }\n    void setLength(int l){\n        this.length = l;\n    }\n}\n\nAfter executing `new Box(); new Box(); Box b = new Box(); b.setLength(7);`, what is the value of `Box.count`?",
+      "type": "mcq",
+      "section": "",
+      "rubric": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "1",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "2",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "3",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "4",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "tolerance": 0,
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "C"
+      ],
+      "explanation": "Each of the three `new Box()` calls invokes the constructor, incrementing `count` three times, so `count` becomes 3.",
+      "hint": "Count increments in every constructor call",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1798401722334-bb39b",
+      "order": 43,
+      "question": "Which statement about the `this` keyword is FALSE?",
+      "type": "mcq",
+      "section": "",
+      "rubric": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "`this` can be used to invoke another constructor of the same class.",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "`this` refers to the current object inside instance methods.",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "`this` can be used inside static methods.",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "`this` can be used to differentiate instance variables from parameters.",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "tolerance": 0,
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "C"
+      ],
+      "explanation": "`this` cannot be used inside a static method because there is no instance associated with it.",
+      "hint": "Think of contexts where `this` cannot be used",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1798401722334-710db",
+      "order": 44,
+      "question": "What is the result of compiling the following code?\njava\nclass Test{\n    static void show(){\n        System.out.println(\"static\");\n    }\n    void show(){\n        System.out.println(\"instance\");\n    }\n}",
+      "type": "mcq",
+      "section": "",
+      "rubric": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "It compiles and prints \"static\" when called via class name.",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "It compiles and prints \"instance\" when called via object reference.",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Compilation error because the two `show` methods have identical signatures.",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Runtime error when `show` is invoked.",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "tolerance": 0,
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "C"
+      ],
+      "explanation": "Static and instance methods cannot differ only by the `static` keyword; this causes a compile‑time error due to duplicate method signatures.",
+      "hint": "Method signatures must differ in more than just static modifier",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1798401722334-f5a12",
+      "order": 45,
+      "question": "Given the following method overloads, which call is ambiguous and will cause a compile‑time error?\njava\nvoid process(int a, long b){ }\nvoid process(long a, int b){ }",
+      "type": "mcq",
+      "section": "",
+      "rubric": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "process(5,10L);",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "process(10L,5);",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "process(5,5);",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "process((int)5,(int)5);",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "tolerance": 0,
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "C"
+      ],
+      "explanation": "Calling `process(5,5)` matches both overloads equally (int can widen to long), leading to ambiguity.",
+      "hint": "Both arguments are integer literals",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1798401722334-6d61a",
+      "order": 46,
+      "question": "A method `int[] reverse(int[] arr)` returns a new array with elements in reverse order. If `int[] a = {1,2,3,4}; int[] b = reverse(a);` what is `b[1]`?",
+      "type": "mcq",
+      "section": "",
+      "rubric": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "2",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "3",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "4",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "1",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "tolerance": 0,
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "Reversing `{1,2,3,4}` yields `{4,3,2,1}`, so index 1 holds `3`.",
+      "hint": "First element becomes last",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1798401722334-8ca22",
+      "order": 47,
+      "question": "In a jagged 2‑D array `int[][] mat = new int[3][];` the following statements are executed:\njava\nmat[0] = new int[2];\nmat[1] = new int[4];\nmat[2] = new int[3];\n\nWhat is the value of `mat[1].length`?",
+      "type": "mcq",
+      "section": "",
+      "rubric": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "2",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "3",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "4",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "5",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "tolerance": 0,
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "C"
+      ],
+      "explanation": "Row 1 was created with `new int[4]`, so its length is 4.",
+      "hint": "Length of the second row array",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "easy",
+      "hasError": false
+    },
+    {
+      "id": "q-1798401722334-137d0",
+      "order": 48,
+      "question": "Assertion: A static method can directly access instance variables.\nReason: Static methods belong to the class, not to any particular object.\nWhich is correct?",
+      "type": "mcq",
+      "section": "",
+      "rubric": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "Both Assertion and Reason are true, and Reason correctly explains Assertion.",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "Both Assertion and Reason are true, but Reason does not explain Assertion.",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "Assertion is true, Reason is false.",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "Assertion is false, Reason is true.",
+          "isCorrect": true,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "tolerance": 0,
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "D"
+      ],
+      "explanation": "Static methods cannot access instance variables without an object reference; the reason explains why.",
+      "hint": "Recall static context rules",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "medium",
+      "hasError": false
+    },
+    {
+      "id": "q-1798401722334-65a05",
+      "order": 49,
+      "question": "A class `Matrix` has a method `int sumDiagonal(int[][] m)` that returns the sum of the main diagonal. If `int[][] arr = {{1,2,3},{4,5,6},{7,8,9}};` what does `sumDiagonal(arr)` return?",
+      "type": "mcq",
+      "section": "",
+      "rubric": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "12",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "15",
+          "isCorrect": true,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "18",
+          "isCorrect": false,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "24",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "tolerance": 0,
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "B"
+      ],
+      "explanation": "Main diagonal elements are 1,5,9; their sum is 15.",
+      "hint": "Add elements where row index equals column index",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "hard",
+      "hasError": false
+    },
+    {
+      "id": "q-1798401722334-39d00",
+      "order": 50,
+      "question": "Consider the following class definition:\njava\nclass Calculator {\n    static int add(int a, int b) { return a + b; }\n    int add(int a, int b, int c) { return a + b + c; }\n    static int add(double a, double b) { return (int)(a + b); }\n    int add(int a, double b) { return (int)(a + b); }\n}\n\nWhich of the following method calls will cause a compile‑time error?",
+      "type": "mcq",
+      "section": "",
+      "rubric": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "calc.add(3, 4);",
+          "isCorrect": false,
+          "index": 0,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "B",
+          "text": "calc.add(2, 3, 4);",
+          "isCorrect": false,
+          "index": 1,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "C",
+          "text": "calc.add(5, 5.0);",
+          "isCorrect": true,
+          "index": 2,
+          "imageUrl": "",
+          "explanation": ""
+        },
+        {
+          "letter": "D",
+          "text": "calc.add(2.5, 3.5);",
+          "isCorrect": false,
+          "index": 3,
+          "imageUrl": "",
+          "explanation": ""
+        }
+      ],
+      "answer": "",
+      "tolerance": 0,
+      "alternateAnswers": [],
+      "correctAnswers": [
+        "C"
+      ],
+      "explanation": "The call `calc.add(5, 5.0)` is ambiguous because both `add(int,double)` and `add(double,double)` (after widening) are applicable, leading to a compile‑time error.",
+      "hint": "Match the argument list with the exact method signature; static context is irrelevant for overload resolution.",
+      "marks": 1,
+      "negativeMarking": false,
+      "negativeMark": 0,
+      "imageUrl": "",
+      "subject": "icse10-computer",
+      "difficulty": "hard",
+      "hasError": false
+    }
+  ],
+  "officialRating": 9.2,
+  "ratingAverage": 9.2,
+  "ratingCount": 1,
+  "ratingSource": "prepguide-official",
+  "githubPath": "data/admin/icse-class-10/tests/icse-class-10-computer-science-method-overloading-e0b78474.json",
+  "chapters": [
+    "Java Classes Methods and Arrays"
+  ],
+  "topics": [
+    "Method Overloading Static vs Instance Methods"
+  ],
+  "testFormat": "objective",
+  "sections": [],
+  "publishedBy": "69edeed60cbdb69536343b6b",
+  "publishedByName": "PrepGuide Officials",
+  "authorRole": "superadmin",
+  "isAnonymous": false,
+  "cdnUrl": "https://prepguidedata.launchyourconcept.com/data/admin/icse-class-10/tests/icse-class-10-computer-science-method-overloading-e0b78474.json"
+}
