@@ -91,7 +91,7 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "In Python 3, the input() function reads keyboard input and returns it strictly as a string (str) data type.",
+      "explanation": "Step 1: Given / Setup -> The user is asked about the return type of Python's built-in input() function.\nStep 2: Apply concept -> In Python (Python 3.x), the input([prompt]) function reads a string from standard input, regardless of whether the user enters numbers, characters, or symbols.\nStep 3: Detailed derivation / calculation -> Even if a user enters a numeric value like 25 or 3.14, input() treats the keystrokes as text and encloses them in quotes, returning a string object (<class 'str'>). To use it mathematically, explicit type casting (like int() or float()) must be performed.\nStep 4: Final verification -> Therefore, the default return data type of input() is always string (str).",
       "hint": "Recall how user input must be cast to do numeric calculations.",
       "marks": 1,
       "negativeMarking": false,
@@ -99,7 +99,22 @@
       "imageUrl": "",
       "subject": "cbse9-computer",
       "difficulty": "easy",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "str",
+      "keyConcept": "Python input() function + Built-in function that reads a line from input, converts it to a string, and returns it.",
+      "formulasUsed": [
+        "type(input()) = \\text{<class 'str'>"
+      ],
+      "detailedSteps": [
+        "Step 1: Given / Setup -> The user is asked about the return type of Python's built-in input() function.",
+        "Step 2: Apply concept -> In Python (Python 3.x), the input([prompt]) function reads a string from standard input, regardless of whether the user enters numbers, characters, or symbols.",
+        "Step 3: Detailed derivation / calculation -> Even if a user enters a numeric value like 25 or 3.14, input() treats the keystrokes as text and encloses them in quotes, returning a string object (<class 'str'>). To use it mathematically, explicit type casting (like int() or float()) must be performed.",
+        "Step 4: Final verification -> Therefore, the default return data type of input() is always string (str)."
+      ],
+      "commonMistake": "Assuming input() automatically detects numeric inputs and returns an int or float, which leads to TypeError when performing arithmetic operations without explicit casting.",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY_1",
+      "solutionUpdatedAt": "2026-12-27T18:35:54.622827Z"
     },
     {
       "id": "q-1797514912884-b6654",
@@ -145,7 +160,7 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "The <br> tag is an empty (or void) tag used to insert a line break and does not have an end tag.",
+      "explanation": "Step 1: Understand the definition of container elements and empty elements in HTML as prescribed by the CBSE Class 9/10 Computer Applications curriculum.\nStep 2: Analyze Option A (<p>): The paragraph tag is a container element that requires a starting tag <p> and a closing tag </p>.\nStep 3: Analyze Option B (<b>): The bold text formatting tag is a container element that requires both an opening <b> and a closing </b> tag.\nStep 4: Analyze Option C (<br>): The line break tag is an empty element (also known as a singular or void element) used to insert a single line break. It does not enclose any text and therefore does not require a closing tag.\nStep 5: Analyze Option D (<h1>): The heading tag is a container element that requires a starting <h1> and a closing </h1> tag.\nStep 6: Final verification: Conclude that <br> is the correct empty element among the given choices.",
       "hint": "Identify the tag used for inserting a line break.",
       "marks": 1,
       "negativeMarking": false,
@@ -153,7 +168,21 @@
       "imageUrl": "",
       "subject": "cbse9-computer",
       "difficulty": "easy",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "<br>",
+      "keyConcept": "HTML Empty Elements (Self-Closing Tags) + Tags that perform an action or insert content without wrapping any text content do not require a closing tag.",
+      "detailedSteps": [
+        "Step 1: Understand the definition of container elements and empty elements in HTML as prescribed by the CBSE Class 9/10 Computer Applications curriculum.",
+        "Step 2: Analyze Option A (<p>): The paragraph tag is a container element that requires a starting tag <p> and a closing tag </p>.",
+        "Step 3: Analyze Option B (<b>): The bold text formatting tag is a container element that requires both an opening <b> and a closing </b> tag.",
+        "Step 4: Analyze Option C (<br>): The line break tag is an empty element (also known as a singular or void element) used to insert a single line break. It does not enclose any text and therefore does not require a closing tag.",
+        "Step 5: Analyze Option D (<h1>): The heading tag is a container element that requires a starting <h1> and a closing </h1> tag.",
+        "Step 6: Final verification: Conclude that <br> is the correct empty element among the given choices."
+      ],
+      "commonMistake": "Students often confuse empty elements like <br>, <img>, and <hr> with formatting tags like <b> or <p>, incorrectly trying to write closing tags like </br> in HTML code.",
+      "solutionQuality": 2,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY",
+      "solutionUpdatedAt": "2026-12-27T18:35:57.503385Z"
     },
     {
       "id": "q-1797514912884-5701e",
@@ -199,7 +228,7 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "The // operator computes floor division, discarding any fractional remainder: 19 // 4 yields 4.",
+      "explanation": "Step 1: Identify the Python operator: // is floor division.\nStep 2: Compute the quotient: 19 divided by 4 gives 4.75.\nStep 3: Apply floor division: the greatest integer less than or equal to 4.75 is 4.\nStep 4: Verify: 4 * 4 = 16, and 5 * 4 = 20 > 19, so 19 // 4 = 4.",
       "hint": "This operator performs floor or integer division.",
       "marks": 1,
       "negativeMarking": false,
@@ -207,7 +236,23 @@
       "imageUrl": "",
       "subject": "cbse9-computer",
       "difficulty": "easy",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "4",
+      "keyConcept": "Floor division (//) returns the largest integer less than or equal to the quotient.",
+      "formulasUsed": [
+        "19 // 4 = 4",
+        "4 * 4 = 16 <= 19 < 20 = 5 * 4"
+      ],
+      "detailedSteps": [
+        "Step 1: Identify the Python operator: // is floor division.",
+        "Step 2: Compute the quotient: 19 divided by 4 gives 4.75.",
+        "Step 3: Apply floor division: the greatest integer less than or equal to 4.75 is 4.",
+        "Step 4: Verify: 4 * 4 = 16, and 5 * 4 = 20 > 19, so 19 // 4 = 4."
+      ],
+      "commonMistake": "Choosing 4.75 (true division) or 3 (the remainder) instead of using floor division; remember // always returns an integer.",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "openrouter:OPENROUTER_API_KEY",
+      "solutionUpdatedAt": "2026-12-27T18:36:27.059983Z"
     },
     {
       "id": "q-1797514912884-83812",
@@ -253,7 +298,7 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "The <a> (anchor) tag, along with its 'href' attribute, is used to define hyperlinks in HTML.",
+      "explanation": "Step 1: Identify the requirement - creating a hyperlink to navigate to another web page in HTML.\nStep 2: Recall HTML tags related to links and navigation.\nStep 3: Analyze the options: <link> is used for linking external stylesheets (like CSS); <href> is not a valid HTML tag by itself (it is an attribute); <url> is not a standard HTML tag; <a> stands for 'anchor' and is the standard tag used alongside the 'href' attribute to create hyperlinks.\nStep 4: Final verification confirms that <a> is the correct element for creating hyperlinks.",
       "hint": "It stands for 'anchor'.",
       "marks": 1,
       "negativeMarking": false,
@@ -261,7 +306,22 @@
       "imageUrl": "",
       "subject": "cbse9-computer",
       "difficulty": "easy",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "<a>",
+      "keyConcept": "Anchor Tag: The HTML <a> (anchor) tag defines a hyperlink used to link from one page to another.",
+      "formulasUsed": [
+        "\\text{<a href=\"url\">Link Text</a>}"
+      ],
+      "detailedSteps": [
+        "Step 1: Identify the requirement - creating a hyperlink to navigate to another web page in HTML.",
+        "Step 2: Recall HTML tags related to links and navigation.",
+        "Step 3: Analyze the options: <link> is used for linking external stylesheets (like CSS); <href> is not a valid HTML tag by itself (it is an attribute); <url> is not a standard HTML tag; <a> stands for 'anchor' and is the standard tag used alongside the 'href' attribute to create hyperlinks.",
+        "Step 4: Final verification confirms that <a> is the correct element for creating hyperlinks."
+      ],
+      "commonMistake": "Confusing the <a> tag with the <link> tag or treating 'href' as a tag name instead of an attribute.",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY2",
+      "solutionUpdatedAt": "2026-12-27T18:36:32.631990Z"
     },
     {
       "id": "q-1797514912884-587c6",
@@ -307,7 +367,7 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "Control blocks in Scratch manage program flow, including branching (if-then-else) and repetition loops.",
+      "explanation": "Step 1: Understand the function of 'Motion' blocks - used to move sprites, change coordinates, and control rotation on the stage.\nStep 2: Understand the function of 'Looks' blocks - used to change sprite appearance, costumes, background, and say or think text.\nStep 3: Understand the function of 'Control' blocks - used to handle program flow through loops (e.g., 'repeat', 'forever') and conditionals (e.g., 'if-then', 'if-then-else'), which test conditions and dictate script execution.\nStep 4: Understand the function of 'Sensing' blocks - used to detect events like touching another sprite, touching a color, or keyboard/mouse input, which often supply boolean values to Control blocks but do not manage loops or conditions themselves.",
       "hint": "Think of the block category containing 'if-then' and 'repeat'.",
       "marks": 1,
       "negativeMarking": false,
@@ -315,7 +375,19 @@
       "imageUrl": "",
       "subject": "cbse9-computer",
       "difficulty": "easy",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "Control",
+      "keyConcept": "Control Blocks in Scratch: Category of blocks that manage the flow of execution in a program, including conditional statements (if-then) and loops (repeat, forever).",
+      "detailedSteps": [
+        "Step 1: Understand the function of 'Motion' blocks - used to move sprites, change coordinates, and control rotation on the stage.",
+        "Step 2: Understand the function of 'Looks' blocks - used to change sprite appearance, costumes, background, and say or think text.",
+        "Step 3: Understand the function of 'Control' blocks - used to handle program flow through loops (e.g., 'repeat', 'forever') and conditionals (e.g., 'if-then', 'if-then-else'), which test conditions and dictate script execution.",
+        "Step 4: Understand the function of 'Sensing' blocks - used to detect events like touching another sprite, touching a color, or keyboard/mouse input, which often supply boolean values to Control blocks but do not manage loops or conditions themselves."
+      ],
+      "commonMistake": "Confusing 'Control' blocks with 'Sensing' blocks. While Sensing blocks detect inputs and conditions (like touching the mouse pointer), Control blocks actually use these conditions to run loops and make decisions to direct program flow.",
+      "solutionQuality": 2,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY_1",
+      "solutionUpdatedAt": "2026-12-27T18:36:35.281590Z"
     },
     {
       "id": "q-1797514912884-ee87b",
@@ -361,7 +433,7 @@
       "correctAnswers": [
         "D"
       ],
-      "explanation": "Variable names cannot begin with numeric digits, making '2nd_score' syntactically invalid.",
+      "explanation": "Step 1: Understand the rules for defining variable names (identifiers) in Python. An identifier can contain letters (a-z, A-Z), digits (0-9), and underscores (_).\nStep 2: Rule restriction check - An identifier in Python cannot begin with a digit (0-9). It must always start with an alphabetic character or an underscore (_).\nStep 3: Analyze each option provided: Option A 'total_marks' starts with a letter 't' (Valid). Option B '_value' starts with an underscore '_' (Valid). Option C 'score2' starts with a letter 's' with digits following (Valid). Option D '2nd_score' starts with the digit '2', which violates the core identifier naming rule (Invalid).\nStep 4: Final verification confirms that option D is the correct answer since variable names cannot start with numbers.",
       "hint": "Python identifiers cannot start with a digit.",
       "marks": 1,
       "negativeMarking": false,
@@ -369,7 +441,19 @@
       "imageUrl": "",
       "subject": "cbse9-computer",
       "difficulty": "easy",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "D) 2nd_score",
+      "keyConcept": "Python Variable Naming Rules + Identifiers in Python must start with a letter or an underscore, never with a digit.",
+      "detailedSteps": [
+        "Step 1: Understand the rules for defining variable names (identifiers) in Python. An identifier can contain letters (a-z, A-Z), digits (0-9), and underscores (_).",
+        "Step 2: Rule restriction check - An identifier in Python cannot begin with a digit (0-9). It must always start with an alphabetic character or an underscore (_).",
+        "Step 3: Analyze each option provided: Option A 'total_marks' starts with a letter 't' (Valid). Option B '_value' starts with an underscore '_' (Valid). Option C 'score2' starts with a letter 's' with digits following (Valid). Option D '2nd_score' starts with the digit '2', which violates the core identifier naming rule (Invalid).",
+        "Step 4: Final verification confirms that option D is the correct answer since variable names cannot start with numbers."
+      ],
+      "commonMistake": "Students often think that because a variable name contains numbers and underscores it is completely valid, forgetting the strict rule that a variable name can never start with a numeric digit.",
+      "solutionQuality": 2,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY",
+      "solutionUpdatedAt": "2026-12-27T18:36:39.791482Z"
     },
     {
       "id": "q-1797514912884-ffb78",
@@ -415,7 +499,7 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "The loop starts at 2, steps forward by 3: producing 2, then 5, and 8. The next step (11) exceeds 9.",
+      "explanation": "Step 1: range(2, 9, 3) starts at 2 and increments by 3 until the value reaches or exceeds 9.\nStep 2: First printed value is 2.\nStep 3: Next value is 2 + 3 = 5, which is < 9, so it is printed.\nStep 4: Next value is 5 + 3 = 8, which is < 9, so it is printed.\nStep 5: Next value would be 8 + 3 = 11, which is >= 9, so the range stops.",
       "hint": "range(start, stop, step) excludes the stop value.",
       "marks": 1,
       "negativeMarking": false,
@@ -423,7 +507,20 @@
       "imageUrl": "",
       "subject": "cbse9-computer",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "2 5 8",
+      "keyConcept": "Python range(): range(start, stop, step) generates values from start up to but not including stop, incrementing by step.",
+      "detailedSteps": [
+        "Step 1: range(2, 9, 3) starts at 2 and increments by 3 until the value reaches or exceeds 9.",
+        "Step 2: First printed value is 2.",
+        "Step 3: Next value is 2 + 3 = 5, which is < 9, so it is printed.",
+        "Step 4: Next value is 5 + 3 = 8, which is < 9, so it is printed.",
+        "Step 5: Next value would be 8 + 3 = 11, which is >= 9, so the range stops."
+      ],
+      "commonMistake": "Students often assume range() includes the stop value, expecting output like '2 5 8 9'. To avoid this, remember that range stops before the stop argument; the last value is the largest number < stop that fits the progression.",
+      "solutionQuality": 2,
+      "solutionEnrichedBy": "openrouter:OPENROUTER_API_KEY",
+      "solutionUpdatedAt": "2026-12-27T18:37:02.318606Z"
     },
     {
       "id": "q-1797514912884-3d7f7",
@@ -469,7 +566,7 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "10 % 2 == 0 is True and 10 > 5 is True, so the very first 'if' branch executes and prints 'Alpha'.",
+      "explanation": "Step 1: Given / Setup ... Initialize variable x = 10.\nStep 2: Apply concept ... Evaluate the first `if` condition: `x % 2 == 0 and x > 5`.\nStep 3: Detailed derivation / calculation ... Compute `10 % 2`, which evaluates to `0`. Since `0 == 0`, the first sub-condition is True. Next, evaluate `10 > 5`, which is also True. Since both sub-conditions are joined by `and`, the entire `if` expression evaluates to `True`. Therefore, Python executes the indented block under `if`, printing `Alpha`. Because `elif` and `else` branches form an exclusive conditional ladder with the `if` statement, they are skipped entirely.\nStep 4: Final verification ... The only output generated is `Alpha`, matching Option A.",
       "hint": "Check the conditions in sequential order.",
       "marks": 1,
       "negativeMarking": false,
@@ -477,7 +574,23 @@
       "imageUrl": "",
       "subject": "cbse9-computer",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "Alpha",
+      "keyConcept": "Conditional Statements in Python + Short-circuit evaluation (if-elif-else ladder executes the first matching condition block exclusively).",
+      "formulasUsed": [
+        "x \\% 2 == 0",
+        "x > 5"
+      ],
+      "detailedSteps": [
+        "Step 1: Given / Setup ... Initialize variable x = 10.",
+        "Step 2: Apply concept ... Evaluate the first `if` condition: `x % 2 == 0 and x > 5`.",
+        "Step 3: Detailed derivation / calculation ... Compute `10 % 2`, which evaluates to `0`. Since `0 == 0`, the first sub-condition is True. Next, evaluate `10 > 5`, which is also True. Since both sub-conditions are joined by `and`, the entire `if` expression evaluates to `True`. Therefore, Python executes the indented block under `if`, printing `Alpha`. Because `elif` and `else` branches form an exclusive conditional ladder with the `if` statement, they are skipped entirely.",
+        "Step 4: Final verification ... The only output generated is `Alpha`, matching Option A."
+      ],
+      "commonMistake": "Students often assume that all `if` and `elif` conditions are evaluated independently and multiple matching blocks can execute, or they confuse `elif` with sequential independent `if` statements.",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY2",
+      "solutionUpdatedAt": "2026-12-27T18:37:05.339192Z"
     },
     {
       "id": "q-1797514912884-7145c",
@@ -523,7 +636,7 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "The <img> tag uses the 'src' attribute to locate the image and 'alt' to provide accessible text.",
+      "explanation": "Step 1: Identify the standard HTML tag used for embedding images, which is the <img> tag (not <image>).\nStep 2: Recognize the mandatory attribute for specifying the path or URL of the image file, which is 'src' (source), making 'href' or 'url' incorrect.\nStep 3: Identify the mandatory attribute for providing alternative descriptive text for screen readers and when the image fails to load, which is 'alt' (alternative text), making 'title' or 'text' insufficient for this specific requirement.\nStep 4: Combine the correct tag and attributes to form the valid syntax: <img src=\"nature.jpg\" alt=\"Nature\">, which matches Option B.",
       "hint": "The image tag uses 'src' for path and 'alt' for description.",
       "marks": 1,
       "negativeMarking": false,
@@ -531,7 +644,19 @@
       "imageUrl": "",
       "subject": "cbse9-computer",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "<img src=\"nature.jpg\" alt=\"Nature\">",
+      "keyConcept": "HTML Image Tag (<img>): An empty HTML tag used to embed images in a webpage, requiring the 'src' attribute for the source file path and the 'alt' attribute for alternative text.",
+      "detailedSteps": [
+        "Step 1: Identify the standard HTML tag used for embedding images, which is the <img> tag (not <image>).",
+        "Step 2: Recognize the mandatory attribute for specifying the path or URL of the image file, which is 'src' (source), making 'href' or 'url' incorrect.",
+        "Step 3: Identify the mandatory attribute for providing alternative descriptive text for screen readers and when the image fails to load, which is 'alt' (alternative text), making 'title' or 'text' insufficient for this specific requirement.",
+        "Step 4: Combine the correct tag and attributes to form the valid syntax: <img src=\"nature.jpg\" alt=\"Nature\">, which matches Option B."
+      ],
+      "commonMistake": "Students often confuse the HTML tag name, writing <image> instead of the correct <img>, or they use 'href' (used for anchor tags like <a>) instead of 'src' for the image source.",
+      "solutionQuality": 2,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY_1",
+      "solutionUpdatedAt": "2026-12-27T18:37:08.202672Z"
     },
     {
       "id": "q-1797514912884-ecda8",
@@ -631,7 +756,7 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "The <ol> (ordered list) tag renders list items as a numbered sequence by default.",
+      "explanation": "Step 1: Understand the types of lists available in HTML for structuring content.\nStep 2: Identify the unordered list tag `<ul>`, which creates bulleted (un-numbered) lists.\nStep 3: Identify the ordered list tag `<ol>`, which explicitly stands for 'ordered list' and automatically numbers its child `<li>` (list item) elements sequentially.\nStep 4: Verify that `<dl>` is used for description/definition lists and `<nl>` is a non-standard or obsolete tag, confirming option B as the correct answer.",
       "hint": "Contrast ordered vs unordered lists.",
       "marks": 1,
       "negativeMarking": false,
@@ -639,7 +764,19 @@
       "imageUrl": "",
       "subject": "cbse9-computer",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "<ol>",
+      "keyConcept": "Ordered List (<ol>): An HTML element used to create a numbered or ordered sequence of items.",
+      "detailedSteps": [
+        "Step 1: Understand the types of lists available in HTML for structuring content.",
+        "Step 2: Identify the unordered list tag `<ul>`, which creates bulleted (un-numbered) lists.",
+        "Step 3: Identify the ordered list tag `<ol>`, which explicitly stands for 'ordered list' and automatically numbers its child `<li>` (list item) elements sequentially.",
+        "Step 4: Verify that `<dl>` is used for description/definition lists and `<nl>` is a non-standard or obsolete tag, confirming option B as the correct answer."
+      ],
+      "commonMistake": "Confusing `<ul>` (Unordered List with bullet points) with `<ol>` (Ordered List with numbers/letters). Always remember 'o' stands for ordered (numbered).",
+      "solutionQuality": 2,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY",
+      "solutionUpdatedAt": "2026-12-27T18:37:10.945305Z"
     },
     {
       "id": "q-1797514912884-ca409",
@@ -685,7 +822,7 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "In Python, -17 // 5 is -4. Hence, -17 = 5 * (-4) + remainder, yielding a positive remainder of 3.",
+      "explanation": "Step 1: The operation is -17 % 5 with dividend -17 and divisor 5.\nStep 2: Python evaluates floor division first: -17 // 5 = -4 (since floor(-3.4) = -4).\nStep 3: Apply the modulo formula a % b = a - (a // b) * b: -17 % 5 = -17 - (-4 * 5) = -17 + 20 = 3.\nStep 4: Verify: -17 = 5 * (-4) + 3, and the result 3 is positive, consistent with Python's modulo sign convention.",
       "hint": "Python satisfies the equation: a = (a // b) * b + (a % b) where the remainder has the sign of the divisor.",
       "marks": 1,
       "negativeMarking": false,
@@ -693,7 +830,22 @@
       "imageUrl": "",
       "subject": "cbse9-computer",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "3",
+      "keyConcept": "Python modulo sign rule: a % b always yields a result with the same sign as b, computed using floor division as a - (a // b) * b",
+      "formulasUsed": [
+        "a - (a // b) * b"
+      ],
+      "detailedSteps": [
+        "Step 1: The operation is -17 % 5 with dividend -17 and divisor 5.",
+        "Step 2: Python evaluates floor division first: -17 // 5 = -4 (since floor(-3.4) = -4).",
+        "Step 3: Apply the modulo formula a % b = a - (a // b) * b: -17 % 5 = -17 - (-4 * 5) = -17 + 20 = 3.",
+        "Step 4: Verify: -17 = 5 * (-4) + 3, and the result 3 is positive, consistent with Python's modulo sign convention."
+      ],
+      "commonMistake": "Students often assume modulo follows the dividend's sign (as in C/Java), expecting -2. In Python, % uses floor division, so the result takes the divisor's sign, making -17 % 5 = 3, not -2.",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "openrouter:OPENROUTER_API_KEY",
+      "solutionUpdatedAt": "2026-12-27T18:38:16.178442Z"
     },
     {
       "id": "q-1797514912884-ff138",
@@ -793,7 +945,7 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "When i=1, j runs 1 time. When i=2, j runs 2 times. When i=3, j runs 3 times. Total count = 1 + 2 + 3 = 6.",
+      "explanation": "Step 1: Initialize the counter variable `count = 0`.\nStep 2: Enter the outer loop `for i in range(1, 4):`. The values of `i` will be 1, 2, and 3.\nStep 3: For each iteration of the outer loop, the inner loop executes `for j in range(i):`. The `range(i)` function generates integers from `0` up to `i - 1`.\nStep 4: Trace the execution step by step: When `i = 1`, `range(1)` produces `[0]`. Inner loop runs 1 time. `count` becomes $0 + 1 = 1$. When `i = 2`, `range(2)` produces `[0, 1]`. Inner loop runs 2 times. `count` becomes $1 + 2 = 3$. When `i = 3`, `range(3)` produces `[0, 1, 2]`. Inner loop runs 3 times. `count` becomes $3 + 3 = 6$.\nStep 5: Final verification: Total increments = $1 + 2 + 3 = 6$. Printing `count` outputs `6`.",
       "hint": "Trace how many times the inner loop runs for each value of i (1, 2, 3).",
       "marks": 1,
       "negativeMarking": false,
@@ -801,7 +953,24 @@
       "imageUrl": "",
       "subject": "cbse9-computer",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "6",
+      "keyConcept": "Python Nested Loops and range() function + The range(start, stop) function generates integers from start up to stop-1.",
+      "formulasUsed": [
+        "\\sum_{i=1}^{n-1} i = \\frac{(n-1)n}{2}"
+      ],
+      "detailedSteps": [
+        "Step 1: Initialize the counter variable `count = 0`.",
+        "Step 2: Enter the outer loop `for i in range(1, 4):`. The values of `i` will be 1, 2, and 3.",
+        "Step 3: For each iteration of the outer loop, the inner loop executes `for j in range(i):`. The `range(i)` function generates integers from `0` up to `i - 1`.",
+        "Step 4: Trace the execution step by step: When `i = 1`, `range(1)` produces `[0]`. Inner loop runs 1 time. `count` becomes $0 + 1 = 1$. When `i = 2`, `range(2)` produces `[0, 1]`. Inner loop runs 2 times. `count` becomes $1 + 2 = 3$. When `i = 3`, `range(3)` produces `[0, 1, 2]`. Inner loop runs 3 times. `count` becomes $3 + 3 = 6$.",
+        "Step 5: Final verification: Total increments = $1 + 2 + 3 = 6$. Printing `count` outputs `6`."
+      ],
+      "commonMistake": "Students often assume range(1, 4) includes 4 or that range(i) runs i times starting from 1 instead of 0. Always remember Python's range stops before the upper bound and starts at 0 by default.",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='220' fill='#f8fafc' rx='8'/><text x='210' y='30' font-family='sans-serif' font-size='16' font-weight='bold' fill='#1e293b' text-anchor='middle'>Nested Loop Execution Trace</text><text x='40' y='70' font-family='monospace' font-size='14' fill='#334155'>i = 1: j in range(1) [0]       -> count = 0 + 1 = 1</text><text x='40' y='110' font-family='monospace' font-size='14' fill='#334155'>i = 2: j in range(2) [0, 1]   -> count = 1 + 2 = 3</text><text x='40' y='150' font-family='monospace' font-size='14' fill='#334155'>i = 3: j in range(3) [0, 1, 2] -> count = 3 + 3 = 6</text><line x1='40' y1='175' x2='380' y2='175' stroke='#cbd5e1' stroke-width='2'/><text x='210' y='200' font-family='sans-serif' font-size='14' font-weight='bold' fill='#0f172a' text-anchor='middle'>Final Output: print(count) -> 6</text></svg>",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY2",
+      "solutionUpdatedAt": "2026-12-27T18:38:22.337766Z"
     },
     {
       "id": "q-1797514912884-98ed4",
@@ -955,7 +1124,7 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "A 2x2 table requires two <tr> (table row) tags, each enclosing two <td> (table data) cells.",
+      "explanation": "Step 1: Understand the objective. We need to create a valid 2x2 table structure in HTML, which means a table containing 2 rows, each containing 2 data cells.\nStep 2: Review standard HTML table tags. A table is enclosed within <table> and </table>. Rows are defined using <tr> (table row) tags, and individual cells inside rows are defined using <td> (table data) tags.\nStep 3: Analyze Option A. It contains <table> opening and closing tags, two <tr> elements (representing two rows), and inside each <tr>, there are two  دقیقا <td> elements (representing two columns per row). This correctly forms a 2x2 grid.\nStep 4: Analyze incorrect options. Option B nests <tr> inside <td> incorrectly. Option C uses non-standard tags like <tc>. Option D uses non-standard tags like <row> and <col> instead of <tr> and <td>.",
       "hint": "Tables are defined row-by-row using <tr>, with data cells defined by <td>.",
       "marks": 1,
       "negativeMarking": false,
@@ -963,7 +1132,22 @@
       "imageUrl": "",
       "subject": "cbse9-computer",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "Option A: <table><tr><td>1</td><td>2</td></tr><tr><td>3</td><td>4</td></tr></table>",
+      "keyConcept": "HTML Table Structure + Standard tags <table>, <tr> (table row), and <td> (table data cell) are required to create a valid table.",
+      "formulasUsed": [
+        "\\text{Table Hierarchy: } <table> \\rightarrow \\text{rows } (<tr>) \\rightarrow \\text{cells } (<td>)"
+      ],
+      "detailedSteps": [
+        "Step 1: Understand the objective. We need to create a valid 2x2 table structure in HTML, which means a table containing 2 rows, each containing 2 data cells.",
+        "Step 2: Review standard HTML table tags. A table is enclosed within <table> and </table>. Rows are defined using <tr> (table row) tags, and individual cells inside rows are defined using <td> (table data) tags.",
+        "Step 3: Analyze Option A. It contains <table> opening and closing tags, two <tr> elements (representing two rows), and inside each <tr>, there are two  دقیقا <td> elements (representing two columns per row). This correctly forms a 2x2 grid.",
+        "Step 4: Analyze incorrect options. Option B nests <tr> inside <td> incorrectly. Option C uses non-standard tags like <tc>. Option D uses non-standard tags like <row> and <col> instead of <tr> and <td>."
+      ],
+      "commonMistake": "Students often confuse HTML table tags with custom tags or XML-like structures (<row>/<col>), or incorrectly place <td> elements outside of <tr> rows.",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY_1",
+      "solutionUpdatedAt": "2026-12-27T18:38:26.774003Z"
     },
     {
       "id": "q-1797514912884-02a9e",
@@ -1009,7 +1193,7 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Both A and R are true, and R correctly explains why Python refuses to perform operations between incompatible types like int and str without explicit casting.",
+      "explanation": "Step 1: Identify the data types involved in the expression 5 + '5'. The number 5 is of integer type (int), and '5' is enclosed in quotes, making it a string type (str).\nStep 2: Recall Python's arithmetic operator behavior. The '+' operator when used with numbers performs mathematical addition, but when used with strings, it performs concatenation. Python cannot inherently decide whether to convert the integer to a string or the string to an integer.\nStep 3: Analyze Python's type enforcement (Implicit Type Conversion/Coercion). Unlike some weakly typed languages, Python does not automatically coerce strings into numbers or vice versa during arithmetic operations, throwing a TypeError when mismatched types encounter unsupported operators.\nStep 4: Final verification. Executing 5 + '5' in Python interpreter immediately results in 'TypeError: unsupported operand type(s) for +: 'int' and 'str'', confirming both the assertion and the reason are correct and logically linked.",
       "hint": "Python is a strongly typed language that prevents ambiguous implicit casting.",
       "marks": 1,
       "negativeMarking": false,
@@ -1017,7 +1201,19 @@
       "imageUrl": "",
       "subject": "cbse9-computer",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+      "keyConcept": "Type Coercion & Type Safety: Python is a strongly typed language that disallows implicit conversion between incompatible data types like integers and strings.",
+      "detailedSteps": [
+        "Step 1: Identify the data types involved in the expression 5 + '5'. The number 5 is of integer type (int), and '5' is enclosed in quotes, making it a string type (str).",
+        "Step 2: Recall Python's arithmetic operator behavior. The '+' operator when used with numbers performs mathematical addition, but when used with strings, it performs concatenation. Python cannot inherently decide whether to convert the integer to a string or the string to an integer.",
+        "Step 3: Analyze Python's type enforcement (Implicit Type Conversion/Coercion). Unlike some weakly typed languages, Python does not automatically coerce strings into numbers or vice versa during arithmetic operations, throwing a TypeError when mismatched types encounter unsupported operators.",
+        "Step 4: Final verification. Executing 5 + '5' in Python interpreter immediately results in 'TypeError: unsupported operand type(s) for +: 'int' and 'str'', confirming both the assertion and the reason are correct and logically linked."
+      ],
+      "commonMistake": "Students often assume Python behaves like JavaScript or PHP, where automatic type conversion (implicit coercion) might convert '5' to 5 resulting in 10, or 5 to '5' resulting in '55'. Always remember Python is strictly typed regarding mixed-type arithmetic.",
+      "solutionQuality": 2,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY",
+      "solutionUpdatedAt": "2026-12-27T18:38:31.405886Z"
     },
     {
       "id": "q-1797514912884-90672",
@@ -1063,7 +1259,7 @@
       "correctAnswers": [
         "D"
       ],
-      "explanation": "(A) is false because <title> must reside strictly within the <head> container. (R) is true as it specifies the browser window's title text.",
+      "explanation": "Step 1: Recognize that the <title> element is meant to supply the title bar text displayed by browsers and is normally inserted in the <head> part of an HTML file.\nStep 2: Analyze Assertion (A) which claims the <title> tag can be placed anywhere inside the <body> tag. This contradicts the HTML specification and common practice; browsers do not treat a <title> inside <body> as the document title.\nStep 3: Verify Reason (R) stating that the content of the <title> tag appears in the title bar of the web browser, not inside the page viewport. This is accurate because the browser reads the <title> content and displays it in the title bar above the viewable area.\nStep 4: Conclude that (A) is false while (R) is true, matching option D.",
       "hint": "Recall the correct parent container for meta-information like <title>.",
       "marks": 1,
       "negativeMarking": false,
@@ -1071,7 +1267,19 @@
       "imageUrl": "",
       "subject": "cbse9-computer",
       "difficulty": "easy",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "Option D - Assertion (A) is false, but Reason (R) is true.",
+      "keyConcept": "HTML <title> tag: sets the document title shown in the browser's title bar and must be placed in the <head> section, not arbitrarily inside <body>.",
+      "detailedSteps": [
+        "Step 1: Recognize that the <title> element is meant to supply the title bar text displayed by browsers and is normally inserted in the <head> part of an HTML file.",
+        "Step 2: Analyze Assertion (A) which claims the <title> tag can be placed anywhere inside the <body> tag. This contradicts the HTML specification and common practice; browsers do not treat a <title> inside <body> as the document title.",
+        "Step 3: Verify Reason (R) stating that the content of the <title> tag appears in the title bar of the web browser, not inside the page viewport. This is accurate because the browser reads the <title> content and displays it in the title bar above the viewable area.",
+        "Step 4: Conclude that (A) is false while (R) is true, matching option D."
+      ],
+      "commonMistake": "Students often put <title> inside <body> hoping it will show up in the title bar; they should instead locate the <title> tag within <head> before the closing </html> tag.",
+      "solutionQuality": 2,
+      "solutionEnrichedBy": "openrouter:OPENROUTER_API_KEY",
+      "solutionUpdatedAt": "2026-12-27T18:38:58.114571Z"
     },
     {
       "id": "q-1797514912884-20a1d",
@@ -1171,7 +1379,7 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "The 'Looks' block category controls the visual appearance of sprites and stages, including speaking bubbles and switching backdrops.",
+      "explanation": "Step 1: Identify the requirements in the question — changing the backdrop and making a sprite speak text ('Hello!') for a specific duration.\nStep 2: Review Scratch block categories: 'Motion' handles movement/coordinates; 'Sensing' handles inputs, touching, and distance; 'Events' handles triggers like green flag clicks; 'Looks' handles costumes, backdrops, visual speech bubbles, and graphic effects.\nStep 3: Match actions to blocks: 'say [Hello!] for (2) seconds' and 'switch backdrop to [backdrop1]' are purple-colored blocks belonging exclusively to the Looks category.\nStep 4: Final verification confirm that the correct option corresponding to 'Looks' is Option B.",
       "hint": "Think about visual output and costume changes.",
       "marks": 1,
       "negativeMarking": false,
@@ -1179,7 +1387,20 @@
       "imageUrl": "",
       "subject": "cbse9-computer",
       "difficulty": "easy",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "Looks",
+      "keyConcept": "Scratch Block Categories + Visual and cosmetic properties of sprites and backdrops are controlled by the Looks category.",
+      "detailedSteps": [
+        "Step 1: Identify the requirements in the question — changing the backdrop and making a sprite speak text ('Hello!') for a specific duration.",
+        "Step 2: Review Scratch block categories: 'Motion' handles movement/coordinates; 'Sensing' handles inputs, touching, and distance; 'Events' handles triggers like green flag clicks; 'Looks' handles costumes, backdrops, visual speech bubbles, and graphic effects.",
+        "Step 3: Match actions to blocks: 'say [Hello!] for (2) seconds' and 'switch backdrop to [backdrop1]' are purple-colored blocks belonging exclusively to the Looks category.",
+        "Step 4: Final verification confirm that the correct option corresponding to 'Looks' is Option B."
+      ],
+      "commonMistake": "Students often confuse 'Looks' with 'Sound' or 'Events' because speaking ('say') is auditory in real life, but in Scratch, speech bubbles are visual elements handled under the Looks category.",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='220' fill='#f8fafc' rx='12'/><rect x='30' y='25' width='360' height='170' fill='#ffffff' rx='8' stroke='#cbd5e1' stroke-width='2'/><text x='50' y='55' font-family='Arial, sans-serif' font-size='16' font-weight='bold' fill='#0f172a'>Scratch Looks Category Blocks</text><rect x='50' y='75' width='220' height='36' rx='6' fill='#9966ff'/><text x='65' y='98' font-family='Arial, sans-serif' font-size='14' fill='#ffffff'>say Hello! for 2 seconds</text><rect x='50' y='125' width='245' height='36' rx='6' fill='#9966ff'/><text x='65' y='148' font-family='Arial, sans-serif' font-size='14' fill='#ffffff'>switch backdrop to backdrop1</text><circle cx='340' cy='110' r='35' fill='#e2e8f0'/><text x='325' y='115' font-family='Arial, sans-serif' font-size='12' font-weight='bold' fill='#475569'>Sprite</text></svg>",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY2",
+      "solutionUpdatedAt": "2026-12-27T18:39:01.434073Z"
     },
     {
       "id": "q-1797514912884-e52c2",
@@ -1225,7 +1446,7 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Floor division `15 // 4` yields `3`, and the modulo `15 % 4` yields `3`. Their sum is `3 + 3 = 6`.",
+      "explanation": "Step 1: Identify the given Python expression: `15 // 4 + 15 % 4`.\nStep 2: Recognize the operator precedence: Floor division (`//`) and Modulus (`%`) have the same precedence and are evaluated from left to right, and both have higher precedence than Addition (`+`).\nStep 3: Evaluate the first operation from the left, which is `15 // 4`. Floor division returns the largest integer less than or equal to the division result. Here, $15 / 4 = 3.75$, so the floor is `3`.\nStep 4: Evaluate the second operation, which is `15 % 4`. The modulo operator returns the remainder of the division. Here, $15 - (4 \\times 3) = 15 - 12 = 3$, so `15 % 4 = 3`.\nStep 5: Substitute the evaluated values back into the expression: `3 + 3`.\nStep 6: Perform the final addition: `3 + 3 = 6`.\nStep 7: Final verification matches Option A.",
       "hint": "Evaluate floor division and modulo separately.",
       "marks": 1,
       "negativeMarking": false,
@@ -1233,7 +1454,26 @@
       "imageUrl": "",
       "subject": "cbse9-computer",
       "difficulty": "easy",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "6",
+      "keyConcept": "Python Operators + Floor Division and Modulus operators priority and evaluation rules.",
+      "formulasUsed": [
+        "a // b = \\text{floor}(a / b)",
+        "a \\% b = a - (b \\times (a // b))"
+      ],
+      "detailedSteps": [
+        "Step 1: Identify the given Python expression: `15 // 4 + 15 % 4`.",
+        "Step 2: Recognize the operator precedence: Floor division (`//`) and Modulus (`%`) have the same precedence and are evaluated from left to right, and both have higher precedence than Addition (`+`).",
+        "Step 3: Evaluate the first operation from the left, which is `15 // 4`. Floor division returns the largest integer less than or equal to the division result. Here, $15 / 4 = 3.75$, so the floor is `3`.",
+        "Step 4: Evaluate the second operation, which is `15 % 4`. The modulo operator returns the remainder of the division. Here, $15 - (4 \\times 3) = 15 - 12 = 3$, so `15 % 4 = 3`.",
+        "Step 5: Substitute the evaluated values back into the expression: `3 + 3`.",
+        "Step 6: Perform the final addition: `3 + 3 = 6`.",
+        "Step 7: Final verification matches Option A."
+      ],
+      "commonMistake": "Students often confuse floor division (`//`) with normal division (`/`), expecting `15 // 4` to result in `3.75` instead of the integer `3`. Also, forgetting that modulus returns the remainder helps avoid mixing it up with division results.",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY_1",
+      "solutionUpdatedAt": "2026-12-27T18:39:04.244691Z"
     },
     {
       "id": "q-1797514912884-1ab92",
@@ -1279,7 +1519,7 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "The `bgcolor` attribute of the `<body>` tag is traditionally used in basic HTML to specify the page's background color.",
+      "explanation": "Step 1: Understand the objective, which is to set the background color of a web page using HTML within the <body> tag.\nStep 2: Evaluate the given options in the context of standard HTML attributes for the <body> element.\nStep 3: Analyze option A ('background') which was historically used to set a background image, option B ('color') which is not a standard attribute for body background, option D ('canvas') which is an HTML5 element used for drawing graphics, and option C ('bgcolor') which is the standard HTML attribute used to specify the background color of a webpage (e.g., <body bgcolor=\"yellow\">).\nStep 4: Conclude that option C is the correct answer.",
       "hint": "A compound word meaning background color.",
       "marks": 1,
       "negativeMarking": false,
@@ -1287,7 +1527,19 @@
       "imageUrl": "",
       "subject": "cbse9-computer",
       "difficulty": "easy",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "C",
+      "keyConcept": "HTML 4/5 Attributes: The bgcolor attribute specifies the background color for an HTML document.",
+      "detailedSteps": [
+        "Step 1: Understand the objective, which is to set the background color of a web page using HTML within the <body> tag.",
+        "Step 2: Evaluate the given options in the context of standard HTML attributes for the <body> element.",
+        "Step 3: Analyze option A ('background') which was historically used to set a background image, option B ('color') which is not a standard attribute for body background, option D ('canvas') which is an HTML5 element used for drawing graphics, and option C ('bgcolor') which is the standard HTML attribute used to specify the background color of a webpage (e.g., <body bgcolor=\"yellow\">).",
+        "Step 4: Conclude that option C is the correct answer."
+      ],
+      "commonMistake": "Students often confuse 'bgcolor' with the CSS property 'background-color' or the attribute 'color', which sets text color rather than background color.",
+      "solutionQuality": 2,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY",
+      "solutionUpdatedAt": "2026-12-27T18:39:07.018876Z"
     },
     {
       "id": "q-1797514912884-d6dcf",
@@ -1333,7 +1585,7 @@
       "correctAnswers": [
         "D"
       ],
-      "explanation": "HTTPS (Hypertext Transfer Protocol Secure) encrypts communication over computer networks using TLS/SSL.",
+      "explanation": "Step 1: Identify the options: HTTP, FTP, SMTP, and HTTPS.\nStep 2: HTTP transfers web pages but is not encrypted; FTP is for file transfer; SMTP is for email.\nStep 3: HTTPS is the secure variant of HTTP that uses TLS/SSL encryption to protect data while transferring web pages.\nStep 4: Therefore, the correct option is D, HTTPS.",
       "hint": "It adds an 'S' for secure.",
       "marks": 1,
       "negativeMarking": false,
@@ -1341,7 +1593,22 @@
       "imageUrl": "",
       "subject": "cbse9-computer",
       "difficulty": "easy",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "D — HTTPS",
+      "keyConcept": "HTTPS (Hypertext Transfer Protocol Secure) is HTTP carried over TLS/SSL, providing encrypted communication for web pages.",
+      "formulasUsed": [
+        "HTTPS = HTTP over TLS/SSL"
+      ],
+      "detailedSteps": [
+        "Step 1: Identify the options: HTTP, FTP, SMTP, and HTTPS.",
+        "Step 2: HTTP transfers web pages but is not encrypted; FTP is for file transfer; SMTP is for email.",
+        "Step 3: HTTPS is the secure variant of HTTP that uses TLS/SSL encryption to protect data while transferring web pages.",
+        "Step 4: Therefore, the correct option is D, HTTPS."
+      ],
+      "commonMistake": "Choosing HTTP because it is the web protocol, but HTTP does not provide SSL/TLS encryption; HTTPS is required for secure web page transfer.",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "openrouter:OPENROUTER_API_KEY",
+      "solutionUpdatedAt": "2026-12-27T18:39:43.565351Z"
     },
     {
       "id": "q-1797514912884-5c99c",
@@ -1387,7 +1654,7 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "`val > 3` is True, but `val == 7` is True, so `not val == 7` becomes False. `True and False` evaluates to False.",
+      "explanation": "Step 1: Given / Setup ... Initialize the variable val with the integer value 7 (val = 7).\nStep 2: Apply concept ... Evaluate the relational expression on the left side of the 'and' operator: val > 3. Since 7 > 3, this evaluates to True.\nStep 3: Detailed derivation / calculation ... Evaluate the expression on the right side of the 'and' operator containing 'not': not val == 7. First, evaluate the equality comparison val == 7, which checks if 7 == 7 (resulting in True). Then apply the 'not' logical operator: not True evaluates to False.\nStep 4: Final verification ... Combine the evaluated sub-expressions using the 'and' operator: True and False. According to the truth table of the logical 'and' operator, True and False results in False. Therefore, the print function outputs False.",
       "hint": "Evaluate the 'not' condition first.",
       "marks": 1,
       "negativeMarking": false,
@@ -1395,7 +1662,25 @@
       "imageUrl": "",
       "subject": "cbse9-computer",
       "difficulty": "easy",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "False",
+      "keyConcept": "Logical Operators in Python + Precedence of arithmetic, relational, and logical operators.",
+      "formulasUsed": [
+        "val > 3 \\implies 7 > 3 \\implies \\text{True}",
+        "val == 7 \\implies 7 == 7 \\implies \\text{True}",
+        "\\text{not } \\text{True} \\implies \\text{False}",
+        "\\text{True} \\text{ and } \\text{False} \\implies \\text{False}"
+      ],
+      "detailedSteps": [
+        "Step 1: Given / Setup ... Initialize the variable val with the integer value 7 (val = 7).",
+        "Step 2: Apply concept ... Evaluate the relational expression on the left side of the 'and' operator: val > 3. Since 7 > 3, this evaluates to True.",
+        "Step 3: Detailed derivation / calculation ... Evaluate the expression on the right side of the 'and' operator containing 'not': not val == 7. First, evaluate the equality comparison val == 7, which checks if 7 == 7 (resulting in True). Then apply the 'not' logical operator: not True evaluates to False.",
+        "Step 4: Final verification ... Combine the evaluated sub-expressions using the 'and' operator: True and False. According to the truth table of the logical 'and' operator, True and False results in False. Therefore, the print function outputs False."
+      ],
+      "commonMistake": "Students often evaluate 'not val == 7' as '(not val) == 7' instead of remembering that comparison operators (==) have higher precedence than logical operators (not, and, or). Always evaluate relational comparisons first.",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY2",
+      "solutionUpdatedAt": "2026-12-27T18:39:46.811857Z"
     },
     {
       "id": "q-1797514912884-25acd",
@@ -1441,7 +1726,7 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "The `<hr>` tag inserts a thematic break or horizontal rule between paragraph-level elements and is an empty element.",
+      "explanation": "Step 1: Identify the requirement of creating a horizontal divider line across a webpage in standard HTML (HyperText Markup Language).\nStep 2: Evaluate the available HTML tags given in the options: <line>, <divider>, <hr>, and <border>.\nStep 3: Analyze each tag according to W3C HTML specifications. The <hr> tag stands for 'horizontal rule' and is an empty/self-closing element specifically designed to insert a horizontal divider line. The tags <line>, <divider>, and <border> are not standard HTML tags for this purpose.\nStep 4: Final verification confirms that option C (<hr>) is the correct and universally supported tag for displaying horizontal divider lines.",
       "hint": "It stands for horizontal rule.",
       "marks": 1,
       "negativeMarking": false,
@@ -1449,7 +1734,22 @@
       "imageUrl": "",
       "subject": "cbse9-computer",
       "difficulty": "easy",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "<hr>",
+      "keyConcept": "HTML Horizontal Rule Tag + The <hr> tag represents a thematic break between paragraph-level elements in an HTML page, rendered as a horizontal line.",
+      "formulasUsed": [
+        "<hr>"
+      ],
+      "detailedSteps": [
+        "Step 1: Identify the requirement of creating a horizontal divider line across a webpage in standard HTML (HyperText Markup Language).",
+        "Step 2: Evaluate the available HTML tags given in the options: <line>, <divider>, <hr>, and <border>.",
+        "Step 3: Analyze each tag according to W3C HTML specifications. The <hr> tag stands for 'horizontal rule' and is an empty/self-closing element specifically designed to insert a horizontal divider line. The tags <line>, <divider>, and <border> are not standard HTML tags for this purpose.",
+        "Step 4: Final verification confirms that option C (<hr>) is the correct and universally supported tag for displaying horizontal divider lines."
+      ],
+      "commonMistake": "Students often confuse HTML layout tags with CSS properties or invent non-existent tags like <line> or <divider>. Remember that <hr> is an empty element that does not require a closing tag.",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY_1",
+      "solutionUpdatedAt": "2026-12-27T18:39:49.824325Z"
     },
     {
       "id": "q-1797514912884-6ac89",
@@ -1495,7 +1795,7 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Slicing `[1:5]` extracts characters from index 1 up to index 4: 'r', 't', 'i', 'f', resulting in 'rtif'.",
+      "explanation": "Step 1: Given string is text = \"Artificial\". Let's identify the index of each character using 0-based indexing: A (0), r (1), t (2), i (3), f (4), i (5), c (6), i (7), a (8), l (9).\nStep 2: Apply the slicing operation text[1:5]. The start index is 1, and the end index is 5.\nStep 3: In Python string slicing, the start index is inclusive, and the end index is exclusive. Therefore, characters at indices 1, 2, 3, and 4 are extracted. Index 1 is 'r', index 2 is 't', index 3 is 'i', and index 4 is 'f'.\nStep 4: Final verification: Combining these characters gives \"rtif\", which matches option A.",
       "hint": "Slicing starts at index 1 and stops before index 5.",
       "marks": 1,
       "negativeMarking": false,
@@ -1503,7 +1803,22 @@
       "imageUrl": "",
       "subject": "cbse9-computer",
       "difficulty": "easy",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "A",
+      "keyConcept": "String Slicing + Extracting a substring from a string using inclusive start and exclusive end indices in Python.",
+      "formulasUsed": [
+        "text[start:end]"
+      ],
+      "detailedSteps": [
+        "Step 1: Given string is text = \"Artificial\". Let's identify the index of each character using 0-based indexing: A (0), r (1), t (2), i (3), f (4), i (5), c (6), i (7), a (8), l (9).",
+        "Step 2: Apply the slicing operation text[1:5]. The start index is 1, and the end index is 5.",
+        "Step 3: In Python string slicing, the start index is inclusive, and the end index is exclusive. Therefore, characters at indices 1, 2, 3, and 4 are extracted. Index 1 is 'r', index 2 is 't', index 3 is 'i', and index 4 is 'f'.",
+        "Step 4: Final verification: Combining these characters gives \"rtif\", which matches option A."
+      ],
+      "commonMistake": "Students often treat the end index (5) as inclusive and include the character at index 5 ('i'), resulting in the incorrect answer 'rtifi'. Remember that the stop index in Python slices is always excluded.",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY",
+      "solutionUpdatedAt": "2026-12-27T18:39:53.334924Z"
     },
     {
       "id": "q-1797514912884-94c60",
@@ -1549,7 +1864,7 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "Reporter blocks have rounded ends and report a value, such as coordinates like `(x position)` or mathematical operations.",
+      "explanation": "Step 1: Recall Scratch block categories: command blocks initiate or control actions, while reporter blocks return values.\nStep 2: Examine the options: 'move 10 steps', 'wait 1 seconds', and 'when green flag clicked' are command blocks that perform actions or wait.\nStep 3: 'x position' is a reporter block because it reports the current x-coordinate value of the sprite.\nStep 4: Reporter blocks are visually distinguished by rounded edges, while command blocks have rectangular edges. Therefore, the correct option is 'x position'.",
       "hint": "Reporter blocks hold and return numeric or string values.",
       "marks": 1,
       "negativeMarking": false,
@@ -1557,7 +1872,19 @@
       "imageUrl": "",
       "subject": "cbse9-computer",
       "difficulty": "easy",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "x position",
+      "keyConcept": "Reporter Block: a Scratch block that returns a value and is shown with rounded edges, unlike command blocks which have rectangular edges and perform actions.",
+      "detailedSteps": [
+        "Step 1: Recall Scratch block categories: command blocks initiate or control actions, while reporter blocks return values.",
+        "Step 2: Examine the options: 'move 10 steps', 'wait 1 seconds', and 'when green flag clicked' are command blocks that perform actions or wait.",
+        "Step 3: 'x position' is a reporter block because it reports the current x-coordinate value of the sprite.",
+        "Step 4: Reporter blocks are visually distinguished by rounded edges, while command blocks have rectangular edges. Therefore, the correct option is 'x position'."
+      ],
+      "commonMistake": "Students often mistake command blocks such as 'move 10 steps' or 'wait 1 seconds' as reporter blocks because they contain numbers or parameters; instead, check whether the block returns a value. Only 'x position' reports a value and has rounded edges.",
+      "solutionQuality": 2,
+      "solutionEnrichedBy": "openrouter:OPENROUTER_API_KEY",
+      "solutionUpdatedAt": "2026-12-27T18:40:23.752942Z"
     },
     {
       "id": "q-1797514912884-dd903",
@@ -1711,7 +2038,7 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "`-22 / 5 = -4.4`. The floor integer closest to and less than or equal to -4.4 is `-5`.",
+      "explanation": "Step 1: Identify the operands and the operator. The expression is `(-22) // 5`, where the operator is the integer division or floor division operator `//` in Python.\nStep 2: Perform the normal division of the two numbers. Dividing -22 by 5 gives the floating-point result: $-22 / 5 = -4.4$.\nStep 3: Apply the floor operation (represented by `//`), which rounds the quotient down to the greatest integer less than or equal to $-4.4$. On the number line, integers less than or equal to $-4.4$ are $-5, -6, -7, \\dots$. The greatest among these is $-5$. Therefore, $\\lfloor -4.4 \\rfloor = -5$.\nStep 4: Final verification by the relation $a = (b \\times q) + r$, where $-22 = (5 \\times -5) + 3$. Here, the remainder $3$ has the same sign as the divisor $5$, which is valid in Python integer arithmetic.",
       "hint": "Floor division rounds towards negative infinity.",
       "marks": 1,
       "negativeMarking": false,
@@ -1719,7 +2046,22 @@
       "imageUrl": "",
       "subject": "cbse9-computer",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "-5",
+      "keyConcept": "Floor Division Operator (//): Divides the operands and floors the result to the nearest integer less than or equal to the algebraic quotient.",
+      "formulasUsed": [
+        "a \\parallel b = \\lfloor a / b \\rfloor"
+      ],
+      "detailedSteps": [
+        "Step 1: Identify the operands and the operator. The expression is `(-22) // 5`, where the operator is the integer division or floor division operator `//` in Python.",
+        "Step 2: Perform the normal division of the two numbers. Dividing -22 by 5 gives the floating-point result: $-22 / 5 = -4.4$.",
+        "Step 3: Apply the floor operation (represented by `//`), which rounds the quotient down to the greatest integer less than or equal to $-4.4$. On the number line, integers less than or equal to $-4.4$ are $-5, -6, -7, \\dots$. The greatest among these is $-5$. Therefore, $\\lfloor -4.4 \\rfloor = -5$.",
+        "Step 4: Final verification by the relation $a = (b \\times q) + r$, where $-22 = (5 \\times -5) + 3$. Here, the remainder $3$ has the same sign as the divisor $5$, which is valid in Python integer arithmetic."
+      ],
+      "commonMistake": "Students often confuse integer division (`//`) with truncation toward zero (like division in C/C++ or Java for positive operands, or simply dropping the decimal part to get -4). Remember that Python's `//` operator always floors towards negative infinity.",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY2",
+      "solutionUpdatedAt": "2026-12-27T18:40:26.708764Z"
     },
     {
       "id": "q-1797514912884-69713",
@@ -1765,7 +2107,7 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "An unordered list uses `<ul>` and its bullet style can be customized using the `type` attribute, e.g., `<ul type=\"square\">`.",
+      "explanation": "Step 1: Identify the requirement for an unordered list. In HTML, unordered lists are created using the <ul> tag.\nStep 2: Evaluate the attribute for changing bullet styles in an unordered list. The legacy 'type' attribute is used with values like 'disc', 'circle', or 'square' (alternatively, CSS 'list-style-type: square' is used in modern HTML).\nStep 3: Analyze the options: Option A uses <ol> which is for ordered lists (numbered lists). Option B uses a non-existent attribute 'bullet=\"square\"'. Option C correctly uses <ul> with type=\"square\". Option D uses a non-existent tag <list>.\nStep 4: Final verification confirms that Option C represents valid HTML syntax for a square-bulleted unordered list.",
       "hint": "The `type` attribute is placed inside `<ul>`.",
       "marks": 1,
       "negativeMarking": false,
@@ -1773,7 +2115,19 @@
       "imageUrl": "",
       "subject": "cbse9-computer",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "<ul type=\"square\"><li>Item</li></ul>",
+      "keyConcept": "HTML Lists + An unordered list in HTML uses the <ul> tag and can have its bullet style modified using the type attribute set to 'square', 'disc', or 'circle'.",
+      "detailedSteps": [
+        "Step 1: Identify the requirement for an unordered list. In HTML, unordered lists are created using the <ul> tag.",
+        "Step 2: Evaluate the attribute for changing bullet styles in an unordered list. The legacy 'type' attribute is used with values like 'disc', 'circle', or 'square' (alternatively, CSS 'list-style-type: square' is used in modern HTML).",
+        "Step 3: Analyze the options: Option A uses <ol> which is for ordered lists (numbered lists). Option B uses a non-existent attribute 'bullet=\"square\"'. Option C correctly uses <ul> with type=\"square\". Option D uses a non-existent tag <list>.",
+        "Step 4: Final verification confirms that Option C represents valid HTML syntax for a square-bulleted unordered list."
+      ],
+      "commonMistake": "Students often confuse unordered lists (<ul>) with ordered lists (<ol>) and mistakenly apply list-style or type attributes meant for unordered lists onto ordered lists, or vice versa.",
+      "solutionQuality": 2,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY_1",
+      "solutionUpdatedAt": "2026-12-27T18:40:29.599178Z"
     },
     {
       "id": "q-1797514912884-0d7ba",
@@ -1819,7 +2173,7 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "A rhombus (diamond shape) represents a decision/condition check in standard flowcharts.",
+      "explanation": "Step 1: Understand the objective of standard flowchart symbols used in computer science algorithms (CBSE Class 9 Computer Applications / IT syllabus).\nStep 2: Identify the functions of each geometric shape: an Oval represents Start/Stop (Terminator), a Rectangle represents a Process or calculation step, a Parallelogram represents Input/Output operations, and a Rhombus (Diamond) represents a Decision or conditional check.\nStep 3: Analyze the question asking for the symbol depicting a conditional decision step.\nStep 4: Conclude that the Rhombus (Diamond) is universally standardized for decisions, matching Option B.",
       "hint": "It has one input and two alternate outputs (True/False).",
       "marks": 1,
       "negativeMarking": false,
@@ -1827,7 +2181,20 @@
       "imageUrl": "",
       "subject": "cbse9-computer",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "Rhombus (Diamond)",
+      "keyConcept": "Flowchart Decision Symbol + A diamond-shaped box used in flowcharts to represent a branching point or conditional check with two or more outgoing paths (typically Yes/No or True/False).",
+      "detailedSteps": [
+        "Step 1: Understand the objective of standard flowchart symbols used in computer science algorithms (CBSE Class 9 Computer Applications / IT syllabus).",
+        "Step 2: Identify the functions of each geometric shape: an Oval represents Start/Stop (Terminator), a Rectangle represents a Process or calculation step, a Parallelogram represents Input/Output operations, and a Rhombus (Diamond) represents a Decision or conditional check.",
+        "Step 3: Analyze the question asking for the symbol depicting a conditional decision step.",
+        "Step 4: Conclude that the Rhombus (Diamond) is universally standardized for decisions, matching Option B."
+      ],
+      "commonMistake": "Confusing the rectangle (used for processing/assignment statements) with the rhombus (used exclusively for conditional branching like if-else statements).",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='220' fill='#f8fafc'/><polygon points='210,30 290,80 210,130 130,80' fill='#e0f2fe' stroke='#0284c7' stroke-width='2'/><text x='210' y='75' font-family='sans-serif' font-size='12' fill='#0f172a' text-anchor='middle'>Condition?</text><text x='250' y='110' font-family='sans-serif' font-size='11' fill='#16a34a'>Yes</text><text x='155' y='110' font-family='sans-serif' font-size='11' fill='#dc2626'>No</text><rect x='160' y='160' width='100' height='40' rx='5' fill='#f1f5f9' stroke='#64748b' stroke-width='2'/><text x='210' y='185' font-family='sans-serif' font-size='12' fill='#334155' text-anchor='middle'>Process</text><line x1='210' y1='130' x2='210' y2='160' stroke='#64748b' stroke-width='2' marker-end='url(#arrow)'/></svg>",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY",
+      "solutionUpdatedAt": "2026-12-27T18:40:34.461587Z"
     },
     {
       "id": "q-1797514912884-e97d6",
@@ -1927,7 +2294,7 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "The `<th>` tag defines header cells in an HTML table, which typically format text as bold and center-aligned.",
+      "explanation": "Step 1: Identify the requirement — The question asks for the HTML tag used specifically for a row or column header cell in a data table rather than a standard data cell.\nStep 2: Evaluate the options — <td> stands for table data (standard cells), <head> is part of the HTML document structure (not a table tag), <tr> represents a table row, and <th> stands for table header.\nStep 3: Apply concept — In HTML, tables are constructed using <table>, rows using <tr>, standard data cells using <td>, and header cells using <th>. Browsers typically render <th> contents in bold text and center-aligned by default to distinguish headers from regular data.\nStep 4: Final verification — The <th> tag correctly defines header cells for columns or rows, making option C the right choice.",
       "hint": "It renders text bold and centered by default.",
       "marks": 1,
       "negativeMarking": false,
@@ -1935,7 +2302,19 @@
       "imageUrl": "",
       "subject": "cbse9-computer",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "<th>",
+      "keyConcept": "HTML Table Header Tag + The <th> tag defines a header cell in an HTML table, which is displayed in bold and centered by default.",
+      "detailedSteps": [
+        "Step 1: Identify the requirement — The question asks for the HTML tag used specifically for a row or column header cell in a data table rather than a standard data cell.",
+        "Step 2: Evaluate the options — <td> stands for table data (standard cells), <head> is part of the HTML document structure (not a table tag), <tr> represents a table row, and <th> stands for table header.",
+        "Step 3: Apply concept — In HTML, tables are constructed using <table>, rows using <tr>, standard data cells using <td>, and header cells using <th>. Browsers typically render <th> contents in bold text and center-aligned by default to distinguish headers from regular data.",
+        "Step 4: Final verification — The <th> tag correctly defines header cells for columns or rows, making option C the right choice."
+      ],
+      "commonMistake": "Students often confuse <td> (table data) with <th> (table header). Remember that 'd' stands for data and 'h' stands for header.",
+      "solutionQuality": 2,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY2",
+      "solutionUpdatedAt": "2026-12-27T18:40:37.595525Z"
     },
     {
       "id": "q-1797514912884-ee622",
@@ -2089,7 +2468,7 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Both A and R are true, and R correctly explains why `<meta>` contents inside `<head>` are not displayed as rendered web page content.",
+      "explanation": "Step 1: Understand the structure of a standard HTML5 document, which is broadly divided into two main sections: the <head> section and the <body> section.\nStep 2: Analyze Assertion (A) — The <meta> tag is always placed inside the <head> section (e.g., <meta charset='UTF-8'>) and contains metadata that is not displayed on the web page's viewport.\nStep 3: Analyze Reason (R) — Content placed inside the <head> element supplies metadata, page configuration, search engine indexing directives, and browser instructions rather than visible body content (which belongs strictly inside the <body> tag).\nStep 4: Establish the relation — Reason (R) correctly explains *why* Assertion (A) is true; because the <head> is meant for metadata and configuration instructions, elements inside it like <meta> do not render as visible page content.",
       "hint": "Think about the purpose of `<head>` versus `<body>`.",
       "marks": 1,
       "negativeMarking": false,
@@ -2097,7 +2476,20 @@
       "imageUrl": "",
       "subject": "cbse9-computer",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "Both A and R are true, and R is the correct explanation of A.",
+      "keyConcept": "HTML Head Section and Metadata + The <head> element contains metadata (data about data) such as character set, author, viewport settings, and title, which are processed by the browser and not rendered directly in the visible document body.",
+      "detailedSteps": [
+        "Step 1: Understand the structure of a standard HTML5 document, which is broadly divided into two main sections: the <head> section and the <body> section.",
+        "Step 2: Analyze Assertion (A) — The <meta> tag is always placed inside the <head> section (e.g., <meta charset='UTF-8'>) and contains metadata that is not displayed on the web page's viewport.",
+        "Step 3: Analyze Reason (R) — Content placed inside the <head> element supplies metadata, page configuration, search engine indexing directives, and browser instructions rather than visible body content (which belongs strictly inside the <body> tag).",
+        "Step 4: Establish the relation — Reason (R) correctly explains *why* Assertion (A) is true; because the <head> is meant for metadata and configuration instructions, elements inside it like <meta> do not render as visible page content."
+      ],
+      "commonMistake": "Students often confuse the purpose of the <head> and <body> sections, incorrectly assuming that any tag placed in an HTML file will automatically show up visually on the rendered web page.",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='220' fill='#f8fafc' rx='8'/><rect x='30' y='20' width='360' height='80' fill='#e2e8f0' rx='6' stroke='#cbd5e1'/><text x='45' y='45' fill='#1e293b' font-family='sans-serif' font-weight='bold' font-size='14'>&lt;head&gt; Section (Metadata / Hidden)</text><rect x='45' y='60' width='160' height='30' fill='#ffffff' rx='4' stroke='#94a3b8'/><text x='55' y='80' fill='#334155' font-family='sans-serif' font-size='12'>&lt;meta charset=&quot;UTF-8&quot;&gt;</text><rect x='30' y='120' width='360' height='80' fill='#dbeafe' rx='6' stroke='#bfdbfe'/><text x='45' y='145' fill='#1e3a8a' font-family='sans-serif' font-weight='bold' font-size='14'>&lt;body&gt; Section (Visible Content)</text><rect x='45' y='160' width='180' height='30' fill='#ffffff' rx='4' stroke='#93c5fd'/><text x='55' y='180' fill='#1e40af' font-family='sans-serif' font-size='12'>&lt;h1&gt;Hello World&lt;/h1&gt;</text></svg>",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY_1",
+      "solutionUpdatedAt": "2026-12-27T18:40:42.033262Z"
     },
     {
       "id": "q-1797514912884-f2c0a",
@@ -2251,7 +2643,7 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "Hat blocks have rounded tops and notches at the bottom, designed specifically to sit at the top of a script stack and listen for trigger events like clicks or key presses.",
+      "explanation": "Step 1: Identify the classification of blocks in Scratch (Event, Control, Motion, Looks, Sound, Sensing, Operators, Variables, My Blocks).\nStep 2: Recognize the specific category known as 'Event' blocks that initiate scripts, such as 'When green flag clicked'.\nStep 3: Analyze the physical shape of these trigger blocks, which characteristically feature a rounded top (meaning no block can snap above them) and a bump or notch at the bottom to connect subsequent blocks.\nStep 4: Final verification confirms that option B correctly describes the distinct 'hat' shape of event handlers in Scratch.",
       "hint": "It has a rounded top and a notch at the bottom.",
       "marks": 1,
       "negativeMarking": false,
@@ -2259,7 +2651,20 @@
       "imageUrl": "",
       "subject": "cbse9-computer",
       "difficulty": "easy",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "Rounded tops with a bump/notch at the bottom",
+      "keyConcept": "Scratch Block Shapes + A hat block is a top-level block with a rounded top that triggers script execution when a specific event occurs.",
+      "detailedSteps": [
+        "Step 1: Identify the classification of blocks in Scratch (Event, Control, Motion, Looks, Sound, Sensing, Operators, Variables, My Blocks).",
+        "Step 2: Recognize the specific category known as 'Event' blocks that initiate scripts, such as 'When green flag clicked'.",
+        "Step 3: Analyze the physical shape of these trigger blocks, which characteristically feature a rounded top (meaning no block can snap above them) and a bump or notch at the bottom to connect subsequent blocks.",
+        "Step 4: Final verification confirms that option B correctly describes the distinct 'hat' shape of event handlers in Scratch."
+      ],
+      "commonMistake": "Confusing hat blocks (rounded tops) with regular stack blocks (flat tops and bottoms) or C-shaped control blocks.",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='220' fill='#f8fafc'/><path d='M 140 40 Q 210 20 280 40 L 280 90 L 220 90 L 210 100 L 200 90 L 140 90 Z' fill='#ffab19'/><text x='210' y='65' fill='#ffffff' font-family='sans-serif' font-size='14' text-anchor='middle' font-weight='bold'>when green flag clicked</text><path d='M 140 120 L 200 120 L 210 130 L 220 120 L 280 120 L 280 170 L 220 170 L 210 180 L 200 170 L 140 170 Z' fill='#4c97ff'/><text x='210' y='145' fill='#ffffff' font-family='sans-serif' font-size='14' text-anchor='middle'>move 10 steps</text><path d='M 210 90 L 210 120' stroke='#334155' stroke-width='2' stroke-dasharray='4'/></svg>",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY",
+      "solutionUpdatedAt": "2026-12-27T18:40:45.396320Z"
     },
     {
       "id": "q-1797514912884-07ade",
@@ -2305,7 +2710,7 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "The exponentiation operator `**` has right-to-left associativity, so `2 ** 3 ** 2` is evaluated as `2 ** (3 ** 2) = 2 ** 9 = 512`.",
+      "explanation": "Step 1: Identify the expression given: 2 ** 3 ** 2.\nStep 2: Recall the operator precedence and associativity rules in Python. The exponentiation operator (**) has a higher precedence than most arithmetic operators and importantly exhibits right-to-left associativity.\nStep 3: Evaluate the rightmost exponentiation first according to right-to-left associativity. Calculate 3 ** 2, which equals 9.\nStep 4: Substitute this result back into the expression, transforming 2 ** 3 ** 2 into 2 ** 9.\nStep 5: Compute the final value: 2 ** 9 = 512. Therefore, the exact output is 512.",
       "hint": "The exponentiation operator associates from right to left.",
       "marks": 1,
       "negativeMarking": false,
@@ -2313,7 +2718,23 @@
       "imageUrl": "",
       "subject": "cbse9-computer",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "512",
+      "keyConcept": "Operator Associativity + Exponentiation operator (**) associates from right to left in Python.",
+      "formulasUsed": [
+        "a ** b ** c = a ** (b ** c)"
+      ],
+      "detailedSteps": [
+        "Step 1: Identify the expression given: 2 ** 3 ** 2.",
+        "Step 2: Recall the operator precedence and associativity rules in Python. The exponentiation operator (**) has a higher precedence than most arithmetic operators and importantly exhibits right-to-left associativity.",
+        "Step 3: Evaluate the rightmost exponentiation first according to right-to-left associativity. Calculate 3 ** 2, which equals 9.",
+        "Step 4: Substitute this result back into the expression, transforming 2 ** 3 ** 2 into 2 ** 9.",
+        "Step 5: Compute the final value: 2 ** 9 = 512. Therefore, the exact output is 512."
+      ],
+      "commonMistake": "Students often evaluate exponentiation from left to right (calculating (2 ** 3) ** 2 = 8 ** 2 = 64), which is incorrect because Python's exponentiation operator is evaluated right-to-left.",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY2",
+      "solutionUpdatedAt": "2026-12-27T18:40:49.711756Z"
     },
     {
       "id": "q-1797514912884-9167c",
@@ -2359,7 +2780,7 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "'P', 'T', 'H', 'N' become lowercase ('p', 't', 'h', 'n'), 'Y' is not in 'AEIOU' so it becomes 'y', 'O' is replaced by '*', and '9' is replaced by '#', yielding 'pyth*n#'.",
+      "explanation": "Step 1: Initialize the variables. The input string is s = \"PYTHON9\" and the result string is initialized as an empty string res = \"\".\nStep 2: Start iterating through each character ch in the string s using a for loop: loop runs for 'P', 'Y', 'T', 'H', 'O', 'N', and '9'.\nStep 3: Process each character step-by-step: \n- 'P': Not a digit, not in \"AEIOU\" (vowels), so it goes to the else block. ch.lower() converts 'P' to 'p'. res becomes \"p\".\n- 'Y': Not a digit, not in \"AEIOU\" (treated as a consonant in this specific string check since 'Y' is not in the explicit string \"AEIOU\"), so it goes to the else block. ch.lower() converts 'Y' to 'y'. res becomes \"py\".\n- 'T': Not a digit, not in \"AEIOU\", goes to else block. ch.lower() converts 'T' to 't'. res becomes \"pyt\".\n- 'H': Not a digit, not in \"AEIOU\", goes to else block. ch.lower() converts 'H' to 'h'. res becomes \"pyth\".\n- 'O': It is in the vowel string \"AEIOU\". The elif condition ch in \"AEIOU\" evaluates to True, so res += \"*\" executes. res becomes \"pyth*\".\n- 'N': Not a digit, not in \"AEIOU\", goes to else block. ch.lower() converts 'N' to 'n'. res becomes \"pyth*n\".\n- '9': ch.isdigit() evaluates to True since '9' is a digit character. The if condition triggers res += \"#\". res becomes \"pyth*n#\".\nStep 4: Final verification: After the loop terminates, print(res) outputs the final constructed string: \"pyth*n#\", which matches Option A.",
       "hint": "Inspect how each character is classified: vowels, digits, and other letters.",
       "marks": 1,
       "negativeMarking": false,
@@ -2367,7 +2788,22 @@
       "imageUrl": "",
       "subject": "cbse9-computer",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "pyth*n#",
+      "keyConcept": "String Traversal and Conditional Methods + Iterating through each character of a string in Python using a for loop, checking conditions with built-in string methods like isdigit() and in membership operators, and transforming characters using lower().",
+      "formulasUsed": [
+        "res = res + replacement"
+      ],
+      "detailedSteps": [
+        "Step 1: Initialize the variables. The input string is s = \"PYTHON9\" and the result string is initialized as an empty string res = \"\".",
+        "Step 2: Start iterating through each character ch in the string s using a for loop: loop runs for 'P', 'Y', 'T', 'H', 'O', 'N', and '9'.",
+        "Step 3: Process each character step-by-step: \n- 'P': Not a digit, not in \"AEIOU\" (vowels), so it goes to the else block. ch.lower() converts 'P' to 'p'. res becomes \"p\".\n- 'Y': Not a digit, not in \"AEIOU\" (treated as a consonant in this specific string check since 'Y' is not in the explicit string \"AEIOU\"), so it goes to the else block. ch.lower() converts 'Y' to 'y'. res becomes \"py\".\n- 'T': Not a digit, not in \"AEIOU\", goes to else block. ch.lower() converts 'T' to 't'. res becomes \"pyt\".\n- 'H': Not a digit, not in \"AEIOU\", goes to else block. ch.lower() converts 'H' to 'h'. res becomes \"pyth\".\n- 'O': It is in the vowel string \"AEIOU\". The elif condition ch in \"AEIOU\" evaluates to True, so res += \"*\" executes. res becomes \"pyth*\".\n- 'N': Not a digit, not in \"AEIOU\", goes to else block. ch.lower() converts 'N' to 'n'. res becomes \"pyth*n\".\n- '9': ch.isdigit() evaluates to True since '9' is a digit character. The if condition triggers res += \"#\". res becomes \"pyth*n#\".",
+        "Step 4: Final verification: After the loop terminates, print(res) outputs the final constructed string: \"pyth*n#\", which matches Option A."
+      ],
+      "commonMistake": "Students often assume 'Y' is always treated as a vowel or forget that string methods like lower() and isdigit() are case-sensitive and specific to Python's string class.",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY_1",
+      "solutionUpdatedAt": "2026-12-27T18:40:55.579278Z"
     },
     {
       "id": "q-1797514912884-2f055",
@@ -2413,7 +2849,7 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "Setting `target=\"_blank\"` within an `<a>` tag instructs the browser to open the linked destination in a new window or tab.",
+      "explanation": "Step 1: Identify the HTML element in question, which is the anchor tag denoted by `<a>`.\nStep 2: Recall the attributes associated with the `<a>` tag, specifically `href` for the destination URL and `target` for specifying the browsing context.\nStep 3: Analyze the possible values for the `target` attribute: `_self` (default, opens in the same frame), `_blank` (opens in a new window or tab), `_parent`, and `_top`.\nStep 4: Verify the correct option among the choices. Option C provides `target=\"_blank\"`, which correctly opens the linked resource in a new tab/window.",
       "hint": "It directs the browsing context target.",
       "marks": 1,
       "negativeMarking": false,
@@ -2421,7 +2857,22 @@
       "imageUrl": "",
       "subject": "cbse9-computer",
       "difficulty": "easy",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "target=\"_blank\"",
+      "keyConcept": "HTML Anchor Tag Attributes + target attribute specifies where to open the linked document.",
+      "formulasUsed": [
+        "<a href=\"url\" target=\"_blank\">Link Text</a>"
+      ],
+      "detailedSteps": [
+        "Step 1: Identify the HTML element in question, which is the anchor tag denoted by `<a>`.",
+        "Step 2: Recall the attributes associated with the `<a>` tag, specifically `href` for the destination URL and `target` for specifying the browsing context.",
+        "Step 3: Analyze the possible values for the `target` attribute: `_self` (default, opens in the same frame), `_blank` (opens in a new window or tab), `_parent`, and `_top`.",
+        "Step 4: Verify the correct option among the choices. Option C provides `target=\"_blank\"`, which correctly opens the linked resource in a new tab/window."
+      ],
+      "commonMistake": "Students often confuse the `target` attribute with the `window` attribute or mistakenly assign `_blank` to the `href` attribute instead of using `target=\"_blank\"`.",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY",
+      "solutionUpdatedAt": "2026-12-27T18:40:58.802000Z"
     },
     {
       "id": "q-1797514912884-ce418",
@@ -2575,7 +3026,7 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "The `float()` constructor parses decimal string representations directly, but `int()` expects an integer literal string when converting without a radix base; attempting `int(\"12.5\")` throws a `ValueError`.",
+      "explanation": "Step 1: Analyze Assertion (A). The expression `float(\"12.5\")` takes a string containing a valid float representation and successfully converts it into the float value `12.5`, printing it without errors. Conversely, `int(\"12.5\")` attempts to parse a string containing a decimal point (`.`) directly into an integer base-10 number.\nStep 2: Evaluate the behavior of `int()`. In Python, the `int()` function when passed a string expects an integer literal string (e.g., `\"12\"`). If it encounters a decimal point, it cannot parse it directly as a valid integer string representation and thus raises a `ValueError`.\nStep 3: Analyze Reason (R). Reason (R) states that the `int()` function cannot directly parse a string containing a decimal point literal into an integer. This is factually correct and precisely explains why `int(\"12.5\")` throws a `ValueError` in Assertion (A). (Note: To convert a string with a decimal like `\"12.5\"` to an integer, one must first convert it to a float via `float(\"12.5\")` and then cast that float to an int using `int(float(\"12.5\"))`).\nStep 4: Final verification. Since both statements are scientifically and syntactically accurate in Python, and (R) is the correct causal explanation for the behavior observed in (A), Option (A) is correct.",
       "hint": "Direct string conversion to int expects digits only for base-10 strings.",
       "marks": 1,
       "negativeMarking": false,
@@ -2583,7 +3034,23 @@
       "imageUrl": "",
       "subject": "cbse9-computer",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "Option A: Both (A) and (R) are true and (R) is the correct explanation of (A).",
+      "keyConcept": "Type Conversion / Casting in Python: Built-in functions like `float()` and `int()` convert compatible string representations into floating-point numbers and integers, respectively.",
+      "formulasUsed": [
+        "float(\\text{\"12.5\"}) \\rightarrow 12.5",
+        "int(\\text{\"12.5\"}) \\rightarrow \\text{ValueError}"
+      ],
+      "detailedSteps": [
+        "Step 1: Analyze Assertion (A). The expression `float(\"12.5\")` takes a string containing a valid float representation and successfully converts it into the float value `12.5`, printing it without errors. Conversely, `int(\"12.5\")` attempts to parse a string containing a decimal point (`.`) directly into an integer base-10 number.",
+        "Step 2: Evaluate the behavior of `int()`. In Python, the `int()` function when passed a string expects an integer literal string (e.g., `\"12\"`). If it encounters a decimal point, it cannot parse it directly as a valid integer string representation and thus raises a `ValueError`.",
+        "Step 3: Analyze Reason (R). Reason (R) states that the `int()` function cannot directly parse a string containing a decimal point literal into an integer. This is factually correct and precisely explains why `int(\"12.5\")` throws a `ValueError` in Assertion (A). (Note: To convert a string with a decimal like `\"12.5\"` to an integer, one must first convert it to a float via `float(\"12.5\")` and then cast that float to an int using `int(float(\"12.5\"))`).",
+        "Step 4: Final verification. Since both statements are scientifically and syntactically accurate in Python, and (R) is the correct causal explanation for the behavior observed in (A), Option (A) is correct."
+      ],
+      "commonMistake": "Students often confuse string-to-number parsing rules in Python, assuming `int()` automatically truncates decimal strings like `\"12.5\"`. Always remember `int()` expects a pure integer string format; for decimal strings, use `int(float(s))` instead.",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY2",
+      "solutionUpdatedAt": "2026-12-27T18:41:02.894257Z"
     },
     {
       "id": "q-1797514912884-b9881",
@@ -2683,7 +3150,7 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "The `mailto:` scheme within the `href` attribute designates an email address, prompting the user's default mail application to open a new compose window.",
+      "explanation": "Step 1: Identify the requirement — Rohan needs to create an email hyperlink that opens the default mail client addressed to a specific email ID (`club@school.org`).\nStep 2: Recall the standard HTML tag for creating hyperlinks, which is the anchor tag denoted by `<a>`.\nStep 3: Understand the attribute used with the `<a>` tag to define the link destination or action protocol, which is `href` (Hypertext Reference). Attributes like `src` or `link` are incorrect for anchor tags in this context.\nStep 4: Identify the correct URI scheme for launching an email client in HTML, which is `mailto:` followed by the recipient's email address (`mailto:club@school.org`).\nStep 5: Combine these elements into the correct HTML syntax: `<a href=\"mailto:club@school.org\">Send Feedback</a>`, matching Option B.",
       "hint": "The protocol prefix for electronic mail is mailto.",
       "marks": 1,
       "negativeMarking": false,
@@ -2691,7 +3158,23 @@
       "imageUrl": "",
       "subject": "cbse9-computer",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "<a href=\"mailto:club@school.org\">Send Feedback</a>",
+      "keyConcept": "HTML Anchor Tag (`<a>`) and mailto Protocol + The `href` attribute specifies the destination URL or protocol scheme, while `mailto:` is a URI scheme used to initialize a new email to a specified recipient.",
+      "formulasUsed": [
+        "\\text{Syntax: } <a \\text{ href}=\"mailto:\\text{email@address}\">\\text{Link Text}</a>"
+      ],
+      "detailedSteps": [
+        "Step 1: Identify the requirement — Rohan needs to create an email hyperlink that opens the default mail client addressed to a specific email ID (`club@school.org`).",
+        "Step 2: Recall the standard HTML tag for creating hyperlinks, which is the anchor tag denoted by `<a>`.",
+        "Step 3: Understand the attribute used with the `<a>` tag to define the link destination or action protocol, which is `href` (Hypertext Reference). Attributes like `src` or `link` are incorrect for anchor tags in this context.",
+        "Step 4: Identify the correct URI scheme for launching an email client in HTML, which is `mailto:` followed by the recipient's email address (`mailto:club@school.org`).",
+        "Step 5: Combine these elements into the correct HTML syntax: `<a href=\"mailto:club@school.org\">Send Feedback</a>`, matching Option B."
+      ],
+      "commonMistake": "Students often confuse the `src` attribute (used in `<img>`, `<script>`, or `<iframe>` tags for sourcing external files) with the `href` attribute (used in `<a>` tags for hyperlinks), or mistakenly use `email:` instead of the standard `mailto:` protocol.",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY_1",
+      "solutionUpdatedAt": "2026-12-27T18:41:05.709066Z"
     },
     {
       "id": "q-1797514912884-5616c",
