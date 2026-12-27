@@ -1,6 +1,6 @@
 # PrepGuide Lite — Master SEO Test & Curriculum Catalog
 
-> **1,841 Open Mock Tests**, **71,584+ MCQ/MSQ Questions**, and **245 Study Notes, Formulas & Guides** indexed across **84 school classes & competitive exam categories**.
+> **1,844 Open Mock Tests**, **71,714+ MCQ/MSQ Questions**, and **246 Study Notes, Formulas & Guides** indexed across **84 school classes & competitive exam categories**.
 > Live App: [prepguide.launchyourconcept.com](https://prepguide.launchyourconcept.com) · Open Archive: [baaghinitesh.github.io/EduTest-data](https://baaghinitesh.github.io/EduTest-data/) · Coaching Center: [guidemyprep.com](https://guidemyprep.com) · Built by [Launch Your Concept](https://www.launchyourconcept.com)
 
 ## Quick Category Index
@@ -9,7 +9,7 @@
 |---|---:|---:|---|
 | [`cat`](#cat) | 18 | 0 | [https://prepguide.launchyourconcept.com/exam/cat](https://prepguide.launchyourconcept.com/exam/cat) |
 | [`cbse-class-1`](#cbse-class-1) | 24 | 0 | [https://prepguide.launchyourconcept.com/class/1/CBSE](https://prepguide.launchyourconcept.com/class/1/CBSE) |
-| [`cbse-class-10`](#cbse-class-10) | 68 | 25 | [https://prepguide.launchyourconcept.com/class/10/CBSE](https://prepguide.launchyourconcept.com/class/10/CBSE) |
+| [`cbse-class-10`](#cbse-class-10) | 69 | 25 | [https://prepguide.launchyourconcept.com/class/10/CBSE](https://prepguide.launchyourconcept.com/class/10/CBSE) |
 | [`cbse-class-11`](#cbse-class-11) | 26 | 0 | [https://prepguide.launchyourconcept.com/class/11/CBSE](https://prepguide.launchyourconcept.com/class/11/CBSE) |
 | [`cbse-class-11-mathematics`](#cbse-class-11-mathematics) | 25 | 0 | [https://prepguide.launchyourconcept.com/class/11/CBSE](https://prepguide.launchyourconcept.com/class/11/CBSE) |
 | [`cbse-class-12`](#cbse-class-12) | 22 | 0 | [https://prepguide.launchyourconcept.com/class/12/CBSE](https://prepguide.launchyourconcept.com/class/12/CBSE) |
@@ -33,7 +33,7 @@
 | [`ibps-clerk`](#ibps-clerk) | 14 | 0 | [https://prepguide.launchyourconcept.com/exam/ibps-clerk](https://prepguide.launchyourconcept.com/exam/ibps-clerk) |
 | [`ibps-po`](#ibps-po) | 21 | 0 | [https://prepguide.launchyourconcept.com/exam/ibps-po](https://prepguide.launchyourconcept.com/exam/ibps-po) |
 | [`icse-class-1`](#icse-class-1) | 21 | 0 | [https://prepguide.launchyourconcept.com/class/1/ICSE](https://prepguide.launchyourconcept.com/class/1/ICSE) |
-| [`icse-class-10`](#icse-class-10) | 61 | 22 | [https://prepguide.launchyourconcept.com/class/10/ICSE](https://prepguide.launchyourconcept.com/class/10/ICSE) |
+| [`icse-class-10`](#icse-class-10) | 62 | 23 | [https://prepguide.launchyourconcept.com/class/10/ICSE](https://prepguide.launchyourconcept.com/class/10/ICSE) |
 | [`icse-class-11`](#icse-class-11) | 15 | 0 | [https://prepguide.launchyourconcept.com/class/11/ICSE](https://prepguide.launchyourconcept.com/class/11/ICSE) |
 | [`icse-class-12`](#icse-class-12) | 18 | 0 | [https://prepguide.launchyourconcept.com/class/12/ICSE](https://prepguide.launchyourconcept.com/class/12/ICSE) |
 | [`icse-class-2`](#icse-class-2) | 23 | 0 | [https://prepguide.launchyourconcept.com/class/2/ICSE](https://prepguide.launchyourconcept.com/class/2/ICSE) |
@@ -88,7 +88,7 @@
 | [`up-board-class-9`](#up-board-class-9) | 16 | 0 | [https://prepguide.launchyourconcept.com/class/9/UP%20Board](https://prepguide.launchyourconcept.com/class/9/UP%20Board) |
 | [`upsc-capf`](#upsc-capf) | 19 | 3 | [https://prepguide.launchyourconcept.com/exam/upsc-capf](https://prepguide.launchyourconcept.com/exam/upsc-capf) |
 | [`upsc-cse`](#upsc-cse) | 19 | 0 | [https://prepguide.launchyourconcept.com/exam/upsc-cse](https://prepguide.launchyourconcept.com/exam/upsc-cse) |
-| [`west-bengal-class-10`](#west-bengal-class-10) | 23 | 21 | [https://prepguide.launchyourconcept.com/class/10/West%20Bengal](https://prepguide.launchyourconcept.com/class/10/West%20Bengal) |
+| [`west-bengal-class-10`](#west-bengal-class-10) | 24 | 21 | [https://prepguide.launchyourconcept.com/class/10/West%20Bengal](https://prepguide.launchyourconcept.com/class/10/West%20Bengal) |
 | [`west-bengal-class-8`](#west-bengal-class-8) | 21 | 16 | [https://prepguide.launchyourconcept.com/class/8/West%20Bengal](https://prepguide.launchyourconcept.com/class/8/West%20Bengal) |
 | [`west-bengal-class-9`](#west-bengal-class-9) | 27 | 26 | [https://prepguide.launchyourconcept.com/class/9/West%20Bengal](https://prepguide.launchyourconcept.com/class/9/West%20Bengal) |
 
@@ -153,7 +153,7 @@
 ## cbse-class-10
 
 - **App Hub:** [https://prepguide.launchyourconcept.com/class/10/CBSE](https://prepguide.launchyourconcept.com/class/10/CBSE)
-- **Totals:** 68 tests (2,831 questions), 25 notes/formulas/resources
+- **Totals:** 69 tests (2,871 questions), 25 notes/formulas/resources
 
 | Test Title | Questions | Duration | Practice on App | Archive | Raw CDN JSON |
 |---|---:|---:|---|---|---|
@@ -196,6 +196,7 @@
 | CBSE CLASS 10 — Physics \| Electromagnetic Induction | 25Q | 38m | [Attempt Test](https://prepguide.launchyourconcept.com/material/cbse-class-10-physics-electromagnetic-induction-dbfe7de7) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/cbse-class-10-physics-electromagnetic-induction-dbfe7de7/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/cbse-class-10/tests/cbse-class-10-physics-electromagnetic-induction-dbfe7de7.json) |
 | CBSE CLASS 10 — Physics \| Human Eye Defects Vision | 40Q | 60m | [Attempt Test](https://prepguide.launchyourconcept.com/material/cbse-class-10-physics-human-eye-defects-vision-639faa88) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/cbse-class-10-physics-human-eye-defects-vision-639faa88/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/cbse-class-10/tests/cbse-class-10-physics-human-eye-defects-vision-639faa88.json) |
 | CBSE CLASS 10 — Physics \| Lens Formula Mirror Formula | 25Q | 38m | [Attempt Test](https://prepguide.launchyourconcept.com/material/cbse-class-10-physics-lens-formula-mirror-formula-f3376e0e) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/cbse-class-10-physics-lens-formula-mirror-formula-f3376e0e/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/cbse-class-10/tests/cbse-class-10-physics-lens-formula-mirror-formula-f3376e0e.json) |
+| CBSE CLASS 10 — Physics \| Light Reflection Mirrors | 40Q | 60m | [Attempt Test](https://prepguide.launchyourconcept.com/material/cbse-class-10-physics-light-reflection-mirrors-0f4358e6) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/cbse-class-10-physics-light-reflection-mirrors-0f4358e6/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/cbse-class-10/tests/cbse-class-10-physics-light-reflection-mirrors-0f4358e6.json) |
 | CBSE CLASS 10 — Physics \| Light Refraction Lenses | 50Q | 75m | [Attempt Test](https://prepguide.launchyourconcept.com/material/cbse-class-10-physics-light-refraction-lenses-5ed9d2bf) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/cbse-class-10-physics-light-refraction-lenses-5ed9d2bf/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/cbse-class-10/tests/cbse-class-10-physics-light-refraction-lenses-5ed9d2bf.json) |
 | CBSE CLASS 10 — Physics \| Magnetic Effects Electric Current | 40Q | 60m | [Attempt Test](https://prepguide.launchyourconcept.com/material/cbse-class-10-physics-magnetic-effects-electric-cu-6d5bee04) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/cbse-class-10-physics-magnetic-effects-electric-cu-6d5bee04/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/cbse-class-10/tests/cbse-class-10-physics-magnetic-effects-electric-cu-6d5bee04.json) |
 | CBSE CLASS 10 — Physics \| Nuclear Energy Solar Energy | 25Q | 38m | [Attempt Test](https://prepguide.launchyourconcept.com/material/cbse-class-10-physics-nuclear-energy-solar-energy-d418e238) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/cbse-class-10-physics-nuclear-energy-solar-energy-d418e238/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/cbse-class-10/tests/cbse-class-10-physics-nuclear-energy-solar-energy-d418e238.json) |
@@ -967,7 +968,7 @@
 ## icse-class-10
 
 - **App Hub:** [https://prepguide.launchyourconcept.com/class/10/ICSE](https://prepguide.launchyourconcept.com/class/10/ICSE)
-- **Totals:** 61 tests (2,208 questions), 22 notes/formulas/resources
+- **Totals:** 62 tests (2,248 questions), 23 notes/formulas/resources
 
 | Test Title | Questions | Duration | Practice on App | Archive | Raw CDN JSON |
 |---|---:|---:|---|---|---|
@@ -975,6 +976,7 @@
 | ICSE CLASS 10 — Biology \| Biodiversity Conservation | 25Q | 38m | [Attempt Test](https://prepguide.launchyourconcept.com/material/icse-class-10-biology-biodiversity-conservation-82a90b93) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/icse-class-10-biology-biodiversity-conservation-82a90b93/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-10/tests/icse-class-10-biology-biodiversity-conservation-82a90b93.json) |
 | ICSE CLASS 10 — Biology \| Hormones Endocrine Glands | 25Q | 38m | [Attempt Test](https://prepguide.launchyourconcept.com/material/icse-class-10-biology-hormones-endocrine-glands-45e40b8c) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/icse-class-10-biology-hormones-endocrine-glands-45e40b8c/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-10/tests/icse-class-10-biology-hormones-endocrine-glands-45e40b8c.json) |
 | ICSE CLASS 10 — Biology \| How Do Organisms Reproduce | 50Q | 75m | [Attempt Test](https://prepguide.launchyourconcept.com/material/icse-class-10-biology-how-do-organisms-reproduce-922f3057) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/icse-class-10-biology-how-do-organisms-reproduce-922f3057/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-10/tests/icse-class-10-biology-how-do-organisms-reproduce-922f3057.json) |
+| ICSE CLASS 10 — Biology \| Mendels Laws Inheritance | 40Q | 60m | [Attempt Test](https://prepguide.launchyourconcept.com/material/icse-class-10-biology-mendels-laws-inheritance-bbd11861) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/icse-class-10-biology-mendels-laws-inheritance-bbd11861/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-10/tests/icse-class-10-biology-mendels-laws-inheritance-bbd11861.json) |
 | ICSE CLASS 10 — Biology \| Our Environment Ecosystem Food Chain | 25Q | 38m | [Attempt Test](https://prepguide.launchyourconcept.com/material/icse-class-10-biology-our-environment-ecosystem-fo-9db3e968) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/icse-class-10-biology-our-environment-ecosystem-fo-9db3e968/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-10/tests/icse-class-10-biology-our-environment-ecosystem-fo-9db3e968.json) |
 | ICSE CLASS 10 — Biology \| Respiration Aerobic Anaerobic | 40Q | 60m | [Attempt Test](https://prepguide.launchyourconcept.com/material/icse-class-10-biology-respiration-aerobic-anaerobi-17ca013c) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/icse-class-10-biology-respiration-aerobic-anaerobi-17ca013c/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-10/tests/icse-class-10-biology-respiration-aerobic-anaerobi-17ca013c.json) |
 | ICSE CLASS 10 — Chemistry \| Carbon Compounds Organic | 25Q | 38m | [Attempt Test](https://prepguide.launchyourconcept.com/material/icse-class-10-chemistry-carbon-compounds-organic-bc746900) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/icse-class-10-chemistry-carbon-compounds-organic-bc746900/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-10/tests/icse-class-10-chemistry-carbon-compounds-organic-bc746900.json) |
@@ -1038,6 +1040,7 @@
 | Biology — Control and Reproduction \| Chapter Notes, Formulas & Study Pack | note | [Open Material](https://prepguide.launchyourconcept.com/material/biology-control-and-reproduction-chapter-notes-for-674b4e71) | [Static View](https://baaghinitesh.github.io/EduTest-data/material/biology-control-and-reproduction-chapter-notes-for-674b4e71/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-10/notes/biology-control-and-reproduction-chapter-notes-for-674b4e71.json) |
 | Biology — Control and Reproduction \| Chapter Notes, Formulas & Study Pack (Part 2) | note | [Open Material](https://prepguide.launchyourconcept.com/material/biology-control-and-reproduction-chapter-notes-for-3dcdb9a3) | [Static View](https://baaghinitesh.github.io/EduTest-data/material/biology-control-and-reproduction-chapter-notes-for-3dcdb9a3/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-10/notes/biology-control-and-reproduction-chapter-notes-for-3dcdb9a3.json) |
 | Biology — Heredity and Environment \| Chapter Notes, Formulas & Study Pack | note | [Open Material](https://prepguide.launchyourconcept.com/material/biology-heredity-and-environment-chapter-notes-for-a3adb157) | [Static View](https://baaghinitesh.github.io/EduTest-data/material/biology-heredity-and-environment-chapter-notes-for-a3adb157/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-10/notes/biology-heredity-and-environment-chapter-notes-for-a3adb157.json) |
+| Biology — Heredity and Environment \| Chapter Notes, Formulas & Study Pack (Part 2) | note | [Open Material](https://prepguide.launchyourconcept.com/material/biology-heredity-and-environment-chapter-notes-for-0598b162) | [Static View](https://baaghinitesh.github.io/EduTest-data/material/biology-heredity-and-environment-chapter-notes-for-0598b162/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-10/notes/biology-heredity-and-environment-chapter-notes-for-0598b162.json) |
 | Biology — Life Processes \| Chapter Notes, Formulas & Study Pack | note | [Open Material](https://prepguide.launchyourconcept.com/material/biology-life-processes-chapter-notes-formulas-stud-88d47ca2) | [Static View](https://baaghinitesh.github.io/EduTest-data/material/biology-life-processes-chapter-notes-formulas-stud-88d47ca2/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-10/notes/biology-life-processes-chapter-notes-formulas-stud-88d47ca2.json) |
 | Biology — Life Processes \| Chapter Notes, Formulas & Study Pack (Part 2) | note | [Open Material](https://prepguide.launchyourconcept.com/material/biology-life-processes-chapter-notes-formulas-stud-af795db2) | [Static View](https://baaghinitesh.github.io/EduTest-data/material/biology-life-processes-chapter-notes-formulas-stud-af795db2/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-10/notes/biology-life-processes-chapter-notes-formulas-stud-af795db2.json) |
 | Chemistry — Acids, Bases and Salts \| Chapter Notes, Formulas & Study Pack | note | [Open Material](https://prepguide.launchyourconcept.com/material/chemistry-acids-bases-and-salts-chapter-notes-form-448785db) | [Static View](https://baaghinitesh.github.io/EduTest-data/material/chemistry-acids-bases-and-salts-chapter-notes-form-448785db/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/icse-class-10/notes/chemistry-acids-bases-and-salts-chapter-notes-form-448785db.json) |
@@ -2743,7 +2746,7 @@
 ## west-bengal-class-10
 
 - **App Hub:** [https://prepguide.launchyourconcept.com/class/10/West%20Bengal](https://prepguide.launchyourconcept.com/class/10/West%20Bengal)
-- **Totals:** 23 tests (810 questions), 21 notes/formulas/resources
+- **Totals:** 24 tests (860 questions), 21 notes/formulas/resources
 
 | Test Title | Questions | Duration | Practice on App | Archive | Raw CDN JSON |
 |---|---:|---:|---|---|---|
@@ -2769,6 +2772,7 @@
 | WEST BENGAL CLASS 10 — Mathematics \| Trigonometric Ratios Identities and Heights Distances | 40Q | 60m | [Attempt Test](https://prepguide.launchyourconcept.com/material/west-bengal-class-10-mathematics-trigonometric-rat-3d160d4f) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/west-bengal-class-10-mathematics-trigonometric-rat-3d160d4f/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/west-bengal-class-10/tests/west-bengal-class-10-mathematics-trigonometric-rat-3d160d4f.json) |
 | WEST BENGAL CLASS 10 — Physics \| Atomic Nucleus Radioactivity Alpha Beta Gamma | 40Q | 60m | [Attempt Test](https://prepguide.launchyourconcept.com/material/west-bengal-class-10-physics-atomic-nucleus-radioa-ea28c7e1) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/west-bengal-class-10-physics-atomic-nucleus-radioa-ea28c7e1/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/west-bengal-class-10/tests/west-bengal-class-10-physics-atomic-nucleus-radioa-ea28c7e1.json) |
 | WEST BENGAL CLASS 10 — Physics \| Electromagnetism Flemings Rules Electric Motor | 25Q | 38m | [Attempt Test](https://prepguide.launchyourconcept.com/material/west-bengal-class-10-physics-electromagnetism-flem-cbc42714) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/west-bengal-class-10-physics-electromagnetism-flem-cbc42714/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/west-bengal-class-10/tests/west-bengal-class-10-physics-electromagnetism-flem-cbc42714.json) |
+| WEST BENGAL CLASS 10 — Physics \| Light Spherical Mirrors Lenses Refraction Prism | 50Q | 75m | [Attempt Test](https://prepguide.launchyourconcept.com/material/west-bengal-class-10-physics-light-spherical-mirro-82c13177) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/west-bengal-class-10-physics-light-spherical-mirro-82c13177/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/west-bengal-class-10/tests/west-bengal-class-10-physics-light-spherical-mirro-82c13177.json) |
 | WEST BENGAL CLASS 10 — Physics \| Optical Instruments Human Eye and Dispersion | 40Q | 60m | [Attempt Test](https://prepguide.launchyourconcept.com/material/west-bengal-class-10-physics-optical-instruments-h-8a889d49) | [Static Preview](https://baaghinitesh.github.io/EduTest-data/test/west-bengal-class-10-physics-optical-instruments-h-8a889d49/) | [JSON](https://prepguidedata.launchyourconcept.com/data/admin/west-bengal-class-10/tests/west-bengal-class-10-physics-optical-instruments-h-8a889d49.json) |
 
 | Study Material / Formula | Type | View on App | Archive | Raw CDN JSON |
