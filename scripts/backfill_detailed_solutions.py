@@ -22,6 +22,7 @@ import json
 import os
 import re
 import sys
+import time
 import unicodedata
 import urllib.request
 from typing import Any, Dict, List, Optional, Tuple
@@ -66,6 +67,7 @@ Return STRICT JSON ONLY (no markdown fences) with:
 Rules for diagram_svg: NO <script>, NO <foreignObject>, NO event handlers (on*), NO external hrefs. Use simple shapes (<line>, <rect>, <circle>, <path>, <polygon>, <text>) with readable dark/slate/blue/emerald colors."""
 
 _DEAD_KEYS = set()
+_KEY_COOLDOWN_UNTIL: Dict[str, float] = {}
 _RR_INDEX = 0
 
 
@@ -431,22 +433,50 @@ def call_free_pool(prompt: str) -> Tuple[Dict[str, Any], str]:
         raise RuntimeError("No free AI API keys/SDKs available in environment.")
 
     last_err: Optional[Exception] = None
-    for offset in range(len(pool)):
-        idx = (_RR_INDEX + offset) % len(pool)
-        provider, env_name = pool[idx]
-        slot = f"{provider}:{env_name}"
-        if slot in _DEAD_KEYS:
-            continue
-        try:
-            parsed = _call_provider(provider, env_name, prompt)
-            _RR_INDEX = (idx + 1) % len(pool)
-            return parsed, slot
-        except Exception as exc:
-            msg = str(exc).lower()
-            last_err = exc
-            if any(tok in msg for tok in ["401", "402", "403", "429", "quota", "rate limit", "billing", "insufficient"]):
-                _DEAD_KEYS.add(slot)
-                print(f"  [circuit-break] {slot} skipped for rest of run: {str(exc)[:120]}", file=sys.stderr)
+    max_rounds = 4  # If all keys hit temporary 429 RPM caps, wait & retry instead of stopping!
+
+    for round_idx in range(max_rounds):
+        now = time.time()
+        attempted_any = False
+        earliest_wake = float("inf")
+
+        for offset in range(len(pool)):
+            idx = (_RR_INDEX + offset) % len(pool)
+            provider, env_name = pool[idx]
+            slot = f"{provider}:{env_name}"
+            if slot in _DEAD_KEYS:
+                continue
+            cool_until = _KEY_COOLDOWN_UNTIL.get(slot, 0.0)
+            if cool_until > now:
+                earliest_wake = min(earliest_wake, cool_until)
+                continue
+
+            attempted_any = True
+            try:
+                parsed = _call_provider(provider, env_name, prompt)
+                _RR_INDEX = (idx + 1) % len(pool)
+                return parsed, slot
+            except Exception as exc:
+                msg = str(exc).lower()
+                last_err = exc
+                if any(tok in msg for tok in ["401", "402", "403", "billing", "invalid api key", "insufficient"]):
+                    _DEAD_KEYS.add(slot)
+                    print(f"  [circuit-break] {slot} disabled (permanent auth/billing): {str(exc)[:120]}", file=sys.stderr)
+                elif any(tok in msg for tok in ["429", "rate limit", "too many requests", "resource exhausted", "quota"]):
+                    wake = time.time() + 65
+                    _KEY_COOLDOWN_UNTIL[slot] = wake
+                    earliest_wake = min(earliest_wake, wake)
+                    print(f"  [cooldown 65s] {slot} hit rate limit — rotating & will retry: {str(exc)[:100]}", file=sys.stderr)
+
+        live_slots = [f"{p}:{k}" for p, k in pool if f"{p}:{k}" not in _DEAD_KEYS]
+        if not live_slots:
+            break
+        if round_idx < max_rounds - 1 and earliest_wake < float("inf"):
+            wait_s = min(max(int(earliest_wake - time.time()) + 1, 5), 75)
+            print(f"  [wait {wait_s}s] All {len(live_slots)} live key(s) cooling down; waiting to continue...", file=sys.stderr)
+            time.sleep(wait_s)
+        elif not attempted_any:
+            break
 
     raise RuntimeError(f"All free AI keys exhausted or failed: {last_err}")
 
@@ -504,7 +534,7 @@ def main() -> int:
                 print(f"  ⚠️ Replay deferred for {rec.get('question_uid')}: {exc}", file=sys.stderr)
         _write_jsonl_atomic(PENDING_BUFFER_PATH, still_pending)
 
-    batch_size = args.limit or int(os.environ.get("BACKFILL_BATCH_SIZE", "40"))
+    batch_size = args.limit or int(os.environ.get("BACKFILL_BATCH_SIZE", "180"))
     print(f"🔑 Active free AI pool ({len(pool)} slots): {[f'{p}:{k}' for p, k in pool]}")
 
     jobs = query_d1(

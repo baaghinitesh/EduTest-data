@@ -80,6 +80,11 @@ def set_custom_instructions(instructions: str):
 # ── Compact JSON schema sent to structurer ────────────────────────────────────
 _SCHEMA = (
     '[{"question":"...","difficulty":"medium","explanation":"...",'
+    '"shortAnswer":"Concise direct final answer",'
+    '"keyConcept":"Core law/theorem/concept + 1-line definition",'
+    '"formulasUsed":["KaTeX formula without outer $"],'
+    '"detailedSteps":["Step 1: Given/Setup ...","Step 2: Apply concept ...","Step 3: Full calculation/derivation ...","Step 4: Final answer verification"],'
+    '"commonMistake":"Common exam trap and how to avoid it",'
     '"hint":"","options":['
     '{"letter":"A","text":"...","isCorrect":true,"explanation":"..."},'
     '{"letter":"B","text":"...","isCorrect":false,"explanation":"..."},'

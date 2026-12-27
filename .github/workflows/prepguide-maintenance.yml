@@ -2,14 +2,14 @@ name: PrepGuide Open-Source D1 Maintenance & Backfill
 
 on:
   schedule:
-    # Twice daily maintenance (UTC 02:15 & UTC 14:15)
-    - cron: "15 2,14 * * *"
+    # 4x daily maintenance (UTC 00:15, 06:15, 12:15 & 18:15) -> up to 720 enriched Qs/day at ₹0
+    - cron: "15 0,6,12,18 * * *"
   workflow_dispatch:
     inputs:
       backfill_batch_size:
         description: "Solution backfill batch size"
         required: false
-        default: "40"
+        default: "180"
       dry_run:
         description: "Run secret/config check without modifying D1 or repo"
         type: boolean
@@ -132,7 +132,7 @@ jobs:
       - name: Resumable Detailed Solution & SVG Diagram Backfill
         if: ${{ !inputs.dry_run }}
         env:
-          BACKFILL_BATCH_SIZE: ${{ github.event.inputs.backfill_batch_size || '40' }}
+          BACKFILL_BATCH_SIZE: ${{ github.event.inputs.backfill_batch_size || '180' }}
           CLOUDFLARE_D1_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_D1_ACCOUNT_ID }}
           CLOUDFLARE_D1_API_TOKEN: ${{ secrets.CLOUDFLARE_D1_API_TOKEN }}
           CLOUDFLARE_D1_CORE_HUB_DB_ID: ${{ secrets.CLOUDFLARE_D1_CORE_HUB_DB_ID }}
