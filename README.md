@@ -309,6 +309,12 @@ curl https://prepguidedata.launchyourconcept.com/data/admin/norcet/tests/norcet-
   </tr>
 </table>
 
+## Lean D1 Wave Importer & Single Canonical Path Lock (Dec 2026)
+
+- **`scripts/bulk_import_d1_waves.py`**: Destructures canonical tests into deduplicated standalone questions (**plain minified JSON** for R2 vault + **Lean ~1.6 KB/Q rows** with no gzip and no `options_json` for D1 shards), batched `50`-row SQL inserts with single-row fallback, local DLQ (`artifacts/d1_wave_dlq.jsonl`), resumable checksum state, and `--max-questions 18000` daily safety cap.
+- **Dry-run verified:** `1,840` test files → `69,986` unique Qs (`1,548` exact dups auto-reused), avg **`891 bytes` raw D1** & **`1,796 bytes` minified R2**.
+- **Anti-Duplicate Lock:** `scripts/publish_to_server.py` passes its normalized `data/admin/...` `githubPath` to PrepGuide Server so Python & Node never double-write the same UUID under two filenames. `465` old duplicate files (`35.67 MB`) cleaned and verified against live MongoDB (`1,835/1,835` intact).
+
 <strong><a href="https://prepguide.launchyourconcept.com">prepguide.launchyourconcept.com</a></strong> ·
 <strong><a href="https://guidemyprep.com">guidemyprep.com</a></strong> ·
 Built by <strong><a href="https://www.launchyourconcept.com">Launch Your Concept</a></strong>

@@ -115,9 +115,14 @@ def publish_test(test_data, file_path):
         return False
 
     try:
+        payload_test = dict(test_data or {})
+        if file_path:
+            norm_path = str(file_path).replace("\\", "/").lstrip("/")
+            if norm_path.startswith("data/admin/") and norm_path.endswith(".json"):
+                payload_test["githubPath"] = norm_path
         resp = _http_post(
             "/api/github/publish/test",
-            {"test": test_data, "isAdmin": True},
+            {"test": payload_test, "isAdmin": True},
             token=token,
         )
         db_id   = resp.get("dbId", "N/A")
@@ -152,9 +157,14 @@ def publish_material(material_data, file_path):
         return False
 
     try:
+        payload_mat = dict(material_data or {})
+        if file_path:
+            norm_path = str(file_path).replace("\\", "/").lstrip("/")
+            if norm_path.startswith("data/admin/") and norm_path.endswith(".json"):
+                payload_mat["githubPath"] = norm_path
         resp = _http_post(
             "/api/github/publish/note",
-            {"note": material_data, "isAdmin": True},
+            {"note": payload_mat, "isAdmin": True},
             token=token,
         )
         db_id   = resp.get("dbId", "N/A")
