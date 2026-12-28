@@ -93,7 +93,7 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "From the formula c = Q / (mΔT), the SI unit is J / (kg · K) or J kg⁻¹ K⁻¹.",
+      "explanation": "Step 1: Given / Setup ... Heat energy $Q$ is measured in Joules (J), mass $m$ is measured in kilograms (kg), and temperature change $\\Delta T$ is measured in Kelvin (K).\nStep 2: Apply concept ... Rearranging the heat formula $Q = mc\\Delta T$ for specific heat capacity $c$, we get $c = \\frac{Q}{m\\Delta T}$.\nStep 3: Detailed derivation / calculation ... Substituting the SI units for each quantity into the rearranged formula: $[c] = \\frac{\\text{Unit of } Q}{\\text{Unit of } m \\times \\text{Unit of } \\Delta T} = \\frac{\\text{J}}{\\text{kg} \\cdot \\text{K}} = \\text{J kg}^{-1}\\text{K}^{-1}$.\nStep 4: Final verification ... The derived SI unit J kg⁻¹ K⁻¹ matches option A, confirming it as the correct standard unit.",
       "hint": "Recall the formula c = Q / (m * ΔT).",
       "marks": 1,
       "negativeMarking": false,
@@ -101,7 +101,23 @@
       "imageUrl": "",
       "subject": "wb9-physics",
       "difficulty": "easy",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "J kg⁻¹ K⁻¹",
+      "keyConcept": "Specific Heat Capacity + The amount of heat energy required to raise the temperature of unit mass (1 kg) of a substance by one degree Kelvin (or Celsius).",
+      "formulasUsed": [
+        "Q = m \\cdot c \\cdot \\Delta T",
+        "c = \\frac{Q}{m \\cdot \\Delta T}"
+      ],
+      "detailedSteps": [
+        "Step 1: Given / Setup ... Heat energy $Q$ is measured in Joules (J), mass $m$ is measured in kilograms (kg), and temperature change $\\Delta T$ is measured in Kelvin (K).",
+        "Step 2: Apply concept ... Rearranging the heat formula $Q = mc\\Delta T$ for specific heat capacity $c$, we get $c = \\frac{Q}{m\\Delta T}$.",
+        "Step 3: Detailed derivation / calculation ... Substituting the SI units for each quantity into the rearranged formula: $[c] = \\frac{\\text{Unit of } Q}{\\text{Unit of } m \\times \\text{Unit of } \\Delta T} = \\frac{\\text{J}}{\\text{kg} \\cdot \\text{K}} = \\text{J kg}^{-1}\\text{K}^{-1}$.",
+        "Step 4: Final verification ... The derived SI unit J kg⁻¹ K⁻¹ matches option A, confirming it as the correct standard unit."
+      ],
+      "commonMistake": "Confusing specific heat capacity with heat capacity (thermal capacity). Heat capacity is for the entire body (unit: J K⁻¹), whereas *specific* heat capacity is per unit mass (unit: J kg⁻¹ K⁻¹).",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY",
+      "solutionUpdatedAt": "2026-12-28T14:49:22.324237Z"
     },
     {
       "id": "q-1797573622281-053ee",
@@ -147,7 +163,7 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "Temperature is a direct measure of the average kinetic energy of the constituent molecules of a body.",
+      "explanation": "Step 1: Understand the kinetic interpretation of temperature from thermodynamics and kinetic theory of gases.\nStep 2: Relate the microscopic property (average random kinetic energy of molecules) to the macroscopic observable property.\nStep 3: Apply the Boltzmann constant relation where the average kinetic energy of a molecule is given by \\frac{3}{2}k_BT, proving that temperature is a direct measure of average molecular kinetic energy.\nStep 4: Conclude that among the given options (Total heat, Internal potential energy, Temperature, Thermal capacity), Temperature correctly represents this physical quantity.",
       "hint": "It measures the degree of hotness or coldness.",
       "marks": 1,
       "negativeMarking": false,
@@ -155,7 +171,23 @@
       "imageUrl": "",
       "subject": "wb9-physics",
       "difficulty": "easy",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "Temperature",
+      "keyConcept": "Kinetic Theory of Gases / Temperature + Temperature is a macroscopic physical quantity that is directly proportional to the average translational kinetic energy per molecule of a substance.",
+      "formulasUsed": [
+        "KE_{avg} = \\frac{3}{2} k_B T",
+        "KE_{total} = \\frac{3}{2} n R T"
+      ],
+      "detailedSteps": [
+        "Step 1: Understand the kinetic interpretation of temperature from thermodynamics and kinetic theory of gases.",
+        "Step 2: Relate the microscopic property (average random kinetic energy of molecules) to the macroscopic observable property.",
+        "Step 3: Apply the Boltzmann constant relation where the average kinetic energy of a molecule is given by \\frac{3}{2}k_BT, proving that temperature is a direct measure of average molecular kinetic energy.",
+        "Step 4: Conclude that among the given options (Total heat, Internal potential energy, Temperature, Thermal capacity), Temperature correctly represents this physical quantity."
+      ],
+      "commonMistake": "Students often confuse temperature with total heat energy or thermal capacity. Heat is energy in transit due to a temperature difference, whereas temperature is a measure of the average kinetic energy of the individual molecules, independent of the total mass or total energy of the substance.",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY2",
+      "solutionUpdatedAt": "2026-12-28T14:49:26.248563Z"
     },
     {
       "id": "q-1797573622281-72a97",
@@ -201,7 +233,7 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "During a phase change, the heat supplied (latent heat) is used to overcome intermolecular forces rather than increasing the kinetic energy.",
+      "explanation": "Step 1: Identify the thermodynamic process occurring during the phase transition from solid to liquid at the melting point. By definition, phase change occurs at a constant temperature.\nStep 2: Recall the kinetic theory of matter and thermodynamics regarding internal energy ($U$). Internal energy is the sum of total kinetic energy ($KE$) and total potential energy ($PE$) of the molecules: $U = KE + PE$.\nStep 3: Since the temperature ($T$) remains constant during melting, the average kinetic energy of the molecules, which depends directly on absolute temperature ($KE = \\frac{3}{2}k_BT$), does not change. Therefore, the supplied heat energy ($Q$) does not go into increasing the kinetic energy or temperature.\nStep 4: Instead, the supplied heat energy increases the potential energy ($PE$) of the molecules by doing internal work against the strong intermolecular attractive forces, thereby breaking or weakening the bonds holding the solid lattice together to form a liquid.\nStep 5: Final verification confirms that option B correctly describes the utilization of latent heat of fusion.",
       "hint": "Think about whether temperature changes during a phase transition.",
       "marks": 1,
       "negativeMarking": false,
@@ -209,7 +241,24 @@
       "imageUrl": "",
       "subject": "wb9-physics",
       "difficulty": "easy",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "Break or weaken intermolecular bonds",
+      "keyConcept": "Latent Heat: The heat energy supplied during a change of state at constant temperature is used entirely to increase the potential energy of the molecules by breaking or weakening intermolecular attractive forces.",
+      "formulasUsed": [
+        "Q = m \\cdot L"
+      ],
+      "detailedSteps": [
+        "Step 1: Identify the thermodynamic process occurring during the phase transition from solid to liquid at the melting point. By definition, phase change occurs at a constant temperature.",
+        "Step 2: Recall the kinetic theory of matter and thermodynamics regarding internal energy ($U$). Internal energy is the sum of total kinetic energy ($KE$) and total potential energy ($PE$) of the molecules: $U = KE + PE$.",
+        "Step 3: Since the temperature ($T$) remains constant during melting, the average kinetic energy of the molecules, which depends directly on absolute temperature ($KE = \\frac{3}{2}k_BT$), does not change. Therefore, the supplied heat energy ($Q$) does not go into increasing the kinetic energy or temperature.",
+        "Step 4: Instead, the supplied heat energy increases the potential energy ($PE$) of the molecules by doing internal work against the strong intermolecular attractive forces, thereby breaking or weakening the bonds holding the solid lattice together to form a liquid.",
+        "Step 5: Final verification confirms that option B correctly describes the utilization of latent heat of fusion."
+      ],
+      "commonMistake": "Students often confuse the heating of a substance (where supplied heat increases temperature and kinetic energy) with a phase change (where supplied heat is latent and increases potential energy while temperature remains constant).",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='220' fill='#f8fafc'/><rect x='40' y='40' width='140' height='140' fill='#e2e8f0' rx='8'/><text x='110' y='65' text-anchor='middle' font-family='sans-serif' font-size='14' font-weight='bold' fill='#334155'>Solid State</text><circle cx='80' cy='100' r='10' fill='#3b82f6'/><circle cx='110' cy='100' r='10' fill='#3b82f6'/><circle cx='140' cy='100' r='10' fill='#3b82f6'/><circle cx='80' cy='130' r='10' fill='#3b82f6'/><circle cx='110' cy='130' r='10' fill='#3b82f6'/><circle cx='140' cy='130' r='10' fill='#3b82f6'/><line x1='190' y1='110' x2='220' y2='110' stroke='#64748b' stroke-width='3' stroke-dasharray='4'/><polygon points='225,110 215,105 215,115' fill='#64748b'/><text x='205' y='95' text-anchor='middle' font-family='sans-serif' font-size='12' fill='#475569'>Heat (Q)</text><rect x='240' y='40' width='140' height='140' fill='#e0f2fe' rx='8'/><text x='310' y='65' text-anchor='middle' font-family='sans-serif' font-size='14' font-weight='bold' fill='#0369a1'>Liquid State</text><circle cx='280' cy='105' r='10' fill='#0284c7'/><circle cx='330' cy='95' r='10' fill='#0284c7'/><circle cx='350' cy='140' r='10' fill='#0284c7'/><circle cx='285' cy='145' r='10' fill='#0284c7'/><circle cx='315' cy='125' r='10' fill='#0284c7'/><text x='210' y='200' text-anchor='middle' font-family='sans-serif' font-size='12' font-weight='bold' fill='#1e293b'>Bonds Break / PE Increases (T = Constant)</text></svg>",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY_1",
+      "solutionUpdatedAt": "2026-12-28T14:49:37.394438Z"
     },
     {
       "id": "q-1797573622281-873b3",
@@ -255,7 +304,7 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "Specific heat capacity c = C / m = 200 J/K / 0.5 kg = 400 J kg⁻¹ K⁻¹.",
+      "explanation": "Step 1: Given data from the problem: Mass of the copper block, m = 500 g = 0.5 kg; Heat capacity of the copper block, C = 200 J/K.\nStep 2: State the relation between heat capacity (C), mass (m), and specific heat capacity (c), which is given by C = m × c.\nStep 3: Rearrange the formula to solve for specific heat capacity: c = C / m. Substitute the given values: c = 200 J/K / 0.5 kg = 200 / (1/2) = 400 J kg⁻¹ K⁻¹.\nStep 4: Final verification: Multiplying 400 J kg⁻¹ K⁻¹ by 0.5 kg gives 200 J/K, which matches the given heat capacity, confirming the answer is correct.",
       "hint": "Heat capacity C = m * c.",
       "marks": 1,
       "negativeMarking": false,
@@ -263,7 +312,23 @@
       "imageUrl": "",
       "subject": "wb9-physics",
       "difficulty": "easy",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "400 J kg⁻¹ K⁻¹",
+      "keyConcept": "Specific Heat Capacity: The amount of heat required to raise the temperature of unit mass (1 kg) of a substance by 1 Kelvin (or 1 °C).",
+      "formulasUsed": [
+        "C = m \\times c",
+        "c = \\frac{C}{m}"
+      ],
+      "detailedSteps": [
+        "Step 1: Given data from the problem: Mass of the copper block, m = 500 g = 0.5 kg; Heat capacity of the copper block, C = 200 J/K.",
+        "Step 2: State the relation between heat capacity (C), mass (m), and specific heat capacity (c), which is given by C = m × c.",
+        "Step 3: Rearrange the formula to solve for specific heat capacity: c = C / m. Substitute the given values: c = 200 J/K / 0.5 kg = 200 / (1/2) = 400 J kg⁻¹ K⁻¹.",
+        "Step 4: Final verification: Multiplying 400 J kg⁻¹ K⁻¹ by 0.5 kg gives 200 J/K, which matches the given heat capacity, confirming the answer is correct."
+      ],
+      "commonMistake": "Forgetting to convert the mass from grams to kilograms (SI units) before calculating the specific heat capacity, which would lead to an incorrect answer of 0.4 J kg⁻¹ K⁻¹.",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY",
+      "solutionUpdatedAt": "2026-12-28T14:49:39.943015Z"
     },
     {
       "id": "q-1797573622281-974d1",
@@ -309,7 +374,7 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "Water has an exceptionally high specific heat capacity, allowing it to absorb large quantities of heat with relatively small increases in temperature.",
+      "explanation": "Step 1: Understand the primary function of a car radiator coolant, which is to absorb large amounts of thermal energy generated by the internal combustion engine and dissipate it efficiently.\nStep 2: Recall the definition and physical significance of specific heat capacity ($c$). Water has one of the highest specific heat capacities among common liquids, approximately $4,184 \\text{ J kg}^{-1}\\text{K}^{-1}$.\nStep 3: Analyze the heat equation $Q = m c \\Delta T$. Because $c$ is exceptionally high for water, it can absorb a massive quantity of heat ($Q$) with only a minimal increase in its own temperature ($\\Delta T$). This prevents the engine from overheating quickly.\nStep 4: Verify against the options. Low density (A) is irrelevant to heat absorption, low boiling point (C) would cause it to vaporize too easily, and being a good conductor of heat in the solid/liquid sense is distinct from storing thermal capacity; thus, high specific heat capacity (B) is the correct scientific reason.",
       "hint": "Consider the ability of water to absorb large amounts of heat per unit temperature change.",
       "marks": 1,
       "negativeMarking": false,
@@ -317,7 +382,23 @@
       "imageUrl": "",
       "subject": "wb9-physics",
       "difficulty": "easy",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "Option B",
+      "keyConcept": "Specific Heat Capacity: The amount of heat energy required to raise the temperature of unit mass of a substance by one degree Celsius.",
+      "formulasUsed": [
+        "Q = m c \\Delta T",
+        "c = \\frac{Q}{m \\Delta T}"
+      ],
+      "detailedSteps": [
+        "Step 1: Understand the primary function of a car radiator coolant, which is to absorb large amounts of thermal energy generated by the internal combustion engine and dissipate it efficiently.",
+        "Step 2: Recall the definition and physical significance of specific heat capacity ($c$). Water has one of the highest specific heat capacities among common liquids, approximately $4,184 \\text{ J kg}^{-1}\\text{K}^{-1}$.",
+        "Step 3: Analyze the heat equation $Q = m c \\Delta T$. Because $c$ is exceptionally high for water, it can absorb a massive quantity of heat ($Q$) with only a minimal increase in its own temperature ($\\Delta T$). This prevents the engine from overheating quickly.",
+        "Step 4: Verify against the options. Low density (A) is irrelevant to heat absorption, low boiling point (C) would cause it to vaporize too easily, and being a good conductor of heat in the solid/liquid sense is distinct from storing thermal capacity; thus, high specific heat capacity (B) is the correct scientific reason."
+      ],
+      "commonMistake": "Students often confuse 'good conductor of heat' with 'high heat capacity'. Water is actually a poor conductor of heat (it transfers heat primarily via convection, not conduction), but it stores a huge amount of heat energy per unit mass.",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY2",
+      "solutionUpdatedAt": "2026-12-28T14:49:43.126310Z"
     },
     {
       "id": "q-1797573622281-2cc85",
@@ -363,7 +444,7 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "By definition of the mechanical equivalent of heat, 1 cal is approximately equal to 4.184 J (commonly taken as 4.2 J).",
+      "explanation": "Step 1: Understand the definition of a calorie. One calorie (cal) is defined as the amount of heat energy required to raise the temperature of 1 gram of water by 1 degree Celsius (specifically from 14.5 \\degree C to 15.5 \\degree C) at a pressure of 1 standard atmosphere.\nStep 2: Recall the concept of mechanical equivalent of heat (Joule's experiment). James Prescott Joule established that mechanical work can be converted into heat, and vice versa.\nStep 3: Relate the units. The exact conversion factor determined experimentally (known as the mechanical equivalent of heat) is approximately 4.186 Joules per calorie.\nStep 4: Final verification. Therefore, 1 calorie is equal to 4.186 J (often approximated as 4.2 J for numerical convenience).",
       "hint": "1 calorie is approximately 4.2 Joules.",
       "marks": 1,
       "negativeMarking": false,
@@ -371,7 +452,23 @@
       "imageUrl": "",
       "subject": "wb9-physics",
       "difficulty": "easy",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "1 cal = 4.186 J",
+      "keyConcept": "Mechanical Equivalent of Heat + Relates the non-SI unit of heat energy (calorie) to the SI unit of work and energy (Joule).",
+      "formulasUsed": [
+        "W = J \\times H",
+        "1 \\text{ cal} \\approx 4.186 \\text{ J}"
+      ],
+      "detailedSteps": [
+        "Step 1: Understand the definition of a calorie. One calorie (cal) is defined as the amount of heat energy required to raise the temperature of 1 gram of water by 1 degree Celsius (specifically from 14.5 \\degree C to 15.5 \\degree C) at a pressure of 1 standard atmosphere.",
+        "Step 2: Recall the concept of mechanical equivalent of heat (Joule's experiment). James Prescott Joule established that mechanical work can be converted into heat, and vice versa.",
+        "Step 3: Relate the units. The exact conversion factor determined experimentally (known as the mechanical equivalent of heat) is approximately 4.186 Joules per calorie.",
+        "Step 4: Final verification. Therefore, 1 calorie is equal to 4.186 J (often approximated as 4.2 J for numerical convenience)."
+      ],
+      "commonMistake": "Students often confuse the direction of the conversion factor and write 1 J = 4.186 cal instead of 1 cal = 4.186 J, or mistake the value for 0.24 J (which is the reciprocal, representing 1 Joule in terms of calories: 1 J \\approx 0.24 cal).",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY_1",
+      "solutionUpdatedAt": "2026-12-28T14:49:45.907363Z"
     },
     {
       "id": "q-1797573622281-57be9",
@@ -417,7 +514,7 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "This is the standard definition of the specific latent heat of vaporization.",
+      "explanation": "Step 1: Identify the given physical process—converting 1 kg of a liquid into its vapour at its constant boiling point.\nStep 2: Recall that phase change from liquid to gas at a constant temperature involves supplying heat energy known as latent heat, which does not increase the kinetic energy (temperature) of the molecules, but instead increases their potential energy by breaking intermolecular bonds.\nStep 3: Recognize that the term 'specific' refers to unit mass (1 kg), and 'vaporization' refers specifically to the liquid-to-gas phase transition. Therefore, this quantity is precisely the specific latent heat of vaporization (denoted by $L_v$).\nStep 4: Final verification—comparing with other options: 'Specific latent heat of fusion' relates to solid-to-liquid; 'Specific heat capacity' relates to temperature change; 'Molar heat capacity' involves moles instead of mass. Thus, Option C is correct.",
       "hint": "Phase change from liquid to gas involves vaporization.",
       "marks": 1,
       "negativeMarking": false,
@@ -425,7 +522,23 @@
       "imageUrl": "",
       "subject": "wb9-physics",
       "difficulty": "easy",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "Specific latent heat of vaporization",
+      "keyConcept": "Latent Heat of Vaporization: The amount of heat energy required to change unit mass of a liquid completely into gas at its boiling point without any change in temperature.",
+      "formulasUsed": [
+        "Q = m \\cdot L_v",
+        "L_v = \\frac{Q}{m}"
+      ],
+      "detailedSteps": [
+        "Step 1: Identify the given physical process—converting 1 kg of a liquid into its vapour at its constant boiling point.",
+        "Step 2: Recall that phase change from liquid to gas at a constant temperature involves supplying heat energy known as latent heat, which does not increase the kinetic energy (temperature) of the molecules, but instead increases their potential energy by breaking intermolecular bonds.",
+        "Step 3: Recognize that the term 'specific' refers to unit mass (1 kg), and 'vaporization' refers specifically to the liquid-to-gas phase transition. Therefore, this quantity is precisely the specific latent heat of vaporization (denoted by $L_v$).",
+        "Step 4: Final verification—comparing with other options: 'Specific latent heat of fusion' relates to solid-to-liquid; 'Specific heat capacity' relates to temperature change; 'Molar heat capacity' involves moles instead of mass. Thus, Option C is correct."
+      ],
+      "commonMistake": "Students often confuse specific latent heat of vaporization with specific heat capacity. Remember that latent heat involves a change of state at constant temperature, whereas specific heat capacity involves a change in temperature without a change of state.",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY",
+      "solutionUpdatedAt": "2026-12-28T14:49:50.297750Z"
     },
     {
       "id": "q-1797573622281-e7181",
@@ -471,7 +584,7 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "Copper has a low specific heat capacity and high thermal conductivity, allowing it to quickly reach equilibrium while absorbing minimal heat.",
+      "explanation": "Step 1: Identify the primary purpose of a calorimeter, which is to measure the amount of heat exchanged during physical or chemical processes without losing significant heat to or absorbing significant heat from the surroundings.\nStep 2: Analyze the mathematical relation for heat absorbed by the calorimeter vessel, given by H = m \\cdot s \\cdot \\Delta T, where 'm' is mass and 's' is the specific heat capacity. To minimize the heat absorbed by the vessel itself (which would cause experimental error), the specific heat capacity 's' of the material must be as low as possible.\nStep 3: Consider the rate of heat transfer governed by Fourier's Law of thermal conduction, Q = \\frac{k \\cdot A \\cdot \\Delta T \\cdot t}{d}. To ensure quick and uniform distribution of heat between the liquid inside and the vessel, the thermal conductivity 'k' of the material must be very high.\nStep 4: Evaluate the given options: Lead has a higher specific heat than copper; glass is a poor thermal conductor and fragile; wood is a thermal insulator; whereas copper possesses both a low specific heat capacity (approx. 385 J kg^{-1} K^{-1}) and a very high thermal conductivity, making it the ideal choice.",
       "hint": "The material should quickly attain the temperature of its contents and absorb minimal heat.",
       "marks": 1,
       "negativeMarking": false,
@@ -479,7 +592,24 @@
       "imageUrl": "",
       "subject": "wb9-physics",
       "difficulty": "easy",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "Copper",
+      "keyConcept": "Specific Heat Capacity + Thermal Conductivity: Copper has a low specific heat capacity (so it absorbs minimal heat itself during calorimetric measurements) and a high thermal conductivity (ensuring rapid thermal equilibrium throughout the vessel).",
+      "formulasUsed": [
+        "H = m \\cdot s \\cdot \\Delta T",
+        "Q = \\frac{k \\cdot A \\cdot \\Delta T \\cdot t}{d}"
+      ],
+      "detailedSteps": [
+        "Step 1: Identify the primary purpose of a calorimeter, which is to measure the amount of heat exchanged during physical or chemical processes without losing significant heat to or absorbing significant heat from the surroundings.",
+        "Step 2: Analyze the mathematical relation for heat absorbed by the calorimeter vessel, given by H = m \\cdot s \\cdot \\Delta T, where 'm' is mass and 's' is the specific heat capacity. To minimize the heat absorbed by the vessel itself (which would cause experimental error), the specific heat capacity 's' of the material must be as low as possible.",
+        "Step 3: Consider the rate of heat transfer governed by Fourier's Law of thermal conduction, Q = \\frac{k \\cdot A \\cdot \\Delta T \\cdot t}{d}. To ensure quick and uniform distribution of heat between the liquid inside and the vessel, the thermal conductivity 'k' of the material must be very high.",
+        "Step 4: Evaluate the given options: Lead has a higher specific heat than copper; glass is a poor thermal conductor and fragile; wood is a thermal insulator; whereas copper possesses both a low specific heat capacity (approx. 385 J kg^{-1} K^{-1}) and a very high thermal conductivity, making it the ideal choice."
+      ],
+      "commonMistake": "Students often confuse thermal conductivity with specific heat capacity. While a good conductor is needed for quick thermal equilibrium, a low specific heat capacity is equally crucial so that the calorimeter vessel does not absorb a large fraction of the heat supplied during the experiment.",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='220' fill='#f8fafc'/><rect x='130' y='50' width='160' height='120' rx='10' fill='#e2e8f0' stroke='#334155' stroke-width='3'/><rect x='140' y='70' width='140' height='90' rx='5' fill='#cbd5e1' stroke='#475569' stroke-width='2'/><path d='M150 100 Q 210 130 270 100' stroke='#f97316' stroke-width='4' fill='none'/><text x='210' y='35' font-family='sans-serif' font-size='14' font-weight='bold' fill='#1e293b' text-anchor='middle'>Copper Calorimeter Vessel</text><text x='210' y='195' font-family='sans-serif' font-size='12' fill='#475569' text-anchor='middle'>Low Specific Heat • High Thermal Conductivity</text></svg>",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY2",
+      "solutionUpdatedAt": "2026-12-28T14:49:56.530253Z"
     },
     {
       "id": "q-1797573622281-6bdea",
@@ -525,7 +655,7 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "Using Q = mcΔT = 2 kg × 4200 J/(kg·K) × (70 - 20) K = 2 × 4200 × 50 = 420,000 J = 420 kJ.",
+      "explanation": "Step 1: Given / Setup - Mass of water ($m$) = $2 \\text{ kg}$, Initial temperature ($T_i$) = $20\\,^\\circ\\text{C}$, Final temperature ($T_f$) = $70\\,^\\circ\\text{C}$, Specific heat capacity of water ($c$) = $4200 \\text{ J kg}^{-1}\\text{ K}^{-1}$.\nStep 2: Apply concept - Calculate the change in temperature ($\\Delta T$). Since a temperature interval in Celsius is equal to that in Kelvin, $\\Delta T = T_f - T_i = 70\\,^\\circ\\text{C} - 20\\,^\\circ\\text{C} = 50\\,^\\circ\\text{C} = 50 \\text{ K}$.\nStep 3: Detailed derivation / calculation - Substitute the given values into the heat formula: $Q = m \\times c \\times \\Delta T$, $Q = 2 \\text{ kg} \\times 4200 \\text{ J kg}^{-1}\\text{ K}^{-1} \\times 50 \\text{ K}$, $Q = 2 \\times 4200 \\times 50 = 420,000 \\text{ Joules}$. Converting Joules to kilojoules: $Q = \\frac{420,000}{1000} \\text{ kJ} = 420 \\text{ kJ}$.\nStep 4: Final verification - Re-multiplying yields $2 \\times 4200 = 8400$, and $8400 \\times 50 = 420,000 \\text{ J} = 420 \\text{ kJ}$, which matches Option B.",
       "hint": "Use the formula Q = mcΔT.",
       "marks": 1,
       "negativeMarking": false,
@@ -533,7 +663,24 @@
       "imageUrl": "",
       "subject": "wb9-physics",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "420 kJ",
+      "keyConcept": "Principle of Calorimetry & Specific Heat Capacity: The amount of heat energy ($Q$) required to change the temperature of a substance of mass $m$ by $\\Delta T$ is given by $Q = mc\\Delta T$, where $c$ is the specific heat capacity.",
+      "formulasUsed": [
+        "Q = mc\\Delta T",
+        "\\Delta T = T_f - T_i"
+      ],
+      "detailedSteps": [
+        "Step 1: Given / Setup - Mass of water ($m$) = $2 \\text{ kg}$, Initial temperature ($T_i$) = $20\\,^\\circ\\text{C}$, Final temperature ($T_f$) = $70\\,^\\circ\\text{C}$, Specific heat capacity of water ($c$) = $4200 \\text{ J kg}^{-1}\\text{ K}^{-1}$.",
+        "Step 2: Apply concept - Calculate the change in temperature ($\\Delta T$). Since a temperature interval in Celsius is equal to that in Kelvin, $\\Delta T = T_f - T_i = 70\\,^\\circ\\text{C} - 20\\,^\\circ\\text{C} = 50\\,^\\circ\\text{C} = 50 \\text{ K}$.",
+        "Step 3: Detailed derivation / calculation - Substitute the given values into the heat formula: $Q = m \\times c \\times \\Delta T$, $Q = 2 \\text{ kg} \\times 4200 \\text{ J kg}^{-1}\\text{ K}^{-1} \\times 50 \\text{ K}$, $Q = 2 \\times 4200 \\times 50 = 420,000 \\text{ Joules}$. Converting Joules to kilojoules: $Q = \\frac{420,000}{1000} \\text{ kJ} = 420 \\text{ kJ}$.",
+        "Step 4: Final verification - Re-multiplying yields $2 \\times 4200 = 8400$, and $8400 \\times 50 = 420,000 \\text{ J} = 420 \\text{ kJ}$, which matches Option B."
+      ],
+      "commonMistake": "Students often forget to convert Joules to kilojoules or miscalculate the temperature difference $\\Delta T$ by taking absolute values incorrectly. Always ensure proper unit conversion at the final step.",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='220' fill='#f8fafc' rx='8'/><rect x='130' y='60' width='160' height='120' fill='#e0f2fe' stroke='#0284c7' stroke-width='3' rx='10'/><path d='M140 100 Q170 80 200 100 T260 100 T280 120 V170 H140 Z' fill='#38bdf8' opacity='0.7'/><text x='210' y='40' font-size='14' font-weight='bold' text-anchor='middle' fill='#0f172a'>Heat Energy Transfer</text><text x='210' y='125' font-size='13' text-anchor='middle' fill='#0369a1'>Water: m = 2 kg</text><text x='210' y='145' font-size='12' text-anchor='middle' fill='#0369a1'>T₁ = 20 °C → T₂ = 70 °C</text><path d='M80 120 L115 120' stroke='#ef4444' stroke-width='3' marker-end='url(#arrow)'/><text x='60' y='115' font-size='12' font-weight='bold' fill='#ef4444'>Heat (Q)</text><text x='60' y='130' font-size='12' font-weight='bold' fill='#ef4444'>Supplied</text><defs><marker id='arrow' viewBox='0 0 10 10' refX='6' refY='5' markerWidth='6' markerHeight='6' orient='auto-start-reverse'><path d='M 0 0 L 10 5 L 0 10 z' fill='#ef4444'/></marker></defs></svg>",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY2",
+      "solutionUpdatedAt": "2026-12-28T14:50:08.028340Z"
     },
     {
       "id": "q-1797573622281-88e4c",
@@ -579,7 +726,7 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Heat released Q = mL = 50 g × 336 J/g = 16,800 J = 16.8 kJ.",
+      "explanation": "Step 1: Given / Setup - Mass of water $m = 50\\text{ g}$, initial and final temperature $T = 0\\,^{\\circ}\\text{C}$, specific latent heat of fusion of ice $L_f = 336\\text{ J/g}$.\nStep 2: Apply concept - When water at $0\\,^{\\circ}\\text{C}$ freezes into ice at $0\\,^{\\circ}\\text{C}$, heat is released. The amount of heat released is calculated using the formula for latent heat: $Q = m \\times L_f$.\nStep 3: Detailed derivation / calculation - Substitute the given values into the formula: $Q = 50\\text{ g} \\times 336\\text{ J/g} = 16800\\text{ J}$. Converting Joules to kiloJoules: $Q = \\frac{16800}{1000}\\text{ kJ} = 16.8\\text{ kJ}$.\nStep 4: Final verification - The calculation is checked by multiplying 50 by 336, yielding 16800 J, which correctly matches 16.8 kJ in Option A.",
       "hint": "Use the phase change relation Q = mL.",
       "marks": 1,
       "negativeMarking": false,
@@ -587,7 +734,22 @@
       "imageUrl": "",
       "subject": "wb9-physics",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "16.8 kJ",
+      "keyConcept": "Latent Heat of Fusion: The heat released or absorbed during a phase change at constant temperature without any change in temperature.",
+      "formulasUsed": [
+        "Q = m \\times L_f"
+      ],
+      "detailedSteps": [
+        "Step 1: Given / Setup - Mass of water $m = 50\\text{ g}$, initial and final temperature $T = 0\\,^{\\circ}\\text{C}$, specific latent heat of fusion of ice $L_f = 336\\text{ J/g}$.",
+        "Step 2: Apply concept - When water at $0\\,^{\\circ}\\text{C}$ freezes into ice at $0\\,^{\\circ}\\text{C}$, heat is released. The amount of heat released is calculated using the formula for latent heat: $Q = m \\times L_f$.",
+        "Step 3: Detailed derivation / calculation - Substitute the given values into the formula: $Q = 50\\text{ g} \\times 336\\text{ J/g} = 16800\\text{ J}$. Converting Joules to kiloJoules: $Q = \\frac{16800}{1000}\\text{ kJ} = 16.8\\text{ kJ}$.",
+        "Step 4: Final verification - The calculation is checked by multiplying 50 by 336, yielding 16800 J, which correctly matches 16.8 kJ in Option A."
+      ],
+      "commonMistake": "Students often mistakenly try to use the specific heat capacity formula ($Q = mc\\Delta T$) where $\\Delta T = 0$, leading to a conclusion of zero heat release, forgetting that phase change involves latent heat rather than a change in temperature.",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY_1",
+      "solutionUpdatedAt": "2026-12-28T14:50:12.024537Z"
     },
     {
       "id": "q-1797573622281-775b0",
@@ -687,7 +849,7 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Steam at 100 °C contains extra energy (2260 J/g) in the form of latent heat, which is released upon condensing on skin, making A and R true with R correctly explaining A.",
+      "explanation": "Step 1: Understand the physical states and temperatures of both substances. Water at 100 °C and steam at 100 °C are both at the same thermal temperature level.\nStep 2: Recall the phase change process from liquid water to steam at its boiling point. Energy must be supplied to overcome intermolecular forces of attraction, known as the latent heat of vaporization ($L_v \\approx 2.26 \\times 10^6 \\text{ J/kg}$).\nStep 3: Analyze the heat transfer during contact with skin. When steam at 100 °C touches the skin, it first condenses into liquid water at 100 °C, releasing its latent heat of vaporization ($Q = m L_v$) in addition to the heat released when water cools from 100 °C.\nStep 4: Compare with boiling water. Boiling water at 100 °C only transfers heat equal to its specific heat capacity during cooling, lacking the extra latent heat energy released during phase condensation. Therefore, steam causes much more severe burns.",
       "hint": "Consider the energy released as steam condenses on skin.",
       "marks": 1,
       "negativeMarking": false,
@@ -695,7 +857,22 @@
       "imageUrl": "",
       "subject": "wb9-physics",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "Option A: Both A and R are true, and R is the correct explanation of A.",
+      "keyConcept": "Latent Heat of Vaporization: The heat energy required to change unit mass of a liquid into gas at constant temperature without any change in temperature.",
+      "formulasUsed": [
+        "Q = m \\cdot L_v"
+      ],
+      "detailedSteps": [
+        "Step 1: Understand the physical states and temperatures of both substances. Water at 100 °C and steam at 100 °C are both at the same thermal temperature level.",
+        "Step 2: Recall the phase change process from liquid water to steam at its boiling point. Energy must be supplied to overcome intermolecular forces of attraction, known as the latent heat of vaporization ($L_v \\approx 2.26 \\times 10^6 \\text{ J/kg}$).",
+        "Step 3: Analyze the heat transfer during contact with skin. When steam at 100 °C touches the skin, it first condenses into liquid water at 100 °C, releasing its latent heat of vaporization ($Q = m L_v$) in addition to the heat released when water cools from 100 °C.",
+        "Step 4: Compare with boiling water. Boiling water at 100 °C only transfers heat equal to its specific heat capacity during cooling, lacking the extra latent heat energy released during phase condensation. Therefore, steam causes much more severe burns."
+      ],
+      "commonMistake": "Students often assume that since both steam and boiling water are at the same temperature (100 °C), they contain the same amount of heat energy, ignoring the hidden latent heat of vaporization.",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY",
+      "solutionUpdatedAt": "2026-12-28T14:50:19.481457Z"
     },
     {
       "id": "q-1797573622281-3f473",
@@ -741,7 +918,7 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Heat exchange between bodies in an insulated enclosure obeys conservation of energy, meaning heat lost equals heat gained.",
+      "explanation": "Step 1: Understand the Assertion (A). The principle of calorimetry states that when two or more bodies at different temperatures are mixed in an insulated vessel, heat exchange continues until thermal equilibrium is reached.\nStep 2: Connect to the Law of Conservation of Energy. Since the system is thermally isolated from the surroundings, no heat enters or leaves the system. Therefore, the total internal (thermal) energy remains constant, which is a direct application of the law of conservation of energy.\nStep 3: Analyze the Reason (R). In an isolated system, heat lost by hot bodies is equal to the heat gained by cold bodies ($Q_{lost} = Q_{gained}$), which mathematically represents this energy conservation.\nStep 4: Final verification. Both statements are scientifically accurate, and Reason (R) provides the exact physical mechanism and mathematical statement that proves Assertion (A).",
       "hint": "Calorimetry assumes no energy is gained from or lost to the surroundings.",
       "marks": 1,
       "negativeMarking": false,
@@ -749,7 +926,23 @@
       "imageUrl": "",
       "subject": "wb9-physics",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "Option A: Both A and R are true, and R is the correct explanation of A.",
+      "keyConcept": "Principle of Calorimetry + Law of Conservation of Energy: Heat lost by bodies at higher temperature equals heat gained by bodies at lower temperature within an isolated system, representing conservation of thermal energy.",
+      "formulasUsed": [
+        "Q_{lost} = Q_{gained}",
+        "m_1 c_1 (T_1 - T_{mix}) = m_2 c_2 (T_{mix} - T_2)"
+      ],
+      "detailedSteps": [
+        "Step 1: Understand the Assertion (A). The principle of calorimetry states that when two or more bodies at different temperatures are mixed in an insulated vessel, heat exchange continues until thermal equilibrium is reached.",
+        "Step 2: Connect to the Law of Conservation of Energy. Since the system is thermally isolated from the surroundings, no heat enters or leaves the system. Therefore, the total internal (thermal) energy remains constant, which is a direct application of the law of conservation of energy.",
+        "Step 3: Analyze the Reason (R). In an isolated system, heat lost by hot bodies is equal to the heat gained by cold bodies ($Q_{lost} = Q_{gained}$), which mathematically represents this energy conservation.",
+        "Step 4: Final verification. Both statements are scientifically accurate, and Reason (R) provides the exact physical mechanism and mathematical statement that proves Assertion (A)."
+      ],
+      "commonMistake": "Students often forget to account for the heat capacity of the calorimeter vessel itself (water equivalent) along with the mixing liquids, leading to incorrect numerical calculations.",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY2",
+      "solutionUpdatedAt": "2026-12-28T14:50:26.129835Z"
     },
     {
       "id": "q-1797573622281-394b9",
@@ -795,7 +988,7 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "Because c_X > c_Y, liquid X requires more heat to increase its temperature and also releases more heat when cooling down by the same temperature difference.",
+      "explanation": "Step 1: Given / Setup ... Let the mass of both liquids be m, and let the required temperature rise be \\Delta T. Let the specific heat capacities be c_X and c_Y respectively, with the given condition that c_X > c_Y.\nStep 2: Apply concept ... According to the principle of calorimetry and specific heat capacity, the heat energy Q absorbed by a substance of mass m and specific heat c undergoing a temperature change \\Delta T is given by Q = m c \\Delta T.\nStep 3: Detailed derivation / calculation (be as thorough as needed for Maths, Physics & Chemistry — NO artificial brevity!) ... For liquid X, the heat required is Q_X = m \\cdot c_X \\cdot \\Delta T. For liquid Y, the heat required is Q_Y = m \\cdot c_Y \\cdot \\Delta T. Since m and \\Delta T are equal for both liquids, the heat absorbed is directly proportional to the specific heat capacity (c). Because c_X > c_Y, it mathematically follows that Q_X > Q_Y. Thus, liquid X requires more heat energy than liquid Y for the same mass and identical temperature rise.\nStep 4: Final verification ... Comparing the options, Option C correctly states this relationship derived from Q = mc\\Delta T, whereas options A, B, and D contradict the fundamental definition and thermal inertia associated with higher specific heat capacity.",
       "hint": "Higher specific heat means more heat is needed for the same temperature change.",
       "marks": 1,
       "negativeMarking": false,
@@ -803,7 +996,23 @@
       "imageUrl": "",
       "subject": "wb9-physics",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "For equal mass and temperature rise, liquid X requires more heat than Y",
+      "keyConcept": "Specific Heat Capacity + The quantity of heat required to raise the temperature of unit mass of a substance by one degree Celsius (or Kelvin).",
+      "formulasUsed": [
+        "Q = m \\cdot c \\cdot \\Delta T"
+      ],
+      "detailedSteps": [
+        "Step 1: Given / Setup ... Let the mass of both liquids be m, and let the required temperature rise be \\Delta T. Let the specific heat capacities be c_X and c_Y respectively, with the given condition that c_X > c_Y.",
+        "Step 2: Apply concept ... According to the principle of calorimetry and specific heat capacity, the heat energy Q absorbed by a substance of mass m and specific heat c undergoing a temperature change \\Delta T is given by Q = m c \\Delta T.",
+        "Step 3: Detailed derivation / calculation (be as thorough as needed for Maths, Physics & Chemistry — NO artificial brevity!) ... For liquid X, the heat required is Q_X = m \\cdot c_X \\cdot \\Delta T. For liquid Y, the heat required is Q_Y = m \\cdot c_Y \\cdot \\Delta T. Since m and \\Delta T are equal for both liquids, the heat absorbed is directly proportional to the specific heat capacity (c). Because c_X > c_Y, it mathematically follows that Q_X > Q_Y. Thus, liquid X requires more heat energy than liquid Y for the same mass and identical temperature rise.",
+        "Step 4: Final verification ... Comparing the options, Option C correctly states this relationship derived from Q = mc\\Delta T, whereas options A, B, and D contradict the fundamental definition and thermal inertia associated with higher specific heat capacity."
+      ],
+      "commonMistake": "Students often confuse specific heat capacity with thermal conductivity or rate of temperature change, incorrectly assuming that a substance with higher specific heat heats up or cools down faster (lower thermal inertia).",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='220' fill='#f8fafc' rx='10'/><text x='210' y='25' font-family='sans-serif' font-size='14' font-weight='bold' fill='#1e293b' text-anchor='middle'>Specific Heat Capacity Comparison (Q = mcΔT)</text><rect x='50' y='60' width='130' height='110' fill='#e2e8f0' rx='6' stroke='#cbd5e1'/><text x='115' y='85' font-family='sans-serif' font-size='12' font-weight='bold' fill='#0f172a' text-anchor='middle'>Liquid X (c_X)</text><text x='115' y='110' font-family='sans-serif' font-size='11' fill='#334155' text-anchor='middle'>Higher Heat</text><text x='115' y='130' font-family='sans-serif' font-size='11' fill='#334155' text-anchor='middle'>Capacity (c)</text><text x='115' y='155' font-family='sans-serif' font-size='11' fill='#047857' font-weight='bold' text-anchor='middle'>More Heat (Q)</text><rect x='240' y='60' width='130' height='110' fill='#e2e8f0' rx='6' stroke='#cbd5e1'/><text x='305' y='85' font-family='sans-serif' font-size='12' font-weight='bold' fill='#0f172a' text-anchor='middle'>Liquid Y (c_Y)</text><text x='305' y='110' font-family='sans-serif' font-size='11' fill='#334155' text-anchor='middle'>Lower Heat</text><text x='305' y='130' font-family='sans-serif' font-size='11' fill='#334155' text-anchor='middle'>Capacity (c)</text><text x='305' y='155' font-family='sans-serif' font-size='11' fill='#b91c1c' font-weight='bold' text-anchor='middle'>Less Heat (Q)</text><line x1='180' y1='115' x2='240' y2='115' stroke='#64748b' stroke-width='2' stroke-dasharray='4'/></svg>",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY_1",
+      "solutionUpdatedAt": "2026-12-28T14:50:33.106531Z"
     },
     {
       "id": "q-1797573622281-34847",
@@ -849,7 +1058,7 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "Heat lost = Heat gained: m·c·(80 - T) = m·c·(T - 20) ⇒ 80 - T = T - 20 ⇒ 2T = 100 ⇒ T = 50 °C.",
+      "explanation": "Step 1: Given / Setup ... Mass of hot water ($m_1$) = 100 g, Initial temperature of hot water ($T_1$) = 80 °C. Mass of cold water ($m_2$) = 100 g, Initial temperature of cold water ($T_2$) = 20 °C. Specific heat capacity of water is $s$. Let the equilibrium final temperature be $T$.\nStep 2: Apply concept ... According to the principle of calorimetry, since the container is insulated, there is no heat loss to the surroundings. Therefore, Heat lost by hot water = Heat gained by cold water.\nStep 3: Detailed derivation / calculation ... \\( Q_{lost} = m_1 \\cdot s \\cdot (T_1 - T) \\) and \\( Q_{gained} = m_2 \\cdot s \\cdot (T - T_2) \\). Equating both: \\( m_1 \\cdot s \\cdot (T_1 - T) = m_2 \\cdot s \\cdot (T - T_2) \\). Since masses are equal ($m_1 = m_2 = 100\\text{ g}$) and specific heat capacity ($s$) is the same on both sides, they cancel out: \\( T_1 - T = T - T_2 \\implies 2T = T_1 + T_2 \\). Substituting the values: \\( 2T = 80 + 20 = 100 \\implies T = \\frac{100}{2} = 50 \\text{ °C} \\).\nStep 4: Final verification ... The equilibrium temperature 50 °C lies exactly midway between 20 °C and 80 °C because both masses and specific heats are identical. Thus, the calculation is verified to be correct.",
       "hint": "When equal masses of the same liquid mix, the final temperature is the arithmetic mean.",
       "marks": 1,
       "negativeMarking": false,
@@ -857,7 +1066,25 @@
       "imageUrl": "",
       "subject": "wb9-physics",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "50 °C",
+      "keyConcept": "Principle of Calorimetry + Conservation of Energy: Heat lost by the hot body equals heat gained by the cold body in an isolated system, given by Q = ms\\Delta T.",
+      "formulasUsed": [
+        "Q = m \\cdot s \\cdot \\Delta T",
+        "m_1 \\cdot s \\cdot (T_1 - T) = m_2 \\cdot s \\cdot (T - T_2)",
+        "T = \\frac{m_1 T_1 + m_2 T_2}{m_1 + m_2}"
+      ],
+      "detailedSteps": [
+        "Step 1: Given / Setup ... Mass of hot water ($m_1$) = 100 g, Initial temperature of hot water ($T_1$) = 80 °C. Mass of cold water ($m_2$) = 100 g, Initial temperature of cold water ($T_2$) = 20 °C. Specific heat capacity of water is $s$. Let the equilibrium final temperature be $T$.",
+        "Step 2: Apply concept ... According to the principle of calorimetry, since the container is insulated, there is no heat loss to the surroundings. Therefore, Heat lost by hot water = Heat gained by cold water.",
+        "Step 3: Detailed derivation / calculation ... \\( Q_{lost} = m_1 \\cdot s \\cdot (T_1 - T) \\) and \\( Q_{gained} = m_2 \\cdot s \\cdot (T - T_2) \\). Equating both: \\( m_1 \\cdot s \\cdot (T_1 - T) = m_2 \\cdot s \\cdot (T - T_2) \\). Since masses are equal ($m_1 = m_2 = 100\\text{ g}$) and specific heat capacity ($s$) is the same on both sides, they cancel out: \\( T_1 - T = T - T_2 \\implies 2T = T_1 + T_2 \\). Substituting the values: \\( 2T = 80 + 20 = 100 \\implies T = \\frac{100}{2} = 50 \\text{ °C} \\).",
+        "Step 4: Final verification ... The equilibrium temperature 50 °C lies exactly midway between 20 °C and 80 °C because both masses and specific heats are identical. Thus, the calculation is verified to be correct."
+      ],
+      "commonMistake": "Students sometimes mistakenly add the initial temperatures and divide by 2 without considering masses, or incorrectly subtract temperatures in the reverse order leading to negative values.",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='220' fill='#f8fafc'/><rect x='130' y='60' width='160' height='120' rx='10' fill='none' stroke='#334155' stroke-width='3'/><path d='M135 110 L285 110' stroke='#94a3b8' stroke-dasharray='4' stroke-width='2'/><text x='210' y='95' font-size='12' fill='#1e293b' text-anchor='middle'>Hot Water: 100g, 80 °C</text><text x='210' y='145' font-size='12' fill='#1e293b' text-anchor='middle'>Cold Water: 100g, 20 °C</text><text x='210' y='40' font-size='14' font-weight='bold' fill='#0f172a' text-anchor='middle'>Insulated Calorimeter</text><text x='210' y='200' font-size='13' font-weight='bold' fill='#0284c7' text-anchor='middle'>Equilibrium T = 50 °C</text></svg>",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY_1",
+      "solutionUpdatedAt": "2026-12-28T14:50:49.615610Z"
     },
     {
       "id": "q-1797573622281-198f0",
@@ -903,7 +1130,7 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "Ice has a large latent heat of fusion (336 kJ/kg), so as snow melts, it absorbs immense amounts of heat from the atmosphere, dropping the ambient temperature.",
+      "explanation": "Step 1: Identify the physical process occurring when snow on mountains begins to melt, which is a phase change from solid ice to liquid water at 0°C.\nStep 2: Recall the thermodynamic principle regarding phase transitions: energy must be supplied to break the intermolecular hydrogen bonds holding the crystal lattice of ice together.\nStep 3: Apply the concept of latent heat of fusion ($L_f \\approx 3.34 \\times 10^5 \\text{ J/kg}$ for water). Since this energy is absorbed from the immediate surroundings (the ambient air and surrounding environment) without a corresponding change in temperature, thermal energy is heavily drawn out of the atmosphere, causing a noticeable drop in the surrounding temperature.\nStep 4: Final verification: Option B accurately describes this thermodynamic requirement of absorbing latent heat from the atmosphere, whereas options A, C, and D are either physically incorrect (cold rays do not exist) or irrelevant to the immediate drop in ambient temperature during melting.",
       "hint": "Melting requires heat from the surroundings.",
       "marks": 1,
       "negativeMarking": false,
@@ -911,7 +1138,23 @@
       "imageUrl": "",
       "subject": "wb9-physics",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "Melting snow absorbs latent heat from the atmosphere",
+      "keyConcept": "Latent Heat of Fusion: The heat energy required to change a unit mass of a substance from solid to liquid state at constant temperature without any rise in temperature.",
+      "formulasUsed": [
+        "Q = m \\cdot L_f"
+      ],
+      "detailedSteps": [
+        "Step 1: Identify the physical process occurring when snow on mountains begins to melt, which is a phase change from solid ice to liquid water at 0°C.",
+        "Step 2: Recall the thermodynamic principle regarding phase transitions: energy must be supplied to break the intermolecular hydrogen bonds holding the crystal lattice of ice together.",
+        "Step 3: Apply the concept of latent heat of fusion ($L_f \\approx 3.34 \\times 10^5 \\text{ J/kg}$ for water). Since this energy is absorbed from the immediate surroundings (the ambient air and surrounding environment) without a corresponding change in temperature, thermal energy is heavily drawn out of the atmosphere, causing a noticeable drop in the surrounding temperature.",
+        "Step 4: Final verification: Option B accurately describes this thermodynamic requirement of absorbing latent heat from the atmosphere, whereas options A, C, and D are either physically incorrect (cold rays do not exist) or irrelevant to the immediate drop in ambient temperature during melting."
+      ],
+      "commonMistake": "Students often mistakenly believe that ice or snow 'emits cold' into the surroundings, or they confuse latent heat with specific heat capacity, forgetting that phase change absorbs heat at constant temperature.",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='100%' height='100%' fill='#f8fafc'/><path d='M60 160 L160 80 L260 160 Z' fill='#e2e8f0' stroke='#64748b' stroke-width='2'/><path d='M140 160 L240 70 L340 160 Z' fill='#cbd5e1' stroke='#475569' stroke-width='2'/><path d='M160 80 L185 105 L200 95 L225 120 L240 70 L340 160 L60 160 Z' fill='#ffffff' stroke='#38bdf8' stroke-width='2'/><path d='M100 130 Q140 100 180 130' fill='none' stroke='#ef4444' stroke-width='2' stroke-dasharray='4'/><text x='140' y='110' font-size='12' fill='#ef4444' font-family='sans-serif'>Heat Absorbed</text><text x='110' y='190' font-size='14' fill='#1e293b' font-weight='bold' font-family='sans-serif'>Melting Snow absorbs Latent Heat (0°C)</text></svg>",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY2",
+      "solutionUpdatedAt": "2026-12-28T14:50:56.948125Z"
     },
     {
       "id": "q-1797573622281-3b559",
@@ -1281,7 +1524,7 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Polishing the calorimeter surfaces ensures that radiation losses to or from the surroundings are minimized because highly reflective surfaces have low emissivity and absorptivity.",
+      "explanation": "Step 1: Analyze Assertion (A) - A calorimeter is a device used for measuring heat. To ensure accurate thermal measurements, heat exchange with the surroundings through radiation must be minimized. Therefore, its outer surface is polished to a mirror-like shine.\nStep 2: Analyze Reason (R) - According to Kirchhoff's Law of Radiation and the properties of electromagnetic waves, shining, polished surfaces have high reflectivity and very low absorptivity (a ≈ 0). Consequently, they are also very poor emitters (e ≈ 0) of thermal radiation.\nStep 3: Establish the link between (A) and (R) - Because polished surfaces are poor absorbers and poor emitters, they prevent heat from radiating out of the calorimeter (if it is hotter than surroundings) or radiating into it (if it is cooler). Thus, Reason (R) correctly explains why Assertion (A) is done.\nStep 4: Final verification - Both statements are physically correct and (R) provides the exact scientific justification for (A).",
       "hint": "Consider the mechanisms of heat loss in calorimetry and how shiny surfaces affect thermal radiation.",
       "marks": 1,
       "negativeMarking": false,
@@ -1289,7 +1532,23 @@
       "imageUrl": "",
       "subject": "wb9-physics",
       "difficulty": "easy",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+      "keyConcept": "Prevost's Theory of Heat Exchange & Kirchhoff's Law of Radiation + 1-line definition: Good absorbers are good emitters, and poor absorbers (such as polished shining surfaces) are poor emitters of thermal radiation.",
+      "formulasUsed": [
+        "E_\\lambda = a_\\lambda \\cdot E_{b\\lambda}"
+      ],
+      "detailedSteps": [
+        "Step 1: Analyze Assertion (A) - A calorimeter is a device used for measuring heat. To ensure accurate thermal measurements, heat exchange with the surroundings through radiation must be minimized. Therefore, its outer surface is polished to a mirror-like shine.",
+        "Step 2: Analyze Reason (R) - According to Kirchhoff's Law of Radiation and the properties of electromagnetic waves, shining, polished surfaces have high reflectivity and very low absorptivity (a ≈ 0). Consequently, they are also very poor emitters (e ≈ 0) of thermal radiation.",
+        "Step 3: Establish the link between (A) and (R) - Because polished surfaces are poor absorbers and poor emitters, they prevent heat from radiating out of the calorimeter (if it is hotter than surroundings) or radiating into it (if it is cooler). Thus, Reason (R) correctly explains why Assertion (A) is done.",
+        "Step 4: Final verification - Both statements are physically correct and (R) provides the exact scientific justification for (A)."
+      ],
+      "commonMistake": "Students often confuse shiny surfaces with good reflectors only, forgetting that by Kirchhoff's law, a good reflector is a poor absorber and therefore a poor emitter, which is the exact property utilized in calorimetry and thermos flasks.",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='220' fill='#f8fafc'/><rect x='135' y='60' width='150' height='120' rx='12' fill='#e2e8f0' stroke='#334155' stroke-width='3'/><rect x='142' y='67' width='136' height='106' rx='8' fill='#f1f5f9' stroke='#94a3b8' stroke-width='1.5'/><path d='M100 120 L50 120 M60 110 L50 120 L60 130' stroke='#ef4444' stroke-width='2' fill='none'/><text x='50' y='95' fill='#ef4444' font-size='12' font-family='sans-serif'>Radiation</text><path d='M320 120 L370 120 M360 110 L370 120 L360 130' stroke='#3b82f6' stroke-width='2' fill='none'/><text x='325' y='95' fill='#3b82f6' font-size='12' font-family='sans-serif'>Reflected</text><text x='165' y='40' fill='#1e293b' font-size='14' font-weight='bold' font-family='sans-serif'>Calorimeter</text></svg>",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY_1",
+      "solutionUpdatedAt": "2026-12-28T14:51:05.913388Z"
     },
     {
       "id": "q-1797573622281-341a9",

@@ -849,7 +849,7 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "IMAP (Internet Message Access Protocol) stores mail on the server and syncs across devices.",
+      "explanation": "Step 1: Understand the objective of the email protocols in question. We need a protocol that permits email retention on the server rather than completely downloading and deleting them from the remote mail server.\nStep 2: Evaluate SMTP (Simple Mail Transfer Protocol). SMTP is strictly used for sending and routing outgoing emails between mail servers, not for user retrieval.\nStep 3: Evaluate POP3 (Post Office Protocol version 3). POP3 downloads emails from the server to a single local device and typically deletes them from the server (unless configured otherwise), making multi-device synchronization difficult.\nStep 4: Evaluate IMAP (Internet Message Access Protocol). IMAP keeps the master copy of all emails on the server. When a user reads, flags, or deletes a message on one device (e.g., a smartphone), the changes sync back to the server and are reflected across all other devices (e.g., a laptop or tablet).\nStep 5: Final verification. Since the requirement is keeping messages on the server and accessing them from multiple devices, IMAP is the correct answer.",
       "hint": "Synchronises mail folders.",
       "marks": 1,
       "negativeMarking": false,
@@ -857,7 +857,21 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "IMAP (Internet Message Access Protocol)",
+      "keyConcept": "Internet Message Access Protocol (IMAP) + an email retrieval protocol that stores email messages on a mail server while allowing multiple clients to sync and manage them simultaneously across devices.",
+      "detailedSteps": [
+        "Step 1: Understand the objective of the email protocols in question. We need a protocol that permits email retention on the server rather than completely downloading and deleting them from the remote mail server.",
+        "Step 2: Evaluate SMTP (Simple Mail Transfer Protocol). SMTP is strictly used for sending and routing outgoing emails between mail servers, not for user retrieval.",
+        "Step 3: Evaluate POP3 (Post Office Protocol version 3). POP3 downloads emails from the server to a single local device and typically deletes them from the server (unless configured otherwise), making multi-device synchronization difficult.",
+        "Step 4: Evaluate IMAP (Internet Message Access Protocol). IMAP keeps the master copy of all emails on the server. When a user reads, flags, or deletes a message on one device (e.g., a smartphone), the changes sync back to the server and are reflected across all other devices (e.g., a laptop or tablet).",
+        "Step 5: Final verification. Since the requirement is keeping messages on the server and accessing them from multiple devices, IMAP is the correct answer."
+      ],
+      "commonMistake": "Confusing IMAP with POP3. Remember that POP3 downloads mail locally and removes it from the server by default (single device friendly), whereas IMAP syncs mail across multiple devices by keeping messages stored on the server.",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='220' fill='#f8fafc'/><rect x='160' y='60' width='100' height='100' rx='10' fill='#3b82f6'/><text x='210' y='110' fill='#ffffff' font-family='sans-serif' font-size='14' text-anchor='middle'>Mail Server</text><text x='210' y='130' fill='#e0f2fe' font-family='sans-serif' font-size='10' text-anchor='middle'>(IMAP)</text><circle cx='80' cy='60' r='30' fill='#10b981'/><text x='80' y='65' fill='#ffffff' font-family='sans-serif' font-size='12' text-anchor='middle'>Device 1</text><circle cx='80' cy='160' r='30' fill='#10b981'/><text x='80' y='165' fill='#ffffff' font-family='sans-serif' font-size='12' text-anchor='middle'>Device 2</text><line x1='110' y1='60' x2='160' y2='90' stroke='#64748b' stroke-width='2' stroke-dasharray='4'/><line x1='110' y1='160' x2='160' y2='130' stroke='#64748b' stroke-width='2' stroke-dasharray='4'/><text x='210' y='30' fill='#1e293b' font-family='sans-serif' font-size='14' font-weight='bold' text-anchor='middle'>IMAP Multi-Device Synchronization</text></svg>",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY2",
+      "solutionUpdatedAt": "2026-12-28T14:30:18.482133Z"
     },
     {
       "id": "q-1797515356395-f632a",
@@ -903,7 +917,7 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "A MAN spans a city or large campus, larger than a LAN but smaller than a WAN.",
+      "explanation": "Step 1: Analyze the classification of computer networks based on geographical scale (PAN, LAN, MAN, WAN).\nStep 2: Evaluate Personal Area Network (PAN) which covers a very small range (around a person, e.g., Bluetooth).\nStep 3: Evaluate Local Area Network (LAN) (Option A) which covers a single room, office, or building.\nStep 4: Evaluate Metropolitan Area Network (MAN) (Option C) which typically spans across a city or a large educational/corporate campus.\nStep 5: Evaluate Wide Area Network (WAN) (Option B) which covers an entire country, continent, or the globe.\nStep 6: Conclude that Option C correctly defines the characteristic geographic coverage of a MAN.",
       "hint": "Coverage area size.",
       "marks": 1,
       "negativeMarking": false,
@@ -911,7 +925,22 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "Option C",
+      "keyConcept": "Metropolitan Area Network (MAN): A computer network that interconnects users with computer resources in a geographic region or area larger than that covered by even a large local area network (LAN) but smaller than the area covered by a wide area network (WAN), typically spanning an entire city or large campus.",
+      "detailedSteps": [
+        "Step 1: Analyze the classification of computer networks based on geographical scale (PAN, LAN, MAN, WAN).",
+        "Step 2: Evaluate Personal Area Network (PAN) which covers a very small range (around a person, e.g., Bluetooth).",
+        "Step 3: Evaluate Local Area Network (LAN) (Option A) which covers a single room, office, or building.",
+        "Step 4: Evaluate Metropolitan Area Network (MAN) (Option C) which typically spans across a city or a large educational/corporate campus.",
+        "Step 5: Evaluate Wide Area Network (WAN) (Option B) which covers an entire country, continent, or the globe.",
+        "Step 6: Conclude that Option C correctly defines the characteristic geographic coverage of a MAN."
+      ],
+      "commonMistake": "Confusing MAN with LAN or WAN by misjudging the scale of coverage; remember LAN is room/building, MAN is city/campus, and WAN is country/world.",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='220' fill='#f8fafc' rx='12'/><rect x='40' y='30' width='100' height='160' rx='8' fill='#e2e8f0' stroke='#64748b' stroke-width='2'/><text x='90' y='60' text-anchor='middle' font-family='sans-serif' font-size='14' font-weight='bold' fill='#334155'>LAN</text><text x='90' y='90' text-anchor='middle' font-family='sans-serif' font-size='12' fill='#475569'>Single Room /</text><text x='90' y='110' text-anchor='middle' font-family='sans-serif' font-size='12' fill='#475569'>Building</text><rect x='160' y='30' width='100' height='160' rx='8' fill='#dbeafe' stroke='#3b82f6' stroke-width='2'/><text x='210' y='60' text-anchor='middle' font-family='sans-serif' font-size='14' font-weight='bold' fill='#1e40af'>MAN</text><text x='210' y='90' text-anchor='middle' font-family='sans-serif' font-size='12' fill='#1e3a8a'>City / Large</text><text x='210' y='110' text-anchor='middle' font-family='sans-serif' font-size='12' fill='#1e3a8a'>Campus</text><rect x='280' y='30' width='100' height='160' rx='8' fill='#e2e8f0' stroke='#64748b' stroke-width='2'/><text x='330' y='60' text-anchor='middle' font-family='sans-serif' font-size='14' font-weight='bold' fill='#334155'>WAN</text><text x='330' y='90' text-anchor='middle' font-family='sans-serif' font-size='12' fill='#475569'>Entire Country /</text><text x='330' y='110' text-anchor='middle' font-family='sans-serif' font-size='12' fill='#475569'>Globe</text></svg>",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY_1",
+      "solutionUpdatedAt": "2026-12-28T14:30:24.230285Z"
     },
     {
       "id": "q-1797515356395-173a4",
@@ -957,7 +986,7 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "HTTP (Hypertext Transfer Protocol) is the default protocol for fetching web pages.",
+      "explanation": "Step 1: Understand the objective of clicking a hyperlink, which is to navigate to a target web resource identified by a Uniform Resource Locator (URL).\nStep 2: Evaluate the given options based on their primary functions in computer networks: FTP (File Transfer Protocol) is used for transferring files between computers; SMTP (Simple Mail Transfer Protocol) is used for sending emails; SNMP (Simple Network Management Protocol) is used for monitoring network devices.\nStep 3: Identify HTTP (Hypertext Transfer Protocol) or its secure version HTTPS as the foundational application-layer protocol designed specifically for distributed, collaborative, hypermedia information systems, making it the standard protocol used to fetch web pages.\nStep 4: Conclude that HTTP corresponds to option C and is the correct answer.",
       "hint": "Standard web protocol.",
       "marks": 1,
       "negativeMarking": false,
@@ -965,7 +994,19 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "easy",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "C",
+      "keyConcept": "HTTP (Hypertext Transfer Protocol) + Protocol governing the transfer of hypertext requests and web pages over the internet from a server to a client web browser.",
+      "detailedSteps": [
+        "Step 1: Understand the objective of clicking a hyperlink, which is to navigate to a target web resource identified by a Uniform Resource Locator (URL).",
+        "Step 2: Evaluate the given options based on their primary functions in computer networks: FTP (File Transfer Protocol) is used for transferring files between computers; SMTP (Simple Mail Transfer Protocol) is used for sending emails; SNMP (Simple Network Management Protocol) is used for monitoring network devices.",
+        "Step 3: Identify HTTP (Hypertext Transfer Protocol) or its secure version HTTPS as the foundational application-layer protocol designed specifically for distributed, collaborative, hypermedia information systems, making it the standard protocol used to fetch web pages.",
+        "Step 4: Conclude that HTTP corresponds to option C and is the correct answer."
+      ],
+      "commonMistake": "Confusing FTP (File Transfer Protocol) with web page retrieval; remember that FTP is strictly for file uploads and downloads, whereas HTTP is designed for hypermedia document transmission.",
+      "solutionQuality": 2,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY",
+      "solutionUpdatedAt": "2026-12-28T14:30:32.263493Z"
     },
     {
       "id": "q-1797515356395-2adc0",
@@ -1011,7 +1052,7 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "A modem (modulator‑demodulator) performs this conversion between digital and analog signals.",
+      "explanation": "Step 1: Identify the function required – conversion of digital signals from a computer into analog signals for telephone line transmission.\nStep 2: Review each option's primary function: Router forwards digital data within a network; Switch forwards digital data within a local network; Modem modulates digital data to analog for transmission over telephone lines and demodulates incoming analog to digital; Hub simply repeats electrical signals for multiple devices.\nStep 3: Match the required function to the device – only the Modem performs digital-to-analog conversion for telephone transmission.\nStep 4: Verify that the correct option is C (Modem) as indicated.",
       "hint": "Used for dial‑up connections.",
       "marks": 1,
       "negativeMarking": false,
@@ -1019,7 +1060,20 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "Modem",
+      "keyConcept": "Modem: A device that converts digital signals from a computer into analog signals for transmission over telephone lines (and vice versa).",
+      "detailedSteps": [
+        "Step 1: Identify the function required – conversion of digital signals from a computer into analog signals for telephone line transmission.",
+        "Step 2: Review each option's primary function: Router forwards digital data within a network; Switch forwards digital data within a local network; Modem modulates digital data to analog for transmission over telephone lines and demodulates incoming analog to digital; Hub simply repeats electrical signals for multiple devices.",
+        "Step 3: Match the required function to the device – only the Modem performs digital-to-analog conversion for telephone transmission.",
+        "Step 4: Verify that the correct option is C (Modem) as indicated."
+      ],
+      "commonMistake": "Students often pick Router or Switch because they handle network traffic, but these devices work with digital signals only and do not convert to analog for telephone lines; the mistake is overlooking the specific requirement of analog transmission, so always check the signal type each device handles.",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect x='20' y='80' width='80' height='40' fill='#4a90e2'/><text x='60' y='105' font-family='sans-serif' font-size='12' fill='#fff'>Computer</text><line x1='100' y1='100' x2='180' y2='100' stroke='black' stroke-width='2'/><rect x='180' y='70' width='80' height='60' fill='#7ed321'/><text x='220' y='105' font-family='sans-serif' font-size='12' fill='black'>Modem</text><line x1='260' y1='100' x2='340' y2='100' stroke='black' stroke-width='2'/><line x1='340' y1='100' x2='340' y2='120' stroke='black' stroke-width='2'/><line x1='340' y1='120' x2='380' y2='120' stroke='black' stroke-width='2'/><text x='360' y='135' font-family='sans-serif' font-size='12' fill='black'>Telephone Line</text></svg>",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "openrouter:OPENROUTER_API_KEY",
+      "solutionUpdatedAt": "2026-12-28T14:30:57.615290Z"
     },
     {
       "id": "q-1797515356395-685f5",
@@ -1065,7 +1119,7 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "Netiquette refers to the set of courteous behavior rules for interacting on the internet.",
+      "explanation": "Step 1: Understand the term 'netiquette', which is a portmanteau of 'net' (internet) and 'etiquette' (conventional requirements as to social behavior).\nStep 2: Evaluate option A ('A type of network cable'): Network cables are physical transmission media (like UTP, coaxial, fiber optic) used to connect devices; this is unrelated to netiquette.\nStep 3: Evaluate option B ('Guidelines for polite online communication'): Netiquette refers to accepted rules of polite, respectful, and ethical behavior when communicating via emails, chat rooms, social media, and forums.\nStep 4: Evaluate option C ('A security protocol for email') and option D ('A method of data encryption'): These relate to cybersecurity and cryptographic techniques (like HTTPS, SSL/TLS, PGP), not behavioral guidelines.\nStep 5: Final verification confirms that option B is the precise and correct definition of netiquette.",
       "hint": "Online behavior guidelines.",
       "marks": 1,
       "negativeMarking": false,
@@ -1073,7 +1127,20 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "easy",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "Guidelines for polite online communication",
+      "keyConcept": "Netiquette + Proper manners, courtesy, and ethical behavior expected while interacting on the internet or computer networks.",
+      "detailedSteps": [
+        "Step 1: Understand the term 'netiquette', which is a portmanteau of 'net' (internet) and 'etiquette' (conventional requirements as to social behavior).",
+        "Step 2: Evaluate option A ('A type of network cable'): Network cables are physical transmission media (like UTP, coaxial, fiber optic) used to connect devices; this is unrelated to netiquette.",
+        "Step 3: Evaluate option B ('Guidelines for polite online communication'): Netiquette refers to accepted rules of polite, respectful, and ethical behavior when communicating via emails, chat rooms, social media, and forums.",
+        "Step 4: Evaluate option C ('A security protocol for email') and option D ('A method of data encryption'): These relate to cybersecurity and cryptographic techniques (like HTTPS, SSL/TLS, PGP), not behavioral guidelines.",
+        "Step 5: Final verification confirms that option B is the precise and correct definition of netiquette."
+      ],
+      "commonMistake": "Confusing netiquette with technical networking terms like network protocols, hardware cables, or security encryption due to the prefix 'net-'.",
+      "solutionQuality": 2,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY2",
+      "solutionUpdatedAt": "2026-12-28T14:31:00.826819Z"
     },
     {
       "id": "q-1797515356395-4f872",
@@ -1119,7 +1186,7 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "USB (Universal Serial Bus) ports are used to connect peripherals like printers to a computer.",
+      "explanation": "Step 1: Analyze the given requirement of connecting peripheral devices like printers, keyboards, and mice to a computer system.\nStep 2: Evaluate the given options: HDMI (High-Definition Multimedia Interface) is primarily for transmitting uncompressed video and audio data; RJ-45 (Registered Jack 45) is used for Ethernet network connections; VGA (Video Graphics Array) is an analog video interface; USB (Universal Serial Bus) is the standard interface designed to connect a wide variety of peripherals including printers, scanners, and flash drives.\nStep 3: Conclude that connecting a printer to a computer is universally done through a Universal Serial Bus (USB) port.\nStep 4: Final verification confirms that option C matches the correct port type.",
       "hint": "Common peripheral connector.",
       "marks": 1,
       "negativeMarking": false,
@@ -1127,7 +1194,19 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "easy",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "USB",
+      "keyConcept": "Universal Serial Bus (USB) + A standardized industry standard for cable, connectors, and protocols for connection, communication, and power supply between computers and electronic devices.",
+      "detailedSteps": [
+        "Step 1: Analyze the given requirement of connecting peripheral devices like printers, keyboards, and mice to a computer system.",
+        "Step 2: Evaluate the given options: HDMI (High-Definition Multimedia Interface) is primarily for transmitting uncompressed video and audio data; RJ-45 (Registered Jack 45) is used for Ethernet network connections; VGA (Video Graphics Array) is an analog video interface; USB (Universal Serial Bus) is the standard interface designed to connect a wide variety of peripherals including printers, scanners, and flash drives.",
+        "Step 3: Conclude that connecting a printer to a computer is universally done through a Universal Serial Bus (USB) port.",
+        "Step 4: Final verification confirms that option C matches the correct port type."
+      ],
+      "commonMistake": "Confusing RJ-45 (network port) or HDMI (display port) with general-purpose peripheral ports like USB.",
+      "solutionQuality": 2,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY_1",
+      "solutionUpdatedAt": "2026-12-28T14:31:03.380676Z"
     },
     {
       "id": "q-1797515356395-7e61e",
@@ -1173,7 +1252,7 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "A VPN creates an encrypted tunnel over a public network, ensuring data privacy and security.",
+      "explanation": "Step 1: Understand the primary function of a Virtual Private Network (VPN). A VPN establishes a secure, encrypted tunnel between a user's device and a remote server, protecting data from interception.\nStep 2: Evaluate Option A: A VPN typically introduces some overhead due to encryption and routing, which generally causes a slight decrease rather than an increase in internet speed.\nStep 3: Evaluate Option B: This is the correct statement. VPNs use tunneling protocols and cryptographic techniques to secure data transmitted over public networks like the internet.\nStep 4: Evaluate Option C: Firewalls and VPNs serve different purposes (firewalls filter network traffic based on security rules, while VPNs secure data in transit). One does not replace the other.\nStep 5: Evaluate Option D: VPNs operate at the network/transport layer and work equally well over wired (Ethernet) and wireless (Wi-Fi, cellular) connections.",
       "hint": "Think of secure tunnels.",
       "marks": 1,
       "negativeMarking": false,
@@ -1181,7 +1260,21 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "It provides a secure encrypted channel over public networks",
+      "keyConcept": "Virtual Private Network (VPN) + A technology that creates a safe, encrypted connection over a less secure network, such as the internet.",
+      "detailedSteps": [
+        "Step 1: Understand the primary function of a Virtual Private Network (VPN). A VPN establishes a secure, encrypted tunnel between a user's device and a remote server, protecting data from interception.",
+        "Step 2: Evaluate Option A: A VPN typically introduces some overhead due to encryption and routing, which generally causes a slight decrease rather than an increase in internet speed.",
+        "Step 3: Evaluate Option B: This is the correct statement. VPNs use tunneling protocols and cryptographic techniques to secure data transmitted over public networks like the internet.",
+        "Step 4: Evaluate Option C: Firewalls and VPNs serve different purposes (firewalls filter network traffic based on security rules, while VPNs secure data in transit). One does not replace the other.",
+        "Step 5: Evaluate Option D: VPNs operate at the network/transport layer and work equally well over wired (Ethernet) and wireless (Wi-Fi, cellular) connections."
+      ],
+      "commonMistake": "Students often assume a VPN increases internet speed because it hides traffic or bypasses throttling, but the encryption and routing process actually introduces slight latency.",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='220' fill='#f8fafc' rx='8'/><rect x='30' y='80' width='80' height='60' rx='6' fill='#3b82f6'/><text x='70' y='115' fill='#ffffff' font-size='12' text-anchor='middle' font-family='sans-serif'>User Device</text><rect x='310' y='80' width='80' height='60' rx='6' fill='#10b981'/><text x='350' y='115' fill='#ffffff' font-size='12' text-anchor='middle' font-family='sans-serif'>VPN Server</text><path d='M 110 110 Q 210 50 310 110' fill='none' stroke='#64748b' stroke-width='3' stroke-dasharray='5,5'/><path d='M 110 110 Q 210 170 310 110' fill='none' stroke='#ef4444' stroke-width='3'/><text x='210' y='45' fill='#475569' font-size='11' text-anchor='middle' font-family='sans-serif'>Encrypted VPN Tunnel</text><text x='210' y='185' fill='#ef4444' font-size='11' text-anchor='middle' font-family='sans-serif'>Public Internet (Insecure)</text></svg>",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY",
+      "solutionUpdatedAt": "2026-12-28T14:31:10.346183Z"
     },
     {
       "id": "q-1797515356395-f73c1",
@@ -1227,7 +1320,7 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "DNS stands for Domain Name System, which resolves human‑readable domain names to IP addresses.",
+      "explanation": "Step 1: Identify the acronym \"DNS\" from the question context.\nStep 2: Recall the standard full form of DNS taught in Internet terminology, which is \"Domain Name System\".\nStep 3: Verify the recalled term against the known answer provided (domain name system) to ensure correctness.\nStep 4: Conclude that the correct expansion of DNS is \"Domain Name System\".",
       "hint": "It translates domain names to numbers",
       "marks": 1,
       "negativeMarking": false,
@@ -1235,7 +1328,19 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "easy",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "Domain Name System",
+      "keyConcept": "Domain Name System (DNS) – hierarchical naming system that maps human‑readable domain names to IP addresses on the Internet",
+      "detailedSteps": [
+        "Step 1: Identify the acronym \"DNS\" from the question context.",
+        "Step 2: Recall the standard full form of DNS taught in Internet terminology, which is \"Domain Name System\".",
+        "Step 3: Verify the recalled term against the known answer provided (domain name system) to ensure correctness.",
+        "Step 4: Conclude that the correct expansion of DNS is \"Domain Name System\"."
+      ],
+      "commonMistake": "Students often select options like \"Digital Network Service\" or \"Distributed Naming Scheme\" because they sound similar; to avoid this, remember that DNS resolves domain names (e.g., www.example.com) to IP addresses, which is the purpose of a \"Domain Name System\".",
+      "solutionQuality": 2,
+      "solutionEnrichedBy": "openrouter:OPENROUTER_API_KEY",
+      "solutionUpdatedAt": "2026-12-28T14:31:20.842172Z"
     },
     {
       "id": "q-1797515356395-94308",
@@ -1281,7 +1386,7 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "Google Chrome is built on the open‑source Chromium project and uses the Blink engine for rendering web pages.",
+      "explanation": "Step 1: Analyze the question requirements — identify a browser that is developed by an open-source community/project and utilizes the Blink rendering engine.\nStep 2: Evaluate Mozilla Firefox — developed by Mozilla (open-source), but it uses the Gecko rendering engine, not Blink.\nStep 3: Evaluate Internet Explorer — developed by Microsoft (proprietary), using the Trident rendering engine.\nStep 4: Evaluate Google Chrome — based on the open-source Chromium project (developed by the open-source community and Google) and uses the Blink rendering engine (a fork of WebKit).\nStep 5: Evaluate Safari — developed by Apple, using the WebKit rendering engine.\nStep 6: Final verification confirms Google Chrome (via Chromium) matches both criteria of open-source root/community contribution and the Blink rendering engine.",
       "hint": "Think of a popular cross‑platform browser",
       "marks": 1,
       "negativeMarking": false,
@@ -1289,7 +1394,21 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "easy",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "Google Chrome",
+      "keyConcept": "Web Browser Rendering Engine & Open-Source Foundation + Underlying software components responsible for displaying web content.",
+      "detailedSteps": [
+        "Step 1: Analyze the question requirements — identify a browser that is developed by an open-source community/project and utilizes the Blink rendering engine.",
+        "Step 2: Evaluate Mozilla Firefox — developed by Mozilla (open-source), but it uses the Gecko rendering engine, not Blink.",
+        "Step 3: Evaluate Internet Explorer — developed by Microsoft (proprietary), using the Trident rendering engine.",
+        "Step 4: Evaluate Google Chrome — based on the open-source Chromium project (developed by the open-source community and Google) and uses the Blink rendering engine (a fork of WebKit).",
+        "Step 5: Evaluate Safari — developed by Apple, using the WebKit rendering engine.",
+        "Step 6: Final verification confirms Google Chrome (via Chromium) matches both criteria of open-source root/community contribution and the Blink rendering engine."
+      ],
+      "commonMistake": "Confusing Google Chrome with Mozilla Firefox. While Firefox is fully open-source, it uses the Gecko engine, whereas Chrome/Chromium uses the Blink engine.",
+      "solutionQuality": 2,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY2",
+      "solutionUpdatedAt": "2026-12-28T14:31:23.712893Z"
     },
     {
       "id": "q-1797515356395-a4016",
@@ -1335,7 +1454,7 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "Adding \"filetype:pdf\" restricts results to PDF documents, and quoting \"solar energy\" searches the exact phrase.",
+      "explanation": "Step 1: Identify the user's twin requirements: (1) restrict results strictly to PDF files, and (2) search for the exact topic 'solar energy' rather than scattered individual words.\nStep 2: Apply the exact phrase match operator by enclosing 'solar energy' within double quotes: `\"solar energy\"`.\nStep 3: Apply the format restriction operator `filetype:pdf` to instruct the search engine to return only documents with the .pdf extension containing the exact phrase.\nStep 4: Combine the operators into the standard search engine syntax: `\"solar energy\" filetype:pdf`, which correctly matches Option B.",
       "hint": "Use a filetype operator",
       "marks": 1,
       "negativeMarking": false,
@@ -1343,7 +1462,22 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "\"solar energy\" filetype:pdf",
+      "keyConcept": "Search Engine Operators + Advanced search modifiers like 'filetype:' and exact phrase matching using double quotes ('\"') restrict results to specific formats and exact keyword combinations.",
+      "formulasUsed": [
+        "\\text{Query Syntax:} \\text{keyword} + \\text{filetype:extension}"
+      ],
+      "detailedSteps": [
+        "Step 1: Identify the user's twin requirements: (1) restrict results strictly to PDF files, and (2) search for the exact topic 'solar energy' rather than scattered individual words.",
+        "Step 2: Apply the exact phrase match operator by enclosing 'solar energy' within double quotes: `\"solar energy\"`.",
+        "Step 3: Apply the format restriction operator `filetype:pdf` to instruct the search engine to return only documents with the .pdf extension containing the exact phrase.",
+        "Step 4: Combine the operators into the standard search engine syntax: `\"solar energy\" filetype:pdf`, which correctly matches Option B."
+      ],
+      "commonMistake": "Students often use incorrect modifiers like 'type:pdf' or omit the quotation marks, which results in search engines returning web pages about solar energy in general rather than specific downloadable PDF documents.",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY_1",
+      "solutionUpdatedAt": "2026-12-28T14:31:27.877412Z"
     },
     {
       "id": "q-1797515356395-2efb0",
@@ -1389,7 +1523,7 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "SMTP (Simple Mail Transfer Protocol) uses port 25 for server‑to‑server mail transmission.",
+      "explanation": "Step 1: Identify the function of each protocol given in the options. POP3 (Post Office Protocol version 3) and IMAP (Internet Message Access Protocol) are used by email clients to retrieve and receive emails from a mail server.\nStep 2: Identify HTTP (Hypertext Transfer Protocol) as the foundational protocol used for transferring web pages on the World Wide Web.\nStep 3: Identify SMTP (Simple Mail Transfer Protocol) as the primary protocol responsible for sending emails from an email client to a server, or between servers across networks.\nStep 4: Recall or look up the standardized port numbers assigned by the Internet Assigned Numbers Authority (IANA): SMTP uses Port 25 by default for mail relay and transmission.\nStep 5: Match the question requirement with the correct option, confirming that SMTP corresponds to Port 25.",
       "hint": "It is used for sending mail between servers",
       "marks": 1,
       "negativeMarking": false,
@@ -1397,7 +1531,26 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "easy",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "SMTP",
+      "keyConcept": "Simple Mail Transfer Protocol (SMTP) + The standard communication protocol used for transmitting and routing electronic mail (email) between servers over the Internet, operating by default on port 25.",
+      "formulasUsed": [
+        "\\text{SMTP Default Port} = 25",
+        "\\text{POP3 Default Port} = 110",
+        "\\text{IMAP Default Port} = 143",
+        "\\text{HTTP Default Port} = 80"
+      ],
+      "detailedSteps": [
+        "Step 1: Identify the function of each protocol given in the options. POP3 (Post Office Protocol version 3) and IMAP (Internet Message Access Protocol) are used by email clients to retrieve and receive emails from a mail server.",
+        "Step 2: Identify HTTP (Hypertext Transfer Protocol) as the foundational protocol used for transferring web pages on the World Wide Web.",
+        "Step 3: Identify SMTP (Simple Mail Transfer Protocol) as the primary protocol responsible for sending emails from an email client to a server, or between servers across networks.",
+        "Step 4: Recall or look up the standardized port numbers assigned by the Internet Assigned Numbers Authority (IANA): SMTP uses Port 25 by default for mail relay and transmission.",
+        "Step 5: Match the question requirement with the correct option, confirming that SMTP corresponds to Port 25."
+      ],
+      "commonMistake": "Students often confuse email sending protocols with email receiving protocols. They mix up SMTP (sending, Port 25) with POP3 and IMAP (retrieving, Ports 110 and 143 respectively). Always remember: SMTP sends out messages.",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY",
+      "solutionUpdatedAt": "2026-12-28T14:31:30.905109Z"
     },
     {
       "id": "q-1797515356395-7e4be",
@@ -1443,7 +1596,7 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "A proxy server acts as an intermediary, forwarding client requests to the internet and returning responses, often providing caching and filtering.",
+      "explanation": "Step 1: Examine each option. Option A claims permanent encryption of all outgoing traffic – proxies do not inherently encrypt traffic; they may forward it unchanged or apply other policies, but encryption is not their defining feature.\nStep 2: Option B states the server stores copies of frequently accessed web pages to speed up retrieval – this describes caching, a core function of a proxy server where it keeps local copies of popular resources to serve subsequent requests faster.\nStep 3: Option C says it assigns IP addresses to LAN devices – IP address assignment is performed by DHCP servers, not proxy servers.\nStep 4: Option D claims it replaces the DNS server for domain resolution – DNS resolution is handled by DNS servers; a proxy may forward DNS queries but does not replace the DNS service.\nStep 5: Based on the functions described, only Option B accurately reflects what a proxy server does.\nStep 6: Final verification confirms that the correct statement is the one about caching web pages for faster retrieval.",
       "hint": "Think of its role between client and internet",
       "marks": 1,
       "negativeMarking": false,
@@ -1451,7 +1604,22 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "It stores a copy of frequently accessed web pages to speed up retrieval.",
+      "keyConcept": "Proxy server – an intermediary that forwards client requests and caches content to improve performance.",
+      "detailedSteps": [
+        "Step 1: Examine each option. Option A claims permanent encryption of all outgoing traffic – proxies do not inherently encrypt traffic; they may forward it unchanged or apply other policies, but encryption is not their defining feature.",
+        "Step 2: Option B states the server stores copies of frequently accessed web pages to speed up retrieval – this describes caching, a core function of a proxy server where it keeps local copies of popular resources to serve subsequent requests faster.",
+        "Step 3: Option C says it assigns IP addresses to LAN devices – IP address assignment is performed by DHCP servers, not proxy servers.",
+        "Step 4: Option D claims it replaces the DNS server for domain resolution – DNS resolution is handled by DNS servers; a proxy may forward DNS queries but does not replace the DNS service.",
+        "Step 5: Based on the functions described, only Option B accurately reflects what a proxy server does.",
+        "Step 6: Final verification confirms that the correct statement is the one about caching web pages for faster retrieval."
+      ],
+      "commonMistake": "Students often confuse a proxy with a VPN (thinking it encrypts traffic), a DHCP server (assigning IPs), or a DNS server (handling name resolution). To avoid this, recall that a proxy's main roles are request forwarding and caching, not encryption, IP assignment, or DNS resolution.",
+      "diagramSvg": "<svg viewBox=\"0 0 420 220\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"80\" width=\"80\" height=\"40\" fill=\"#2980b9\"><text x=\"60\" y=\"105\" font-size=\"12\" fill=\"#fff\">Client</text></rect><rect x=\"120\" y=\"80\" width=\"80\" height=\"40\" fill=\"#27ae60\"><text x=\"160\" y=\"105\" font-size=\"12\" fill=\"#000\">Proxy</text></rect><line x1=\"160\" y1=\"100\" x2=\"200\" y2=\"100\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"200\" y=\"80\" width=\"80\" height=\"40\" fill=\"#50e3c2\"><text x=\"240\" y=\"105\" font-size=\"12\" fill=\"#000\">Server</text></rect><line x1=\"200\" y1=\"100\" x2=\"280\" y2=\"100\" stroke=\"#000\" stroke-width=\"2\"/><path d=\"M160 100 L120 100\" stroke=\"#27ae60\" stroke-width=\"2\" fill=\"none\"/><path d=\"M200 100 L280 100\" stroke=\"#50e3c2\" stroke-width=\"2\" fill=\"none\"/></svg>",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "openrouter:OPENROUTER_API_KEY",
+      "solutionUpdatedAt": "2026-12-28T14:32:06.886873Z"
     },
     {
       "id": "q-1797515356395-d662a",
@@ -1497,7 +1665,7 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Both the assertion and reason are true, and the reason correctly explains why HTTPS provides encryption.",
+      "explanation": "Step 1: Analyze the Assertion. The assertion states that a URL beginning with 'https' ensures that the data transferred is encrypted. This statement is scientifically and technically true, as 'https' stands for Hypertext Transfer Protocol Secure, which encrypts data between the web browser and the web server to prevent eavesdropping and tampering.\nStep 2: Analyze the Reason. The reason states that 'HTTPS uses TLS/SSL protocol over TCP port 443.' This statement is also factually correct. HTTPS establishes a secure, encrypted tunnel using Transport Layer Security (TLS) or its predecessor Secure Sockets Layer (SSL) operating standardly on Transmission Control Protocol (TCP) port 443.\nStep 3: Establish the relationship between Assertion and Reason. The reason provides the exact technical mechanism (TLS/SSL over TCP port 443) that fulfills the condition mentioned in the assertion (ensuring that data transferred is encrypted). Therefore, the Reason is the correct explanation for the Assertion.",
       "hint": "Evaluate both statements",
       "marks": 1,
       "negativeMarking": false,
@@ -1505,7 +1673,23 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "Option A: Both Assertion and Reason are true and Reason is the correct explanation",
+      "keyConcept": "HTTPS & SSL/TLS Protocol + Definition: Hypertext Transfer Protocol Secure (HTTPS) is an extension of HTTP used for secure communication over a computer network, utilizing encryption via SSL/TLS.",
+      "formulasUsed": [
+        "\\text{HTTPS} = \\text{HTTP} + \\text{SSL/TLS Encryption}",
+        "\\text{Port} = 443"
+      ],
+      "detailedSteps": [
+        "Step 1: Analyze the Assertion. The assertion states that a URL beginning with 'https' ensures that the data transferred is encrypted. This statement is scientifically and technically true, as 'https' stands for Hypertext Transfer Protocol Secure, which encrypts data between the web browser and the web server to prevent eavesdropping and tampering.",
+        "Step 2: Analyze the Reason. The reason states that 'HTTPS uses TLS/SSL protocol over TCP port 443.' This statement is also factually correct. HTTPS establishes a secure, encrypted tunnel using Transport Layer Security (TLS) or its predecessor Secure Sockets Layer (SSL) operating standardly on Transmission Control Protocol (TCP) port 443.",
+        "Step 3: Establish the relationship between Assertion and Reason. The reason provides the exact technical mechanism (TLS/SSL over TCP port 443) that fulfills the condition mentioned in the assertion (ensuring that data transferred is encrypted). Therefore, the Reason is the correct explanation for the Assertion."
+      ],
+      "commonMistake": "Students often confuse HTTP (Port 80, unencrypted plaintext transmission) with HTTPS (Port 443, encrypted transmission) and assume that just having 'http' is secure, or fail to connect the underlying cryptographic protocol (TLS/SSL) to the data security feature.",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='220' fill='#f8fafc' rx='8'/><rect x='40' y='60' width='100' height='80' fill='#e2e8f0' rx='6'/><text x='90' y='105' font-family='sans-serif' font-size='14' text-anchor='middle' fill='#1e293b'>Client (Browser)</text><rect x='280' y='60' width='100' height='80' fill='#e2e8f0' rx='6'/><text x='330' y='105' font-family='sans-serif' font-size='14' text-anchor='middle' fill='#1e293b'>Server</text><path d='M 140 100 L 280 100' stroke='#2563eb' stroke-width='3' stroke-dasharray='5,5'/><rect x='170' y='75' width='80' height='30' fill='#dbeafe' rx='4'/><text x='210' y='95' font-family='sans-serif' font-size='12' text-anchor='middle' fill='#1e40af'>HTTPS / 443</text><text x='210' y='160' font-family='sans-serif' font-size='12' text-anchor='middle' fill='#475569'>Encrypted TLS/SSL Tunnel</text></svg>",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY2",
+      "solutionUpdatedAt": "2026-12-28T14:32:12.769889Z"
     },
     {
       "id": "q-1797515356395-e5636",
@@ -1551,7 +1735,7 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "In a P2P network, each computer can act both as client and server, sharing resources directly without a central server.",
+      "explanation": "Step 1: Understand the definition and topology of a peer-to-peer (P2P) network compared to a client-server network.\nStep 2: Analyze Option A: 'All data passes through a central mainframe' describes a centralized or star topology with a dedicated server/mainframe, which is typical of client-server architectures, not P2P.\nStep 3: Analyze Option B: 'Each node can both request and provide services' accurately describes the decentralized nature of a P2P network where peers act simultaneously as clients and servers (often called servents).\nStep 4: Analyze Option C: 'Only one computer controls the network traffic' refers to a centralized network controller or domain controller, contradicting the distributed nature of P2P.\nStep 5: Analyze Option D: 'It requires a dedicated router for every connection' is factually incorrect; P2P networks utilize existing internet infrastructure and do not mandate dedicated routers per connection.\nStep 6: Final verification confirms that Option B is the definitive characteristic defining P2P computing.",
       "hint": "Consider how resources are shared",
       "marks": 1,
       "negativeMarking": false,
@@ -1559,7 +1743,22 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "Each node can both request and provide services",
+      "keyConcept": "Peer-to-Peer (P2P) Network + A decentralized network architecture where every participating node (peer) has equal capabilities and responsibilities, acting as both a client (requesting services) and a server (providing services).",
+      "detailedSteps": [
+        "Step 1: Understand the definition and topology of a peer-to-peer (P2P) network compared to a client-server network.",
+        "Step 2: Analyze Option A: 'All data passes through a central mainframe' describes a centralized or star topology with a dedicated server/mainframe, which is typical of client-server architectures, not P2P.",
+        "Step 3: Analyze Option B: 'Each node can both request and provide services' accurately describes the decentralized nature of a P2P network where peers act simultaneously as clients and servers (often called servents).",
+        "Step 4: Analyze Option C: 'Only one computer controls the network traffic' refers to a centralized network controller or domain controller, contradicting the distributed nature of P2P.",
+        "Step 5: Analyze Option D: 'It requires a dedicated router for every connection' is factually incorrect; P2P networks utilize existing internet infrastructure and do not mandate dedicated routers per connection.",
+        "Step 6: Final verification confirms that Option B is the definitive characteristic defining P2P computing."
+      ],
+      "commonMistake": "Students often confuse P2P networks with Client-Server networks, incorrectly assuming that all networks require a central server to manage user authentication and data storage.",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='220' fill='#f8fafc' rx='12'/><g stroke='#334155' stroke-width='2' fill='none'><line x1='110' y1='60' x2='210' y2='110'/><line x1='310' y1='60' x2='210' y2='110'/><line x1='110' y1='160' x2='210' y2='110'/><line x1='310' y1='160' x2='210' y2='110'/><line x1='110' y1='60' x2='310' y2='60'/><line x1='110' y1='160' x2='310' y2='160'/></g><g fill='#3b82f6'><circle cx='110' cy='60' r='20'/><circle cx='310' cy='60' r='20'/><circle cx='210' cy='110' r='20'/><circle cx='110' cy='160' r='20'/><circle cx='310' cy='160' r='20'/></g><g fill='#ffffff' font-family='sans-serif' font-size='12' font-weight='bold' text-anchor='middle'><text x='110' y='64'>Peer</text><text x='310' y='64'>Peer</text><text x='210' y='114'>Peer</text><text x='110' y='164'>Peer</text><text x='310' y='164'>Peer</text></g><text x='210' y='30' font-family='sans-serif' font-size='14' font-weight='bold' fill='#1e293b' text-anchor='middle'>Peer-to-Peer (P2P) Network Topology</text></svg>",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY_1",
+      "solutionUpdatedAt": "2026-12-28T14:32:21.648150Z"
     },
     {
       "id": "q-1797515356395-21026",
@@ -1605,7 +1804,7 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "Spyware is designed to secretly gather information such as keystrokes, often delivered via malicious attachments.",
+      "explanation": "Step 1: Analyze the given scenario. A user opens an email attachment which installs unwanted software.\nStep 2: Identify the primary function of the installed software from the description: it records keystrokes (keylogging) to gather information secretly.\nStep 3: Differentiate between malware types: A Virus attaches to files and replicates; A Worm self-replicates across networks without user action; A Trojan horse disguises itself as legitimate software; Spyware specifically focuses on spying, gathering data such as passwords, banking details, and keystrokes.\nStep 4: Conclude that software specifically designed to record keystrokes and track user activity falls under the category of Spyware.",
       "hint": "It monitors user activity",
       "marks": 1,
       "negativeMarking": false,
@@ -1613,7 +1812,19 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "easy",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "Spyware",
+      "keyConcept": "Spyware + Malware category that stealthily monitors user activity, records keystrokes (keylogging), and transmits sensitive information without user consent.",
+      "detailedSteps": [
+        "Step 1: Analyze the given scenario. A user opens an email attachment which installs unwanted software.",
+        "Step 2: Identify the primary function of the installed software from the description: it records keystrokes (keylogging) to gather information secretly.",
+        "Step 3: Differentiate between malware types: A Virus attaches to files and replicates; A Worm self-replicates across networks without user action; A Trojan horse disguises itself as legitimate software; Spyware specifically focuses on spying, gathering data such as passwords, banking details, and keystrokes.",
+        "Step 4: Conclude that software specifically designed to record keystrokes and track user activity falls under the category of Spyware."
+      ],
+      "commonMistake": "Confusing Spyware with a Trojan horse. While a Trojan horse is often the delivery mechanism used to install the malware covertly, the specific behavior of recording keystrokes and monitoring user activity defines Spyware.",
+      "solutionQuality": 2,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY",
+      "solutionUpdatedAt": "2026-12-28T14:32:24.526454Z"
     },
     {
       "id": "q-1797515356395-db38b",
@@ -1659,7 +1870,7 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "The Session layer (Layer 5) manages sessions, handling dialog control and synchronization.",
+      "explanation": "Step 1: Recall the seven layers of the OSI model and their primary responsibilities, noting that Layer 5 is the Session layer.\nStep 2: Understand that the Session layer is responsible for setting up, managing, and ending communication sessions between two devices, including synchronization and control functions.\nStep 3: Compare this function with other layers: Transport (Layer 4) provides end‑to‑end data transfer, Network (Layer 3) handles routing, and Physical (Layer 1) deals with raw bit transmission; none of these manage session lifecycle.\nStep 4: Conclude that the layer described in the question matches the Session layer, corresponding to option C.",
       "hint": "It comes after the transport layer",
       "marks": 1,
       "negativeMarking": false,
@@ -1667,7 +1878,20 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "Session layer",
+      "keyConcept": "Session layer – the OSI layer that establishes, maintains, and terminates sessions between two computers.",
+      "detailedSteps": [
+        "Step 1: Recall the seven layers of the OSI model and their primary responsibilities, noting that Layer 5 is the Session layer.",
+        "Step 2: Understand that the Session layer is responsible for setting up, managing, and ending communication sessions between two devices, including synchronization and control functions.",
+        "Step 3: Compare this function with other layers: Transport (Layer 4) provides end‑to‑end data transfer, Network (Layer 3) handles routing, and Physical (Layer 1) deals with raw bit transmission; none of these manage session lifecycle.",
+        "Step 4: Conclude that the layer described in the question matches the Session layer, corresponding to option C."
+      ],
+      "commonMistake": "Students often choose the Transport layer because it deals with connections, but Transport only provides end‑to‑end data transfer; the Session layer (Layer 5) is specifically for session establishment, maintenance, and termination. Remember the distinction to avoid this trap.",
+      "diagramSvg": "<svg viewBox=\"0 0 420 220\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"30\" y=\"20\" width=\"360\" height=\"25\" fill=\"#e0e0e0\"/><text x=\"210\" y=\"42\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\">Physical</text><rect x=\"30\" y=\"45\" width=\"360\" height=\"25\" fill=\"#e0e0e0\"/><text x=\"210\" y=\"62\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\">Data Link</text><rect x=\"30\" y=\"70\" width=\"360\" height=\"25\" fill=\"#e0e0e0\"/><text x=\"210\" y=\"87\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\">Network</text><rect x=\"30\" y=\"95\" width=\"360\" height=\"25\" fill=\"#e0e0e0\"/><text x=\"210\" y=\"112\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\">Transport</text><rect x=\"30\" y=\"120\" width=\"360\" height=\"25\" fill=\"#4A90E2\"/><text x=\"210\" y=\"137\" font-size=\"14\" text-anchor=\"middle\" fill=\"#fff\">Session</text><rect x=\"30\" y=\"145\" width=\"360\" height=\"25\" fill=\"#e0e0e0\"/><text x=\"210\" y=\"162\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\">Presentation</text><rect x=\"30\" y=\"170\" width=\"360\" height=\"25\" fill=\"#e0e0e0\"/><text x=\"210\" y=\"187\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\">Application</text></svg>",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "openrouter:OPENROUTER_API_KEY",
+      "solutionUpdatedAt": "2026-12-28T14:33:18.614846Z"
     },
     {
       "id": "q-1797515356395-44ffb",
@@ -1713,7 +1937,7 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "Category 6 (Cat‑6) twisted‑pair cable can reliably support 1 Gbps over typical home distances.",
+      "explanation": "Step 1: Identify the requirements of the network connection: connecting a desktop computer to a home router, requiring data transmission speeds up to 1 Gbps over a typical residential distance (usually under 100 meters).\nStep 2: Evaluate the given options based on their performance capabilities. Coaxial cable (Option A) is primarily used for cable television and older broadband setups, not standard desktop-to-router Ethernet connections. Fiber-optic cable (Option D) easily supports 1 Gbps and beyond, but it is excessively expensive, delicate, and unnecessary for standard home local area networks (LANs).\nStep 3: Compare Cat-5e and Cat-6. While Cat-5e (Option B) technically supports 1 Gbps up to 100 meters at 100 MHz bandwidth, Cat-6 (Option C) supports 1 Gbps up to 100 meters (and up to 10 Gbps for shorter lengths up to 55 meters) with a higher bandwidth of 250 MHz, stricter specifications for crosstalk and system noise, and a physical internal spine separator that isolates twisted pairs.\nStep 4: Final verification: Cat-6 is the industry-standard, most suitable, and cost-effective cable for modern home networks demanding 1 Gbps performance and future-proofing.",
       "hint": "Look for the category number",
       "marks": 1,
       "negativeMarking": false,
@@ -1721,7 +1945,24 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "easy",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "Cat-6 cable",
+      "keyConcept": "Twisted-Pair Ethernet Cable Standards + Category 6 (Cat-6) cables support Gigabit Ethernet (up to 1 Gbps or even 10 Gbps over shorter distances) with higher bandwidth and better crosstalk reduction than Cat-5e.",
+      "formulasUsed": [
+        "\\text{Bandwidth}_{\\text{Cat-6}} = 250 \\text{ MHz}",
+        "\\text{Speed}_{\\text{Gigabit Ethernet}} = 1000 \\text{ Mbps} = 1 \\text{ Gbps}"
+      ],
+      "detailedSteps": [
+        "Step 1: Identify the requirements of the network connection: connecting a desktop computer to a home router, requiring data transmission speeds up to 1 Gbps over a typical residential distance (usually under 100 meters).",
+        "Step 2: Evaluate the given options based on their performance capabilities. Coaxial cable (Option A) is primarily used for cable television and older broadband setups, not standard desktop-to-router Ethernet connections. Fiber-optic cable (Option D) easily supports 1 Gbps and beyond, but it is excessively expensive, delicate, and unnecessary for standard home local area networks (LANs).",
+        "Step 3: Compare Cat-5e and Cat-6. While Cat-5e (Option B) technically supports 1 Gbps up to 100 meters at 100 MHz bandwidth, Cat-6 (Option C) supports 1 Gbps up to 100 meters (and up to 10 Gbps for shorter lengths up to 55 meters) with a higher bandwidth of 250 MHz, stricter specifications for crosstalk and system noise, and a physical internal spine separator that isolates twisted pairs.",
+        "Step 4: Final verification: Cat-6 is the industry-standard, most suitable, and cost-effective cable for modern home networks demanding 1 Gbps performance and future-proofing."
+      ],
+      "commonMistake": "Students often assume Cat-5e is sufficient since it theoretically supports 1 Gbps, but Cat-6 is the standard recommended answer for modern high-performance home networks due to its superior frequency bandwidth (250 MHz vs 100 MHz) and enhanced protection against signal crosstalk.",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='220' fill='#f8fafc'/><rect x='40' y='60' width='100' height='70' rx='8' fill='#e2e8f0' stroke='#334155' stroke-width='2'/><text x='90' y='95' font-family='sans-serif' font-size='12' text-anchor='middle' fill='#1e293b'>Desktop PC</text><rect x='280' y='60' width='100' height='70' rx='8' fill='#cbd5e1' stroke='#334155' stroke-width='2'/><text x='330' y='95' font-family='sans-serif' font-size='12' text-anchor='middle' fill='#1e293b'>Wi-Fi Router</text><path d='M 140 95 L 280 95' stroke='#2563eb' stroke-width='4' stroke-dasharray='6,4'/><rect x='170' y='70' width='80' height='30' rx='4' fill='#dbeafe' stroke='#2563eb' stroke-width='1.5'/><text x='210' y='90' font-family='sans-serif' font-size='11' text-anchor='middle' fill='#1d4ed8'>Cat-6 (1 Gbps)</text><text x='210' y='170' font-family='sans-serif' font-size='12' text-anchor='middle' fill='#475569'>RJ-45 Ethernet Cable Connection</text></svg>",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY2",
+      "solutionUpdatedAt": "2026-12-28T14:33:23.181766Z"
     },
     {
       "id": "q-1797515356395-a3c21",
@@ -1767,7 +2008,7 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "A load balancer distributes incoming traffic among several servers, improving response time and reliability.",
+      "explanation": "Step 1: Identify the bottleneck described in the problem — a single web server is overwhelmed due to receiving too many simultaneous requests, leading to slow loading times.\nStep 2: Analyze the role of each given networking option: A switch connects devices within a local area network (LAN) using MAC addresses; a router forwards data packets between different networks (like LAN to WAN/Internet); a modem modulates and demodulates signals for ISP communication.\nStep 3: Evaluate the 'Load balancer' option: A load balancer acts as the reverse proxy and sits in front of server clusters, routing client requests across multiple servers using algorithms like Round Robin, Least Connections, or IP Hash to prevent overloading any single server.\nStep 4: Final verification — Load balancer directly addresses the problem of distributing load across multiple servers, making Option C the correct answer.",
       "hint": "It works at the application layer",
       "marks": 1,
       "negativeMarking": false,
@@ -1775,7 +2016,20 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "Load balancer",
+      "keyConcept": "Load Balancing: A networking device or software mechanism that efficiently distributes incoming network traffic across multiple backend servers to ensure high availability and reliability.",
+      "detailedSteps": [
+        "Step 1: Identify the bottleneck described in the problem — a single web server is overwhelmed due to receiving too many simultaneous requests, leading to slow loading times.",
+        "Step 2: Analyze the role of each given networking option: A switch connects devices within a local area network (LAN) using MAC addresses; a router forwards data packets between different networks (like LAN to WAN/Internet); a modem modulates and demodulates signals for ISP communication.",
+        "Step 3: Evaluate the 'Load balancer' option: A load balancer acts as the reverse proxy and sits in front of server clusters, routing client requests across multiple servers using algorithms like Round Robin, Least Connections, or IP Hash to prevent overloading any single server.",
+        "Step 4: Final verification — Load balancer directly addresses the problem of distributing load across multiple servers, making Option C the correct answer."
+      ],
+      "commonMistake": "Confusing a router with a load balancer. While a router directs packets across different networks based on IP addresses, a load balancer specifically manages application-layer traffic distribution among a group of servers to optimize resource utilization and throughput.",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='220' fill='#f8fafc'/><rect x='30' y='85' width='50' height='50' rx='8' fill='#e2e8f0' stroke='#475569' stroke-width='2'/><text x='55' y='115' font-family='sans-serif' font-size='12' text-anchor='middle' fill='#1e293b'>Client</text><line x1='80' y1='110' x2='150' y2='110' stroke='#0284c7' stroke-width='2' stroke-dasharray='4'/><rect x='150' y='75' width='70' height='70' rx='8' fill='#bae6fd' stroke='#0284c7' stroke-width='2'/><text x='185' y='105' font-family='sans-serif' font-size='11' text-anchor='middle' fill='#0369a1'>Load</text><text x='185' y='120' font-family='sans-serif' font-size='11' text-anchor='middle' fill='#0369a1'>Balancer</text><line x1='220' y1='90' x2='290' y2='50' stroke='#0284c7' stroke-width='2'/><line x1='220' y1='110' x2='290' y2='110' stroke='#0284c7' stroke-width='2'/><line x1='220' y1='130' x2='290' y2='170' stroke='#0284c7' stroke-width='2'/><rect x='290' y='25' width='70' height='45' rx='6' fill='#e2e8f0' stroke='#475569' stroke-width='2'/><text x='325' y='52' font-family='sans-serif' font-size='11' text-anchor='middle' fill='#1e293b'>Server 1</text><rect x='290' y='87' width='70' height='45' rx='6' fill='#e2e8f0' stroke='#475569' stroke-width='2'/><text x='325' y='114' font-family='sans-serif' font-size='11' text-anchor='middle' fill='#1e293b'>Server 2</text><rect x='290' y='150' width='70' height='45' rx='6' fill='#e2e8f0' stroke='#475569' stroke-width='2'/><text x='325' y='177' font-family='sans-serif' font-size='11' text-anchor='middle' fill='#1e293b'>Server 3</text></svg>",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY_1",
+      "solutionUpdatedAt": "2026-12-28T14:33:28.807277Z"
     },
     {
       "id": "q-1797515356395-77ba6",
@@ -1821,7 +2075,7 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "Stateful inspection monitors active connections and makes decisions based on the context of traffic, not just individual packets.",
+      "explanation": "Step 1: Understand the limitations of basic stateless packet filtering, which evaluates each packet independently based purely on static rules (source/destination IP, port numbers) without context.\nStep 2: Define stateful inspection, which maintains a state table (or connection state table) containing information about active TCP/UDP connections, such as IP addresses, ports, and connection sequence numbers.\nStep 3: Analyze incoming/outgoing packets against this connection table. If an incoming packet belongs to an established, legitimate outbound connection initiated from within the trusted network, the stateful firewall permits it automatically.\nStep 4: Conclude that tracking connection states allows the firewall to intelligently differentiate between unprompted malicious traffic and valid responses to authorized internal requests.",
       "hint": "It tracks connections",
       "marks": 1,
       "negativeMarking": false,
@@ -1829,7 +2083,20 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "Keeps track of connection states to allow legitimate traffic",
+      "keyConcept": "Stateful Packet Inspection (SPI) + A firewall technology that monitors the active connection state and uses this information to determine which network packets to allow through.",
+      "detailedSteps": [
+        "Step 1: Understand the limitations of basic stateless packet filtering, which evaluates each packet independently based purely on static rules (source/destination IP, port numbers) without context.",
+        "Step 2: Define stateful inspection, which maintains a state table (or connection state table) containing information about active TCP/UDP connections, such as IP addresses, ports, and connection sequence numbers.",
+        "Step 3: Analyze incoming/outgoing packets against this connection table. If an incoming packet belongs to an established, legitimate outbound connection initiated from within the trusted network, the stateful firewall permits it automatically.",
+        "Step 4: Conclude that tracking connection states allows the firewall to intelligently differentiate between unprompted malicious traffic and valid responses to authorized internal requests."
+      ],
+      "commonMistake": "Confusing stateful inspection with basic packet filtering (stateless) or assuming that firewalls automatically encrypt data (which is the function of protocols like TLS/IPsec, not firewalls).",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='220' fill='#f8fafc'/><rect x='30' y='60' width='80' height='100' rx='8' fill='#e2e8f0' stroke='#475569' stroke-width='2'/><text x='70' y='115' font-family='sans-serif' font-size='12' font-weight='bold' text-anchor='middle' fill='#334155'>Internal</text><text x='70' y='130' font-family='sans-serif' font-size='12' font-weight='bold' text-anchor='middle' fill='#334155'>Network</text><rect x='170' y='40' width='80' height='140' rx='8' fill='#0f172a' stroke='#38bdf8' stroke-width='2'/><text x='210' y='95' font-family='sans-serif' font-size='12' font-weight='bold' text-anchor='middle' fill='#ffffff'>Stateful</text><text x='210' y='115' font-family='sans-serif' font-size='12' font-weight='bold' text-anchor='middle' fill='#ffffff'>Firewall</text><text x='210' y='145' font-family='sans-serif' font-size='10' text-anchor='middle' fill='#38bdf8'>[State Table]</text><rect x='310' y='60' width='80' height='100' rx='8' fill='#e2e8f0' stroke='#475569' stroke-width='2'/><text x='350' y='115' font-family='sans-serif' font-size='12' font-weight='bold' text-anchor='middle' fill='#334155'>Internet</text><path d='M 110 90 L 170 90' stroke='#10b981' stroke-width='2' marker-end='url(#arrow)'/><path d='M 170 130 L 110 130' stroke='#10b981' stroke-width='2' marker-end='url(#arrow)'/><defs><marker id='arrow' viewBox='0 0 10 10' refX='5' refY='5' markerWidth='6' markerHeight='6' orient='auto-start-reverse'><path d='M 0 0 L 10 5 L 0 10 z' fill='#10b981'/></marker></defs></svg>",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY",
+      "solutionUpdatedAt": "2026-12-28T14:33:37.162916Z"
     },
     {
       "id": "q-1797515356395-d4242",
@@ -1875,7 +2142,7 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "IMAP stores messages on the server and synchronizes them across devices, allowing consistent access.",
+      "explanation": "Step 1: Understand the objective of email access protocols, specifically POP3 (Post Office Protocol version 3) and IMAP (Internet Message Access Protocol).\nStep 2: Analyze POP3 behavior: POP3 typically downloads emails from the remote server to a single local device and, by default, deletes them from the server afterward. This makes it difficult to read the same email from multiple devices.\nStep 3: Analyze IMAP behavior: IMAP stores emails on the mail server and synchronizes message states (such as read, unread, deleted, and moved folders) across multiple client devices (e.g., smartphone, laptop, tablet).\nStep 4: Evaluate the given options against IMAP properties: Option A is incorrect (compression is not an IMAP feature); Option B describes POP3 behavior; Option C accurately describes the core advantage of IMAP; Option D is incorrect (Port 25 is used for SMTP, whereas IMAP typically uses port 143 or 993 for secure connections).",
       "hint": "Think about accessing mail from multiple devices",
       "marks": 1,
       "negativeMarking": false,
@@ -1883,7 +2150,19 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "It enables viewing the same mailbox from several devices",
+      "keyConcept": "IMAP (Internet Message Access Protocol) + Keeps mail on the mail server and synchronizes read/unread states across multiple client devices.",
+      "detailedSteps": [
+        "Step 1: Understand the objective of email access protocols, specifically POP3 (Post Office Protocol version 3) and IMAP (Internet Message Access Protocol).",
+        "Step 2: Analyze POP3 behavior: POP3 typically downloads emails from the remote server to a single local device and, by default, deletes them from the server afterward. This makes it difficult to read the same email from multiple devices.",
+        "Step 3: Analyze IMAP behavior: IMAP stores emails on the mail server and synchronizes message states (such as read, unread, deleted, and moved folders) across multiple client devices (e.g., smartphone, laptop, tablet).",
+        "Step 4: Evaluate the given options against IMAP properties: Option A is incorrect (compression is not an IMAP feature); Option B describes POP3 behavior; Option C accurately describes the core advantage of IMAP; Option D is incorrect (Port 25 is used for SMTP, whereas IMAP typically uses port 143 or 993 for secure connections)."
+      ],
+      "commonMistake": "Confusing POP3 and IMAP functionality. Students often assume all email protocols store mail permanently on the cloud, whereas POP3 downloads and removes emails from the server.",
+      "solutionQuality": 2,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY2",
+      "solutionUpdatedAt": "2026-12-28T14:34:57.521092Z"
     },
     {
       "id": "q-1797515356395-9605a",
@@ -1929,7 +2208,7 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "The Domain Name System (DNS) resolves the domain name to its corresponding IP address.",
+      "explanation": "Step 1: Given / Setup ... The user types a human-readable URL or domain name (e.g., www.example.com) into the browser's address bar.\nStep 2: Apply concept ... Computers and networking equipment communicate across the internet using numeric Internet Protocol (IP) addresses (such as 192.0.2.1 or 2606:2800:220:1:248:1893:25c8:1946). To bridge this gap, a translation mechanism is required.\nStep 3: Detailed derivation / calculation ... The browser first checks its local cache, operating system cache, and router cache. If the IP address is not found locally, a query is sent to a Recursive DNS Resolver (often provided by the Internet Service Provider). The resolver then queries Root nameservers, Top-Level Domain (TLD) nameservers (.com), and Authoritative nameservers (example.com) to retrieve the correct corresponding IP address. Once obtained, the DNS server returns this IP address back to the user's browser, allowing it to establish a connection with the destination web server.\nStep 4: Final verification ... The component responsible exclusively for translating domain names to IP addresses is the Domain Name System (DNS) server.",
       "hint": "It works like a phone directory for the internet",
       "marks": 1,
       "negativeMarking": false,
@@ -1937,7 +2216,20 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "easy",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "DNS server",
+      "keyConcept": "Domain Name System (DNS) + The hierarchical decentralized naming system for computers, services, or other resources connected to the Internet or a private network, responsible for mapping human-readable hostnames to numeric IP addresses.",
+      "detailedSteps": [
+        "Step 1: Given / Setup ... The user types a human-readable URL or domain name (e.g., www.example.com) into the browser's address bar.",
+        "Step 2: Apply concept ... Computers and networking equipment communicate across the internet using numeric Internet Protocol (IP) addresses (such as 192.0.2.1 or 2606:2800:220:1:248:1893:25c8:1946). To bridge this gap, a translation mechanism is required.",
+        "Step 3: Detailed derivation / calculation ... The browser first checks its local cache, operating system cache, and router cache. If the IP address is not found locally, a query is sent to a Recursive DNS Resolver (often provided by the Internet Service Provider). The resolver then queries Root nameservers, Top-Level Domain (TLD) nameservers (.com), and Authoritative nameservers (example.com) to retrieve the correct corresponding IP address. Once obtained, the DNS server returns this IP address back to the user's browser, allowing it to establish a connection with the destination web server.",
+        "Step 4: Final verification ... The component responsible exclusively for translating domain names to IP addresses is the Domain Name System (DNS) server."
+      ],
+      "commonMistake": "Confusing a Web server (which hosts and delivers web pages over HTTP/HTTPS) with a DNS server (which performs the name-to-IP address resolution lookup).",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='220' fill='#f8fafc'/><rect x='30' y='90' width='80' height='40' rx='6' fill='#e2e8f0' stroke='#334155' stroke-width='2'/><text x='70' y='115' font-size='12' text-anchor='middle' fill='#1e293b' font-family='sans-serif'>Browser</text><rect x='310' y='90' width='80' height='40' rx='6' fill='#cbd5e1' stroke='#334155' stroke-width='2'/><text x='350' y='115' font-size='12' text-anchor='middle' fill='#1e293b' font-family='sans-serif'>Web Server</text><circle cx='210' cy='110' r='35' fill='#bae6fd' stroke='#0284c7' stroke-width='2'/><text x='210' y='105' font-size='11' text-anchor='middle' fill='#0369a1' font-family='sans-serif'>DNS</text><text x='210' y='120' font-size='11' text-anchor='middle' fill='#0369a1' font-family='sans-serif'>Server</text><line x1='110' y1='110' x2='170' y2='110' stroke='#64748b' stroke-width='2' marker-end='url(#arrow)'/><line x1='250' y1='110' x2='310' y2='110' stroke='#64748b' stroke-width='2'/><text x='160' y='95' font-size='10' fill='#475569' font-family='sans-serif'>Query IP</text></svg>",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY_1",
+      "solutionUpdatedAt": "2026-12-28T14:35:07.507105Z"
     },
     {
       "id": "q-1797515356395-84e8b",
@@ -1983,7 +2275,7 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "HTTPS encrypts data between the browser and server, protecting sensitive information like credit‑card details.",
+      "explanation": "Step 1: Understand the core difference between HTTP and HTTPS. HTTP transmits data in plain text, making it vulnerable to eavesdropping and interception.\nStep 2: Recognize the role of HTTPS. HTTPS uses SSL/TLS (Secure Sockets Layer / Transport Layer Security) to encrypt all data transmitted between the web browser and the web server.\nStep 3: Analyze the options in the context of e-commerce. E-commerce websites handle sensitive data such as credit card numbers, passwords, and personal details, which require secure, encrypted transmission to prevent financial fraud and identity theft.\nStep 4: Final verification: Option C correctly identifies data encryption as the primary security advantage of HTTPS, which is critical for e-commerce transactions.",
       "hint": "Consider data security",
       "marks": 1,
       "negativeMarking": false,
@@ -1991,7 +2283,19 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "Encryption of transmitted data",
+      "keyConcept": "HTTPS (Hypertext Transfer Protocol Secure) + An extension of HTTP that uses SSL/TLS protocol to encrypt communication, ensuring data confidentiality, integrity, and authentication.",
+      "detailedSteps": [
+        "Step 1: Understand the core difference between HTTP and HTTPS. HTTP transmits data in plain text, making it vulnerable to eavesdropping and interception.",
+        "Step 2: Recognize the role of HTTPS. HTTPS uses SSL/TLS (Secure Sockets Layer / Transport Layer Security) to encrypt all data transmitted between the web browser and the web server.",
+        "Step 3: Analyze the options in the context of e-commerce. E-commerce websites handle sensitive data such as credit card numbers, passwords, and personal details, which require secure, encrypted transmission to prevent financial fraud and identity theft.",
+        "Step 4: Final verification: Option C correctly identifies data encryption as the primary security advantage of HTTPS, which is critical for e-commerce transactions."
+      ],
+      "commonMistake": "Assuming HTTPS automatically makes a website completely immune to all cyberattacks, or that it improves raw server processing speed (in fact, encryption/decryption overhead can slightly increase connection establishment time).",
+      "solutionQuality": 2,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY",
+      "solutionUpdatedAt": "2026-12-28T14:35:10.832969Z"
     },
     {
       "id": "q-1797515356395-ee861",
@@ -2037,7 +2341,7 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "A VLAN‑capable switch can create separate broadcast domains (VLANs) within the same physical switch.",
+      "explanation": "Step 1: Given a large LAN that must be split into smaller broadcast domains without adding extra routers, identify the device that can create multiple broadcast domains on one switch.\nStep 2: Apply the concept of VLAN or Virtual LAN segmentation: a VLAN-capable switch divides one physical switch into multiple logical broadcast domains, and ports can be assigned to specific VLANs.\nStep 3: Configure the switch by creating the required VLANs, assigning access ports to each VLAN, and optionally using trunk ports between switches if more switches must carry the same VLANs. No additional router is needed merely to segment the LAN; a router or Layer 3 switch is only needed if communication between VLANs must be routed.\nStep 4: Verify that hosts in the same VLAN share one broadcast domain, while hosts in different VLANs are isolated from each other's broadcasts. The correct option is C: Switch with VLAN support.",
       "hint": "It works at layer 2",
       "marks": 1,
       "negativeMarking": false,
@@ -2045,7 +2349,20 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "Switch with VLAN support",
+      "keyConcept": "VLAN (Virtual LAN) — a logical subdivision of a network that creates multiple broadcast domains on the same switch.",
+      "detailedSteps": [
+        "Step 1: Given a large LAN that must be split into smaller broadcast domains without adding extra routers, identify the device that can create multiple broadcast domains on one switch.",
+        "Step 2: Apply the concept of VLAN or Virtual LAN segmentation: a VLAN-capable switch divides one physical switch into multiple logical broadcast domains, and ports can be assigned to specific VLANs.",
+        "Step 3: Configure the switch by creating the required VLANs, assigning access ports to each VLAN, and optionally using trunk ports between switches if more switches must carry the same VLANs. No additional router is needed merely to segment the LAN; a router or Layer 3 switch is only needed if communication between VLANs must be routed.",
+        "Step 4: Verify that hosts in the same VLAN share one broadcast domain, while hosts in different VLANs are isolated from each other's broadcasts. The correct option is C: Switch with VLAN support."
+      ],
+      "commonMistake": "Using a hub or repeater does not segment broadcast domains; it forwards broadcasts to every port. Also, do not confuse VLAN segmentation with inter-VLAN routing: a router is not required for segmentation itself, but is required only if different VLANs must communicate with each other.",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect x='40' y='60' width='340' height='100' rx='10' fill='#e8f1ff' stroke='#1e3a8a' stroke-width='2'/><rect x='60' y='80' width='300' height='60' rx='6' fill='#ffffff' stroke='#64748b' stroke-width='1.5'/><circle cx='90' cy='110' r='6' fill='#0f172a'/><circle cx='130' cy='110' r='6' fill='#0f172a'/><circle cx='170' cy='110' r='6' fill='#0f172a'/><circle cx='210' cy='110' r='6' fill='#0f172a'/><line x1='115' y1='70' x2='115' y2='150' stroke='#94a3b8' stroke-width='1' stroke-dasharray='4 4'/><line x1='155' y1='70' x2='155' y2='150' stroke='#94a3b8' stroke-width='1' stroke-dasharray='4 4'/><text x='90' y='140' font-family='sans-serif' font-size='12' fill='#334155'>VLAN1</text><text x='130' y='140' font-family='sans-serif' font-size='12' fill='#334155'>VLAN2</text><text x='170' y='140' font-family='sans-serif' font-size='12' fill='#334155'>VLAN3</text><text x='210' y='140' font-family='sans-serif' font-size='12' fill='#334155'>VLAN4</text><text x='40' y='50' font-family='sans-serif' font-size='16' fill='#0f172a'>VLAN-capable switch</text><text x='40' y='190' font-family='sans-serif' font-size='14' fill='#334155'>Each VLAN is a separate broadcast domain</text></svg>",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "openrouter:OPENROUTER_API_KEY",
+      "solutionUpdatedAt": "2026-12-28T14:37:20.107561Z"
     },
     {
       "id": "q-1797515356395-ef8be",
@@ -2091,7 +2408,7 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "The padlock indicates that the connection uses HTTPS, meaning the data is encrypted with TLS/SSL.",
+      "explanation": "Step 1: Understand the purpose of a browser padlock icon -> It indicates that the communication channel between the user's web browser and the web server is encrypted.\nStep 2: Evaluate the role of TLS/SSL -> Transport Layer Security (TLS) and its predecessor Secure Sockets Layer (SSL) establish an encrypted link using public-key cryptography and digital certificates.\nStep 3: Analyze the given options -> Option A is incorrect because government bodies do not verify standard website padlocks; Certification Authorities (CAs) do. Option B and D are completely unrelated to encryption or security certificates.\nStep 4: Final verification -> Option C correctly identifies that the padlock signifies an active TLS/SSL secure session, ensuring data privacy and integrity.",
       "hint": "Look for a security indicator",
       "marks": 1,
       "negativeMarking": false,
@@ -2099,7 +2416,19 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "easy",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "The connection is secured with TLS/SSL",
+      "keyConcept": "Transport Layer Security (TLS) / Secure Sockets Layer (SSL) + cryptographic protocols designed to provide secure communication over a computer network.",
+      "detailedSteps": [
+        "Step 1: Understand the purpose of a browser padlock icon -> It indicates that the communication channel between the user's web browser and the web server is encrypted.",
+        "Step 2: Evaluate the role of TLS/SSL -> Transport Layer Security (TLS) and its predecessor Secure Sockets Layer (SSL) establish an encrypted link using public-key cryptography and digital certificates.",
+        "Step 3: Analyze the given options -> Option A is incorrect because government bodies do not verify standard website padlocks; Certification Authorities (CAs) do. Option B and D are completely unrelated to encryption or security certificates.",
+        "Step 4: Final verification -> Option C correctly identifies that the padlock signifies an active TLS/SSL secure session, ensuring data privacy and integrity."
+      ],
+      "commonMistake": "Students often assume the padlock means the website itself is 100% trustworthy or safe from phishing, whereas it only guarantees that the data transmitted between the browser and server is encrypted.",
+      "solutionQuality": 2,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY2",
+      "solutionUpdatedAt": "2026-12-28T14:37:28.063426Z"
     },
     {
       "id": "q-1797515356395-41b89",
@@ -2145,7 +2474,7 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "This is a phishing attack, where attackers masquerade as a trusted entity to steal sensitive information.",
+      "explanation": "Step 1: The user receives an email that appears to come from their bank and asks for account details.\nStep 2: The sender address is not the bank's legitimate domain, but the message is crafted to look like it is from the bank.\nStep 3: This is a deceptive message designed to make the user trust the sender and reveal confidential information.\nStep 4: The exploited concept is phishing, because the main goal is to trick the user into giving up account details, not merely to falsify a sender address.\nStep 5: Final verification: The known answer is phishing, and the behavior matches a phishing attack.",
       "hint": "Look at the deceptive appearance",
       "marks": 1,
       "negativeMarking": false,
@@ -2153,7 +2482,20 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "Phishing",
+      "keyConcept": "Phishing: a social engineering attack in which an attacker impersonates a trusted organization, such as a bank, to trick users into revealing sensitive information like account details.",
+      "detailedSteps": [
+        "Step 1: The user receives an email that appears to come from their bank and asks for account details.",
+        "Step 2: The sender address is not the bank's legitimate domain, but the message is crafted to look like it is from the bank.",
+        "Step 3: This is a deceptive message designed to make the user trust the sender and reveal confidential information.",
+        "Step 4: The exploited concept is phishing, because the main goal is to trick the user into giving up account details, not merely to falsify a sender address.",
+        "Step 5: Final verification: The known answer is phishing, and the behavior matches a phishing attack."
+      ],
+      "commonMistake": "Do not classify this as spoofing just because the sender address is not the real bank domain; spoofing changes the sender identity, while phishing uses a deceptive message to obtain sensitive information from the victim.",
+      "solutionQuality": 2,
+      "solutionEnrichedBy": "openrouter:OPENROUTER_API_KEY",
+      "solutionUpdatedAt": "2026-12-28T14:38:05.613871Z"
     },
     {
       "id": "q-1797515356395-f23b3",
@@ -2199,7 +2541,7 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "The \"site:\" operator tells the search engine to return only pages from the specified domain, acting as a filter rather than a Boolean operator.",
+      "explanation": "Step 1: Analyze the Assertion. The keyword 'site:' when used in search engines like Google restricts the search results to a specific website or top-level domain (e.g., site:wikipedia.org). This statement is true.\nStep 2: Analyze the Reason. The search engine treats 'site:' as a specialized filtering operator/modifier that instructs the crawler/database index to return only those URLs that originate from or contain the specified domain name. This statement is also true.\nStep 3: Establish the logical link between Assertion and Reason. The Reason directly accounts for *why* the Assertion works; the engine interprets 'site:' as a Boolean-style filter/operator to narrow down the URL space. Thus, the Reason is the correct explanation for the Assertion.\nStep 4: Final verification. Both statements are accurate regarding web search engine syntax, confirming Option A.",
       "hint": "Think about how search operators work.",
       "marks": 1,
       "negativeMarking": false,
@@ -2207,7 +2549,20 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "Option A: Both Assertion and Reason are true, and Reason correctly explains Assertion",
+      "keyConcept": "Advanced Search Operators: Special characters or prefixes used in search queries to narrow down and filter search results to specific criteria, such as domain limitation.",
+      "detailedSteps": [
+        "Step 1: Analyze the Assertion. The keyword 'site:' when used in search engines like Google restricts the search results to a specific website or top-level domain (e.g., site:wikipedia.org). This statement is true.",
+        "Step 2: Analyze the Reason. The search engine treats 'site:' as a specialized filtering operator/modifier that instructs the crawler/database index to return only those URLs that originate from or contain the specified domain name. This statement is also true.",
+        "Step 3: Establish the logical link between Assertion and Reason. The Reason directly accounts for *why* the Assertion works; the engine interprets 'site:' as a Boolean-style filter/operator to narrow down the URL space. Thus, the Reason is the correct explanation for the Assertion.",
+        "Step 4: Final verification. Both statements are accurate regarding web search engine syntax, confirming Option A."
+      ],
+      "commonMistake": "Students often confuse search operators like 'site:' with general text keywords or think they require Boolean connectors like 'AND' right after them (e.g., writing 'site: and cbse' instead of 'site:cbse.nic.in').",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='220' fill='#f8fafc' rx='12'/><rect x='40' y='30' width='340' height='45' rx='8' fill='#ffffff' stroke='#cbd5e1' stroke-width='2'/><text x='60' y='58' font-family='Arial' font-size='14' fill='#0f172a'>site:wikipedia.org artificial intelligence</text><circle cx='350' cy='52' r='12' fill='#2563eb'/><path d='M344 52 L348 56 L356 46' stroke='#ffffff' stroke-width='2.5' fill='none'/><rect x='40' y='95' width='340' height='95' rx='8' fill='#ffffff' stroke='#cbd5e1' stroke-width='2'/><text x='60' y='122' font-family='Arial' font-size='13' fill='#2563eb' font-weight='bold'>Result 1: en.wikipedia.org/wiki/AI</text><text x='60' y='142' font-family='Arial' font-size='12' fill='#64748b'>Filtered exclusively by 'site:' operator domain rule.</text><text x='60' y='170' font-family='Arial' font-size='13' fill='#2563eb' font-weight='bold'>Result 2: en.wikipedia.org/wiki/Machine_learning</text></svg>",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY_1",
+      "solutionUpdatedAt": "2026-12-28T14:38:11.615912Z"
     }
   ],
   "chapters": [
