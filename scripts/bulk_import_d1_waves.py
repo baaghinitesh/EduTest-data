@@ -32,6 +32,7 @@ import re
 import sys
 import uuid
 from collections import defaultdict
+from concurrent.futures import ThreadPoolExecutor
 from typing import Any, Dict, List, Optional, Tuple
 
 from d1_rest import is_d1_configured, query_d1
@@ -213,8 +214,19 @@ def _build_r2_client():
         return None, bucket
 
 
+def _sql_lit(val: Any) -> str:
+    if val is None:
+        return "NULL"
+    if isinstance(val, bool):
+        return "1" if val else "0"
+    if isinstance(val, (int, float)):
+        return str(val)
+    s = str(val).replace("\x00", "").replace("'", "''")
+    return f"'{s}'"
+
+
 def _insert_question_batch(shard: str, rows: List[Tuple[Any, ...]]) -> Tuple[int, int]:
-    """Multi-row Lean INSERT...ON CONFLICT batch with automatic single-row fallback."""
+    """Multi-statement Lean INSERT...ON CONFLICT batch (avoids D1's 100-param cap!) with single-row fallback."""
     if not rows:
         return 0, 0
     cols = (
@@ -225,7 +237,6 @@ def _insert_question_batch(shard: str, rows: List[Tuple[Any, ...]]) -> Tuple[int
         "diagram_sha256, diagram_url, r2_key, source_test_slug, source_system, "
         "solution_quality, visibility, target_apps_json, content_version, r2_synced, is_published"
     )
-    placeholders = "(" + ", ".join(["?"] * 35) + ")"
     update_clause = (
         "ON CONFLICT(question_uid) DO UPDATE SET "
         "title = excluded.title, stem = excluded.stem, short_answer = excluded.short_answer, "
@@ -235,39 +246,48 @@ def _insert_question_batch(shard: str, rows: List[Tuple[Any, ...]]) -> Tuple[int
         "updated_at = CURRENT_TIMESTAMP"
     )
 
-    sql = f"INSERT INTO questions ({cols}) VALUES {', '.join([placeholders] * len(rows))} {update_clause}"
-    flat_params = [val for row in rows for val in row]
-    try:
-        query_d1(shard, sql, flat_params)
-        return len(rows), 0
-    except Exception as batch_err:
-        print(f"  [Wave] Batch of {len(rows)} failed on {shard} ({str(batch_err)[:100]}) -> falling back to single rows")
-        ok = fail = 0
-        single_sql = f"INSERT INTO questions ({cols}) VALUES {placeholders} {update_clause}"
-        for row in rows:
-            try:
-                query_d1(shard, single_sql, list(row))
-                ok += 1
-            except Exception as row_err:
-                fail += 1
-                _log_dlq(str(row[0]), str(row_err), {"shard": shard, "slug": row[1]})
-        return ok, fail
+    stmts = [
+        f"INSERT INTO questions ({cols}) VALUES ({', '.join(_sql_lit(v) for v in row)}) {update_clause};"
+        for row in rows
+    ]
+    # Send up to 25 statements per HTTP call (fast, well within D1 100KB SQL & timeout limits)
+    ok = fail = 0
+    chunk_size = 25
+    for i in range(0, len(stmts), chunk_size):
+        chunk_stmts = stmts[i : i + chunk_size]
+        chunk_rows = rows[i : i + chunk_size]
+        try:
+            query_d1(shard, "\n".join(chunk_stmts), [])
+            ok += len(chunk_rows)
+        except Exception as batch_err:
+            print(f"  [Wave] Batch of {len(chunk_rows)} failed on {shard} ({str(batch_err)[:100]}) -> falling back to single rows")
+            placeholders = "(" + ", ".join(["?"] * 35) + ")"
+            single_sql = f"INSERT INTO questions ({cols}) VALUES {placeholders} {update_clause}"
+            for row in chunk_rows:
+                try:
+                    query_d1(shard, single_sql, list(row))
+                    ok += 1
+                except Exception as row_err:
+                    fail += 1
+                    _log_dlq(str(row[0]), str(row_err), {"shard": shard, "slug": row[1]})
+    return ok, fail
 
 
 def _insert_map_batch(rows: List[Tuple[Any, ...]]) -> None:
     if not rows:
         return
-    placeholders = "(" + ", ".join(["?"] * 9) + ")"
-    sql = (
+    stmts = [
         "INSERT INTO test_question_map "
         "(test_slug, question_shard, question_uid, question_slug, section_name, question_type, question_order, marks, negative_marks) "
-        f"VALUES {', '.join([placeholders] * len(rows))} "
+        f"VALUES ({', '.join(_sql_lit(v) for v in row)}) "
         "ON CONFLICT(test_slug, question_order) DO UPDATE SET "
         "question_uid = excluded.question_uid, question_slug = excluded.question_slug, "
         "question_shard = excluded.question_shard, section_name = excluded.section_name, "
-        "marks = excluded.marks, negative_marks = excluded.negative_marks"
-    )
-    query_d1("pg_tests_and_materials", sql, [val for row in rows for val in row])
+        "marks = excluded.marks, negative_marks = excluded.negative_marks;"
+        for row in rows
+    ]
+    for i in range(0, len(stmts), 40):
+        query_d1("pg_tests_and_materials", "\n".join(stmts[i : i + 40]), [])
 
 
 def _collect_test_files() -> List[str]:
@@ -306,6 +326,36 @@ def main() -> int:
 
     pending_by_shard: Dict[str, List[Tuple[Any, ...]]] = defaultdict(list)
     pending_maps: List[Tuple[Any, ...]] = []
+    pending_r2: List[Tuple[str, bytes, str]] = []
+
+    def _flush_r2() -> int:
+        if not pending_r2 or r2_client is None:
+            pending_r2.clear()
+            return 0
+        items = list(pending_r2)
+        pending_r2.clear()
+        uploaded = 0
+
+        def _put_one(it: Tuple[str, bytes, str]) -> bool:
+            rk, body, quid = it
+            try:
+                r2_client.put_object(
+                    Bucket=r2_bucket,
+                    Key=rk,
+                    Body=body,
+                    ContentType="application/json; charset=utf-8",
+                    CacheControl="public, max-age=86400, s-maxage=604800",
+                )
+                return True
+            except Exception as exc:
+                _log_dlq(quid, f"r2_put: {exc}", {"r2_key": rk})
+                return False
+
+        with ThreadPoolExecutor(max_workers=12) as pool:
+            for ok_flag in pool.map(_put_one, items):
+                if ok_flag:
+                    uploaded += 1
+        return uploaded
     stats = {
         "files_scanned": 0,
         "files_skipped_done": 0,
@@ -409,18 +459,10 @@ def main() -> int:
 
             r2_synced = 0
             if r2_client is not None:
-                try:
-                    r2_client.put_object(
-                        Bucket=r2_bucket,
-                        Key=r2_key,
-                        Body=r2_bytes,
-                        ContentType="application/json; charset=utf-8",
-                        CacheControl="public, max-age=86400, s-maxage=604800",
-                    )
-                    r2_synced = 1
-                    stats["r2_uploaded"] += 1
-                except Exception as exc:
-                    _log_dlq(q_uid, f"r2_put: {exc}", {"r2_key": r2_key})
+                pending_r2.append((r2_key, r2_bytes, q_uid))
+                r2_synced = 1
+                if len(pending_r2) >= 60:
+                    stats["r2_uploaded"] += _flush_r2()
 
             # Strict Lean D1 row (plain text, NO gzip, NO options_json, NO detailed_steps_json!)
             d1_row = (
@@ -468,6 +510,8 @@ def main() -> int:
 
     # Flush remaining buffers
     if args.apply:
+        if pending_r2:
+            stats["r2_uploaded"] += _flush_r2()
         for shard, rows in pending_by_shard.items():
             if rows:
                 ok, fail = _insert_question_batch(shard, rows)
