@@ -91,7 +91,7 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "A parallelogram is universally used to depict input and output steps, such as 'Read A' or 'Print Result'.",
+      "explanation": "Step 1: Understand the objective of a flowchart, which is a graphical representation of a process, algorithm, or step-by-step solution to a problem.\nStep 2: Recall the standardized symbols defined by ANSI and ISO for flowcharting: Oval represents Start/Stop (Terminal), Rectangle represents Process/Computation, Rhombus (Diamond) represents Decision-making, and Parallelogram represents Input/Output operations.\nStep 3: Analyze the options given: (A) Rectangle is for processing, (B) Parallelogram is for input/output, (C) Rhombus is for decision making, and (D) Oval is for terminal points (start/end).\nStep 4: Final verification confirms that the geometric shape designated specifically for reading data or displaying results (I/O) is the parallelogram.",
       "hint": "It has opposite sides parallel but no right angles.",
       "marks": 1,
       "negativeMarking": false,
@@ -99,7 +99,20 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "easy",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "Parallelogram",
+      "keyConcept": "Flowchart Symbols + Standardized geometric shapes used in programming and system analysis to represent specific types of workflow actions.",
+      "detailedSteps": [
+        "Step 1: Understand the objective of a flowchart, which is a graphical representation of a process, algorithm, or step-by-step solution to a problem.",
+        "Step 2: Recall the standardized symbols defined by ANSI and ISO for flowcharting: Oval represents Start/Stop (Terminal), Rectangle represents Process/Computation, Rhombus (Diamond) represents Decision-making, and Parallelogram represents Input/Output operations.",
+        "Step 3: Analyze the options given: (A) Rectangle is for processing, (B) Parallelogram is for input/output, (C) Rhombus is for decision making, and (D) Oval is for terminal points (start/end).",
+        "Step 4: Final verification confirms that the geometric shape designated specifically for reading data or displaying results (I/O) is the parallelogram."
+      ],
+      "commonMistake": "Confusing the rectangle (used for processing and calculations) with the parallelogram (used specifically for input and output operations).",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='100%' height='100%' fill='#f8fafc'/><polygon points='110,90 310,90 270,150 70,150' fill='#e0f2fe' stroke='#0284c7' stroke-width='2'/><text x='190' y='125' font-family='sans-serif' font-size='16' fill='#0369a1' text-anchor='middle'>Input / Output</text><text x='190' y='50' font-family='sans-serif' font-size='18' font-weight='bold' fill='#334155' text-anchor='middle'>Parallelogram Symbol</text></svg>",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY",
+      "solutionUpdatedAt": "2026-12-28T14:38:14.823732Z"
     },
     {
       "id": "q-1797528260751-5c78d",
@@ -145,7 +158,7 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "Finiteness dictates that an algorithm must always terminate after a countable, finite number of steps.",
+      "explanation": "Step 1: Given / Setup — An algorithm has five key characteristics: input, output, definiteness, finiteness, and effectiveness. The question asks specifically about finiteness.\nStep 2: Apply concept — Finiteness requires that every algorithm must come to an end; it cannot contain an infinite loop. It must terminate after a finite number of steps.\nStep 3: Detailed derivation / calculation — Evaluate each option: Option A describes definiteness (instructions must be clear and unambiguous). Option C is incorrect because an algorithm accepts zero or more well-defined inputs, not an unlimited amount. Option D describes effectiveness (operations must be basic enough to be carried out, in principle, by a person using pencil and paper). Only Option B matches finiteness: the algorithm must terminate after a finite number of steps.\nStep 4: Final verification — Option B states the exact definition of finiteness, so it is the correct answer.",
       "hint": "Think about the termination of steps.",
       "marks": 1,
       "negativeMarking": false,
@@ -153,7 +166,19 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "easy",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "Finiteness means an algorithm must terminate after executing a finite number of steps; it cannot run indefinitely.",
+      "keyConcept": "Finiteness (Algorithm Property) — An algorithm is finite if it always completes execution and produces an output after a finite number of steps for any valid input.",
+      "detailedSteps": [
+        "Step 1: Given / Setup — An algorithm has five key characteristics: input, output, definiteness, finiteness, and effectiveness. The question asks specifically about finiteness.",
+        "Step 2: Apply concept — Finiteness requires that every algorithm must come to an end; it cannot contain an infinite loop. It must terminate after a finite number of steps.",
+        "Step 3: Detailed derivation / calculation — Evaluate each option: Option A describes definiteness (instructions must be clear and unambiguous). Option C is incorrect because an algorithm accepts zero or more well-defined inputs, not an unlimited amount. Option D describes effectiveness (operations must be basic enough to be carried out, in principle, by a person using pencil and paper). Only Option B matches finiteness: the algorithm must terminate after a finite number of steps.",
+        "Step 4: Final verification — Option B states the exact definition of finiteness, so it is the correct answer."
+      ],
+      "commonMistake": "Students often confuse finiteness with definiteness (Option A) or effectiveness (Option D). Remember: finiteness is strictly about termination after a finite number of steps, not about clarity or simplicity of instructions.",
+      "solutionQuality": 2,
+      "solutionEnrichedBy": "openrouter:OPENROUTER_API_KEY",
+      "solutionUpdatedAt": "2026-12-28T14:38:31.975921Z"
     },
     {
       "id": "q-1797528260751-9e266",
@@ -199,7 +224,7 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "All spreadsheet software requires an equals sign (=) at the beginning of an entry to distinguish a calculation from plain text.",
+      "explanation": "Step 1: Identify the requirement for writing a formula or function inside a spreadsheet cell (such as Microsoft Excel, Google Sheets, or LibreOffice Calc).\nStep 2: Recognize that spreadsheet software evaluates cell contents starting with specific trigger characters to distinguish between literal text, numbers, and executable formulas.\nStep 3: Conclude that the equals sign (=) is the mandatory prefix used universally to inform the spreadsheet engine that the following expression is a calculation or function call.\nStep 4: Final verification confirms that typing an equals sign (=) followed by an expression (e.g., =SUM(A1:A5)) correctly executes the computation.",
       "hint": "This symbol denotes equivalence.",
       "marks": 1,
       "negativeMarking": false,
@@ -207,7 +232,19 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "easy",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "=",
+      "keyConcept": "Spreadsheet Formula Syntax + The character used by spreadsheet applications like MS Excel or LibreOffice Calc to designate the start of a mathematical formula or function.",
+      "detailedSteps": [
+        "Step 1: Identify the requirement for writing a formula or function inside a spreadsheet cell (such as Microsoft Excel, Google Sheets, or LibreOffice Calc).",
+        "Step 2: Recognize that spreadsheet software evaluates cell contents starting with specific trigger characters to distinguish between literal text, numbers, and executable formulas.",
+        "Step 3: Conclude that the equals sign (=) is the mandatory prefix used universally to inform the spreadsheet engine that the following expression is a calculation or function call.",
+        "Step 4: Final verification confirms that typing an equals sign (=) followed by an expression (e.g., =SUM(A1:A5)) correctly executes the computation."
+      ],
+      "commonMistake": "Students often start formulas with a plus sign (+) or simply type the function name without any prefix. While modern spreadsheets may auto-correct a leading '+', the standard and universally required prefix is '='.",
+      "solutionQuality": 2,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY2",
+      "solutionUpdatedAt": "2026-12-28T14:38:38.188616Z"
     },
     {
       "id": "q-1797528260751-7d7c6",
@@ -253,7 +290,7 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "The AVERAGE function calculates the arithmetic mean of all numeric values within the contiguous range from cell A1 to A5.",
+      "explanation": "Step 1: Identify the function name and range. The function is AVERAGE and the range specified is A1:A5, which includes cells A1, A2, A3, A4, and A5.\nStep 2: Understand the mathematical operation performed by the AVERAGE function, which is equivalent to sum divided by count: \\text{Mean} = \\frac{A1 + A2 + A3 + A4 + A5}{5}.\nStep 3: Evaluate the options. Option A describes a sum of only A1 and A5 (which would be =SUM(A1,A5)). Option B describes counting non-empty cells (which is done by =COUNTA(A1:A5)). Option D describes subtraction. Option C correctly defines the arithmetic mean.\nStep 4: Final verification confirms that the formula computes the average (arithmetic mean) of the specified cell range.",
       "hint": "It calculates a central statistical tendency.",
       "marks": 1,
       "negativeMarking": false,
@@ -261,7 +298,22 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "easy",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "The arithmetic mean of numbers in cells A1 through A5",
+      "keyConcept": "Arithmetic Mean Function in Spreadsheets + Calculates the sum of a range of numerical cells divided by the count of those cells.",
+      "formulasUsed": [
+        "\\text{AVERAGE}(A1:A5) = \\frac{\\sum_{i=1}^{5} A_i}{5}"
+      ],
+      "detailedSteps": [
+        "Step 1: Identify the function name and range. The function is AVERAGE and the range specified is A1:A5, which includes cells A1, A2, A3, A4, and A5.",
+        "Step 2: Understand the mathematical operation performed by the AVERAGE function, which is equivalent to sum divided by count: \\text{Mean} = \\frac{A1 + A2 + A3 + A4 + A5}{5}.",
+        "Step 3: Evaluate the options. Option A describes a sum of only A1 and A5 (which would be =SUM(A1,A5)). Option B describes counting non-empty cells (which is done by =COUNTA(A1:A5)). Option D describes subtraction. Option C correctly defines the arithmetic mean.",
+        "Step 4: Final verification confirms that the formula computes the average (arithmetic mean) of the specified cell range."
+      ],
+      "commonMistake": "Confusing the AVERAGE function with the SUM function or the COUNTA function. Students often think it counts the number of cells or adds only the endpoints, whereas it computes the statistical mean of all numeric values within the inclusive range.",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY_1",
+      "solutionUpdatedAt": "2026-12-28T14:38:42.841312Z"
     },
     {
       "id": "q-1797528260751-c2e44",
@@ -307,7 +359,7 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "A diamond (or rhombus) represents a decision step where a logical condition is evaluated to True or False.",
+      "explanation": "Step 1: Understand the objective of the question, which asks to identify the flowchart symbol designated for checking conditions and creating multiple paths.\nStep 2: Recall standard flowchart symbols and their functions: Oval (Terminal - Start/Stop), Rectangle (Process/Action), Parallelogram (Input/Output), and Diamond (Decision/Condition).\nStep 3: Analyze the diamond symbol's role: It evaluates a boolean condition (such as 'Is x > 5?') and directs the program flow into two or more distinct paths based on whether the result is True or False.\nStep 4: Final verification: Match the property of checking a condition and branching to Option A (Diamond).",
       "hint": "It has one entry and typically two exit flowlines (True/False).",
       "marks": 1,
       "negativeMarking": false,
@@ -315,7 +367,20 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "easy",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "Diamond",
+      "keyConcept": "Decision Symbol + A flowchart component shaped like a diamond used for conditional branching and logical evaluations.",
+      "detailedSteps": [
+        "Step 1: Understand the objective of the question, which asks to identify the flowchart symbol designated for checking conditions and creating multiple paths.",
+        "Step 2: Recall standard flowchart symbols and their functions: Oval (Terminal - Start/Stop), Rectangle (Process/Action), Parallelogram (Input/Output), and Diamond (Decision/Condition).",
+        "Step 3: Analyze the diamond symbol's role: It evaluates a boolean condition (such as 'Is x > 5?') and directs the program flow into two or more distinct paths based on whether the result is True or False.",
+        "Step 4: Final verification: Match the property of checking a condition and branching to Option A (Diamond)."
+      ],
+      "commonMistake": "Confusing the rectangle (used for processing/assignment statements like x = x + 1) with the diamond symbol (used strictly for decision-making and conditional branching).",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='220' fill='#f8fafc'/><polygon points='210,30 290,90 210,150 130,90' fill='#e0f2fe' stroke='#0284c7' stroke-width='2'/><text x='210' y='85' font-family='sans-serif' font-size='14' fill='#0f172a' text-anchor='middle'>Condition?</text><text x='310' y='95' font-family='sans-serif' font-size='12' fill='#16a34a'>True</text><text x='160' y='140' font-family='sans-serif' font-size='12' fill='#dc2626'>False</text><line x1='290' y1='90' x2='350' y2='90' stroke='#334155' stroke-width='2' marker-end='url(#arrow)'/><line x1='130' y1='90' x2='70' y2='90' stroke='#334155' stroke-width='2'/></svg>",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY",
+      "solutionUpdatedAt": "2026-12-28T14:38:46.342814Z"
     },
     {
       "id": "q-1797528260751-336ec",
@@ -361,7 +426,7 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "The MAX function scans the provided arguments and returns the highest number, which is 45.",
+      "explanation": "Step 1: Given spreadsheet formula =MAX(12,45,9,32).\nStep 2: The MAX function evaluates all arguments and returns the greatest value.\nStep 3: Compare the arguments: 12, 45, 9, 32; the greatest is 45.\nStep 4: Therefore the formula returns 45, which corresponds to option B.",
       "hint": "It searches for the highest numerical value.",
       "marks": 1,
       "negativeMarking": false,
@@ -369,7 +434,22 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "easy",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "45",
+      "keyConcept": "Spreadsheet MAX function: returns the largest numeric value among its arguments.",
+      "formulasUsed": [
+        "\\max\\{12,45,9,32\\}"
+      ],
+      "detailedSteps": [
+        "Step 1: Given spreadsheet formula =MAX(12,45,9,32).",
+        "Step 2: The MAX function evaluates all arguments and returns the greatest value.",
+        "Step 3: Compare the arguments: 12, 45, 9, 32; the greatest is 45.",
+        "Step 4: Therefore the formula returns 45, which corresponds to option B."
+      ],
+      "commonMistake": "Choosing the sum (98), the minimum (9), the first value (12), or the last value (32) instead of the maximum (45).",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "openrouter:OPENROUTER_API_KEY",
+      "solutionUpdatedAt": "2026-12-28T14:39:50.914760Z"
     },
     {
       "id": "q-1797528260751-8ee3e",
@@ -415,7 +495,7 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "A small circle is standardized as an on-page connector to join distinct points without drawing crossing lines.",
+      "explanation": "Step 1: Identify the function of a flowchart connector. A connector symbol is used when a flowchart is too large to fit on a single page or line, allowing the flow to be continued seamlessly.\nStep 2: Recall standard flowchart shapes defined by ANSI/ISO standards. A rectangle represents a process, a parallelogram represents input/output, a diamond represents a decision, and a small circle represents a connector.\nStep 3: Match the given options to the standard connector symbol. Among the choices (Small circle, Triangle, Hexagon, Double-lined rectangle), the small circle is the universally accepted symbol for an off-page or on-page connector.\nStep 4: Final verification confirms that option A ('Small circle') correctly identifies the flowchart connector symbol.",
       "hint": "It is a small, simple round shape.",
       "marks": 1,
       "negativeMarking": false,
@@ -423,7 +503,20 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "easy",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "Small circle",
+      "keyConcept": "Flowchart Connector Symbol + A small circle is used in standard flowcharts to connect parts of a flowchart across different lines or pages, maintaining readability without clutter.",
+      "detailedSteps": [
+        "Step 1: Identify the function of a flowchart connector. A connector symbol is used when a flowchart is too large to fit on a single page or line, allowing the flow to be continued seamlessly.",
+        "Step 2: Recall standard flowchart shapes defined by ANSI/ISO standards. A rectangle represents a process, a parallelogram represents input/output, a diamond represents a decision, and a small circle represents a connector.",
+        "Step 3: Match the given options to the standard connector symbol. Among the choices (Small circle, Triangle, Hexagon, Double-lined rectangle), the small circle is the universally accepted symbol for an off-page or on-page connector.",
+        "Step 4: Final verification confirms that option A ('Small circle') correctly identifies the flowchart connector symbol."
+      ],
+      "commonMistake": "Confusing the connector symbol (small circle) with the decision symbol (diamond) or preparation symbol (hexagon). Always remember that circular symbols with a letter or number inside are used exclusively as connectors.",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='220' fill='#f8fafc'/><text x='210' y='30' font-family='sans-serif' font-size='14' font-weight='bold' fill='#1e293b' text-anchor='middle'>Flowchart Connector Symbol</text><circle cx='210' cy='110' r='35' fill='#e2e8f0' stroke='#334155' stroke-width='2'/><text x='210' y='115' font-family='sans-serif' font-size='16' font-weight='bold' fill='#1e293b' text-anchor='middle'>A</text><line x1='210' y1='50' x2='210' y2='75' stroke='#334155' stroke-width='2' marker-end='url(#arrow)'/><line x1='210' y1='145' x2='210' y2='170' stroke='#334155' stroke-width='2' marker-end='url(#arrow)'/><text x='210' y='200' font-family='sans-serif' font-size='12' fill='#475569' text-anchor='middle'>Small Circle (Connector)</text></svg>",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY_1",
+      "solutionUpdatedAt": "2026-12-28T14:39:56.069118Z"
     },
     {
       "id": "q-1797528260751-7b58f",
@@ -469,7 +562,7 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "Loops allow programmers to execute a specific block of instructions repeatedly until a defined condition is fulfilled.",
+      "explanation": "Step 1: Understand the definition and role of control flow statements in computer programming, specifically conditional execution and repetition.\nStep 2: Analyze the role of a loop construct (such as `for`, `while`, or `do-while` loops), which evaluates a given condition before or after executing a block of statements.\nStep 3: Evaluate the given options based on this functionality: Option A is incorrect because loops do not stop execution permanently; Option C relates to graphics libraries/output; Option D relates to memory allocation; Option B precisely describes iteration (repeating instructions until a termination condition is satisfied).\nStep 4: Final verification confirms that Option B correctly captures the primary purpose of a loop in programming.",
       "hint": "Repetition is the core feature.",
       "marks": 1,
       "negativeMarking": false,
@@ -477,7 +570,20 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "easy",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "To repeat a set of instructions until a condition is met",
+      "keyConcept": "Iteration / Loop Construct + A programming structure used to execute a block of code repeatedly based on a specified boolean condition.",
+      "detailedSteps": [
+        "Step 1: Understand the definition and role of control flow statements in computer programming, specifically conditional execution and repetition.",
+        "Step 2: Analyze the role of a loop construct (such as `for`, `while`, or `do-while` loops), which evaluates a given condition before or after executing a block of statements.",
+        "Step 3: Evaluate the given options based on this functionality: Option A is incorrect because loops do not stop execution permanently; Option C relates to graphics libraries/output; Option D relates to memory allocation; Option B precisely describes iteration (repeating instructions until a termination condition is satisfied).",
+        "Step 4: Final verification confirms that Option B correctly captures the primary purpose of a loop in programming."
+      ],
+      "commonMistake": "Confusing loops with conditional statements (like `if-else`) which execute a block of code only once when a condition is met, whereas loops repeat execution multiple times.",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='220' fill='#f8fafc' rx='8'/><rect x='130' y='20' width='160' height='40' rx='6' fill='#e2e8f0' stroke='#475569' stroke-width='2'/><text x='210' y='45' font-family='sans-serif' font-size='14' fill='#1e293b' text-anchor='middle'>Start Loop</text><polygon points='210,80 290,120 210,160 130,120' fill='#e0f2fe' stroke='#0284c7' stroke-width='2'/><text x='210' y='125' font-family='sans-serif' font-size='13' fill='#0369a1' text-anchor='middle'>Condition Met?</text><rect x='300' y='100' width='100' height='40' rx='6' fill='#fee2e2' stroke='#ef4444' stroke-width='2'/><text x='350' y='125' font-family='sans-serif' font-size='13' fill='#991b1b' text-anchor='middle'>Exit Loop</text><rect x='130' y='180' width='160' height='30' rx='6' fill='#dcfce7' stroke='#16a34a' stroke-width='2'/><text x='210' y='200' font-family='sans-serif' font-size='13' fill='#166534' text-anchor='middle'>Execute Instructions</text><line x1='210' y1='60' x2='210' y2='80' stroke='#475569' stroke-width='2' marker-end='url(#arrow)'/><line x1='210' y1='160' x2='210' y2='180' stroke='#475569' stroke-width='2'/><path d='M 130 195 Q 60 195 60 120 Q 60 40 130 40' fill='none' stroke='#475569' stroke-width='2' stroke-dasharray='4'/><text x='75' y='110' font-family='sans-serif' font-size='11' fill='#475569'>Repeat</text><line x1='290' y1='120' x2='300' y2='120' stroke='#475569' stroke-width='2'/><text x='295' y='110' font-family='sans-serif' font-size='11' fill='#475569'>Yes</text><text x='215' y='173' font-family='sans-serif' font-size='11' fill='#475569'>No</text></svg>",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY",
+      "solutionUpdatedAt": "2026-12-28T14:40:07.616399Z"
     },
     {
       "id": "q-1797528260751-29463",
@@ -523,7 +629,7 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "Multiplication takes precedence over addition: B1 * 2 evaluates to 5 * 2 = 10, and then A1 + 10 evaluates to 10 + 10 = 20.",
+      "explanation": "Step 1: Identify given values — A1 = 10, B1 = 5, and the formula =A1 + B1 * 2\nStep 2: Recall spreadsheet operator precedence — multiplication (*) is evaluated before addition (+), following PEMDAS/BODMAS\nStep 3: Compute the multiplication part first — B1 * 2 = 5 * 2 = 10\nStep 4: Add the result to A1 — A1 + 10 = 10 + 10 = 20\nStep 5: The final evaluated result is 20",
       "hint": "Remember the standard operator precedence (BODMAS).",
       "marks": 1,
       "negativeMarking": false,
@@ -531,7 +637,23 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "20",
+      "keyConcept": "Order of operations in spreadsheet formulas — multiplication (*) takes precedence over addition (+), evaluated as A1 + (B1 * 2)",
+      "formulasUsed": [
+        "A1 + B1 \\times 2"
+      ],
+      "detailedSteps": [
+        "Step 1: Identify given values — A1 = 10, B1 = 5, and the formula =A1 + B1 * 2",
+        "Step 2: Recall spreadsheet operator precedence — multiplication (*) is evaluated before addition (+), following PEMDAS/BODMAS",
+        "Step 3: Compute the multiplication part first — B1 * 2 = 5 * 2 = 10",
+        "Step 4: Add the result to A1 — A1 + 10 = 10 + 10 = 20",
+        "Step 5: The final evaluated result is 20"
+      ],
+      "commonMistake": "Evaluating left-to-right without operator precedence, i.e., computing (A1 + B1) * 2 = (10 + 5) * 2 = 30. To avoid this, always remember that in spreadsheets, * and / have higher precedence than + and -, and use parentheses explicitly if a different order is intended.",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "openrouter:OPENROUTER_API_KEY",
+      "solutionUpdatedAt": "2026-12-28T14:41:37.910581Z"
     },
     {
       "id": "q-1797528260751-6bf2a",
@@ -577,7 +699,7 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "In $C4, the dollar sign precedes the column letter C, keeping the column fixed while allowing the row number 4 to change when copied.",
+      "explanation": "Step 1: Understand the types of cell references in spreadsheet applications (like MS Excel and LibreOffice Calc).\nStep 2: Analyze the role of the dollar sign ($). The dollar sign is used to lock or fix a row or a column reference when it is copied to other cells.\nStep 3: Evaluate the options based on the requirement that 'only the column is fixed'. A fixed column has a dollar sign preceding the column letter (e.g., $C), and a relative row has no dollar sign preceding the row number (e.g., 4). Combining these gives $C4.\nStep 4: Verify the remaining options: $C$4 is an absolute reference (both fixed), C$4 is a mixed reference where only the row is fixed, and C4 is a relative reference (neither fixed). Therefore, option C is correct.",
       "hint": "The dollar sign locks the element immediately following it.",
       "marks": 1,
       "negativeMarking": false,
@@ -585,7 +707,25 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "$C4",
+      "keyConcept": "Mixed Cell Reference + A cell reference in spreadsheet software where either the row or the column is fixed (absolute) while the other remains relative.",
+      "formulasUsed": [
+        "\\text{Absolute Column, Relative Row} \\rightarrow \\$C4",
+        "\\text{Relative Column, Absolute Row} \\rightarrow C\\$4",
+        "\\text{Absolute Column and Row} \\rightarrow \\$C\\$4",
+        "\\text{Relative Column and Row} \\rightarrow C4"
+      ],
+      "detailedSteps": [
+        "Step 1: Understand the types of cell references in spreadsheet applications (like MS Excel and LibreOffice Calc).",
+        "Step 2: Analyze the role of the dollar sign ($). The dollar sign is used to lock or fix a row or a column reference when it is copied to other cells.",
+        "Step 3: Evaluate the options based on the requirement that 'only the column is fixed'. A fixed column has a dollar sign preceding the column letter (e.g., $C), and a relative row has no dollar sign preceding the row number (e.g., 4). Combining these gives $C4.",
+        "Step 4: Verify the remaining options: $C$4 is an absolute reference (both fixed), C$4 is a mixed reference where only the row is fixed, and C4 is a relative reference (neither fixed). Therefore, option C is correct."
+      ],
+      "commonMistake": "Students often confuse $C4 with C$4, forgetting that the dollar sign placed before the letter locks the column, whereas the dollar sign placed before the number locks the row.",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY2",
+      "solutionUpdatedAt": "2026-12-28T14:41:41.062294Z"
     },
     {
       "id": "q-1797528260751-2cfaa",
@@ -685,7 +825,7 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "A colon specifies a contiguous range (A1, A2, and A3), whereas a comma functions as an argument separator, adding only cell A1 and cell A3.",
+      "explanation": "Step 1: Understand the syntax of spreadsheet functions, specifically the SUM function used in applications like Microsoft Excel, Google Sheets, and LibreOffice Calc.\nStep 2: Analyze the range operator (:). The expression A1:A3 denotes a continuous block or range of cells starting from A1 and ending at A3, which explicitly includes cells A1, A2, and A3.\nStep 3: Analyze the argument separator (,). The expression A1, A3 passes two distinct, individual arguments to the function: cell A1 and cell A3, completely omitting the intermediate cell A2.\nStep 4: Final verification confirming that =SUM(A1:A3) evaluates the sum of three cells (A1, A2, A3) while =SUM(A1, A3) evaluates the sum of only two cells (A1, A3).",
       "hint": "Check the operators: colon versus comma.",
       "marks": 1,
       "negativeMarking": false,
@@ -693,7 +833,24 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "=SUM(A1:A3) includes A2, while =SUM(A1, A3) includes only A1 and A3",
+      "keyConcept": "Spreadsheet Argument Separators + Range Operator: A colon (:) specifies a continuous cell range, whereas a comma (,) separates individual cell arguments.",
+      "formulasUsed": [
+        "=\\sum(A1:A3) = A1 + A2 + A3",
+        "=\\sum(A1, A3) = A1 + A3"
+      ],
+      "detailedSteps": [
+        "Step 1: Understand the syntax of spreadsheet functions, specifically the SUM function used in applications like Microsoft Excel, Google Sheets, and LibreOffice Calc.",
+        "Step 2: Analyze the range operator (:). The expression A1:A3 denotes a continuous block or range of cells starting from A1 and ending at A3, which explicitly includes cells A1, A2, and A3.",
+        "Step 3: Analyze the argument separator (,). The expression A1, A3 passes two distinct, individual arguments to the function: cell A1 and cell A3, completely omitting the intermediate cell A2.",
+        "Step 4: Final verification confirming that =SUM(A1:A3) evaluates the sum of three cells (A1, A2, A3) while =SUM(A1, A3) evaluates the sum of only two cells (A1, A3)."
+      ],
+      "commonMistake": "Students often confuse the comma (,) with the colon (:) thinking they both mean 'and' to include all mentioned cells, leading them to incorrectly assume both formulas compute the sum of the exact same set of cells.",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='220' fill='#f8fafc'/><text x='210' y='25' font-size='14' font-weight='bold' text-anchor='middle' fill='#1e293b'>Spreadsheet Cell Range vs Individual Cells</text><rect x='40' y='50' width='150' height='130' fill='#eff6ff' stroke='#3b82f6' stroke-width='2' rx='6'/><text x='115' y='75' font-size='13' font-weight='bold' fill='#1e40af' text-anchor='middle'>=SUM(A1:A3)</text><rect x='60' y='90' width='110' height='24' fill='#dbeafe' stroke='#93c5fd'/><text x='115' y='107' font-size='12' fill='#1e293b' text-anchor='middle'>A1 (Value)</text><rect x='60' y='120' width='110' height='24' fill='#93c5fd' stroke='#60a5fa'/><text x='115' y='137' font-size='12' font-weight='bold' fill='#1e293b' text-anchor='middle'>A2 (Included!)</text><rect x='60' y='150' width='110' height='24' fill='#dbeafe' stroke='#93c5fd'/><text x='115' y='167' font-size='12' fill='#1e293b' text-anchor='middle'>A3 (Value)</text><rect x='230' y='50' width='150' height='130' fill='#fdf2f8' stroke='#ec4899' stroke-width='2' rx='6'/><text x='305' y='75' font-size='13' font-weight='bold' fill='#be185d' text-anchor='middle'>=SUM(A1, A3)</text><rect x='250' y='90' width='110' height='24' fill='#fce7f3' stroke='#fbcfe8'/><text x='305' y='107' font-size='12' fill='#1e293b' text-anchor='middle'>A1 (Value)</text><rect x='250' y='120' width='110' height='24' fill='#f1f5f9' stroke='#cbd5e1'/><text x='305' y='137' font-size='12' fill='#94a3b8' text-anchor='middle'>A2 (Skipped)</text><rect x='250' y='150' width='110' height='24' fill='#fce7f3' stroke='#fbcfe8'/><text x='305' y='167' font-size='12' fill='#1e293b' text-anchor='middle'>A3 (Value)</text></svg>",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY_1",
+      "solutionUpdatedAt": "2026-12-28T14:41:45.433619Z"
     },
     {
       "id": "q-1797528260751-9da07",
@@ -739,7 +896,7 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "Because $B$2 uses absolute referencing for both row and column, the cell coordinate remains unchanged regardless of where it is pasted.",
+      "explanation": "Step 1: Identify the source cell formula and the target cell coordinates. Source cell: C2 contains '=$B$2 * 5'. Target cell: E5.\nStep 2: Analyze the type of cell reference used in the formula. The reference '$B$2' uses absolute referencing for both the column (B) and the row (2) because of the dollar ($) signs.\nStep 3: Apply the rule of relative vs. absolute cell references during copy-paste operations in spreadsheet software (like MS Excel or LibreOffice Calc). Relative references change based on the relative shift in rows and columns, whereas absolute references remain constant regardless of where the formula is copied.\nStep 4: Since '$B$2' is an absolute reference, shifting from column C to column E and row 2 to row 5 has no effect on it. The formula in cell E5 remains unchanged as '=$B$2 * 5'.",
       "hint": "An absolute reference does not adapt to new positions.",
       "marks": 1,
       "negativeMarking": false,
@@ -747,7 +904,19 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "=$B$2 * 5",
+      "keyConcept": "Absolute Cell Referencing + A cell reference with dollar signs (like $B$2) remains completely fixed and does not change when the formula is copied to another cell.",
+      "detailedSteps": [
+        "Step 1: Identify the source cell formula and the target cell coordinates. Source cell: C2 contains '=$B$2 * 5'. Target cell: E5.",
+        "Step 2: Analyze the type of cell reference used in the formula. The reference '$B$2' uses absolute referencing for both the column (B) and the row (2) because of the dollar ($) signs.",
+        "Step 3: Apply the rule of relative vs. absolute cell references during copy-paste operations in spreadsheet software (like MS Excel or LibreOffice Calc). Relative references change based on the relative shift in rows and columns, whereas absolute references remain constant regardless of where the formula is copied.",
+        "Step 4: Since '$B$2' is an absolute reference, shifting from column C to column E and row 2 to row 5 has no effect on it. The formula in cell E5 remains unchanged as '=$B$2 * 5'."
+      ],
+      "commonMistake": "Students often assume that all cell references automatically change based on the distance moved (treating it like a relative reference), incorrectly shifting column B to D and row 2 to 5 to get '=$D$5 * 5'. Always check for the presence of dollar ($) signs which lock the row or column.",
+      "solutionQuality": 2,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY",
+      "solutionUpdatedAt": "2026-12-28T14:41:50.125608Z"
     },
     {
       "id": "q-1797528260751-d7394",
@@ -955,7 +1124,7 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "Since there is no 'else' or termination after step 2, step 3 executes sequentially, causing both 15 and 10 to be printed.",
+      "explanation": "Step 1: Given / Setup - The algorithm takes two input numbers X = 15 and Y = 10.\nStep 2: Apply concept - Evaluate Step 2: 'If X > Y then Print X'. Since 15 > 10 is true, the algorithm executes the 'then' branch and prints X (15).\nStep 3: Detailed derivation / calculation - Because the algorithm lacks an 'Else' condition or a terminating jump (like 'Stop' or 'Go to Step 4') immediately after printing X, the control does not stop. Instead, it sequentially proceeds to the next instruction in order, which is Step 3 ('Print Y'). Thus, it also prints Y (10).\nStep 4: Final verification - The output consists of both numbers (15 followed by 10), which contradicts the objective of finding and displaying only the single largest number. Therefore, Option B correctly identifies this logical flaw.",
       "hint": "Trace step-by-step without assuming an implicit 'else'.",
       "marks": 1,
       "negativeMarking": false,
@@ -963,7 +1132,20 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "Option B: It prints both 15 and 10 because execution falls through to Step 3",
+      "keyConcept": "Algorithm Flow Control: A sequence of computational steps where conditional execution must use mutually exclusive branches (such as If-Else) to prevent unintended sequential execution of subsequent statements.",
+      "detailedSteps": [
+        "Step 1: Given / Setup - The algorithm takes two input numbers X = 15 and Y = 10.",
+        "Step 2: Apply concept - Evaluate Step 2: 'If X > Y then Print X'. Since 15 > 10 is true, the algorithm executes the 'then' branch and prints X (15).",
+        "Step 3: Detailed derivation / calculation - Because the algorithm lacks an 'Else' condition or a terminating jump (like 'Stop' or 'Go to Step 4') immediately after printing X, the control does not stop. Instead, it sequentially proceeds to the next instruction in order, which is Step 3 ('Print Y'). Thus, it also prints Y (10).",
+        "Step 4: Final verification - The output consists of both numbers (15 followed by 10), which contradicts the objective of finding and displaying only the single largest number. Therefore, Option B correctly identifies this logical flaw."
+      ],
+      "commonMistake": "Students often assume that an 'If-Then' statement acts as an exclusive 'If-Else' block. In linear instruction lists, unless explicitly halted or bypassed using branching constructs, execution always flows sequentially to the next statement.",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='220' fill='#f8fafc' rx='8'/><rect x='40' y='20' width='100' height='30' fill='#e2e8f0' rx='4'/><text x='90' y='40' font-size='12' text-anchor='middle' fill='#1e293b'>1. Input X, Y</text><line x1='90' y1='50' x2='90' y2='80' stroke='#64748b' stroke-width='2'/><polygon points='90,85 82,75 98,75' fill='#64748b'/><rect x='20' y='85' width='140' height='40' fill='#cbd5e1' rx='4'/><text x='90' y='110' font-size='12' text-anchor='middle' fill='#1e293b'>2. If X &gt; Y: Print X</text><line x1='160' y1='105' x2='220' y2='105' stroke='#16a34a' stroke-width='2'/><text x='190' y='98' font-size='10' fill='#16a34a'>True (15)</text><polygon points='225,105 215,100 215,110' fill='#16a34a'/><rect x='230' y='90' width='150' height='30' fill='#dcfce7' rx='4'/><text x='305' y='110' font-size='12' text-anchor='middle' fill='#166534'>Prints 15 (Correct)</text><line x1='90' y1='125' x2='90' y2='155' stroke='#dc2626' stroke-width='2'/><polygon points='90,160 82,150 98,150' fill='#dc2626'/><rect x='30' y='160' width='120' height='30' fill='#fee2e2' rx='4'/><text x='90' y='180' font-size='12' text-anchor='middle' fill='#991b1b'>3. Print Y (10)</text></svg>",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY2",
+      "solutionUpdatedAt": "2026-12-28T14:42:16.441364Z"
     },
     {
       "id": "q-1797528260751-55d35",
@@ -1171,7 +1353,7 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "A rectangle is the standard flowchart symbol used for internal data manipulation, calculations, and assignments.",
+      "explanation": "Step 1: Identify the purpose of the question, which is to determine the standard flowchart symbol corresponding to arithmetic operations and data assignment.\nStep 2: Recall the standard ANSI/ISO flowchart symbols used in computer science and programming. An oval (Terminator) is used for start/end; a parallelogram (Data) is used for input/output operations; a diamond (Decision) is used for branching based on conditions; and a rectangle (Process) is used for internal operations such as arithmetic calculations (e.g., \\text{sum} = \\text{a} + \\text{b}) and data assignment (e.g., \\text{count} = 0).\nStep 3: Conclude that performing calculations and assigning values are process tasks, which are universally represented by the rectangular box symbol.\nStep 4: Final verification aligns option B (Rectangle) with the known answer and flowchart convention.",
       "hint": "Think of the standard geometric shape used for processing steps.",
       "marks": 1,
       "negativeMarking": false,
@@ -1179,7 +1361,20 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "easy",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "Rectangle",
+      "keyConcept": "Process Symbol: A rectangular box in a flowchart used to indicate data manipulation, calculations, arithmetic operations, and variable assignments.",
+      "detailedSteps": [
+        "Step 1: Identify the purpose of the question, which is to determine the standard flowchart symbol corresponding to arithmetic operations and data assignment.",
+        "Step 2: Recall the standard ANSI/ISO flowchart symbols used in computer science and programming. An oval (Terminator) is used for start/end; a parallelogram (Data) is used for input/output operations; a diamond (Decision) is used for branching based on conditions; and a rectangle (Process) is used for internal operations such as arithmetic calculations (e.g., \\text{sum} = \\text{a} + \\text{b}) and data assignment (e.g., \\text{count} = 0).",
+        "Step 3: Conclude that performing calculations and assigning values are process tasks, which are universally represented by the rectangular box symbol.",
+        "Step 4: Final verification aligns option B (Rectangle) with the known answer and flowchart convention."
+      ],
+      "commonMistake": "Confusing the parallelogram (used for Input/Output like 'Read X' or 'Print Y') with the rectangle (used for Process like 'X = Y + 5'). Always remember that data entering or leaving the system uses a parallelogram, whereas internal computation uses a rectangle.",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='220' fill='#f8fafc' rx='8'/><g transform='translate(110,60)'><rect width='200' height='80' fill='#e0f2fe' stroke='#0369a1' stroke-width='2' rx='6'/><text x='100' y='35' font-family='sans-serif' font-size='14' font-weight='bold' fill='#0f172a' text-anchor='middle'>Process Symbol</text><text x='100' y='55' font-family='sans-serif' font-size='12' fill='#334155' text-anchor='middle'>x = a + b (Rectangle)</text></g></svg>",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY_1",
+      "solutionUpdatedAt": "2026-12-28T14:42:20.740546Z"
     },
     {
       "id": "q-1797528260751-69333",
@@ -1225,7 +1420,7 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "The oval (or rounded rectangle) represents the terminal points indicating the beginning or end of a flowchart.",
+      "explanation": "Step 1: Identify the purpose of the symbol in question, which is to mark the entry point (Start) or exit point (Stop) of an algorithmic flowchart.\nStep 2: Recall standard flowchart symbols defined by organizations like ANSI and ISO. The oval shape (often called a terminator) is universally designated for Start and Stop/End instructions.\nStep 3: Evaluate the given options: (A) Oval represents the terminator/start/stop, (B) Rhombus represents a decision-making conditional branch, (C) Trapezoid is typically used for manual input or operations, and (D) Hexagon represents preparation or loop initialization.\nStep 4: Conclude that option A (Oval) is the correct standard terminal symbol.",
       "hint": "It has rounded edges, often called an ellipse or oval.",
       "marks": 1,
       "negativeMarking": false,
@@ -1233,7 +1428,20 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "easy",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "Oval",
+      "keyConcept": "Flowchart Terminal Symbol + The standard geometric shape used in flowcharting to denote the beginning (START) or termination (STOP/END) of a program or procedure.",
+      "detailedSteps": [
+        "Step 1: Identify the purpose of the symbol in question, which is to mark the entry point (Start) or exit point (Stop) of an algorithmic flowchart.",
+        "Step 2: Recall standard flowchart symbols defined by organizations like ANSI and ISO. The oval shape (often called a terminator) is universally designated for Start and Stop/End instructions.",
+        "Step 3: Evaluate the given options: (A) Oval represents the terminator/start/stop, (B) Rhombus represents a decision-making conditional branch, (C) Trapezoid is typically used for manual input or operations, and (D) Hexagon represents preparation or loop initialization.",
+        "Step 4: Conclude that option A (Oval) is the correct standard terminal symbol."
+      ],
+      "commonMistake": "Confusing the oval (terminator) with the rhombus (decision box) or rectangle (process box). Always remember that flowcharts begin and end in 'capsules' or ovals.",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='220' fill='#f8fafc' rx='12'/><g transform='translate(110,40)'><rect x='0' y='0' width='200' height='70' rx='35' fill='#e2e8f0' stroke='#334155' stroke-width='2'/><text x='100' y='42' font-family='sans-serif' font-size='18' font-weight='bold' fill='#1e293b' text-anchor='middle'>START / STOP</text></g><text x='210' y='160' font-family='sans-serif' font-size='14' fill='#475569' text-anchor='middle'>Standard Oval Terminal Symbol</text></svg>",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY",
+      "solutionUpdatedAt": "2026-12-28T14:42:28.817989Z"
     },
     {
       "id": "q-1797528260751-f57d7",
@@ -1279,7 +1487,7 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "Definiteness means that each step of the algorithm must be uniquely defined and leave no room for ambiguity.",
+      "explanation": "Step 1: Read the question asking for the property that guarantees clarity, precision, and unambiguity in every instruction.\nStep 2: Recall the five fundamental properties of an algorithm: Input, Output, Finiteness, Definiteness, Effectiveness.\nStep 3: Define Definiteness: for any given input, the algorithm proceeds by following a single, deterministic chain of actions producing one specific next state or result.\nStep 4: Match the option; Option B lists Definiteness, which aligns perfectly with the requirement.",
       "hint": "It relates to how well-defined each step is.",
       "marks": 1,
       "negativeMarking": false,
@@ -1287,7 +1495,19 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "easy",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "Option B - Definiteness (every instruction uniquely determines the next step, making it clear, precise, and unambiguous).",
+      "keyConcept": "Definiteness - each step of an algorithm yields exactly one defined outcome, so there is no ambiguity about what comes next.",
+      "detailedSteps": [
+        "Step 1: Read the question asking for the property that guarantees clarity, precision, and unambiguity in every instruction.",
+        "Step 2: Recall the five fundamental properties of an algorithm: Input, Output, Finiteness, Definiteness, Effectiveness.",
+        "Step 3: Define Definiteness: for any given input, the algorithm proceeds by following a single, deterministic chain of actions producing one specific next state or result.",
+        "Step 4: Match the option; Option B lists Definiteness, which aligns perfectly with the requirement."
+      ],
+      "commonMistake": "Selecting Finiteness (Option A) because an algorithm must eventually stop, but finiteness only addresses termination length, not the uniqueness of each step; this leads to an algorithm that may still be vague or ambiguous.",
+      "solutionQuality": 2,
+      "solutionEnrichedBy": "openrouter:OPENROUTER_API_KEY",
+      "solutionUpdatedAt": "2026-12-28T14:42:44.778947Z"
     },
     {
       "id": "q-1797528260751-1a072",
@@ -1333,7 +1553,7 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "The MIN function evaluates numeric arguments or ranges and returns the minimum value.",
+      "explanation": "Step 1: Identify the requirement - The objective is to find the minimum or smallest numerical value from a given set of numbers in a spreadsheet application like Microsoft Excel or Google Sheets.\nStep 2: Evaluate the given options - Option A (LOWEST()) is not a standard spreadsheet function. Option B (SMALL()) returns the k-th smallest value in a data set, not necessarily the absolute minimum unless specified as SMALL(range, 1). Option D (BOTTOM()) is also not a standard statistical function for finding minimum values.\nStep 3: Apply the correct function - The standard and most direct function designed specifically to evaluate a range of numbers and return the absolute smallest numerical value is MIN().\nStep 4: Final verification - For example, entering =MIN(5, 2, 9, 1, 7) evaluates the numbers and correctly returns 1.",
       "hint": "It is abbreviated as three letters.",
       "marks": 1,
       "negativeMarking": false,
@@ -1341,7 +1561,22 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "easy",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "MIN()",
+      "keyConcept": "MIN Function + A built-in spreadsheet function used to return the smallest numerical value from a supplied range of numeric arguments.",
+      "formulasUsed": [
+        "=\\text{MIN}(\\text{number1}, [n\\text{umber2}], \\dots)"
+      ],
+      "detailedSteps": [
+        "Step 1: Identify the requirement - The objective is to find the minimum or smallest numerical value from a given set of numbers in a spreadsheet application like Microsoft Excel or Google Sheets.",
+        "Step 2: Evaluate the given options - Option A (LOWEST()) is not a standard spreadsheet function. Option B (SMALL()) returns the k-th smallest value in a data set, not necessarily the absolute minimum unless specified as SMALL(range, 1). Option D (BOTTOM()) is also not a standard statistical function for finding minimum values.",
+        "Step 3: Apply the correct function - The standard and most direct function designed specifically to evaluate a range of numbers and return the absolute smallest numerical value is MIN().",
+        "Step 4: Final verification - For example, entering =MIN(5, 2, 9, 1, 7) evaluates the numbers and correctly returns 1."
+      ],
+      "commonMistake": "Confusing MIN() with SMALL(). While MIN() always finds the absolute lowest value, SMALL() requires a second argument to specify the rank (e.g., SMALL(range, 1) finds the smallest, SMALL(range, 2) finds the second smallest).",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY_1",
+      "solutionUpdatedAt": "2026-12-28T14:42:48.151230Z"
     },
     {
       "id": "q-1797528260751-8eb8b",
@@ -1387,7 +1622,7 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "Spreadsheet software uses the pair of angle brackets '<>' to signify 'not equal to'.",
+      "explanation": "Step 1: Understand the context of logical comparisons in standard spreadsheet software such as Microsoft Excel or LibreOffice Calc.\nStep 2: Recall standard relational operators used for comparisons: Equal to (=), Greater than (>), Less than (<), Greater than or equal to (>=), Less than or equal to (<=), and Not equal to.\nStep 3: Identify the operator designated for 'Not Equal To' in spreadsheet formulas, which follows the mathematical convention of inequality represented by the symbol '<>'. Note that while programming languages like C, Java, or Python use '!=', standard spreadsheets use '<>'.\nStep 4: Match this finding with the given options, confirming that option B (<>) is the correct representation.",
       "hint": "It combines less-than and greater-than symbols.",
       "marks": 1,
       "negativeMarking": false,
@@ -1395,7 +1630,22 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "easy",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "<>",
+      "keyConcept": "Relational Operators in Spreadsheets: Symbols used in spreadsheet formulas (like Microsoft Excel, Google Sheets, or LibreOffice Calc) to compare two values, returning a logical value (TRUE or FALSE).",
+      "formulasUsed": [
+        "A1 <> B1"
+      ],
+      "detailedSteps": [
+        "Step 1: Understand the context of logical comparisons in standard spreadsheet software such as Microsoft Excel or LibreOffice Calc.",
+        "Step 2: Recall standard relational operators used for comparisons: Equal to (=), Greater than (>), Less than (<), Greater than or equal to (>=), Less than or equal to (<=), and Not equal to.",
+        "Step 3: Identify the operator designated for 'Not Equal To' in spreadsheet formulas, which follows the mathematical convention of inequality represented by the symbol '<>'. Note that while programming languages like C, Java, or Python use '!=', standard spreadsheets use '<>'.",
+        "Step 4: Match this finding with the given options, confirming that option B (<>) is the correct representation."
+      ],
+      "commonMistake": "Confusing spreadsheet syntax with programming language syntax (like Python or C++) where '!=' is used for 'Not Equal To'. In Excel and Calc formulas, '!=' results in a #NAME? error.",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY2",
+      "solutionUpdatedAt": "2026-12-28T14:43:02.234254Z"
     },
     {
       "id": "q-1797528260751-d02df",
@@ -1441,7 +1691,7 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "A variable is an identifier associated with a memory location whose stored value may be modified during program execution.",
+      "explanation": "Step 1: Understand the core definition of a named storage location in programming memory.\nStep 2: Differentiate between the given options:\n- Constant: A fixed value that cannot change during execution.\n- Variable: A named container for data that can be altered or reassigned while the program runs.\n- Literal: A fixed source code representation of a value (e.g., numbers, strings).\n- Operator: A symbol that performs operations on variables and values (e.g., +, -, *).\nStep 3: Conclude that a variable fits the exact description of holding changeable data.\nStep 4: Final verification confirms 'Variable' as the correct choice matching standard computer science curriculum definitions (WB/CBSE/ICSE).",
       "hint": "Its name implies that its value can vary.",
       "marks": 1,
       "negativeMarking": false,
@@ -1449,7 +1699,19 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "easy",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "Variable",
+      "keyConcept": "Variable: A named memory location used to store data values that can be modified during the execution of a program.",
+      "detailedSteps": [
+        "Step 1: Understand the core definition of a named storage location in programming memory.",
+        "Step 2: Differentiate between the given options:\n- Constant: A fixed value that cannot change during execution.\n- Variable: A named container for data that can be altered or reassigned while the program runs.\n- Literal: A fixed source code representation of a value (e.g., numbers, strings).\n- Operator: A symbol that performs operations on variables and values (e.g., +, -, *).",
+        "Step 3: Conclude that a variable fits the exact description of holding changeable data.",
+        "Step 4: Final verification confirms 'Variable' as the correct choice matching standard computer science curriculum definitions (WB/CBSE/ICSE)."
+      ],
+      "commonMistake": "Confusing a variable with a constant; remember that constants hold fixed values that generate errors if reassigned, whereas variables are specifically designed for data that changes.",
+      "solutionQuality": 2,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY_1",
+      "solutionUpdatedAt": "2026-12-28T14:43:04.817301Z"
     },
     {
       "id": "q-1797528260751-23c30",
@@ -1495,7 +1757,7 @@
       "correctAnswers": [
         "D"
       ],
-      "explanation": "An absolute reference locks both column and row using the dollar sign, written as $D$4.",
+      "explanation": "Step 1: Understand the classification of cell references in spreadsheet applications (MS Excel, Google Sheets, Calc).\nStep 2: Analyze the role of the dollar sign ($). The dollar sign locks the component (column letter or row number) that immediately follows it, preventing it from changing during copy-paste or autofill operations.\nStep 3: Evaluate each option: (A) 'D4' is a relative reference where both column and row change. (B) '$D4' is a mixed reference where only the column is absolute. (C) 'D$4' is a mixed reference where only the row is absolute. (D) '$D$4' locks both column D and row 4, making it a completely absolute cell reference.\nStep 4: Final verification confirms that option D ($D$4) correctly represents an absolute cell reference.",
       "hint": "Both column letter and row number must be locked with a special character.",
       "marks": 1,
       "negativeMarking": false,
@@ -1503,7 +1765,25 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "easy",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "$D$4",
+      "keyConcept": "Absolute Cell Reference: A cell address in spreadsheet software (like MS Excel or LibreOffice Calc) that remains constant when copied to other cells, denoted by dollar ($) signs preceding both the column letter and row number.",
+      "formulasUsed": [
+        "\\text{Relative: } D4",
+        "\\text{Mixed (Row fixed): } D\\$4",
+        "\\text{Mixed (Column fixed): } \\$D4",
+        "\\text{Absolute: } \\$D\\$4"
+      ],
+      "detailedSteps": [
+        "Step 1: Understand the classification of cell references in spreadsheet applications (MS Excel, Google Sheets, Calc).",
+        "Step 2: Analyze the role of the dollar sign ($). The dollar sign locks the component (column letter or row number) that immediately follows it, preventing it from changing during copy-paste or autofill operations.",
+        "Step 3: Evaluate each option: (A) 'D4' is a relative reference where both column and row change. (B) '$D4' is a mixed reference where only the column is absolute. (C) 'D$4' is a mixed reference where only the row is absolute. (D) '$D$4' locks both column D and row 4, making it a completely absolute cell reference.",
+        "Step 4: Final verification confirms that option D ($D$4) correctly represents an absolute cell reference."
+      ],
+      "commonMistake": "Students often confuse mixed cell references (like $D4 or D$4) with absolute cell references ($D$4). Remember that BOTH the column letter and row number must be preceded by a dollar sign for the reference to be strictly absolute.",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY",
+      "solutionUpdatedAt": "2026-12-28T14:43:14.699814Z"
     },
     {
       "id": "q-1797528260751-332e3",
@@ -1549,7 +1829,7 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Flowlines indicate the direction of process flow, showing the exact order in which steps must be performed.",
+      "explanation": "Step 1: Identify the standard components of a flowchart, which include terminal boxes (start/stop), input/output blocks, process boxes, decision diamonds, and connecting lines.\nStep 2: Analyze the role of lines with arrowheads (flowlines) in linking these discrete geometric shapes together.\nStep 3: Conclude that flowlines act as paths establishing the chronological and logical sequence in which program instructions or algorithm steps are executed.\nStep 4: Final verification confirms that flowlines guide the reader or processor from one operation to the next, fulfilling option A.",
       "hint": "They connect steps in a specific sequence.",
       "marks": 1,
       "negativeMarking": false,
@@ -1557,7 +1837,20 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "easy",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "To indicate the direction and order of execution",
+      "keyConcept": "Flowchart Flowlines: Directed lines or arrows that connect flowchart symbols to dictate the exact sequence and logical flow of operations.",
+      "detailedSteps": [
+        "Step 1: Identify the standard components of a flowchart, which include terminal boxes (start/stop), input/output blocks, process boxes, decision diamonds, and connecting lines.",
+        "Step 2: Analyze the role of lines with arrowheads (flowlines) in linking these discrete geometric shapes together.",
+        "Step 3: Conclude that flowlines act as paths establishing the chronological and logical sequence in which program instructions or algorithm steps are executed.",
+        "Step 4: Final verification confirms that flowlines guide the reader or processor from one operation to the next, fulfilling option A."
+      ],
+      "commonMistake": "Mistaking flowlines for data storage or arithmetic calculation blocks; remember they only show the pathway or direction of logic, not variables or processing actions.",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='220' fill='#f8fafc'/><rect x='130' y='20' width='160' height='40' rx='20' fill='#e2e8f0' stroke='#334155' stroke-width='2'/><text x='210' y='45' font-family='sans-serif' font-size='14' fill='#1e293b' text-anchor='middle'>Start Process</text><line x1='210' y1='60' x2='210' y2='100' stroke='#2563eb' stroke-width='3' marker-end='url(#arrow)'/><polygon points='205,95 210,105 215,95' fill='#2563eb'/><rect x='130' y='110' width='160' height='50' fill='#e2e8f0' stroke='#334155' stroke-width='2'/><text x='210' y='140' font-family='sans-serif' font-size='14' fill='#1e293b' text-anchor='middle'>Perform Action</text><text x='230' y='85' font-family='sans-serif' font-size='12' fill='#2563eb' font-weight='bold'>Flowline</text></svg>",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY2",
+      "solutionUpdatedAt": "2026-12-28T14:43:18.100151Z"
     },
     {
       "id": "q-1797528260751-1536e",
@@ -1603,7 +1896,7 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "First, 8^2 is evaluated to 64. Then adding 4 gives 68.",
+      "explanation": "Step 1: Identify the given cell values: cell A1 contains 8, and cell B1 contains 2.\nStep 2: Substitute the cell references into the formula given: =A1^B1 + 4 becomes =8^2 + 4.\nStep 3: Apply the standard order of operations (PEMDAS/BODMAS rules adapted for spreadsheets): Exponentiation (^) has higher precedence than Addition (+). Therefore, calculate 8^2 first. 8^2 = 8 \\times 8 = 64.\nStep 4: Perform the remaining addition operation: 64 + 4 = 68. Final verification confirms the displayed value is 68.",
       "hint": "The caret (^) represents exponentiation, which is evaluated before addition.",
       "marks": 1,
       "negativeMarking": false,
@@ -1611,7 +1904,24 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "68",
+      "keyConcept": "Spreadsheet Operator Precedence + Exponentiation and Addition rules where exponentiation (^s) is evaluated before addition (+).",
+      "formulasUsed": [
+        "A1 \\text{ (value)} = 8",
+        "B1 \\text{ (value)} = 2",
+        "=\\text{A1}\\text{\\textasciicircum}\\text{B1} + 4 = 8^2 + 4"
+      ],
+      "detailedSteps": [
+        "Step 1: Identify the given cell values: cell A1 contains 8, and cell B1 contains 2.",
+        "Step 2: Substitute the cell references into the formula given: =A1^B1 + 4 becomes =8^2 + 4.",
+        "Step 3: Apply the standard order of operations (PEMDAS/BODMAS rules adapted for spreadsheets): Exponentiation (^) has higher precedence than Addition (+). Therefore, calculate 8^2 first. 8^2 = 8 \\times 8 = 64.",
+        "Step 4: Perform the remaining addition operation: 64 + 4 = 68. Final verification confirms the displayed value is 68."
+      ],
+      "commonMistake": "Students often perform operations strictly from left to right, computing 8 + 4 first or treating the expression incorrectly without respecting the exponentiation operator (^), leading to wrong answers like 40 or 256.",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY_1",
+      "solutionUpdatedAt": "2026-12-28T14:43:27.157157Z"
     },
     {
       "id": "q-1797528260751-fbfe5",
@@ -1657,7 +1967,7 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "Moving from C to D shifts the column by +1 (from A to B). The row reference $2 is absolute and stays locked.",
+      "explanation": "Step 1: Identify the source cell (C1), destination cell (D4), and the original formula (=A$2 * 3).\nStep 2: Calculate the column shift ($\\Delta \\text{Column}$) and row shift ($\\Delta \\text{Row}$) from the source cell to the destination cell. Destination column is D (index 4) and source column is C (index 3), so $\\Delta \\text{Column} = D - C = +1$. Destination row is 4 and source row is 1, so $\\Delta \\text{Row} = 4 - 1 = +3$.\nStep 3: Apply the shift to the cell reference inside the formula. The original reference is A$2. The column part is 'A' (relative, no dollar sign), so it shifts by +1 column from A to B. The row part is '$2' (absolute, preceded by a dollar sign), so it remains fixed at 2. Thus, A$2 becomes B$2.\nStep 4: Combine the updated cell reference with the constant multiplier to get the final formula in cell D4: =B$2 * 3.",
       "hint": "The column is relative, but the row is locked with a dollar sign.",
       "marks": 1,
       "negativeMarking": false,
@@ -1665,7 +1975,23 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "=B$2 * 3",
+      "keyConcept": "Mixed Cell Referencing + Spreadsheet Copy-Paste Behavior: In mixed references, the row or column preceded by a '$' sign is locked (absolute), while the other part changes relative to the shift in rows and columns during copy-paste operations.",
+      "formulasUsed": [
+        "\\text{New Column} = \\text{Original Column} + \\Delta \\text{Column}",
+        "\\text{New Row} = \\text{Original Row} + \\Delta \\text{Row}"
+      ],
+      "detailedSteps": [
+        "Step 1: Identify the source cell (C1), destination cell (D4), and the original formula (=A$2 * 3).",
+        "Step 2: Calculate the column shift ($\\Delta \\text{Column}$) and row shift ($\\Delta \\text{Row}$) from the source cell to the destination cell. Destination column is D (index 4) and source column is C (index 3), so $\\Delta \\text{Column} = D - C = +1$. Destination row is 4 and source row is 1, so $\\Delta \\text{Row} = 4 - 1 = +3$.",
+        "Step 3: Apply the shift to the cell reference inside the formula. The original reference is A$2. The column part is 'A' (relative, no dollar sign), so it shifts by +1 column from A to B. The row part is '$2' (absolute, preceded by a dollar sign), so it remains fixed at 2. Thus, A$2 becomes B$2.",
+        "Step 4: Combine the updated cell reference with the constant multiplier to get the final formula in cell D4: =B$2 * 3."
+      ],
+      "commonMistake": "Students often assume that both the row and column change (becoming =B$5 * 3) or that absolute references lock the entire cell address rather than just the specific component preceded by the dollar sign.",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY",
+      "solutionUpdatedAt": "2026-12-28T14:43:33.023613Z"
     },
     {
       "id": "q-1797528260751-a84a7",
@@ -1819,7 +2145,7 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Both Assertion and Reason are true, and the Reason correctly explains why circular connectors are used in flowcharting.",
+      "explanation": "Step 1: Analyze Assertion (A) — An on-page connector in a flowchart is indeed represented by a small circle containing a letter or number to link parts of a flowchart on the same page.\nStep 2: Analyze Reason (R) — The primary purpose of using connectors (both on-page and off-page) is to eliminate complex, cluttered, and intersecting flowlines, making the algorithm's logic clean and easy to read.\nStep 3: Establish the logical link — Reason (R) directly explains *why* on-page connectors (Assertion A) are used in flowchart design, thereby making R the correct explanation of A.\nStep 4: Final verification — Match with the given options to confirm Option A is correct.",
       "hint": "Think about how large or tangled flowcharts maintain neatness.",
       "marks": 1,
       "negativeMarking": false,
@@ -1827,7 +2153,20 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "Option A: Both A and R are true, and R is the correct explanation of A.",
+      "keyConcept": "Flowchart Connectors + Symbols used to link different sections of a flowchart without drawing long or intersecting flowlines.",
+      "detailedSteps": [
+        "Step 1: Analyze Assertion (A) — An on-page connector in a flowchart is indeed represented by a small circle containing a letter or number to link parts of a flowchart on the same page.",
+        "Step 2: Analyze Reason (R) — The primary purpose of using connectors (both on-page and off-page) is to eliminate complex, cluttered, and intersecting flowlines, making the algorithm's logic clean and easy to read.",
+        "Step 3: Establish the logical link — Reason (R) directly explains *why* on-page connectors (Assertion A) are used in flowchart design, thereby making R the correct explanation of A.",
+        "Step 4: Final verification — Match with the given options to confirm Option A is correct."
+      ],
+      "commonMistake": "Confusing on-page connectors (circles used within the same page) with off-page connectors (pentagon/house-shaped symbols used across different pages).",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='220' fill='#f8fafc' rx='8'/><circle cx='100' cy='110' r='25' fill='#e2e8f0' stroke='#334155' stroke-width='2'/><text x='100' y='115' font-size='14' font-family='sans-serif' text-anchor='middle' fill='#1e293b'>A</text><circle cx='320' cy='110' r='25' fill='#e2e8f0' stroke='#334155' stroke-width='2'/><text x='320' y='115' font-size='14' font-family='sans-serif' text-anchor='middle' fill='#1e293b'>A</text><line x1='125' y1='110' x2='295' y2='110' stroke='#2563eb' stroke-width='2.5' stroke-dasharray='6,4'/><text x='210' y='95' font-size='12' font-family='sans-serif' text-anchor='middle' fill='#64748b'>On-Page Connector</text></svg>",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY2",
+      "solutionUpdatedAt": "2026-12-28T14:43:35.947079Z"
     },
     {
       "id": "q-1797528260751-067a1",
@@ -1927,7 +2266,7 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "12 >= 10 is TRUE, but 5 <> 5 is FALSE. Because one argument is FALSE, AND returns FALSE.",
+      "explanation": "Step 1: Identify the spreadsheet formula given: =AND(12 >= 10, 5 <> 5).\nStep 2: Evaluate the first condition: (12 >= 10). Since 12 is strictly greater than 10, this logical test evaluates to TRUE.\nStep 3: Evaluate the second condition: (5 <> 5). In standard spreadsheet syntax (like Microsoft Excel, LibreOffice Calc, Google Sheets), the operator '<>' means 'not equal to'. Since 5 is equal to 5, the condition '5 is not equal to 5' evaluates to FALSE.\nStep 4: Combine the results using the AND logic. The AND function requires all individual conditions to be TRUE. Since we have AND(TRUE, FALSE), the overall result evaluates to FALSE.",
       "hint": "The AND function requires every argument to be true.",
       "marks": 1,
       "negativeMarking": false,
@@ -1935,7 +2274,22 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "FALSE",
+      "keyConcept": "Logical AND Function + Relational Operators: The AND function returns TRUE only if all its arguments evaluate to TRUE; otherwise, it returns FALSE.",
+      "formulasUsed": [
+        "=AND(condition1, condition2, ...)"
+      ],
+      "detailedSteps": [
+        "Step 1: Identify the spreadsheet formula given: =AND(12 >= 10, 5 <> 5).",
+        "Step 2: Evaluate the first condition: (12 >= 10). Since 12 is strictly greater than 10, this logical test evaluates to TRUE.",
+        "Step 3: Evaluate the second condition: (5 <> 5). In standard spreadsheet syntax (like Microsoft Excel, LibreOffice Calc, Google Sheets), the operator '<>' means 'not equal to'. Since 5 is equal to 5, the condition '5 is not equal to 5' evaluates to FALSE.",
+        "Step 4: Combine the results using the AND logic. The AND function requires all individual conditions to be TRUE. Since we have AND(TRUE, FALSE), the overall result evaluates to FALSE."
+      ],
+      "commonMistake": "Students often confuse the '<>' operator with '<=' or forget that the AND function requires *all* conditions to be true, incorrectly assuming that if at least one condition is true, the entire function returns true (which is the behavior of the OR function).",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY",
+      "solutionUpdatedAt": "2026-12-28T14:43:39.531594Z"
     },
     {
       "id": "q-1797528260751-00531",
@@ -1981,7 +2335,7 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "Effectiveness demands that every step of an algorithm is feasible, realistic, and can be performed accurately in finite time.",
+      "explanation": "Step 1: Analyze the question requirements regarding the properties of an algorithm as defined in computer science curricula (such as West Bengal Board Class 8 Computer Studies).\nStep 2: Evaluate option A (Generality): Generality means the algorithm can solve a problem of a given class, not just a single case.\nStep 3: Evaluate option B (Effectiveness): Effectiveness dictates that each step must be simple and basic enough to be executed exactly and in finite time by a human agent using paper and pencil.\nStep 4: Evaluate option C (Definiteness): Definiteness specifies that each step must be precisely defined and unambiguous.\nStep 5: Evaluate option D (Finiteness): Finiteness ensures that the algorithm terminates after a finite number of steps.\nStep 6: Conclude that Effectiveness is the specific characteristic matching the paper-and-pencil criterion.",
       "hint": "It focuses on feasibility and practicality.",
       "marks": 1,
       "negativeMarking": false,
@@ -1989,7 +2343,21 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "Effectiveness",
+      "keyConcept": "Effectiveness + Every instruction must be sufficiently basic so that it can be carried out, in principle, by a person using only pencil and paper in a finite amount of time.",
+      "detailedSteps": [
+        "Step 1: Analyze the question requirements regarding the properties of an algorithm as defined in computer science curricula (such as West Bengal Board Class 8 Computer Studies).",
+        "Step 2: Evaluate option A (Generality): Generality means the algorithm can solve a problem of a given class, not just a single case.",
+        "Step 3: Evaluate option B (Effectiveness): Effectiveness dictates that each step must be simple and basic enough to be executed exactly and in finite time by a human agent using paper and pencil.",
+        "Step 4: Evaluate option C (Definiteness): Definiteness specifies that each step must be precisely defined and unambiguous.",
+        "Step 5: Evaluate option D (Finiteness): Finiteness ensures that the algorithm terminates after a finite number of steps.",
+        "Step 6: Conclude that Effectiveness is the specific characteristic matching the paper-and-pencil criterion."
+      ],
+      "commonMistake": "Confusing 'Effectiveness' with 'Definiteness'. Definiteness refers to clarity and lack of ambiguity in instructions, whereas Effectiveness refers to the feasibility and basic nature of operations being executable by pencil and paper.",
+      "solutionQuality": 2,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY2",
+      "solutionUpdatedAt": "2026-12-28T14:43:42.420197Z"
     },
     {
       "id": "q-1797528260751-95493",
@@ -2143,7 +2511,7 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "Fun(5) = 5 * Fun(3). Fun(3) = 3 * Fun(1). Fun(1) = 1. Therefore, Fun(5) = 5 * 3 * 1 = 15.",
+      "explanation": "Step 1: Given / Setup the recursive function definition: Fun(n) returns 1 if n <= 1, else returns n * Fun(n - 2). We need to evaluate Fun(5).\nStep 2: Apply the recursive definition for the initial call Fun(5). Since 5 > 1, the function returns 5 * Fun(3).\nStep 3: Detailed derivation / calculation: Now evaluate Fun(3). Since 3 > 1, Fun(3) returns 3 * Fun(1). Next, evaluate Fun(1). Since 1 <= 1, the base condition is met and Fun(1) returns 1. Substituting back: Fun(3) = 3 * 1 = 3. Finally, substitute Fun(3) into the first expression: Fun(5) = 5 * 3 = 15.\nStep 4: Final verification: Tracing backwards: Fun(1) = 1, Fun(3) = 3 * 1 = 3, Fun(5) = 5 * 3 = 15. The returned value is 15.",
       "hint": "Unroll the recursive calls: Fun(5) calls Fun(3), which calls Fun(1).",
       "marks": 1,
       "negativeMarking": false,
@@ -2151,7 +2519,23 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "15",
+      "keyConcept": "Recursion & Decrementing Functions: A technique where a function calls itself with modified parameters until a base condition is met.",
+      "formulasUsed": [
+        "Fun(n) = n \\times Fun(n-2) \\text{ for } n > 1",
+        "Fun(1) = 1 \\text{ (Base Condition)}"
+      ],
+      "detailedSteps": [
+        "Step 1: Given / Setup the recursive function definition: Fun(n) returns 1 if n <= 1, else returns n * Fun(n - 2). We need to evaluate Fun(5).",
+        "Step 2: Apply the recursive definition for the initial call Fun(5). Since 5 > 1, the function returns 5 * Fun(3).",
+        "Step 3: Detailed derivation / calculation: Now evaluate Fun(3). Since 3 > 1, Fun(3) returns 3 * Fun(1). Next, evaluate Fun(1). Since 1 <= 1, the base condition is met and Fun(1) returns 1. Substituting back: Fun(3) = 3 * 1 = 3. Finally, substitute Fun(3) into the first expression: Fun(5) = 5 * 3 = 15.",
+        "Step 4: Final verification: Tracing backwards: Fun(1) = 1, Fun(3) = 3 * 1 = 3, Fun(5) = 5 * 3 = 15. The returned value is 15."
+      ],
+      "commonMistake": "Mistaking this for standard factorial function (n!) where the recursive step is Fun(n - 1) instead of Fun(n - 2), which would yield 120 (Option A) instead of 15.",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY_1",
+      "solutionUpdatedAt": "2026-12-28T14:43:45.393874Z"
     },
     {
       "id": "q-1797528260751-cf7ee",
@@ -2251,7 +2635,7 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "The decision symbol is a diamond (rhombus) that indicates a yes/no or true/false test.",
+      "explanation": "Step 1: Identify the components and standard symbols of a flowchart used in computer science and programming.\nStep 2: Recall the functions of standard flowchart shapes: Oval (Terminal / Start/Stop), Rectangle (Process / Calculation), Parallelogram (Input/Output), and Diamond (Decision / Conditional Branching).\nStep 3: Analyze the question requirement: 'represent a decision based on a condition'.\nStep 4: Match the requirement to the Diamond symbol, which accepts an input condition and diverges into alternative paths depending on whether the condition evaluates to true or false.",
       "hint": "Look for the shape that has four sides and a point at each corner.",
       "marks": 1,
       "negativeMarking": false,
@@ -2259,7 +2643,20 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "easy",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "Diamond",
+      "keyConcept": "Flowchart Decision Symbol + A diamond-shaped box used in flowcharts to represent a branching point or condition with two or more outgoing paths (typically Yes/No or True/False).",
+      "detailedSteps": [
+        "Step 1: Identify the components and standard symbols of a flowchart used in computer science and programming.",
+        "Step 2: Recall the functions of standard flowchart shapes: Oval (Terminal / Start/Stop), Rectangle (Process / Calculation), Parallelogram (Input/Output), and Diamond (Decision / Conditional Branching).",
+        "Step 3: Analyze the question requirement: 'represent a decision based on a condition'.",
+        "Step 4: Match the requirement to the Diamond symbol, which accepts an input condition and diverges into alternative paths depending on whether the condition evaluates to true or false."
+      ],
+      "commonMistake": "Confusing the rectangle (process box) with the diamond (decision box), or mixing up input/output parallelograms with conditional branching diamonds.",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='220' fill='#f8fafc' rx='12'/><g transform='translate(160, 40)'><polygon points='50,0 100,50 50,100 0,50' fill='#e2e8f0' stroke='#334155' stroke-width='3'/><text x='50' y='45' font-family='sans-serif' font-size='12' fill='#1e293b' text-anchor='middle'>Condition?</text><text x='50' y='62' font-family='sans-serif' font-size='10' fill='#475569' text-anchor='middle'>(x &gt; 0)</text></g><line x1='160' y1='90' x2='100' y2='140' stroke='#334155' stroke-width='2' marker-end='url(#arrow)'/><line x1='260' y1='90' x2='320' y2='140' stroke='#334155' stroke-width='2'/><text x='115' y='110' font-family='sans-serif' font-size='12' fill='#047857' font-weight='bold'>True</text><text x='235' y='110' font-family='sans-serif' font-size='12' fill='#b91c1c' font-weight='bold'>False</text><rect x='60' y='140' width='80' height='40' fill='#e0f2fe' stroke='#0284c7' stroke-width='2' rx='6'/><text x='100' y='165' font-family='sans-serif' font-size='12' fill='#0369a1' text-anchor='middle'>Action A</text><rect x='280' y='140' width='80' height='40' fill='#fee2e2' stroke='#ef4444' stroke-width='2' rx='6'/><text x='320' y='165' font-family='sans-serif' font-size='12' fill='#b91c1c' text-anchor='middle'>Action B</text></svg>",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY",
+      "solutionUpdatedAt": "2026-12-28T14:43:49.046273Z"
     },
     {
       "id": "q-1797528260751-9d14e",
@@ -2305,7 +2702,7 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "The AVERAGE function takes a range; =AVERAGE(B2:B6) returns the mean of those five cells.",
+      "explanation": "Step 1: Identify the requirement — calculate the arithmetic average of cell values from B2 through B6.\nStep 2: Recall standard spreadsheet function syntax. In spreadsheet applications (Excel, Calc, Google Sheets), the function name dedicated to calculating the arithmetic mean is AVERAGE, not AVG, MEAN, or manual division which may break if rows are added.\nStep 3: Specify the correct range syntax using a colon (:). The range from B2 to B6 is written as B2:B6.\nStep 4: Combine the function name and range inside the formula structure starting with an equals sign (=), yielding =AVERAGE(B2:B6).",
       "hint": "Remember the function name for average.",
       "marks": 1,
       "negativeMarking": false,
@@ -2313,7 +2710,22 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "easy",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "=AVERAGE(B2:B6)",
+      "keyConcept": "Spreadsheet Functions + Built-in function used in software like Microsoft Excel or LibreOffice Calc to compute the arithmetic mean of a range of cells.",
+      "formulasUsed": [
+        "\\text{AVERAGE}(range)"
+      ],
+      "detailedSteps": [
+        "Step 1: Identify the requirement — calculate the arithmetic average of cell values from B2 through B6.",
+        "Step 2: Recall standard spreadsheet function syntax. In spreadsheet applications (Excel, Calc, Google Sheets), the function name dedicated to calculating the arithmetic mean is AVERAGE, not AVG, MEAN, or manual division which may break if rows are added.",
+        "Step 3: Specify the correct range syntax using a colon (:). The range from B2 to B6 is written as B2:B6.",
+        "Step 4: Combine the function name and range inside the formula structure starting with an equals sign (=), yielding =AVERAGE(B2:B6)."
+      ],
+      "commonMistake": "Using '=AVG(B2:B6)' instead of '=AVERAGE(B2:B6)'. Students often assume abbreviations like 'AVG' are standard across all spreadsheet applications, but Excel and Calc strictly require the full word 'AVERAGE'.",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY2",
+      "solutionUpdatedAt": "2026-12-28T14:43:56.573924Z"
     },
     {
       "id": "q-1797528260751-ea942",
@@ -2359,7 +2771,7 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Both statements are true and the reason correctly explains the assertion about mixed references.",
+      "explanation": "Step 1: Understand the components of a mixed cell reference in spreadsheet software like MS Excel or LibreOffice Calc. A mixed reference takes the form $A3 (column fixed, row relative) or A$3 (column relative, row fixed).\nStep 2: Analyze the Assertion (A): In the mixed reference A$3, the dollar sign precedes the row number (3), which locks the row, while the column letter (A) has no dollar sign, allowing it to change dynamically when the formula is copied across columns. Thus, Assertion is True.\nStep 3: Analyze the Reason (R): Mixed references are indeed designed and useful when copying formulas across rows or columns while keeping one coordinate constant (either the same row or the same column reference). Thus, Reason is True.\nStep 4: Establish the relation: The reason correctly explains *why* mixed references like A$3 are used and how they function when copying formulas, directly supporting the assertion. Therefore, both are true and R is the correct explanation of A.",
       "hint": "Check both parts for truth and relationship.",
       "marks": 1,
       "negativeMarking": false,
@@ -2367,7 +2779,19 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "Option A: Both Assertion and Reason are true, and Reason is the correct explanation of Assertion.",
+      "keyConcept": "Mixed Cell Reference + A cell reference containing both relative and absolute parts where a dollar sign ($) fixes either the row or the column.",
+      "detailedSteps": [
+        "Step 1: Understand the components of a mixed cell reference in spreadsheet software like MS Excel or LibreOffice Calc. A mixed reference takes the form $A3 (column fixed, row relative) or A$3 (column relative, row fixed).",
+        "Step 2: Analyze the Assertion (A): In the mixed reference A$3, the dollar sign precedes the row number (3), which locks the row, while the column letter (A) has no dollar sign, allowing it to change dynamically when the formula is copied across columns. Thus, Assertion is True.",
+        "Step 3: Analyze the Reason (R): Mixed references are indeed designed and useful when copying formulas across rows or columns while keeping one coordinate constant (either the same row or the same column reference). Thus, Reason is True.",
+        "Step 4: Establish the relation: The reason correctly explains *why* mixed references like A$3 are used and how they function when copying formulas, directly supporting the assertion. Therefore, both are true and R is the correct explanation of A."
+      ],
+      "commonMistake": "Students often confuse absolute references ($A$3) with mixed references ($A3 or A$3). Remember that the dollar sign ($) always locks the component immediately following it.",
+      "solutionQuality": 2,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY_1",
+      "solutionUpdatedAt": "2026-12-28T14:44:01.021582Z"
     },
     {
       "id": "q-1797528260751-5b8a8",
@@ -2413,7 +2837,7 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "The loop adds i for i = 1,2,4; 3 is skipped, so count = 1+2+4 = 7.",
+      "explanation": "Step 1: Initialize the variables as given in the algorithm: count = 0.\nStep 2: Start the 'For' loop for variable i taking integer values from 1 to 4 inclusive (i = 1, 2, 3, 4).\nStep 3: Trace each iteration of the loop meticulously:\n- Iteration 1 (i = 1): Check condition (i = 3) -> False. Execute count = count + i -> count = 0 + 1 = 1.\n- Iteration 2 (i = 2): Check condition (i = 3) -> False. Execute count = count + i -> count = 1 + 2 = 3.\n- Iteration 3 (i = 3): Check condition (i = 3) -> True. Execute 'continue', which skips 'count = count + i' for this iteration. count remains 3.\n- Iteration 4 (i = 4): Check condition (i = 3) -> False. Execute count = count + i -> count = 3 + 4 = 7.\nStep 4: Final verification: The loop terminates after i = 4. The final accumulated value of count is 7, matching option B.",
       "hint": "Add the numbers 1,2,4 only.",
       "marks": 1,
       "negativeMarking": false,
@@ -2421,7 +2845,19 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "7",
+      "keyConcept": "Loop Control Statements (continue statement): The 'continue' statement skips the remaining statements inside the current iteration of the loop and immediately proceeds to the next iteration.",
+      "detailedSteps": [
+        "Step 1: Initialize the variables as given in the algorithm: count = 0.",
+        "Step 2: Start the 'For' loop for variable i taking integer values from 1 to 4 inclusive (i = 1, 2, 3, 4).",
+        "Step 3: Trace each iteration of the loop meticulously:\n- Iteration 1 (i = 1): Check condition (i = 3) -> False. Execute count = count + i -> count = 0 + 1 = 1.\n- Iteration 2 (i = 2): Check condition (i = 3) -> False. Execute count = count + i -> count = 1 + 2 = 3.\n- Iteration 3 (i = 3): Check condition (i = 3) -> True. Execute 'continue', which skips 'count = count + i' for this iteration. count remains 3.\n- Iteration 4 (i = 4): Check condition (i = 3) -> False. Execute count = count + i -> count = 3 + 4 = 7.",
+        "Step 4: Final verification: The loop terminates after i = 4. The final accumulated value of count is 7, matching option B."
+      ],
+      "commonMistake": "Students often mistakenly add i when i = 3, forgetting that the 'continue' statement bypasses the addition step for that specific iteration.",
+      "solutionQuality": 2,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY",
+      "solutionUpdatedAt": "2026-12-28T14:44:04.716949Z"
     },
     {
       "id": "q-1797528260751-18d4b",
@@ -2467,7 +2903,7 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "A1 shifts one column right and one row down to B2 (relative), while $B$2 stays unchanged; result =B2*$B$2.",
+      "explanation": "Step 1: Identify the source cell, source formula, and the destination cell. Source is C5 with formula =A1*$B$2, and destination is D6.\nStep 2: Calculate the column displacement and row displacement from C5 to D6. Column changes from C to D (shift by +1 column), and Row changes from 5 to 6 (shift by +1 row).\nStep 3: Apply the shift to each component of the formula. For the relative reference A1: column A shifts by +1 to become B, and row 1 shifts by +1 to become 2, resulting in B2. For the absolute reference $B$2: the dollar signs lock both the column ($B) and the row ($2), so it remains unchanged as $B$2.\nStep 4: Combine the updated parts to form the final copied formula: =B2*$B$2, which matches Option A.",
       "hint": "Relative column, absolute row and column for B2.",
       "marks": 1,
       "negativeMarking": false,
@@ -2475,7 +2911,23 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "=B2*$B$2",
+      "keyConcept": "Cell Addressing in Spreadsheets + Relative references change according to the relative displacement of rows and columns when copied, whereas absolute references (denoted by $) remain fixed.",
+      "formulasUsed": [
+        "\\text{New Column} = \\text{Original Column} + \\Delta \\text{Column}",
+        "\\text{New Row} = \\text{Original Row} + \\Delta \\text{Row}"
+      ],
+      "detailedSteps": [
+        "Step 1: Identify the source cell, source formula, and the destination cell. Source is C5 with formula =A1*$B$2, and destination is D6.",
+        "Step 2: Calculate the column displacement and row displacement from C5 to D6. Column changes from C to D (shift by +1 column), and Row changes from 5 to 6 (shift by +1 row).",
+        "Step 3: Apply the shift to each component of the formula. For the relative reference A1: column A shifts by +1 to become B, and row 1 shifts by +1 to become 2, resulting in B2. For the absolute reference $B$2: the dollar signs lock both the column ($B) and the row ($2), so it remains unchanged as $B$2.",
+        "Step 4: Combine the updated parts to form the final copied formula: =B2*$B$2, which matches Option A."
+      ],
+      "commonMistake": "Students often apply the relative shift to absolute references (with dollar signs) or fail to shift relative references entirely. Always remember that dollar signs ($) act as anchors preventing change along that axis.",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY2",
+      "solutionUpdatedAt": "2026-12-28T14:44:07.573915Z"
     },
     {
       "id": "q-1797528260751-ed12e",
@@ -2521,7 +2973,7 @@
       "correctAnswers": [
         "D"
       ],
-      "explanation": "Effectiveness means each step must be feasible; the false statement claims it ensures unlimited resources, which is incorrect.",
+      "explanation": "Step 1: Understand the fundamental characteristics of a valid algorithm as defined by Donald Knuth: Finiteness, Definiteness, Input, Output, and Effectiveness.\nStep 2: Evaluate Option A: Finiteness means the algorithm must always terminate after a finite number of steps. This statement is TRUE.\nStep 3: Evaluate Option B: Definiteness specifies that each step must be precisely defined and unambiguous so that it can be executed systematically. This statement is TRUE.\nStep 4: Evaluate Option C and D: Effectiveness dictates that all operations to be performed must be sufficiently basic that they can, in principle, be done exactly and in a finite length of time by a person using paper and pencil. It implies feasibility within available resources, NOT that an algorithm can consume infinite or unlimited memory. Therefore, saying 'effectiveness means the algorithm can use any amount of memory without limitation' is FALSE.",
       "hint": "Think about the definition of effectiveness.",
       "marks": 1,
       "negativeMarking": false,
@@ -2529,7 +2981,19 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "easy",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "Option D",
+      "keyConcept": "Characteristics of an Algorithm + Knuth's criteria defining finite, definite, effective steps within resource bounds.",
+      "detailedSteps": [
+        "Step 1: Understand the fundamental characteristics of a valid algorithm as defined by Donald Knuth: Finiteness, Definiteness, Input, Output, and Effectiveness.",
+        "Step 2: Evaluate Option A: Finiteness means the algorithm must always terminate after a finite number of steps. This statement is TRUE.",
+        "Step 3: Evaluate Option B: Definiteness specifies that each step must be precisely defined and unambiguous so that it can be executed systematically. This statement is TRUE.",
+        "Step 4: Evaluate Option C and D: Effectiveness dictates that all operations to be performed must be sufficiently basic that they can, in principle, be done exactly and in a finite length of time by a person using paper and pencil. It implies feasibility within available resources, NOT that an algorithm can consume infinite or unlimited memory. Therefore, saying 'effectiveness means the algorithm can use any amount of memory without limitation' is FALSE."
+      ],
+      "commonMistake": "Students often confuse 'effectiveness' with performance optimization or hardware scalability. Effectiveness specifically refers to the executability and basic feasibility of each instruction using existing resources.",
+      "solutionQuality": 2,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY_1",
+      "solutionUpdatedAt": "2026-12-28T14:44:10.451650Z"
     },
     {
       "id": "q-1797528260751-c9a42",
@@ -2575,7 +3039,7 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "The ‘if‑else’ block has a condition slot and two separate execution paths for true and false outcomes.",
+      "explanation": "Step 1: Given / Setup ... Analyze the provided pseudo-code statement: 'IF score >= 50 THEN grade = 'A' ELSE grade = 'B'.' This statement requires a decision-making construct based on a condition (score >= 50).\nStep 2: Apply concept ... In block-based coding environments (such as Scratch or Blockly), decision-making statements are represented by conditional blocks. Specifically, when there are two alternative execution paths—one for when the condition is true and one for when it is false—an 'if-else' block is utilized.\nStep 3: Detailed derivation / calculation (be as thorough as needed for Maths, Physics & Chemistry — NO artificial brevity!) ... Evaluate the options provided in the question: (A) A single loop block is used for repetition, not branching. (B) A repeat-until block is a loop that runs until a condition becomes true. (C) An if-else block explicitly contains a conditional slot and two branches (then and else), matching the pseudo-code exactly. (D) A forever block is an infinite loop. Therefore, option C is the correct representation.\nStep 4: Final verification ... The pseudo-code explicitly uses 'IF...THEN...ELSE', which directly maps to the 'if-else' control block in block-based programming languages.",
       "hint": "Look for a hat‑shaped block with two branches.",
       "marks": 1,
       "negativeMarking": false,
@@ -2583,7 +3047,20 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "An if‑else block",
+      "keyConcept": "Conditional Branching Construct + A control flow structure that executes one set of instructions if a boolean condition evaluates to true, and an alternative set of instructions if it evaluates to false.",
+      "detailedSteps": [
+        "Step 1: Given / Setup ... Analyze the provided pseudo-code statement: 'IF score >= 50 THEN grade = 'A' ELSE grade = 'B'.' This statement requires a decision-making construct based on a condition (score >= 50).",
+        "Step 2: Apply concept ... In block-based coding environments (such as Scratch or Blockly), decision-making statements are represented by conditional blocks. Specifically, when there are two alternative execution paths—one for when the condition is true and one for when it is false—an 'if-else' block is utilized.",
+        "Step 3: Detailed derivation / calculation (be as thorough as needed for Maths, Physics & Chemistry — NO artificial brevity!) ... Evaluate the options provided in the question: (A) A single loop block is used for repetition, not branching. (B) A repeat-until block is a loop that runs until a condition becomes true. (C) An if-else block explicitly contains a conditional slot and two branches (then and else), matching the pseudo-code exactly. (D) A forever block is an infinite loop. Therefore, option C is the correct representation.",
+        "Step 4: Final verification ... The pseudo-code explicitly uses 'IF...THEN...ELSE', which directly maps to the 'if-else' control block in block-based programming languages."
+      ],
+      "commonMistake": "Confusing conditional branching constructs (if-else) with iterative looping constructs (repeat-until or forever), which run blocks of code multiple times instead of making a single directional choice based on a condition.",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='220' fill='#f8fafc' rx='8'/><rect x='40' y='30' width='340' height='160' fill='#ffffff' stroke='#cbd5e1' stroke-width='2' rx='6'/><text x='60' y='60' font-family='sans-serif' font-size='14' font-weight='bold' fill='#1e293b'>If-Else Control Block Structure</text><rect x='60' y='80' width='300' height='30' fill='#e0f2fe' stroke='#0284c7' rx='4'/><text x='75' y='100' font-family='sans-serif' font-size='12' fill='#0369a1'>Condition: score &gt;= 50</text><rect x='80' y='125' width='260' height='25' fill='#dcfce7' stroke='#16a34a' rx='4'/><text x='95' y='142' font-family='sans-serif' font-size='12' fill='#15803d'>THEN: grade = 'A'</text><rect x='80' y='155' width='260' height='25' fill='#fee2e2' stroke='#dc2626' rx='4'/><text x='95' y='172' font-family='sans-serif' font-size='12' fill='#b91c1c'>ELSE: grade = 'B'</text></svg>",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY",
+      "solutionUpdatedAt": "2026-12-28T14:44:21.017322Z"
     },
     {
       "id": "q-1797528260751-360bf",
@@ -2629,7 +3106,7 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "The range A1:B2 includes 5,3,2,4; the maximum is 5.",
+      "explanation": "Step 1: Identify the cell range specified in the formula, which is A1:B2.\nStep 2: List out all the individual cells included in the range A1:B2 along with their respective values given in the spreadsheet: A1 = 5, A2 = 3, B1 = 2, B2 = 4.\nStep 3: Evaluate the MAX function by finding the maximum value among the set {5, 3, 2, 4}. Comparing the numbers, 5 is greater than 3, 2, and 4.\nStep 4: Conclude that =MAX(A1:B2) returns the highest value, which is 5.",
       "hint": "Identify the largest number among the four cells.",
       "marks": 1,
       "negativeMarking": false,
@@ -2637,7 +3114,22 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "easy",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "5",
+      "keyConcept": "MAX Function + Returns the largest value in a set of numeric values, ignoring text and logical values.",
+      "formulasUsed": [
+        "\\text{MAX}(A1:B2) = \\max(A1, A2, B1, B2)"
+      ],
+      "detailedSteps": [
+        "Step 1: Identify the cell range specified in the formula, which is A1:B2.",
+        "Step 2: List out all the individual cells included in the range A1:B2 along with their respective values given in the spreadsheet: A1 = 5, A2 = 3, B1 = 2, B2 = 4.",
+        "Step 3: Evaluate the MAX function by finding the maximum value among the set {5, 3, 2, 4}. Comparing the numbers, 5 is greater than 3, 2, and 4.",
+        "Step 4: Conclude that =MAX(A1:B2) returns the highest value, which is 5."
+      ],
+      "commonMistake": "Confusing the MAX function with the MIN function (which would return the smallest value, 2) or mistakenly summing the values instead of finding the maximum.",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY2",
+      "solutionUpdatedAt": "2026-12-28T14:44:27.659601Z"
     },
     {
       "id": "q-1797528260751-41eba",
@@ -2683,7 +3175,7 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "Step1: a=11; Step2: b=11-4=7; Step3: a=11-7=4; final a=4, b=7.",
+      "explanation": "Step 1: Given initial values are a = 7 and b = 4.\nStep 2: Execute line 1 (a = a + b). Here, a becomes 7 + 4 = 11. Now current state: a = 11, b = 4.\nStep 3: Execute line 2 (b = a - b). Here, b becomes the new 'a' minus the old 'b', which is 11 - 4 = 7. Now current state: a = 11, b = 7.\nStep 4: Execute line 3 (a = a - b). Here, a becomes the current 'a' minus the new 'b', which is 11 - 7 = 4. Final state after execution: a = 4, b = 7.",
       "hint": "Perform the arithmetic steps sequentially.",
       "marks": 1,
       "negativeMarking": false,
@@ -2691,7 +3183,25 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "a=4, b=7",
+      "keyConcept": "Arithmetic Swap Algorithm + Using addition and subtraction operators to exchange values of two integer variables without extra storage.",
+      "formulasUsed": [
+        "a_{new} = a_{old} + b_{old}",
+        "b_{new} = a_{new} - b_{old} = (a_{old} + b_{old}) - b_{old} = a_{old}",
+        "a_{final} = a_{new} - b_{new} = (a_{old} + b_{old}) - a_{old} = b_{old}"
+      ],
+      "detailedSteps": [
+        "Step 1: Given initial values are a = 7 and b = 4.",
+        "Step 2: Execute line 1 (a = a + b). Here, a becomes 7 + 4 = 11. Now current state: a = 11, b = 4.",
+        "Step 3: Execute line 2 (b = a - b). Here, b becomes the new 'a' minus the old 'b', which is 11 - 4 = 7. Now current state: a = 11, b = 7.",
+        "Step 4: Execute line 3 (a = a - b). Here, a becomes the current 'a' minus the new 'b', which is 11 - 7 = 4. Final state after execution: a = 4, b = 7."
+      ],
+      "commonMistake": "Confusing the order of evaluation or assuming arithmetic overflow occurs with small integers; always trace step-by-step keeping track of variable updates line by line.",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='220' fill='#f8fafc' rx='8'/><text x='210' y='30' font-family='sans-serif' font-size='16' font-weight='bold' fill='#1e293b' text-anchor='middle'>Tracing Arithmetic Swap (a=7, b=4)</text><rect x='30' y='60' width='100' height='40' fill='#e2e8f0' rx='4'/><text x='80' y='85' font-family='sans-serif' font-size='14' fill='#334155' text-anchor='middle'>Start: a=7, b=4</text><line x1='130' y1='80' x2='160' y2='80' stroke='#64748b' stroke-width='2' marker-end='url(#arrow)'/><rect x='160' y='60' width='110' height='40' fill='#cbd5e1' rx='4'/><text x='215' y='85' font-family='sans-serif' font-size='13' fill='#334155' text-anchor='middle'>1. a = a+b (11)</text><line x1='270' y1='80' x2='300' y2='80' stroke='#64748b' stroke-width='2'/><rect x='300' y='60' width='90' height='40' fill='#bae6fd' rx='4'/><text x='345' y='85' font-family='sans-serif' font-size='13' fill='#0369a1' text-anchor='middle'>b = a-b (7)</text><rect x='160' y='130' width='110' height='40' fill='#bbf7d0' rx='4'/><text x='215' y='155' font-family='sans-serif' font-size='13' fill='#166534' text-anchor='middle'>3. a = a-b (4)</text><line x1='345' y1='100' x2='345' y2='150' stroke='#64748b' stroke-width='2'/><line x1='345' y1='150' x2='270' y2='150' stroke='#64748b' stroke-width='2'/></svg>",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY_1",
+      "solutionUpdatedAt": "2026-12-28T14:44:37.156402Z"
     },
     {
       "id": "q-1797528260751-b999a",
@@ -2737,7 +3247,7 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "COUNTIF counts cells meeting a criterion; =COUNTIF(D1:D10,\">20\") does exactly that.",
+      "explanation": "Step 1: Understand the objective, which is to count cells in the specific range D1:D10 that satisfy a conditional criteria (greater than 20).\nStep 2: Analyze the available spreadsheet functions: COUNT() only counts numeric cells without condition checks; SUMIF() sums values satisfying a condition; AVERAGEIF() finds the average of values satisfying a condition.\nStep 3: Apply the COUNTIF function syntax, which takes two arguments: the range of cells to evaluate (D1:D10) and the criteria enclosed in double quotes (\">20\").\nStep 4: Final verification confirms that =COUNTIF(D1:D10,\">20\") precisely matches the required conditional counting operation.",
       "hint": "Use a counting function with a condition.",
       "marks": 1,
       "negativeMarking": false,
@@ -2745,7 +3255,22 @@
       "imageUrl": "",
       "subject": "wb8-computer",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "shortAnswer": "=COUNTIF(D1:D10,\">20\")",
+      "keyConcept": "COUNTIF Function: Counts the number of cells within a range that meet a single specified condition or criteria.",
+      "formulasUsed": [
+        "\\text{COUNTIF}(\\text{range}, \\text{criteria})"
+      ],
+      "detailedSteps": [
+        "Step 1: Understand the objective, which is to count cells in the specific range D1:D10 that satisfy a conditional criteria (greater than 20).",
+        "Step 2: Analyze the available spreadsheet functions: COUNT() only counts numeric cells without condition checks; SUMIF() sums values satisfying a condition; AVERAGEIF() finds the average of values satisfying a condition.",
+        "Step 3: Apply the COUNTIF function syntax, which takes two arguments: the range of cells to evaluate (D1:D10) and the criteria enclosed in double quotes (\">20\").",
+        "Step 4: Final verification confirms that =COUNTIF(D1:D10,\">20\") precisely matches the required conditional counting operation."
+      ],
+      "commonMistake": "Using COUNT with multiple arguments or missing quotation marks around the criteria string like >20, which leads to syntax errors in spreadsheet applications like MS Excel or LibreOffice Calc.",
+      "solutionQuality": 3,
+      "solutionEnrichedBy": "gemini:GEMINI_API_KEY",
+      "solutionUpdatedAt": "2026-12-28T14:44:39.559353Z"
     }
   ],
   "chapters": [
