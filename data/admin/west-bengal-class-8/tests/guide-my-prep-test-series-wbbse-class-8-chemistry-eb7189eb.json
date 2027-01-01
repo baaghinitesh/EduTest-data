@@ -54,12 +54,12 @@
   ],
   "isAiGenerated": true,
   "aiAgentLabel": "Google",
-  "id": "eb7189eb-572f-4132-9178-bc94996bc5d6",
+  "id": "eb7189eb-7d34-4e21-8f55-6b37bf54ecdd",
   "totalMarks": 32,
   "totalQuestions": 25,
   "questions": [
     {
-      "id": "q-1798815569641-f8f5e7",
+      "id": "q-wbbse8-chem1-01",
       "order": 1,
       "question": "An electrically neutral sodium atom is represented as $^{23}_{11}\\text{Na}$. How many protons, electrons, and neutrons does it contain?",
       "type": "mcq",
@@ -72,7 +72,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Incorrect. Neutrons equal $23 - 11 = 12$, not $23$ (which is mass number $A$)."
+          "explanation": "Incorrect. $23$ is the MASS NUMBER ($p + n$), not the neutron count! Neutrons $= 23 - 11 = 12$."
         },
         {
           "letter": "B",
@@ -80,7 +80,7 @@
           "isCorrect": true,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Correct. $p = Z = 11$, $e = Z = 11$, and $n = A - Z = 23 - 11 = 12$."
+          "explanation": "Correct. $p = Z = 11$, $e = Z = 11$ (neutral atom), and $n = A - Z = 23 - 11 = 12$!"
         },
         {
           "letter": "C",
@@ -88,7 +88,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Incorrect. Swaps proton and neutron counts! Atomic number $Z = 11$ sets protons $= 11$."
+          "explanation": "Incorrect. Swaps proton and neutron counts! The subscript $Z = 11$ ALWAYS gives the proton count."
         },
         {
           "letter": "D",
@@ -96,7 +96,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Incorrect. Protons must equal $Z = 11$, not $23$."
+          "explanation": "Incorrect. Top superscript $A = 23$ is total nucleons ($p + n$), never protons alone."
         }
       ],
       "answer": "B",
@@ -105,7 +105,20 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "In an atom of $^{23}_{11}\\text{Na}$: Atomic number $Z = 11 \\implies \\text{protons} = 11$ and (for a neutral atom) $\\text{electrons} = 11$. Mass number $A = 23 \\implies \\text{neutrons} = A - Z = 23 - 11 = 12$.",
+      "shortAnswer": "B ($11$ protons, $11$ electrons, $12$ neutrons)",
+      "keyConcept": "Nuclide Notation ($^A_Z X$): Bottom subscript **$Z$ = Atomic Number** ($= \\text{protons} = \\text{electrons}$ in a neutral atom). Top superscript **$A$ = Mass Number** ($= p + n$). Therefore, **Neutrons $= A - Z$**!",
+      "formulasUsed": [
+        "p = Z = 11, \\quad e = Z = 11 \\; (\\text{neutral atom})",
+        "n = A - Z = 23 - 11 = 12"
+      ],
+      "detailedSteps": [
+        "Step 1 (Read $Z$ and $A$ from $^{23}_{11}\\text{Na}$): Subscript $Z = 11$; Superscript $A = 23$.",
+        "Step 2 (Find Protons & Electrons): Protons $= Z = 11$. Since the atom is electrically neutral, Electrons $= \\text{Protons} = 11$ (arranged as $K=2, L=8, M=1$).",
+        "Step 3 (Find Neutrons): $\\text{Neutrons} = A - Z = 23 - 11 = 12$."
+      ],
+      "commonMistake": "Never read the top number ($23$) directly as the number of neutrons (Option A)! Always subtract bottom from top: **$n = A - Z = 23 - 11 = 12$**!",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='220' fill='#f8fafc' rx='10'/><text x='210' y='22' font-family='sans-serif' font-size='13' font-weight='bold' fill='#0f172a' text-anchor='middle'>Decoding Nuclide Notation: ²³₁₁Na (Neutral Sodium Atom)</text><rect x='28' y='48' width='155' height='140' rx='8' fill='#ffffff' stroke='#0284c7' stroke-width='2'/><text x='74' y='96' font-family='sans-serif' font-size='18' font-weight='bold' fill='#dc2626' text-anchor='end'>23</text><text x='74' y='136' font-family='sans-serif' font-size='18' font-weight='bold' fill='#0284c7' text-anchor='end'>11</text><text x='110' y='124' font-family='sans-serif' font-size='38' font-weight='bold' fill='#0f172a' text-anchor='middle'>Na</text><text x='105' y='162' font-family='sans-serif' font-size='10' font-weight='bold' fill='#dc2626' text-anchor='middle'>Top A = p + n = 23</text><text x='105' y='178' font-family='sans-serif' font-size='10' font-weight='bold' fill='#0284c7' text-anchor='middle'>Bottom Z = p = 11</text><circle cx='305' cy='115' r='64' fill='none' stroke='#94a3b8' stroke-width='1.5' stroke-dasharray='4,3'/><circle cx='305' cy='115' r='44' fill='none' stroke='#94a3b8' stroke-width='1.5'/><circle cx='305' cy='115' r='26' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><text x='305' y='112' font-family='sans-serif' font-size='10' font-weight='bold' fill='#991b1b' text-anchor='middle'>11 p⁺</text><text x='305' y='126' font-family='sans-serif' font-size='10' font-weight='bold' fill='#991b1b' text-anchor='middle'>12 n⁰</text><text x='305' y='198' font-family='sans-serif' font-size='11' font-weight='bold' fill='#166534' text-anchor='middle'>11 e⁻ orbiting in shells (2, 8, 1)</text></svg>",
+      "explanation": "In neutral $^{23}_{11}\\text{Na}$: atomic number $Z = 11$ gives $11$ protons and $11$ electrons, and neutrons $= A - Z = 23 - 11 = 12$.",
       "hint": "Recall $Z = \\text{protons} = \\text{electrons}$ (neutral atom) and $\\text{neutrons} = A - Z$.",
       "marks": 1,
       "negativeMarking": false,
@@ -113,10 +126,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815569641-39c2a7",
+      "id": "q-wbbse8-chem1-02",
       "order": 2,
       "question": "Given that aluminium has valency $3$ ($\\text{Al}^{3+}$) and the sulphate radical has valency $2$ ($\\text{SO}_4^{2-}$), what is the correct chemical formula of aluminium sulphate?",
       "type": "mcq",
@@ -129,7 +143,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Incorrect. Total charge would be $+3 + (-2) = +1 \\neq 0$."
+          "explanation": "Incorrect. Net charge would be $+3 + (-2) = +1 \\neq 0$ (unbalanced valencies!)."
         },
         {
           "letter": "B",
@@ -137,7 +151,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Incorrect. Swaps the subscripts backwards! $\\text{Al}_3(\\text{SO}_4)_2$ would have charge $+9 - 4 = +5 \\neq 0$."
+          "explanation": "Incorrect. Swaps subscripts backwards ($+9 - 4 = +5 \\neq 0$)! Valency of $\\text{SO}_4$ ($2$) goes to $\\text{Al}$, and valency of $\\text{Al}$ ($3$) goes to $\\text{SO}_4$!"
         },
         {
           "letter": "C",
@@ -145,7 +159,7 @@
           "isCorrect": true,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Correct. Criss-crossing $\\text{Al}^{3+}$ and $\\text{SO}_4^{2-}$ yields $\\text{Al}_2(\\text{SO}_4)_3$ (net charge $= +6 - 6 = 0$)."
+          "explanation": "Correct. Criss-crossing $\\text{Al}^{3+}$ and $\\text{SO}_4^{2-}$ gives $\\text{Al}_2(\\text{SO}_4)_3$ (net charge: $2(+3) + 3(-2) = 0$)!"
         },
         {
           "letter": "D",
@@ -153,7 +167,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Incorrect. Missing parentheses around the polyatomic radical $\\text{SO}_4$ makes $\\text{Al}_2\\text{SO}_{43}$ look like $43$ oxygen atoms!"
+          "explanation": "Incorrect. Forgetting brackets around polyatomic radical $\\text{SO}_4$ turns $3$ sulphate groups into $43$ oxygen atoms!"
         }
       ],
       "answer": "C",
@@ -162,7 +176,19 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "Aluminium ion is $\\text{Al}^{3+}$ (valency $3$) and sulphate radical is $\\text{SO}_4^{2-}$ (valency $2$). Criss-crossing valencies gives $\\text{Al}_2(\\text{SO}_4)_3$, which has total positive charge $+6$ balancing total negative charge $-6$!",
+      "shortAnswer": "C ($\\text{Al}_2(\\text{SO}_4)_3$)",
+      "keyConcept": "Criss-Cross Method for Polyatomic Radicals: Write symbols side-by-side with valencies underneath, cross-transfer the valencies as subscripts, and ALWAYS enclose a polyatomic radical ($\\text{SO}_4, \\text{NO}_3, \\text{OH}, \\text{NH}_4$) in **parentheses** whenever its subscript is $> 1$!",
+      "formulasUsed": [
+        "\\text{Al}^{3+} \\; \\times \\; \\text{SO}_4^{2-} \\longrightarrow \\text{Al}_2(\\text{SO}_4)_3",
+        "\\text{Charge Check: } 2(+3) + 3(-2) = +6 - 6 = 0"
+      ],
+      "detailedSteps": [
+        "Step 1 (Write Ions & Valencies): Cation $= \\text{Al}^{3+}$ (valency $3$); Anion radical $= \\text{SO}_4^{2-}$ (valency $2$).",
+        "Step 2 (Criss-Cross Valencies): $\\text{Al}$ receives subscript $2$; $\\text{SO}_4$ receives subscript $3$.",
+        "Step 3 (Apply Parentheses & Verify Electrical Neutrality): Enclose $\\text{SO}_4$ in brackets $\\to \\mathbf{\\text{Al}_2(\\text{SO}_4)_3}$. Check total charge: $2(+3) + 3(-2) = 0$!"
+      ],
+      "commonMistake": "Watch Option D ($\\text{Al}_2\\text{SO}_{43}$) — NEVER omit brackets around a compound radical when multiplying it by $2$ or $3$!",
+      "explanation": "Criss-crossing valencies of $\\text{Al}^{3+}$ ($3$) and $\\text{SO}_4^{2-}$ ($2$) with parentheses around the polyatomic sulphate radical gives $\\text{Al}_2(\\text{SO}_4)_3$.",
       "hint": "Criss-cross the valency of $\\text{Al}^{3+}$ ($3$) and the polyatomic radical $\\text{SO}_4^{2-}$ ($2$).",
       "marks": 1,
       "negativeMarking": false,
@@ -170,10 +196,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815569641-6c7b7f",
+      "id": "q-wbbse8-chem1-03",
       "order": 3,
       "question": "When hydrogen gas is passed over heated black copper(II) oxide: $\\text{CuO} + \\text{H}_2 \\xrightarrow{\\Delta} \\text{Cu} + \\text{H}_2\\text{O}$. Which statement accurately identifies the redox roles?",
       "type": "mcq",
@@ -186,7 +213,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Correct. $\\text{CuO}$ loses oxygen (reduced $\\implies$ oxidising agent); $\\text{H}_2$ gains oxygen (oxidised $\\implies$ reducing agent)."
+          "explanation": "Correct. $\\text{CuO}$ loses oxygen (REDUCED $\\implies$ oxidising agent); $\\text{H}_2$ gains oxygen (OXIDISED $\\implies$ reducing agent)!"
         },
         {
           "letter": "B",
@@ -194,7 +221,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Incorrect. Reverses oxidation and reduction completely!"
+          "explanation": "Incorrect. Completely reverses oxidation and reduction!"
         },
         {
           "letter": "C",
@@ -202,7 +229,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Incorrect. Every redox reaction has BOTH simultaneous oxidation and reduction—one cannot occur without the other!"
+          "explanation": "Incorrect. Oxidation and reduction ALWAYS occur simultaneously in every redox reaction!"
         },
         {
           "letter": "D",
@@ -210,7 +237,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Incorrect. $\\text{CuO}$ loses oxygen (so it is reduced, not oxidised)."
+          "explanation": "Incorrect. $\\text{CuO}$ loses oxygen (reduction), while $\\text{H}_2$ gains oxygen (oxidation)."
         }
       ],
       "answer": "A",
@@ -219,7 +246,20 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "In $\\text{CuO} + \\text{H}_2 \\xrightarrow{\\Delta} \\text{Cu} + \\text{H}_2\\text{O}$: $\\text{CuO}$ loses oxygen (REDUCED to $\\text{Cu}$), so $\\text{CuO}$ is the OXIDISING AGENT. Meanwhile, $\\text{H}_2$ gains oxygen (OXIDISED to $\\text{H}_2\\text{O}$), so $\\text{H}_2$ is the REDUCING AGENT!",
+      "shortAnswer": "A ($\\text{CuO}$ is reduced [oxidising agent]; $\\text{H}_2$ is oxidised [reducing agent])",
+      "keyConcept": "Classical Oxygen Redox & The Golden Agent Swap: **Oxidation** = gain of oxygen; **Reduction** = loss of oxygen. **Substance REDUCED = Oxidising Agent** (it supplies oxygen to oxidise the other reactant!); **Substance OXIDISED = Reducing Agent** (it removes oxygen to reduce the other reactant!).",
+      "formulasUsed": [
+        "\\text{CuO} \\xrightarrow{\\text{Loses O (Reduced)}} \\text{Cu} \\implies \\text{CuO is Oxidising Agent}",
+        "\\text{H}_2 \\xrightarrow{\\text{Gains O (Oxidised)}} \\text{H}_2\\text{O} \\implies \\text{H}_2 \\text{ is Reducing Agent}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Track Oxygen in $\\text{CuO} \\to \\text{Cu}$): Black $\\text{CuO}$ LOSES its oxygen atom to turn into reddish-brown $\\text{Cu}$ $\\implies \\text{CuO}$ is **REDUCED**.",
+        "Step 2 (Track Oxygen in $\\text{H}_2 \\to \\text{H}_2\\text{O}$): $\\text{H}_2$ GAINS oxygen to become $\\text{H}_2\\text{O}$ $\\implies \\text{H}_2$ is **OXIDISED**.",
+        "Step 3 (Assign Agents): Because $\\text{CuO}$ gave oxygen to oxidise $\\text{H}_2$, $\\text{CuO}$ is the **OXIDISING AGENT**; because $\\text{H}_2$ stripped oxygen from $\\text{CuO}$, $\\text{H}_2$ is the **REDUCING AGENT**!"
+      ],
+      "commonMistake": "Students constantly mix up 'substance oxidised' with 'oxidising agent'! Remember: **Agent** acts on the *OTHER* chemical—so the **Oxidising Agent** gets **REDUCED** itself!",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='220' fill='#f8fafc' rx='10'/><text x='210' y='22' font-family='sans-serif' font-size='13' font-weight='bold' fill='#0f172a' text-anchor='middle'>Redox Tracking: CuO + H₂ → Cu + H₂O</text><text x='75' y='118' font-family='sans-serif' font-size='20' font-weight='bold' fill='#dc2626' text-anchor='middle'>CuO</text><text x='125' y='118' font-family='sans-serif' font-size='18' font-weight='bold' fill='#334155' text-anchor='middle'>+</text><text x='170' y='118' font-family='sans-serif' font-size='20' font-weight='bold' fill='#0284c7' text-anchor='middle'>H₂</text><text x='222' y='118' font-family='sans-serif' font-size='20' font-weight='bold' fill='#334155' text-anchor='middle'>→</text><text x='272' y='118' font-family='sans-serif' font-size='20' font-weight='bold' fill='#b45309' text-anchor='middle'>Cu</text><text x='314' y='118' font-family='sans-serif' font-size='18' font-weight='bold' fill='#334155' text-anchor='middle'>+</text><text x='358' y='118' font-family='sans-serif' font-size='20' font-weight='bold' fill='#0284c7' text-anchor='middle'>H₂O</text><path d='M 75 94 Q 172 40 272 94' fill='none' stroke='#dc2626' stroke-width='2.5'/><polygon points='267,96 276,96 272,88' fill='#dc2626'/><text x='172' y='54' font-family='sans-serif' font-size='11' font-weight='bold' fill='#dc2626' text-anchor='middle'>REDUCTION (Loses O) ⇒ CuO = Oxidising Agent</text><path d='M 170 132 Q 264 182 358 132' fill='none' stroke='#0284c7' stroke-width='2.5'/><polygon points='353,130 362,130 358,138' fill='#0284c7'/><text x='264' y='182' font-family='sans-serif' font-size='11' font-weight='bold' fill='#0369a1' text-anchor='middle'>OXIDATION (Gains O) ⇒ H₂ = Reducing Agent</text><text x='210' y='208' font-family='sans-serif' font-size='11' font-weight='bold' fill='#166534' text-anchor='middle'>Golden Swap: Reduced = Oxidising Agent  |  Oxidised = Reducing Agent</text></svg>",
+      "explanation": "$\\text{CuO}$ loses oxygen (reduced to $\\text{Cu}$), making $\\text{CuO}$ the oxidising agent; simultaneously $\\text{H}_2$ gains oxygen (oxidised to $\\text{H}_2\\text{O}$), making $\\text{H}_2$ the reducing agent.",
       "hint": "Remember the golden swap: Substance REDUCED = Oxidising Agent; Substance OXIDISED = Reducing Agent!",
       "marks": 1,
       "negativeMarking": false,
@@ -227,10 +267,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815569641-a1bf53",
+      "id": "q-wbbse8-chem1-04",
       "order": 4,
       "question": "In the laboratory preparation of oxygen by heating potassium chlorate ($2\\text{KClO}_3 \\xrightarrow{\\text{MnO}_2,\\,\\Delta} 2\\text{KCl} + 3\\text{O}_2$), what is the exact role of manganese dioxide ($\\text{MnO}_2$)?",
       "type": "mcq",
@@ -243,7 +284,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Incorrect. A catalyst is recovered unchanged in mass and composition at the end of the reaction."
+          "explanation": "Incorrect. Every gram of $\\text{MnO}_2$ mixed in can be filtered out chemically unchanged at the end!"
         },
         {
           "letter": "B",
@@ -251,7 +292,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Incorrect. $\\text{MnO}_2$ is a POSITIVE catalyst that speeds up $\\text{KClO}_3$ decomposition at a much lower temperature ($\\sim 250^\\circ\\text{C}$ instead of $360^\\circ\\text{C}$)."
+          "explanation": "Incorrect. $\\text{MnO}_2$ is a POSITIVE catalyst—it SPEEDS UP oxygen evolution at a much lower temperature ($\\sim 230^\\circ\\text{C}$ instead of $360^\\circ\\text{C}$)!"
         },
         {
           "letter": "C",
@@ -259,7 +300,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Incorrect. $\\text{MnO}_2$ does not change the final total yield of $\\text{O}_2$ from a fixed mass of $\\text{KClO}_3$—only the speed!"
+          "explanation": "Incorrect. A catalyst speeds up the reaction, NEVER increasing the maximum stoichiometric yield of $\\text{O}_2$ from a fixed mass of $\\text{KClO}_3$!"
         },
         {
           "letter": "D",
@@ -267,7 +308,7 @@
           "isCorrect": true,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Correct. $\\text{MnO}_2$ acts as a positive catalyst—accelerating decomposition at lower temperature while staying chemically and quantitatively unchanged."
+          "explanation": "Correct. Positive catalyst $\\text{MnO}_2$ accelerates $\\text{KClO}_3$ decomposition at lower temperature while remaining unchanged in mass and chemical composition!"
         }
       ],
       "answer": "D",
@@ -276,7 +317,17 @@
       "correctAnswers": [
         "D"
       ],
-      "explanation": "A catalyst (like manganese dioxide, $\\text{MnO}_2$, in heating $\\text{KClO}_3$ to prepare $\\text{O}_2$) alters (usually speeds up) the rate of a chemical reaction WITHOUT itself undergoing any permanent change in mass or chemical composition!",
+      "shortAnswer": "D ($\\text{MnO}_2$ acts as a positive catalyst, speeding up decomposition while staying unchanged)",
+      "keyConcept": "Definition & Properties of a Positive Catalyst (*Dhanatmok Anughatak*): A substance that **increases the rate of a chemical reaction** (by lowering activation energy / temperature needed) WITHOUT undergoing any permanent change in its own mass or chemical composition!",
+      "formulasUsed": [
+        "2\\text{KClO}_3 \\xrightarrow{\\text{MnO}_2,\\; 230^\\circ\\text{C}} 2\\text{KCl} + 3\\text{O}_2\\uparrow \\quad (\\text{vs } 360^\\circ\\text{C without MnO}_2)"
+      ],
+      "detailedSteps": [
+        "Step 1 (Compare With vs. Without $\\text{MnO}_2$): Pure $\\text{KClO}_3$ must be heated above $360^\\circ\\text{C}$ to decompose slowly; mixed with $4:1$ $\\text{MnO}_2$, it evolves rapid $\\text{O}_2$ smoothly at just $\\sim 230^\\circ\\text{C}$!",
+        "Step 2 (Check Final Mass of $\\text{MnO}_2$): Dissolving the cooled residue in water dissolves $\\text{KCl}$ and leaves behind the exact original mass of black insoluble $\\text{MnO}_2$ unchanged!"
+      ],
+      "commonMistake": "Watch Option C! A catalyst NEVER increases the total theoretical yield of product—it only lets you obtain the SAME amount of $\\text{O}_2$ much FASTER and at LOWER temperature!",
+      "explanation": "$\\text{MnO}_2$ acts as a positive catalyst: it lowers the decomposition temperature and speeds up oxygen release from $\\text{KClO}_3$ without undergoing any permanent change in its own mass or composition.",
       "hint": "Does $\\text{MnO}_2$ get used up chemically when speeding up $\\text{O}_2$ release from $\\text{KClO}_3$?",
       "marks": 1,
       "negativeMarking": false,
@@ -284,10 +335,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815569641-653fb9",
+      "id": "q-wbbse8-chem1-05",
       "order": 5,
       "question": "To electroplate a clean iron spoon uniformly with a shiny layer of silver, how must the electrodes be connected to a DC battery?",
       "type": "mcq",
@@ -300,7 +352,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Incorrect. Making the iron spoon the anode would dissolve the iron spoon instead of plating it!"
+          "explanation": "Incorrect. Making the iron spoon the anode would CORRODE/DISSOLVE the iron spoon into solution instead of plating it!"
         },
         {
           "letter": "B",
@@ -308,7 +360,7 @@
           "isCorrect": true,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Correct. Pure silver forms the anode ($+$) to supply $\\text{Ag}^+$ ions, and the iron spoon forms the cathode ($-$) where $\\text{Ag}^+$ deposits as shiny silver!"
+          "explanation": "Correct. Pure silver forms the Anode ($+$) to supply $\\text{Ag}^+$ ions, and the iron spoon forms the Cathode ($-$) where positive $\\text{Ag}^+$ ions deposit as a smooth silver coat!"
         },
         {
           "letter": "C",
@@ -316,7 +368,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Incorrect. Both electrodes cannot be iron if you want a continuous supply of silver ions."
+          "explanation": "Incorrect. Distilled water is a non-electrolyte and contains no silver ions!"
         },
         {
           "letter": "D",
@@ -324,7 +376,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Incorrect. Electroplating strictly requires Direct Current (DC), NOT Alternating Current (AC)!"
+          "explanation": "Incorrect. Alternating Current (AC) flips polarity 50 times/second—electroplating strictly requires **Direct Current (DC)**!"
         }
       ],
       "answer": "B",
@@ -333,7 +385,20 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "In electroplating an iron spoon with silver: (1) The object to be plated (IRON SPOON) is ALWAYS connected to the **CATHODE ($-$)** so positive $\\text{Ag}^+$ ions migrate to it and get reduced ($\\text{Ag}^+ + e^- \\to \\text{Ag}$). (2) A pure strip of the plating metal (**PURE SILVER**) is made the **ANODE ($+$)** to replenish $\\text{Ag}^+$ ions into the electrolyte!",
+      "shortAnswer": "B (Anode [$+$]: Pure silver plate; Cathode [$-$]: Iron spoon)",
+      "keyConcept": "Three Golden Rules of Electroplating (WBBSE Class 8 & Class 10 Must-Know): (1) **Object to be plated** = **CATHODE ($-$)**; (2) **Pure plate of coating metal** = **ANODE ($+$)**; (3) **Electrolyte** = Soluble salt of the coating metal (e.g., potassium argentocyanide $\\text{K}[\\text{Ag(CN)}_2]$ for smooth silver plating), powered by low steady **DC**!",
+      "formulasUsed": [
+        "\\text{At Anode (+): } \\text{Ag}(s) \\longrightarrow \\text{Ag}^+(aq) + e^- \\; (\\text{Silver plate dissolves})",
+        "\\text{At Cathode (−): } \\text{Ag}^+(aq) + e^- \\longrightarrow \\text{Ag}(s) \\; (\\text{Deposits on Iron Spoon!})"
+      ],
+      "detailedSteps": [
+        "Step 1 (Cathode Selection): Positive silver cations ($\\text{Ag}^+$) are attracted to the NEGATIVE electrode (Cathode). Therefore the clean iron spoon MUST be the **Cathode ($-$)**.",
+        "Step 2 (Anode Selection): To keep $\\text{Ag}^+$ ion concentration constant in the bath, a strip of pure silver is made the **Anode ($+$)** so it dissolves atom-for-atom to replace deposited silver!",
+        "Step 3 (Current Type): Always pass steady low **Direct Current (DC)** for a smooth, adherent coating."
+      ],
+      "commonMistake": "Remember the easy memory hook: **C**oat the **C**athode (object to be coated ALWAYS goes to the **Cathode ($-$)**)!",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='220' fill='#f8fafc' rx='10'/><text x='210' y='20' font-family='sans-serif' font-size='13' font-weight='bold' fill='#0f172a' text-anchor='middle'>Silver Electroplating of an Iron Spoon (DC Cell)</text><rect x='95' y='78' width='230' height='104' rx='6' fill='#e0f2fe' stroke='#334155' stroke-width='2.5'/><rect x='135' y='66' width='18' height='88' fill='#cbd5e1' stroke='#475569' stroke-width='2'/><text x='144' y='172' font-family='sans-serif' font-size='10' font-weight='bold' fill='#dc2626' text-anchor='middle'>Anode (+): Pure Ag</text><rect x='268' y='66' width='14' height='64' rx='3' fill='#64748b' stroke='#1e293b' stroke-width='2'/><ellipse cx='275' cy='140' rx='14' ry='18' fill='#94a3b8' stroke='#1e293b' stroke-width='2'/><text x='275' y='172' font-family='sans-serif' font-size='10' font-weight='bold' fill='#0369a1' text-anchor='middle'>Cathode (−): Iron Spoon</text><line x1='144' y1='66' x2='144' y2='42' stroke='#dc2626' stroke-width='2.5'/><line x1='144' y1='42' x2='196' y2='42' stroke='#dc2626' stroke-width='2.5'/><line x1='275' y1='66' x2='275' y2='42' stroke='#0284c7' stroke-width='2.5'/><line x1='224' y1='42' x2='275' y2='42' stroke='#0284c7' stroke-width='2.5'/><rect x='194' y='30' width='32' height='24' rx='4' fill='#334155'/><text x='210' y='46' font-family='sans-serif' font-size='10' font-weight='bold' fill='#ffffff' text-anchor='middle'>DC</text><line x1='164' y1='116' x2='248' y2='116' stroke='#16a34a' stroke-width='2.5'/><polygon points='246,111 256,116 246,121' fill='#16a34a'/><text x='206' y='108' font-family='sans-serif' font-size='11' font-weight='bold' fill='#166534' text-anchor='middle'>Ag⁺ Ions Migrate →</text><text x='210' y='204' font-family='sans-serif' font-size='11' font-weight='bold' fill='#334155' text-anchor='middle'>Rule: Always Coat the CATHODE (−) using Pure Metal ANODE (+)</text></svg>",
+      "explanation": "In silver electroplating, the clean iron spoon (object to be plated) is connected to the Cathode ($-$) where $\\text{Ag}^+$ ions deposit, while a pure silver plate forms the Anode ($+$) to replenish $\\text{Ag}^+$ ions using DC current.",
       "hint": "Positive metal ions ($\\text{Ag}^+$) always travel toward the NEGATIVE electrode (cathode)!",
       "marks": 1,
       "negativeMarking": false,
@@ -341,10 +406,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815569641-21e06f",
+      "id": "q-wbbse8-chem1-06",
       "order": 6,
       "question": "Which pair correctly matches an EXOTHERMIC change (releases heat) and an ENDOTHERMIC change (absorbs heat)?",
       "type": "mcq",
@@ -357,7 +423,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Correct. Slaking quicklime releases heat (exothermic); dissolving $\\text{NH}_4\\text{Cl}$ absorbs heat and chills the beaker (endothermic)."
+          "explanation": "Correct. Slaking quicklime releases intense heat (exothermic); dissolving $\\text{NH}_4\\text{Cl}$ absorbs heat and makes the beaker feel ice-cold (endothermic)!"
         },
         {
           "letter": "B",
@@ -365,7 +431,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Incorrect. Reverses both! Quicklime + water is strongly exothermic, while $\\text{NH}_4\\text{Cl}$ dissolution is endothermic."
+          "explanation": "Incorrect. Completely swapped! Quicklime + water is strongly exothermic, while $\\text{NH}_4\\text{Cl}$ dissolution is endothermic."
         },
         {
           "letter": "C",
@@ -373,7 +439,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Incorrect. Both burning coal and slaking lime are exothermic (heat-releasing)."
+          "explanation": "Incorrect. Swapped! Photosynthesis absorbs sunlight (endothermic); burning LPG releases heat (exothermic)!"
         },
         {
           "letter": "D",
@@ -381,7 +447,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Incorrect. Melting ice absorbs heat (endothermic) and burning coal releases heat (exothermic)."
+          "explanation": "Incorrect. Swapped! Melting ice absorbs heat (endothermic); cellular respiration releases energy (exothermic)!"
         }
       ],
       "answer": "A",
@@ -390,7 +456,18 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Adding quicklime ($\\text{CaO}$) to water ($\\text{CaO} + \\text{H}_2\\text{O} \\to \\text{Ca(OH)}_2 + \\text{Heat}$) releases huge heat—making the beaker very hot (**Exothermic**). Dissolving ammonium chloride ($\\text{NH}_4\\text{Cl}$) or glucose in water absorbs heat from the water, making the beaker feel ice-cold (**Endothermic**)!",
+      "shortAnswer": "A (Exothermic: $\\text{CaO} + \\text{H}_2\\text{O}$; Endothermic: Dissolving $\\text{NH}_4\\text{Cl}$ in water)",
+      "keyConcept": "Exothermic (*Tapmochi*) vs. Endothermic (*Tapgrahi*) Changes (WBBSE Class 8 Ch 2 Core Examples): **Exothermic (Container gets HOT):** $\\text{CaO} + \\text{H}_2\\text{O}$, burning fuels, respiration, acid–base neutralisation. **Endothermic (Container gets COLD):** dissolving $\\text{NH}_4\\text{Cl}$ or glucose in water, melting ice, photosynthesis, thermal decomposition of $\\text{CaCO}_3$!",
+      "formulasUsed": [
+        "\\text{CaO} + \\text{H}_2\\text{O} \\longrightarrow \\text{Ca(OH)}_2 + \\text{Heat (Exothermic)}",
+        "\\text{NH}_4\\text{Cl}(s) + \\text{H}_2\\text{O} + \\text{Heat} \\longrightarrow \\text{NH}_4^+(aq) + \\text{Cl}^-(aq) \\; (\\text{Endothermic})"
+      ],
+      "detailedSteps": [
+        "Step 1 (Check Quicklime + Water): Adding water to quicklime ($\text{CaO}$) hisses and boils water due to strong heat release $\\implies$ **Exothermic**.",
+        "Step 2 (Check $\\text{NH}_4\\text{Cl}$ + Water): Dissolving white $\\text{NH}_4\\text{Cl}$ powder pulls heat out of the water, chilling the beaker sharply $\\implies$ **Endothermic** (exact principle of instant medical cold packs!)."
+      ],
+      "commonMistake": "Don't confuse **Photosynthesis** (absorbs sunlight $\\to$ ENDOTHERMIC) with **Respiration** (breaks down glucose releasing energy $\\to$ EXOTHERMIC)!",
+      "explanation": "Adding water to quicklime ($\\text{CaO}$) releases vigorous heat (exothermic), whereas dissolving ammonium chloride ($\\text{NH}_4\\text{Cl}$) in water absorbs heat and chills the solution (endothermic).",
       "hint": "Check which process makes the container HOT (releases heat = exothermic) vs COLD (absorbs heat = endothermic).",
       "marks": 1,
       "negativeMarking": false,
@@ -398,10 +475,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815569641-35ad93",
+      "id": "q-wbbse8-chem1-07",
       "order": 7,
       "question": "During the electrolysis of acidulated water (water containing a few drops of dilute $\\text{H}_2\\text{SO}_4$), which gases are liberated at the Cathode ($-$) and Anode ($+$), and in what volume ratio?",
       "type": "mcq",
@@ -414,7 +492,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Incorrect. Swaps both electrodes and ratio! $\\text{H}^+$ ions are positive, so they move to the NEGATIVE cathode."
+          "explanation": "Incorrect. Completely swapped! Positive $\\text{H}^+$ ions move to the NEGATIVE Cathode, liberating $2$ volumes of $\\text{H}_2$!"
         },
         {
           "letter": "B",
@@ -422,7 +500,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Incorrect. The volume ratio is $2 : 1$ ($\\text{H}_2 : \\text{O}_2$), NOT $1 : 1$."
+          "explanation": "Incorrect. From $2\\text{H}_2\\text{O} \\to 2\\text{H}_2 + \\text{O}_2$, the volume ratio is $2 : 1$, NOT $1 : 1$!"
         },
         {
           "letter": "C",
@@ -430,7 +508,7 @@
           "isCorrect": true,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Correct. $2\\text{H}_2\\text{O} \\xrightarrow{\\text{electricity}} 2\\text{H}_2\\text{ (Cathode)} + \\text{O}_2\\text{ (Anode)}$ in exact $2 : 1$ volume ratio."
+          "explanation": "Correct. $2\\text{H}_2\\text{O} \\xrightarrow{\\text{DC}} 2\\text{H}_2\\text{ (Cathode)} + \\text{O}_2\\text{ (Anode)}$ in an exact **$2 : 1$ volume ratio**!"
         },
         {
           "letter": "D",
@@ -438,7 +516,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Incorrect. Sulphuric acid merely ionizes water to conduct current; it does not evolve $\\text{SO}_2$ gas here."
+          "explanation": "Incorrect. Dilute $\\text{H}_2\\text{SO}_4$ only increases electrical conductivity—$\\text{SO}_4^{2-}$ is not discharged here!"
         }
       ],
       "answer": "C",
@@ -447,7 +525,18 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "Pure distilled water is virtually a NON-ELECTROLYTE (almost no free ions) and conducts negligible current. Adding a few drops of dilute $\\text{H}_2\\text{SO}_4$ (acidulated water) supplies free ions to make water conducting! During electrolysis of water ($2\\text{H}_2\\text{O} \\to 2\\text{H}_2 + \\text{O}_2$), **Hydrogen ($\\text{H}_2$) collects at the CATHODE ($-$)** and **Oxygen ($\\text{O}_2$) collects at the ANODE ($+$)** in the exact volume ratio **$2 : 1$**!",
+      "shortAnswer": "C (Cathode: Hydrogen [$2$ vol]; Anode: Oxygen [$1$ vol])",
+      "keyConcept": "Electrolysis of Acidulated Water ($2 : 1$ Volume Ratio): Pure water barely conducts electricity, so a few drops of dilute $\\text{H}_2\\text{SO}_4$ are added to supply free ions. At **Cathode ($-$)**: $4\\text{H}^+ + 4e^- \\to 2\\text{H}_2\\uparrow$ ($2$ volumes, burns with pop sound). At **Anode ($+$)**: $4\\text{OH}^- \\to 2\\text{H}_2\\text{O} + \\text{O}_2\\uparrow + 4e^-$ ($1$ volume, rekindles glowing splint)!",
+      "formulasUsed": [
+        "2\\text{H}_2\\text{O}(l) \\xrightarrow{\\text{DC Electricity}} 2\\text{H}_2(g)\\; [\\text{Cathode, 2 vol}] + \\text{O}_2(g)\\; [\\text{Anode, 1 vol}]"
+      ],
+      "detailedSteps": [
+        "Step 1 (Match Electrode Signs): Positive $\\text{H}^+$ cations migrate to the **Negative Cathode** $\\to \\text{H}_2$ gas. Negative $\\text{OH}^-$ anions migrate to the **Positive Anode** $\\to \\text{O}_2$ gas.",
+        "Step 2 (Find Volume Ratio): Each $2$ molecules of $\\text{H}_2\\text{O}$ yield $2$ molecules of $\\text{H}_2$ and $1$ molecule of $\\text{O}_2$ $\\implies V(\\text{H}_2) : V(\\text{O}_2) = \\mathbf{2 : 1}$!"
+      ],
+      "commonMistake": "Keep Volume Ratio ($\\text{H}_2 : \\text{O}_2 = \\mathbf{2 : 1}$) strictly separate from Mass Ratio ($\\text{H}_2 : \\text{O}_2 = \\mathbf{1 : 8}$)!",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='220' fill='#f8fafc' rx='10'/><text x='210' y='20' font-family='sans-serif' font-size='13' font-weight='bold' fill='#0f172a' text-anchor='middle'>Electrolysis of Acidulated Water: H₂ : O₂ = 2 : 1 by Volume</text><rect x='85' y='88' width='250' height='96' rx='6' fill='#e0f2fe' stroke='#334155' stroke-width='2'/><rect x='132' y='44' width='40' height='122' rx='4' fill='#ffffff' stroke='#0284c7' stroke-width='2'/><rect x='134' y='112' width='36' height='52' fill='#bae6fd'/><text x='152' y='78' font-family='sans-serif' font-size='12' font-weight='bold' fill='#0369a1' text-anchor='middle'>2 Vol</text><text x='152' y='94' font-family='sans-serif' font-size='11' font-weight='bold' fill='#0369a1' text-anchor='middle'>H₂ Gas</text><rect x='147' y='136' width='10' height='36' fill='#334155'/><text x='152' y='198' font-family='sans-serif' font-size='11' font-weight='bold' fill='#0369a1' text-anchor='middle'>Cathode (−)</text><rect x='248' y='44' width='40' height='122' rx='4' fill='#ffffff' stroke='#dc2626' stroke-width='2'/><rect x='250' y='80' width='36' height='84' fill='#bae6fd'/><text x='268' y='66' font-family='sans-serif' font-size='11' font-weight='bold' fill='#dc2626' text-anchor='middle'>1 Vol O₂</text><rect x='263' y='136' width='10' height='36' fill='#334155'/><text x='268' y='198' font-family='sans-serif' font-size='11' font-weight='bold' fill='#dc2626' text-anchor='middle'>Anode (+)</text><text x='210' y='214' font-family='sans-serif' font-size='10' font-weight='bold' fill='#334155' text-anchor='middle'>2H₂O → 2H₂ (Cathode, Pop Test) + O₂ (Anode, Glowing Splint)</text></svg>",
+      "explanation": "Electrolysis of acidulated water splits $2\\text{H}_2\\text{O} \\to 2\\text{H}_2 + \\text{O}_2$, liberating Hydrogen at the Cathode ($-$) and Oxygen at the Anode ($+$) in the exact volume ratio $2 : 1$.",
       "hint": "Look at the formula $\\text{H}_2\\text{O}$: $2$ volumes of $\\text{H}_2$ (from $\\text{H}^+$ at cathode) for every $1$ volume of $\\text{O}_2$ (at anode)!",
       "marks": 1,
       "negativeMarking": false,
@@ -455,10 +544,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815569641-82eeae",
+      "id": "q-wbbse8-chem1-08",
       "order": 8,
       "question": "What type of chemical bond is formed when a sodium atom ($\\text{Na}$) combines with a chlorine atom ($\\text{Cl}$) to form common salt ($\\text{NaCl}$)?",
       "type": "mcq",
@@ -471,7 +561,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Incorrect. Covalent bonds form by SHARING electrons between non-metals (like $\\text{H}_2, \\text{H}_2\\text{O}, \\text{CH}_4$)."
+          "explanation": "Incorrect. Covalent bonds form by electron SHARING between two non-metals (like $\\text{H}_2\\text{O}, \\text{CH}_4$), not metal + non-metal."
         },
         {
           "letter": "B",
@@ -479,7 +569,7 @@
           "isCorrect": true,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Correct. Complete electron transfer from metallic $\\text{Na}$ to non-metallic $\\text{Cl}$ produces oppositely charged $\\text{Na}^+$ and $\\text{Cl}^-$ held by an ionic (electrovalent) bond."
+          "explanation": "Correct. $\\text{Na}$ ($2,8,1$) transfers its $1$ valence electron completely to $\\text{Cl}$ ($2,8,7$), forming oppositely charged $\\text{Na}^+$ and $\\text{Cl}^-$ bound by electrostatic attraction (Ionic / Electrovalent bond)!"
         },
         {
           "letter": "C",
@@ -487,7 +577,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Incorrect. Metallic bonds exist only within pure metals/alloys, not in $\\text{NaCl}$ salt."
+          "explanation": "Incorrect. Metallic bonding occurs only inside pure metals/alloys via free electrons, never protons."
         },
         {
           "letter": "D",
@@ -495,7 +585,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Incorrect. Protons never transfer during chemical bonding—only valence electrons do!"
+          "explanation": "Incorrect. Chemical bonding involves ONLY outermost valence electrons—nuclei never touch!"
         }
       ],
       "answer": "B",
@@ -504,7 +594,20 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "A neutral sodium atom ($\\text{Na}: 2, 8, 1$) loses $1$ outer electron to form a positively charged cation ($\\text{Na}^+: 2, 8$), while chlorine ($\\text{Cl}: 2, 8, 7$) gains that $1$ electron to form a negatively charged anion ($\\text{Cl}^-: 2, 8, 8$). The strong electrostatic attraction between $\\text{Na}^+$ and $\\text{Cl}^-$ forms an IONIC (electrovalent) bond!",
+      "shortAnswer": "B (Ionic / electrovalent bond by electron transfer from $\\text{Na}$ to $\\text{Cl}$)",
+      "keyConcept": "Ionic (Electrovalent) vs. Covalent Bonding: **Metal + Non-Metal** $\\to$ **Complete Electron Transfer** $\\to$ Oppositely charged ions ($\\text{Na}^+, \\text{Cl}^-$) $\\to$ **Ionic Bond** (*Torit-joji Bondhon*). **Non-Metal + Non-Metal** $\\to$ **Electron Sharing** $\\to$ **Covalent Bond** (*Somo-joji Bondhon*)!",
+      "formulasUsed": [
+        "\\text{Na } (2, 8, 1) \\longrightarrow \\text{Na}^+\\; (2, 8) + e^-",
+        "\\text{Cl } (2, 8, 7) + e^- \\longrightarrow \\text{Cl}^-\\; (2, 8, 8)",
+        "\\text{Na}^+ + \\text{Cl}^- \\longrightarrow \\text{NaCl (Ionic Crystal)}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Electron Configurations): $\\text{Na} = 2, 8, 1$ (needs to LOSE $1 e^-$ for stable octet); $\\text{Cl} = 2, 8, 7$ (needs to GAIN $1 e^-$ for stable octet).",
+        "Step 2 (Electron Transfer): $\\text{Na}$ donates $1 e^-$ to $\\text{Cl}$, producing positive cation $\\text{Na}^+$ and negative anion $\\text{Cl}^-$.",
+        "Step 3 (Electrostatic Attraction): Opposite charges attract strongly, forming an **Ionic (Electrovalent) bond**!"
+      ],
+      "commonMistake": "Remember ionic solids like $\\text{NaCl}$ do NOT form discrete isolated 'molecules'—they form a giant 3D crystal lattice of alternating $\\text{Na}^+$ and $\\text{Cl}^-$ ions (giving $\\text{NaCl}$ a very high melting point of $801^\\circ\\text{C}$)!",
+      "explanation": "Sodium ($2,8,1$) transfers its valence electron completely to chlorine ($2,8,7$), forming $\\text{Na}^+$ and $\\text{Cl}^-$ ions held together by a strong electrostatic ionic (electrovalent) bond.",
       "hint": "Electron TRANSFER between a metal ($\\text{Na}$) and non-metal ($\\text{Cl}$) forms which type of bond?",
       "marks": 1,
       "negativeMarking": false,
@@ -512,10 +615,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815569641-86afd0",
+      "id": "q-wbbse8-chem1-09",
       "order": 9,
       "question": "Iron exhibits variable valency in compounds like ferrous chloride ($\\text{FeCl}_2$) and ferric chloride ($\\text{FeCl}_3$). What are the exact valencies of iron in 'Ferrous' and 'Ferric' states respectively?",
       "type": "mcq",
@@ -528,7 +632,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Incorrect. Reverses -ous and -ic! Lower valency is ALWAYS -ous, higher is -ic."
+          "explanation": "Incorrect. Backwards! '-ous' ALWAYS denotes the LOWER valency and '-ic' ALWAYS denotes the HIGHER valency!"
         },
         {
           "letter": "B",
@@ -536,7 +640,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Incorrect. Valencies $1$ and $2$ belong to Copper (Cuprous $= 1$, Cupric $= 2$), not Iron!"
+          "explanation": "Incorrect. Valencies $1$ and $2$ belong to **Copper** (Cuprous $= 1$, Cupric $= 2$) and **Mercury** (Mercurous $= 1$, Mercuric $= 2$), not Iron!"
         },
         {
           "letter": "C",
@@ -544,7 +648,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Incorrect. Iron does not form $+4$ compounds in Class 8 chemistry."
+          "explanation": "Incorrect. Valencies $2$ and $4$ belong to **Tin** (Stannous/Stannic) and **Lead** (Plumbous/Plumbic), not Iron!"
         },
         {
           "letter": "D",
@@ -552,7 +656,7 @@
           "isCorrect": true,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Correct. Iron shows variable valency $2$ (Ferrous, $\\text{Fe}^{2+}$) and $3$ (Ferric, $\\text{Fe}^{3+}$)."
+          "explanation": "Correct. In $\\text{FeCl}_2$, iron has valency $2$ (**Ferrous**, $\\text{Fe}^{2+}$); in $\\text{FeCl}_3$, iron has valency $3$ (**Ferric**, $\\text{Fe}^{3+}$)!"
         }
       ],
       "answer": "D",
@@ -561,7 +665,17 @@
       "correctAnswers": [
         "D"
       ],
-      "explanation": "Iron exhibits VARIABLE VALENCY: valency $2$ in Ferrous ($\\text{Fe}^{2+}$, lower valency takes suffix **-ous**, e.g., $\\text{FeCl}_2$, $\\text{FeSO}_4$) and valency $3$ in Ferric ($\\text{Fe}^{3+}$, higher valency takes suffix **-ic**, e.g., $\\text{FeCl}_3$, $\\text{Fe}_2\\text{O}_3$)! Similarly Copper has Cuprous ($\\text{Cu}^+, 1$) and Cupric ($\\text{Cu}^{2+}, 2$).",
+      "shortAnswer": "D (Ferrous $= 2$; Ferric $= 3$)",
+      "keyConcept": "Variable Valency Suffix Rule (**-ous** vs. **-ic**): **-ous** = LOWER valency; **-ic** = HIGHER valency. Master Trio: **Iron ($2, 3$)** = Ferrous/Ferric; **Copper ($1, 2$)** = Cuprous/Cupric; **Tin & Lead ($2, 4$)** = Stannous/Stannic, Plumbous/Plumbic!",
+      "formulasUsed": [
+        "\\text{Ferrous: } \\text{Fe}^{2+}\\; (\\text{FeCl}_2, \\text{FeSO}_4) \\quad | \\quad \\text{Ferric: } \\text{Fe}^{3+}\\; (\\text{FeCl}_3, \\text{Fe}_2\\text{O}_3)"
+      ],
+      "detailedSteps": [
+        "Step 1 (Read Directly from Given Formulae): Chlorine ($\text{Cl}^-$) has fixed valency $1$.",
+        "Step 2 (Deduce Iron Valency): In $\\text{FeCl}_2$, $1\\text{ Fe}$ bonds with $2\\text{ Cl} \\implies$ Ferrous $= \\mathbf{2}$. In $\\text{FeCl}_3$, $1\\text{ Fe}$ bonds with $3\\text{ Cl} \\implies$ Ferric $= \\mathbf{3}$!"
+      ],
+      "commonMistake": "Also remember the IUPAC Roman-numeral Stock names: **Ferrous = Iron(II)** and **Ferric = Iron(III)**!",
+      "explanation": "In $\\text{FeCl}_2$ iron shows its lower valency of $2$ (Ferrous, $\\text{Fe}^{2+}$), while in $\\text{FeCl}_3$ iron shows its higher valency of $3$ (Ferric, $\\text{Fe}^{3+}$).",
       "hint": "Lower valency = '-ous' (Ferrous); Higher valency = '-ic' (Ferric).",
       "marks": 1,
       "negativeMarking": false,
@@ -569,10 +683,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815569641-215898",
+      "id": "q-wbbse8-chem1-10",
       "order": 10,
       "question": "Which of the following liquids acts as a STRONG ELECTROLYTE and causes an LED/bulb tester in a circuit to glow brightly?",
       "type": "mcq",
@@ -585,7 +700,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Correct. Aqueous $\\text{NaCl}$ dissociates completely into mobile $\\text{Na}^+$ and $\\text{Cl}^-$ ions, conducting electricity strongly."
+          "explanation": "Correct. Dissolved $\\text{NaCl}$ dissociates 100% into free mobile $\\text{Na}^+$ and $\\text{Cl}^-$ ions, making aqueous brine a strong electrolyte!"
         },
         {
           "letter": "B",
@@ -593,7 +708,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Incorrect. Pure distilled water has almost zero free ions and is a poor conductor (non-electrolyte)."
+          "explanation": "Incorrect. Pure distilled water has virtually no dissolved ions and is a poor conductor (non-electrolyte)."
         },
         {
           "letter": "C",
@@ -601,7 +716,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Incorrect. Sugar dissolves as neutral intact molecules without forming ions (non-electrolyte)."
+          "explanation": "Incorrect. Sugar is covalent and dissolves into neutral uncharged molecules—zero ions, so NON-ELECTROLYTE!"
         },
         {
           "letter": "D",
@@ -609,7 +724,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Incorrect. Kerosene is a covalent hydrocarbon insulator (non-electrolyte)."
+          "explanation": "Incorrect. Kerosene is a non-polar organic insulator with zero free ions."
         }
       ],
       "answer": "A",
@@ -618,7 +733,17 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Pure distilled water, sugar solution, and kerosene do NOT dissociate into free ions, so they are NON-ELECTROLYTES (do not conduct electricity). Common salt ($\\text{NaCl}$) dissolved in water dissociates completely into free mobile $\\text{Na}^+$ and $\\text{Cl}^-$ ions, making brine a STRONG ELECTROLYTE!",
+      "shortAnswer": "A (Aqueous common salt, $\\text{NaCl}$, solution)",
+      "keyConcept": "Strong vs. Weak vs. Non-Electrolytes: **Strong Electrolytes (complete ionisation $\\to$ bright bulb):** aq. $\\text{NaCl}$, dil. $\\text{HCl}$, dil. $\\text{H}_2\\text{SO}_4$, aq. $\\text{NaOH}$. **Weak Electrolytes (partial ionisation $\\to$ dim LED):** vinegar ($\\text{CH}_3\\text{COOH}$), lemon juice. **Non-Electrolytes (zero ions $\\to$ no glow):** distilled water, sugar solution, alcohol, kerosene, petrol!",
+      "formulasUsed": [
+        "\\text{NaCl}(s) \\xrightarrow{\\text{H}_2\\text{O}} \\text{Na}^+(aq) + \\text{Cl}^-(aq) \\; (100\\%\\text{ Ionised Strong Electrolyte!})"
+      ],
+      "detailedSteps": [
+        "Step 1 (Requirement for Liquid Conduction): A liquid conducts electric current ONLY if it contains abundant FREE MOBILE IONS.",
+        "Step 2 (Test All Four Liquids): Distilled water, sugar solution, and kerosene lack free ions (non-electrolytes). Aqueous $\\text{NaCl}$ splits completely into mobile $\\text{Na}^+$ and $\\text{Cl}^-$ ions—glowing the tester brightly!"
+      ],
+      "commonMistake": "Distinguish **PURE DISTILLED WATER** (non-conductor!) from **TAP WATER** (contains dissolved mineral salts $\\to$ conducts electricity—which is why touching switches with wet hands is dangerous!).",
+      "explanation": "Aqueous $\\text{NaCl}$ dissociates completely into free mobile $\\text{Na}^+$ and $\\text{Cl}^-$ ions, making it a strong electrolyte, whereas distilled water, sugar solution, and kerosene contain no free ions.",
       "hint": "Which liquid contains free mobile positive and negative ions ($\\text{Na}^+$ and $\\text{Cl}^-$)?",
       "marks": 1,
       "negativeMarking": false,
@@ -626,10 +751,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815569641-cf5d59",
+      "id": "q-wbbse8-chem1-11",
       "order": 11,
       "question": "A mixture of grey iron filings and yellow sulphur powder is heated strongly in a test tube until it glows and forms a black solid ($\\text{FeS}$). Which statement accurately describes this black solid?",
       "type": "mcq",
@@ -642,7 +768,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Incorrect. Mixing iron and sulphur at room temperature gives a mixture where a magnet still pulls out iron."
+          "explanation": "Incorrect. A magnet separates ONLY the UNHEATED physical mixture ($\\text{Fe} + \\text{S}$); once heated into $\\text{FeS}$, iron loses its magnetism completely!"
         },
         {
           "letter": "B",
@@ -650,7 +776,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Incorrect. Chemical compounds do NOT retain the individual properties of their constituent elements!"
+          "explanation": "Incorrect. Only free elemental sulphur dissolves in $\\text{CS}_2$; chemically bonded $\\text{FeS}$ is completely INSOLUBLE in $\\text{CS}_2$!"
         },
         {
           "letter": "C",
@@ -658,7 +784,7 @@
           "isCorrect": true,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Correct. Heating forms a new chemical compound ($\\text{FeS}$) with entirely new properties—neither attracted by a magnet nor soluble in $\\text{CS}_2$!"
+          "explanation": "Correct. Strong heating triggers chemical combination ($\\text{Fe} + \\text{S} \\xrightarrow{\\Delta} \\text{FeS}$), creating a new compound whose properties differ totally from iron and sulphur!"
         },
         {
           "letter": "D",
@@ -666,7 +792,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Incorrect. Compounds always have fixed proportions and definite chemical formulae."
+          "explanation": "Incorrect. Compounds ALWAYS combine in a strictly FIXED mass ratio (for $\\text{FeS}$: $56 : 32 = 7 : 4$ by mass)!"
         }
       ],
       "answer": "C",
@@ -675,7 +801,18 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "In a compound (like pure water $\\text{H}_2\\text{O}$ or ferrous sulphide $\\text{FeS}$), constituent elements combine chemically in a FIXED mass ratio and lose their original properties—so iron in $\\text{FeS}$ is NO LONGER attracted by a magnet and cannot be separated by physical means! In a mixture ($\\text{Fe} + \\text{S}$ powder), components retain their original properties and a magnet pulls iron filings right out.",
+      "shortAnswer": "C (New chemical compound $\\text{FeS}$ — non-magnetic and cannot be separated physically)",
+      "keyConcept": "Mixture ($\\text{Fe} + \\text{S}$) vs. Compound ($\\text{FeS}$) Diagnostic Test (Classic WBBSE Ch 2 Lab): **Before Heating (Mixture):** Magnet pulls out $\\text{Fe}$; $\\text{CS}_2$ dissolves $\\text{S}$; dil. $\\text{HCl}$ evolves odourless $\\text{H}_2$. **After Heating (Compound $\\text{FeS}$):** Non-magnetic; insoluble in $\\text{CS}_2$; dil. $\\text{HCl}$ evolves rotten-egg smelling **$\\text{H}_2\\text{S}$ gas**!",
+      "formulasUsed": [
+        "\\text{Fe}(s) + \\text{S}(s) \\xrightarrow{\\Delta} \\text{FeS}(s)\\; [\\text{Black Non-Magnetic Compound}]",
+        "\\text{FeS} + 2\\text{HCl} \\longrightarrow \\text{FeCl}_2 + \\text{H}_2\\text{S}\\uparrow \\; (\\text{Rotten-Egg Smell!})"
+      ],
+      "detailedSteps": [
+        "Step 1 (Recognize Chemical Reaction): Red glow spreading through the heated test tube signals exothermic chemical combination forming black **Ferrous sulphide ($\\text{FeS}$)**.",
+        "Step 2 (Compare Properties): In a compound, constituent elements completely LOSE their individual properties—so neither a magnet nor $\\text{CS}_2$ solvent can separate iron or sulphur from $\\text{FeS}$!"
+      ],
+      "commonMistake": "Remember the acid bonus test too: adding dil. $\\text{HCl}$ to the **mixture** gives odourless $\\text{H}_2$ (pop sound), whereas adding dil. $\\text{HCl}$ to **compound $\\text{FeS}$** gives foul rotten-egg smelling **$\\text{H}_2\\text{S}$**!",
+      "explanation": "Heating iron filings with sulphur forms a new chemical compound ($\\text{FeS}$) with entirely different properties—it is no longer attracted by a magnet, does not dissolve in $\\text{CS}_2$, and cannot be separated by physical methods.",
       "hint": "Compare a physical mixture of iron + sulphur powder with heated chemical compound iron sulphide ($\\text{FeS}$).",
       "marks": 1,
       "negativeMarking": false,
@@ -683,10 +820,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815569641-9f8f69",
+      "id": "q-wbbse8-chem1-12",
       "order": 12,
       "question": "In terms of the electronic concept of redox reactions, the conversion of a ferrous ion into a ferric ion ($\\text{Fe}^{2+} \\longrightarrow \\text{Fe}^{3+} + e^-$) is classified as:",
       "type": "mcq",
@@ -699,7 +837,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Incorrect. Losing an electron is OXIDATION, not reduction!"
+          "explanation": "Incorrect. Increase in positive charge ($+2 \\to +3$) means LOSS of a negative electron—which is **OXIDATION**, never reduction!"
         },
         {
           "letter": "B",
@@ -707,7 +845,7 @@
           "isCorrect": true,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Correct. Loss of an electron ($\\text{Fe}^{2+} \\to \\text{Fe}^{3+} + e^-$) is OXIDATION under the electronic definition!"
+          "explanation": "Correct. Under the electronic concept (**OIL RIG**), **O**xidation **I**s **L**oss of electrons: $\\text{Fe}^{2+} \\to \\text{Fe}^{3+} + e^-$!"
         },
         {
           "letter": "C",
@@ -715,7 +853,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Incorrect. Electron transfer is the defining hallmark of a redox half-reaction, not neutralization."
+          "explanation": "Incorrect. Modern electronic redox does NOT require oxygen or hydrogen—any electron transfer is redox!"
         },
         {
           "letter": "D",
@@ -723,7 +861,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Incorrect. Electron transfer changes the chemical identity and oxidation state (chemical change)."
+          "explanation": "Incorrect. Changing oxidation state ($\\text{Fe}^{2+}$ green $\\to \\text{Fe}^{3+}$ yellow-brown) alters chemical properties—it is a chemical redox change!"
         }
       ],
       "answer": "B",
@@ -732,7 +870,18 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "According to the ELECTRONIC concept of redox: **OIL RIG** — **O**xidation **I**s **L**oss of electrons ($\\text{Na} \\to \\text{Na}^+ + e^-$); **R**eduction **I**s **G**ain of electrons ($\\text{Cl} + e^- \\to \\text{Cl}^-$)! Thus $\\text{Fe}^{2+} \\to \\text{Fe}^{3+} + e^-$ (loss of electron) is OXIDATION!",
+      "shortAnswer": "B (Oxidation — ferrous ion loses an electron)",
+      "keyConcept": "Electronic Concept of Redox (**OIL RIG** — WBBSE Class 8 Core Rule): **O**xidation **I**s **L**oss of electrons (positive charge rises: $\\text{Fe}^{2+} \\to \\text{Fe}^{3+} + e^-$). **R**eduction **I**s **G**ain of electrons (positive charge drops: $\\text{Fe}^{3+} + e^- \\to \\text{Fe}^{2+}$)!",
+      "formulasUsed": [
+        "\\text{Oxidation (OIL): } \\text{Fe}^{2+} \\longrightarrow \\text{Fe}^{3+} + e^- \\; (\\text{Loss of } e^-)",
+        "\\text{Reduction (RIG): } \\text{Cl}_2 + 2e^- \\longrightarrow 2\\text{Cl}^- \\; (\\text{Gain of } e^-)"
+      ],
+      "detailedSteps": [
+        "Step 1 (Check Where $e^-$ Appears): The electron $e^-$ sits on the **PRODUCT (right)** side, meaning $\\text{Fe}^{2+}$ **LOST** $1$ electron.",
+        "Step 2 (Apply OIL RIG): Loss of electron = **OXIDATION** (charge rises from $+2$ to $+3$)."
+      ],
+      "commonMistake": "Remember the quick visual shortcut: `$+ e^-$` on the **RIGHT** = electron LOST = **OXIDATION**; `$+ e^-$` on the **LEFT** = electron GAINED = **REDUCTION**!",
+      "explanation": "By the electronic concept of redox (OIL RIG: Oxidation Is Loss of electrons), $\\text{Fe}^{2+} \\to \\text{Fe}^{3+} + e^-$ is an OXIDATION process because the ferrous ion loses an electron.",
       "hint": "Use OIL RIG: Oxidation Is Loss of electrons, Reduction Is Gain of electrons!",
       "marks": 1,
       "negativeMarking": false,
@@ -740,10 +889,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815569641-be2785",
+      "id": "q-wbbse8-chem1-13",
       "order": 13,
       "question": "Why are silver chloride ($\\text{AgCl}$) and silver bromide ($\\text{AgBr}$) always stored in dark brown/amber glass bottles in the laboratory?",
       "type": "mcq",
@@ -756,7 +906,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Incorrect. $\\text{AgCl}$ is white and does not sublimate at room temperature."
+          "explanation": "Incorrect. $\\text{AgCl}$ and $\\text{AgBr}$ are non-volatile ionic solids that do not sublime."
         },
         {
           "letter": "B",
@@ -764,7 +914,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Incorrect. Dark glass blocks light rays, not atmospheric gravity or air pressure."
+          "explanation": "Incorrect. Clear glass bottles seal out air equally well—amber tint specifically blocks **LIGHT**!"
         },
         {
           "letter": "C",
@@ -772,7 +922,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Incorrect. Silver chloride is insoluble in water and does not melt in sunlight."
+          "explanation": "Incorrect. $\\text{AgCl}$ melts at $455^\\circ\\text{C}$, never in room sunlight."
         },
         {
           "letter": "D",
@@ -780,7 +930,7 @@
           "isCorrect": true,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Correct. Sunlight causes photochemical decomposition ($2\\text{AgCl} \\xrightarrow{\\text{light}} 2\\text{Ag}\\text{ (grey)} + \\text{Cl}_2$), so dark amber bottles block light!"
+          "explanation": "Correct. Light triggers photolytic decomposition ($2\\text{AgCl} \\xrightarrow{\\text{light}} 2\\text{Ag}\\text{ (grey)} + \\text{Cl}_2$), so dark amber bottles filter out photochemically active rays!"
         }
       ],
       "answer": "D",
@@ -789,7 +939,18 @@
       "correctAnswers": [
         "D"
       ],
-      "explanation": "Photochemical reactions are triggered by sunlight/light energy! Classic WBBSE examples: (1) **Photosynthesis** in green plants, (2) **Photolysis of silver bromide ($\\text{AgBr}$) / silver chloride ($\\text{AgCl}$)** in black-and-white photography ($2\\text{AgBr} \\xrightarrow{\\text{sunlight}} 2\\text{Ag} + \\text{Br}_2$), and (3) explosive reaction of $\\text{H}_2 + \\text{Cl}_2$ in bright sunlight!",
+      "shortAnswer": "D (To prevent photochemical decomposition by sunlight into grey $\\text{Ag}$ and $\\text{Cl}_2$/$\\text{Br}_2$)",
+      "keyConcept": "Photochemical Reactions (*Alok-rasayanik Bikriya*): Reactions initiated by light photons—examples: **Photosynthesis**, **$\\text{H}_2 + \\text{Cl}_2 \\xrightarrow{\\text{sunlight}} 2\\text{HCl}$**, and **Photolysis of silver halides ($\\text{AgCl}, \\text{AgBr}, \\text{AgNO}_3$)** (stored in dark brown/amber bottles!).",
+      "formulasUsed": [
+        "2\\text{AgCl}(s)\\; [\\text{White}] \\xrightarrow{\\text{Sunlight}} 2\\text{Ag}(s)\\; [\\text{Grey}] + \\text{Cl}_2(g)",
+        "2\\text{AgBr}(s)\\; [\\text{Pale Yellow}] \\xrightarrow{\\text{Sunlight}} 2\\text{Ag}(s)\\; [\\text{Grey}] + \\text{Br}_2(g)"
+      ],
+      "detailedSteps": [
+        "Step 1 (Effect of Sunlight on Silver Halides): Photons break the weak $\\text{Ag}-\\text{Cl}$ / $\\text{Ag}-\\text{Br}$ bond, decomposing white $\\text{AgCl}$ into dark grey metallic silver and chlorine gas.",
+        "Step 2 (Lab Precaution): Storing photosensitive chemicals ($\\text{AgCl}, \\text{AgBr}, \\text{AgNO}_3, \\text{H}_2\\text{O}_2$) in dark amber bottles blocks sunlight and keeps them pure!"
+      ],
+      "commonMistake": "Note that **Hydrogen peroxide ($\\text{H}_2\\text{O}_2$)** and **Silver nitrate ($\\text{AgNO}_3$)** are ALSO stored in dark amber bottles for the exact same light-decomposition reason!",
+      "explanation": "Silver chloride and silver bromide undergo photochemical decomposition in sunlight ($2\\text{AgCl} \\to 2\\text{Ag} + \\text{Cl}_2$), so dark brown/amber bottles are used to block light.",
       "hint": "Why are silver chloride and silver bromide stored in dark brown glass bottles?",
       "marks": 1,
       "negativeMarking": false,
@@ -797,10 +958,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815569641-3359b5",
+      "id": "q-wbbse8-chem1-14",
       "order": 14,
       "question": "Which metal is commonly electroplated as a thin layer onto steel bicycle handlebars, car bumpers, and bathroom taps to give them a bright, scratch-resistant, rust-proof finish?",
       "type": "mcq",
@@ -813,7 +975,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Correct. Chromium gives a shiny, hard, scratch- and rust-resistant coating at a fraction of the cost of solid chromium."
+          "explanation": "Correct. Chromium has a mirror-bright lustre, resists corrosion, and resists scratches—electroplating a micron-thin chrome layer over cheap strong steel saves massive cost!"
         },
         {
           "letter": "B",
@@ -821,7 +983,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Incorrect. Sodium explodes in water and can never be plated onto taps!"
+          "explanation": "Incorrect. Sodium explodes violently on contact with water—unthinkable for bathroom taps!"
         },
         {
           "letter": "C",
@@ -829,7 +991,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Incorrect. Sulphur is a brittle yellow non-metal insulator."
+          "explanation": "Incorrect. Sulphur is a dull yellow brittle non-metal."
         },
         {
           "letter": "D",
@@ -837,7 +999,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Incorrect. Mercury is a toxic liquid at room temperature."
+          "explanation": "Incorrect. Mercury is a toxic liquid metal at room temperature."
         }
       ],
       "answer": "A",
@@ -846,7 +1008,17 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Chromium plating (chrome electroplating) is applied over steel bicycle handlebars, car bumpers, and bathroom taps because chromium has a brilliant scratch-resistant shiny mirror finish and resists corrosion—while being far too expensive to make the entire handlebar out of solid chromium!",
+      "shortAnswer": "A (Chromium — chrome plating)",
+      "keyConcept": "Everyday Industrial Electroplating Map: **Chromium** $\\to$ car bumpers, bicycle handlebars, bath taps (shiny + scratch/rust proof); **Tin** $\\to$ iron food cans (tin is less reactive than iron, prevents food spoilage!); **Zinc** $\\to$ bridges/iron roofs (galvanisation); **Gold/Silver** $\\to$ imitation jewellery!",
+      "formulasUsed": [
+        "\\text{Cheap Strong Steel Core} + \\text{Thin Chromium Electroplate} \\implies \\text{Shiny, Hard, Rust-Proof}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Why Not Solid Chromium?): Solid chromium is extremely expensive and brittle to cast into entire handlebars.",
+        "Step 2 (Solution via Electroplating): Make the strong cheap steel handlebar the Cathode and deposit a thin bright layer of **Chromium** over it!"
+      ],
+      "commonMistake": "Keep the three protective iron coatings distinct: **Chromium** (shiny taps/bumpers), **Tin** (non-toxic food cans), **Zinc** (rust-proof bridges/sheets)!",
+      "explanation": "Chromium electroplating provides a mirror-bright, hard, scratch-resistant, and rust-proof surface on cheap strong steel handlebars, car bumpers, and bathroom taps.",
       "hint": "Which shiny, hard, corrosion-resistant metal is plated thinly over cheap strong steel for taps and bicycle handlebars?",
       "marks": 1,
       "negativeMarking": false,
@@ -854,10 +1026,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815569641-28559b",
+      "id": "q-wbbse8-chem1-15",
       "order": 15,
       "question": "Which of the following compounds is formed exclusively by COVALENT bonding (mutual sharing of electrons)?",
       "type": "mcq",
@@ -870,7 +1043,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Incorrect. $\\text{NaCl}$ is an ionic compound (metal $\\text{Na}$ + non-metal $\\text{Cl}$)."
+          "explanation": "Incorrect. Metal ($\\text{Na}$) + Non-metal ($\\text{Cl}$) = IONIC compound."
         },
         {
           "letter": "B",
@@ -878,7 +1051,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Incorrect. $\\text{CaO}$ is an ionic compound (metal $\\text{Ca}$ + non-metal $\\text{O}$)."
+          "explanation": "Incorrect. Metal ($\\text{Ca}^{2+}$) + Non-metal ($\\text{O}^{2-}$) = IONIC compound."
         },
         {
           "letter": "C",
@@ -886,7 +1059,7 @@
           "isCorrect": true,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Correct. Methane ($\\text{CH}_4$) consists of non-metals carbon and hydrogen sharing four electron pairs (four covalent $\\text{C}-\\text{H}$ bonds)."
+          "explanation": "Correct. Both Carbon ($2, 4$) and Hydrogen ($1$) are NON-METALS that mutually share $4$ electron pairs to form $4$ single covalent $\\text{C}-\\text{H}$ bonds!"
         },
         {
           "letter": "D",
@@ -894,7 +1067,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Incorrect. $\\text{MgCl}_2$ is an ionic compound (metal $\\text{Mg}$ + non-metal $\\text{Cl}$)."
+          "explanation": "Incorrect. Metal ($\\text{Mg}^{2+}$) + Non-metal ($2\\text{Cl}^-$) = IONIC compound."
         }
       ],
       "answer": "C",
@@ -903,7 +1076,18 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "A single chlorine atom ($Z = 17$, config $2, 8, 7$) needs $1$ electron to complete its octet; two $\\text{Cl}$ atoms mutually SHARE one pair of electrons to form a single covalent bond ($\\text{Cl}-\\text{Cl}$). Similarly, $\\text{H}_2\\text{O}$, $\\text{CH}_4$, and $\\text{CO}_2$ are covalent molecules formed by electron sharing between non-metals! Meanwhile $\\text{NaCl}$, $\\text{CaO}$, and $\\text{MgCl}_2$ are ionic compounds.",
+      "shortAnswer": "C (Methane, $\\text{CH}_4$)",
+      "keyConcept": "Quick Diagnostic Rule for Ionic vs. Covalent Compounds: **Metal + Non-Metal** $\\implies$ **IONIC** ($\\text{NaCl}, \\text{CaO}, \\text{MgCl}_2$). **Non-Metal + Non-Metal** $\\implies$ **COVALENT** ($\\text{CH}_4, \\text{H}_2\\text{O}, \\text{NH}_3, \\text{CO}_2, \\text{HCl}$).",
+      "formulasUsed": [
+        "\\text{C } (2, 4) + 4\\text{H } (1) \\xrightarrow{\\text{Mutual Sharing}} \\text{CH}_4\\; (4\\text{ single covalent C–H bonds})"
+      ],
+      "detailedSteps": [
+        "Step 1 (Check Elements in Each Compound): $\\text{NaCl}$ (Metal+NM), $\\text{CaO}$ (Metal+NM), $\\text{MgCl}_2$ (Metal+NM) $\\implies$ all three are IONIC.",
+        "Step 2 (Check Methane $\\text{CH}_4$): Carbon (non-metal) shares $1$ electron with each of $4$ Hydrogen (non-metal) atoms so C completes its octet ($8$) and each H completes its duplet ($2$) $\\implies$ 100% **COVALENT**!"
+      ],
+      "commonMistake": "Remember Carbon ($2, 4$) can neither lose $4 e^-$ nor gain $4 e^-$ easily—so Carbon ALWAYS forms **covalent bonds** by sharing electrons!",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='220' fill='#f8fafc' rx='10'/><text x='210' y='22' font-family='sans-serif' font-size='13' font-weight='bold' fill='#0f172a' text-anchor='middle'>Ionic Bond (Transfer) vs. Covalent Bond (Sharing)</text><rect x='20' y='44' width='185' height='152' rx='8' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><text x='112' y='66' font-family='sans-serif' font-size='12' font-weight='bold' fill='#991b1b' text-anchor='middle'>IONIC (e.g. NaCl, CaO)</text><text x='112' y='94' font-family='sans-serif' font-size='11' fill='#7f1d1d' text-anchor='middle'>Metal + Non-Metal</text><text x='112' y='120' font-family='sans-serif' font-size='12' font-weight='bold' fill='#dc2626' text-anchor='middle'>Na (2,8,1) → Cl (2,8,7)</text><text x='112' y='146' font-family='sans-serif' font-size='11' fill='#7f1d1d' text-anchor='middle'>Complete e⁻ Transfer</text><text x='112' y='172' font-family='sans-serif' font-size='11' font-weight='bold' fill='#991b1b' text-anchor='middle'>Forms Ions: Na⁺ Cl⁻</text><rect x='215' y='44' width='185' height='152' rx='8' fill='#dbeafe' stroke='#0284c7' stroke-width='2'/><text x='307' y='66' font-family='sans-serif' font-size='12' font-weight='bold' fill='#0369a1' text-anchor='middle'>COVALENT (e.g. CH₄, H₂O)</text><text x='307' y='94' font-family='sans-serif' font-size='11' fill='#1e3a8a' text-anchor='middle'>Non-Metal + Non-Metal</text><text x='307' y='120' font-family='sans-serif' font-size='12' font-weight='bold' fill='#0284c7' text-anchor='middle'>H — C(H₂) — H</text><text x='307' y='146' font-family='sans-serif' font-size='11' fill='#1e3a8a' text-anchor='middle'>Mutual e⁻ Sharing</text><text x='307' y='172' font-family='sans-serif' font-size='11' font-weight='bold' fill='#0369a1' text-anchor='middle'>Forms Molecules (No Ions)</text></svg>",
+      "explanation": "Methane ($\\text{CH}_4$) consists of non-metals carbon and hydrogen sharing four electron pairs (covalent bonding), whereas $\\text{NaCl}$, $\\text{CaO}$, and $\\text{MgCl}_2$ are ionic compounds.",
       "hint": "Covalent compounds form between TWO NON-METALS by sharing electrons!",
       "marks": 1,
       "negativeMarking": false,
@@ -911,10 +1095,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815569641-aa299d",
+      "id": "q-wbbse8-chem1-16",
       "order": 16,
       "question": "What are the exact stoichiometric coefficients $(a, b, c, d)$ needed to balance the equation: $a\\,\\text{Fe} + b\\,\\text{H}_2\\text{O} \\longrightarrow c\\,\\text{Fe}_3\\text{O}_4 + d\\,\\text{H}_2$?",
       "type": "mcq",
@@ -927,7 +1112,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Incorrect. $2\\text{Fe}$ does not balance $3\\text{ Fe}$ atoms in $\\text{Fe}_3\\text{O}_4$."
+          "explanation": "Incorrect. $2\\text{Fe}$ does not balance $3\\text{ Fe}$ atoms in $\\text{Fe}_3\\text{O}_4$, and $3\\text{ O} \\neq 4\\text{ O}$!"
         },
         {
           "letter": "B",
@@ -935,7 +1120,7 @@
           "isCorrect": true,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Correct. $3\\text{Fe} + 4\\text{H}_2\\text{O} \\to \\text{Fe}_3\\text{O}_4 + 4\\text{H}_2$ balances $3\\text{ Fe}$, $8\\text{ H}$, and $4\\text{ O}$ on both sides!"
+          "explanation": "Correct. $3\\text{Fe} + 4\\text{H}_2\\text{O} \\to \\text{Fe}_3\\text{O}_4 + 4\\text{H}_2$ balances $3\\text{ Fe}$, $8\\text{ H}$, and $4\\text{ O}$ identically on both sides!"
         },
         {
           "letter": "C",
@@ -943,7 +1128,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Incorrect. $2\\text{H}_2$ gives only $4\\text{ H}$ atoms on RHS, vs $8\\text{ H}$ on LHS."
+          "explanation": "Incorrect. $2\\text{H}_2$ has only $4\\text{ H}$ atoms on RHS vs $4 \\times 2 = 8\\text{ H}$ atoms on LHS!"
         },
         {
           "letter": "D",
@@ -951,7 +1136,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Incorrect. $4\\text{Fe}$ does not match $3\\text{ Fe}$ in $\\text{Fe}_3\\text{O}_4$."
+          "explanation": "Incorrect. Leaves both $\\text{Fe}$ ($4 \\neq 3$) and $\\text{O}$ ($3 \\neq 4$) unbalanced."
         }
       ],
       "answer": "B",
@@ -960,7 +1145,19 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "Balance $\\text{Fe} + \\text{H}_2\\text{O} \\to \\text{Fe}_3\\text{O}_4 + \\text{H}_2$: Start with the largest formula $\\text{Fe}_3\\text{O}_4$ ($3\\text{ Fe}$, $4\\text{ O}$): put $3$ before $\\text{Fe}$ and $4$ before $\\text{H}_2\\text{O}$ ($4\\text{ O}$, $8\\text{ H}$), then put $4$ before $\\text{H}_2$ ($8\\text{ H}$). Balanced equation: $3\\text{Fe} + 4\\text{H}_2\\text{O} \\to \\text{Fe}_3\\text{O}_4 + 4\\text{H}_2$. Coefficients are $3, 4, 1, 4$!",
+      "shortAnswer": "B ($3, 4, 1, 4$: $3\\text{Fe} + 4\\text{H}_2\\text{O} \\to \\text{Fe}_3\\text{O}_4 + 4\\text{H}_2$)",
+      "keyConcept": "Hit-and-Trial Balancing Rule: ALWAYS start with the compound containing the **largest number of atoms** (here $\\text{Fe}_3\\text{O}_4$), balance its elements first, and finish with free diatomic gases ($\\text{H}_2$ or $\\text{O}_2$) last!",
+      "formulasUsed": [
+        "3\\text{Fe}(s) + 4\\text{H}_2\\text{O}(g)\\; [\\text{Steam}] \\longrightarrow \\text{Fe}_3\\text{O}_4(s) + 4\\text{H}_2(g)"
+      ],
+      "detailedSteps": [
+        "Step 1 (Pick Largest Formula $\\text{Fe}_3\\text{O}_4$, set $c = 1$): It contains $3\\text{ Fe}$ and $4\\text{ O}$.",
+        "Step 2 (Balance $\\text{Fe}$): Place $a = 3$ in front of $\\text{Fe}$ ($3\\text{Fe}$).",
+        "Step 3 (Balance $\\text{O}$): Place $b = 4$ in front of $\\text{H}_2\\text{O}$ ($4\\text{H}_2\\text{O}$ gives $4\\text{ O}$ and $8\\text{ H}$).",
+        "Step 4 (Balance $\\text{H}$): Place $d = 4$ in front of $\\text{H}_2$ ($4 \\times 2 = 8\\text{ H}$). Final check: $\\text{Fe}: 3=3$, $\\text{H}: 8=8$, $\\text{O}: 4=4$!"
+      ],
+      "commonMistake": "Watch Option C ($3, 4, 1, 2$)! Students balance $4\\text{ O}$ with $4\\text{H}_2\\text{O}$ and forget that $4\\text{H}_2\\text{O}$ contains **$8\\text{ H}$ atoms**, needing **$4\\text{H}_2$** (not $2\\text{H}_2$)!",
+      "explanation": "Starting with $1\\text{Fe}_3\\text{O}_4$ requires $3\\text{Fe}$ and $4\\text{H}_2\\text{O}$ (giving $8\\text{ H}$ atoms), which balances with $4\\text{H}_2$: $3\\text{Fe} + 4\\text{H}_2\\text{O} \\to \\text{Fe}_3\\text{O}_4 + 4\\text{H}_2$ ($3, 4, 1, 4$).",
       "hint": "Balance $\\text{Fe}$ ($3$) and $\\text{O}$ ($4$) in $\\text{Fe}_3\\text{O}_4$ first, then count hydrogen atoms!",
       "marks": 1,
       "negativeMarking": false,
@@ -968,10 +1165,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815569641-18dd59",
+      "id": "q-wbbse8-chem1-17",
       "order": 17,
       "question": "Which of the following act as BIOCATALYSTS (*Jib-anughatak*) that speed up digestion and metabolic reactions inside the human body at $37^\\circ\\text{C}$?",
       "type": "mcq",
@@ -984,7 +1182,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Incorrect. $\\text{MnO}_2$ is an inorganic lab catalyst, not a biological enzyme."
+          "explanation": "Incorrect. $\\text{MnO}_2$ is a non-living inorganic laboratory catalyst."
         },
         {
           "letter": "B",
@@ -992,7 +1190,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Incorrect. Iron powder is an industrial inorganic catalyst (Haber process)."
+          "explanation": "Incorrect. Iron powder is an inorganic industrial catalyst (Haber ammonia synthesis at $450^\\circ\\text{C}$)."
         },
         {
           "letter": "C",
@@ -1000,7 +1198,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Incorrect. Vanadium pentoxide ($\\text{V}_2\\text{O}_5$) is an industrial inorganic catalyst (Contact process)."
+          "explanation": "Incorrect. $\\text{V}_2\\text{O}_5$ is an inorganic catalyst used in the Contact Process for sulphuric acid."
         },
         {
           "letter": "D",
@@ -1008,7 +1206,7 @@
           "isCorrect": true,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Correct. Enzymes (e.g., salivary amylase, pepsin, catalase) are protein biocatalysts (*Jib-anughatak*) operating in living cells at mild body temperature."
+          "explanation": "Correct. Enzymes (*Utshechak* / *Jib-anughatak*) are highly specific protein biocatalysts that accelerate digestion and metabolism inside living cells at mild $37^\\circ\\text{C}$!"
         }
       ],
       "answer": "D",
@@ -1017,7 +1215,18 @@
       "correctAnswers": [
         "D"
       ],
-      "explanation": "Metalloids like Arsenic ($\\text{As}$), Antimony ($\\text{Sb}$), and Silicon ($\\text{Si}$) show intermediate properties; among metals, Mercury is liquid; among non-metals, Carbon (graphite) conducts electricity and Iodine is lustrous. Let's check biological catalysts: **Enzymes** (like amylase in saliva, pepsin in stomach, catalase in liver) are protein biocatalysts speeding up biochemical reactions inside living cells at body temperature ($37^\\circ\\text{C}$)!",
+      "shortAnswer": "D (Enzymes — such as salivary amylase, pepsin, and catalase)",
+      "keyConcept": "Enzymes as Biocatalysts (*Jib-anughatak* — WBBSE Class 8 Ch 2 Special Topic): Living organisms synthesize protein catalysts called **Enzymes** (e.g., **Salivary amylase** breaks starch $\\to$ maltose; **Pepsin** breaks proteins; **Catalase** in liver rapidly breaks toxic $\\text{H}_2\\text{O}_2 \\to \\text{H}_2\\text{O} + \\text{O}_2$) that operate swiftly at body temperature ($37^\\circ\\text{C}$)!",
+      "formulasUsed": [
+        "\\text{Starch} \\xrightarrow{\\text{Salivary Amylase (Enzyme, } 37^\\circ\\text{C)}} \\text{Maltose}",
+        "2\\text{H}_2\\text{O}_2 \\xrightarrow{\\text{Catalase (Enzyme)}} 2\\text{H}_2\\text{O} + \\text{O}_2"
+      ],
+      "detailedSteps": [
+        "Step 1 (Distinguish Inorganic vs. Biological Catalysts): $\\text{MnO}_2$, $\\text{Fe}$, and $\\text{V}_2\\text{O}_5$ are inorganic mineral catalysts used in labs/factories at high temperatures.",
+        "Step 2 (Identify Biocatalysts): **Enzymes** are protein biocatalysts inside living cells that work at mild $37^\\circ\\text{C}$ (and get denatured if heated above $\\sim 50$–$60^\\circ\\text{C}$!)."
+      ],
+      "commonMistake": "Remember the WBBSE practical demo in *Paribesh O Bigyan*: dropping a raw potato slice (contains **catalase enzyme**) into $\\text{H}_2\\text{O}_2$ causes vigorous $\\text{O}_2$ fizzing, whereas a BOILED potato slice does nothing because heat destroyed the enzyme!",
+      "explanation": "Enzymes (such as salivary amylase, pepsin, and catalase) are biological protein catalysts (*Jib-anughatak*) that speed up digestion and metabolic reactions inside living organisms at $37^\\circ\\text{C}$.",
       "hint": "Recall the special WBBSE Class 8 Ch 2 section on Biological Catalysts (*Jib-anughatak*)!",
       "marks": 1,
       "negativeMarking": false,
@@ -1025,10 +1234,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815569641-61cc56",
+      "id": "q-wbbse8-chem1-18",
       "order": 18,
       "question": "A neutral oxygen atom ($Z = 8$) gains $2$ electrons to achieve a stable octet. What exact species is formed?",
       "type": "mcq",
@@ -1041,7 +1251,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Correct. Protons stay $8$ ($+8$), electrons become $10$ ($-10$), net charge $= -2$ (anion $\\text{O}^{2-}$)."
+          "explanation": "Correct. Protons remain strictly $8$ ($+8$), electrons increase to $8 + 2 = 10$ ($-10$), giving net charge $+8 - 10 = -2$ (oxide anion $\\text{O}^{2-}$)!"
         },
         {
           "letter": "B",
@@ -1049,7 +1259,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Incorrect. Gaining negative electrons creates a NEGATIVE anion, NOT a positive cation!"
+          "explanation": "Incorrect. Gaining negative electrons gives a NEGATIVE anion (not positive cation), and proton count NEVER changes during ion formation!"
         },
         {
           "letter": "C",
@@ -1057,7 +1267,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Incorrect. Chemical ion formation NEVER changes the proton count inside the nucleus!"
+          "explanation": "Incorrect. $\\text{O}^{2-}$ has the SAME electron configuration ($2, 8$) as Neon, yet still has $8$ protons—so it remains Oxygen (oxide ion), NEVER turning into Neon!"
         },
         {
           "letter": "D",
@@ -1065,7 +1275,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Incorrect. Only $2$ electrons are gained (not $1$), giving $-2$ charge."
+          "explanation": "Incorrect. The atom gained $2$ electrons (not $1$), giving $10$ electrons and $-2$ charge."
         }
       ],
       "answer": "A",
@@ -1074,7 +1284,19 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "When an atom gains $2$ electrons (like Oxygen, $Z = 8$, config $2, 6 \\to \\text{O}^{2-}$ config $2, 8$), its number of protons stays $8$ ($+8$) while electrons become $10$ ($-10$). Net charge $= +8 - 10 = -2$, forming a negatively charged **ANION** ($\\text{O}^{2-}$)! Remember: gaining negative electrons makes charge MORE NEGATIVE!",
+      "shortAnswer": "A (Anion $\\text{O}^{2-}$ with $8$ protons and $10$ electrons)",
+      "keyConcept": "Ion Charge Formula ($\\text{Net Charge} = \\text{Protons} - \\text{Electrons}$): Chemical reactions NEVER alter proton count ($Z$). **Losing $e^-$** $\\to$ Positive **CATION**; **Gaining $e^-$** $\\to$ Negative **ANION**!",
+      "formulasUsed": [
+        "\\text{O } (8p^+,\\; 8e^-) + 2e^- \\longrightarrow \\text{O}^{2-}\\; (8p^+,\\; 10e^-)",
+        "\\text{Net Charge} = (+8) + (-10) = -2"
+      ],
+      "detailedSteps": [
+        "Step 1 (Neutral Oxygen Atom): $Z = 8 \\implies 8$ protons ($+8$) and $8$ electrons ($2, 6$).",
+        "Step 2 (Gain $2$ Electrons): Electrons rise to $8 + 2 = 10$ ($2, 8$ stable octet), while protons stay $8$.",
+        "Step 3 (Compute Charge & Identify Type): Net charge $= +8 - 10 = -2 \\implies$ negatively charged **ANION** ($\\text{O}^{2-}$, Oxide ion)!"
+      ],
+      "commonMistake": "Students often associate 'GAIN' with '$+$' and pick $+2$ (Option B)! Remember electrons are **NEGATIVE**—gaining $2$ negative charges gives **$-2$**!",
+      "explanation": "Gaining $2$ electrons raises oxygen's electron count from $8$ to $10$ while protons stay $8$, yielding a net charge of $+8 - 10 = -2$: an oxide anion ($\\text{O}^{2-}$).",
       "hint": "Electrons carry negative charge ($-1$). What happens to net charge when an atom GAINS $2$ electrons?",
       "marks": 1,
       "negativeMarking": false,
@@ -1082,10 +1304,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815569641-125aa1",
+      "id": "q-wbbse8-chem1-19",
       "order": 19,
       "question": "Select ALL scientifically accurate statements about atomic structure:",
       "type": "msq",
@@ -1098,7 +1321,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Correct. Protons ($+1$) and neutrons ($0$) together form the dense central nucleus."
+          "explanation": "Correct. Protons ($+1$) and neutrons ($0$) together are called nucleons inside the dense central nucleus."
         },
         {
           "letter": "B",
@@ -1106,7 +1329,7 @@
           "isCorrect": true,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Correct. Negatively charged electrons orbit outside the nucleus and have mass $\\approx 1/1837$ that of a proton."
+          "explanation": "Correct. Electron mass is only $\\approx \\frac{1}{1837}$ of a proton's mass!"
         },
         {
           "letter": "C",
@@ -1114,7 +1337,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Incorrect. Neutral atoms have equal PROTONS and ELECTRONS—neutron count often differs (e.g., $^1_1\\text{H}$ has $0$ neutrons; $^{23}_{11}\\text{Na}$ has $12$ neutrons)!"
+          "explanation": "Incorrect. Neutrality requires equal **PROTONS and ELECTRONS**—neutrons are uncharged and frequently differ from protons (e.g., $^1_1\\text{H}$ has $1p, 0n$; $^{23}_{11}\\text{Na}$ has $11p, 12n$)!"
         },
         {
           "letter": "D",
@@ -1122,7 +1345,7 @@
           "isCorrect": true,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Correct. Because protons and neutrons are ~1837× heavier than electrons, practically the entire atomic mass resides in the nucleus."
+          "explanation": "Correct. Because protons and neutrons are ~1837× heavier than electrons, $>99.9\\%$ of atomic mass sits inside the nucleus."
         }
       ],
       "answer": "",
@@ -1133,7 +1356,18 @@
         "B",
         "D"
       ],
-      "explanation": "(A) True—protons ($+1$) and neutrons ($0$) reside inside the dense central nucleus (nucleons). (B) True—electrons ($-1$) revolve in shells around the nucleus and have negligible mass ($\\approx \\frac{1}{1837}$ of a proton). (C) False—an electrically neutral atom has EQUAL numbers of protons and electrons, NOT necessarily equal protons and neutrons (e.g., $^{23}_{11}\\text{Na}$ has $11\\text{ p}, 12\\text{ n}$)! (D) True—almost 99.9% of an atom's mass is concentrated in its tiny nucleus.",
+      "shortAnswer": "A, B, D",
+      "keyConcept": "Three Subatomic Particles Summary: **Proton ($p^+$):** $+1$, $1\\text{ u}$, nucleus. **Neutron ($n^0$):** $0$, $1\\text{ u}$, nucleus. **Electron ($e^-$):** $-1$, $\\frac{1}{1837}\\text{ u}$ (negligible), orbiting shells. Electrical neutrality $\\iff p = e$!",
+      "formulasUsed": [
+        "\\text{Neutral Atom: } p^+ = e^- \\quad (\\text{NOT necessarily } p = n!)"
+      ],
+      "detailedSteps": [
+        "Step 1 (Check A & B): Locations, charges, and tiny electron mass are exact. A and B are CORRECT.",
+        "Step 2 (Check C): Neutrons carry zero charge, so $p = n$ is NOT required for neutrality (counterexample: $^{23}_{11}\\text{Na}$ has $11p, 12n$). C is INCORRECT.",
+        "Step 3 (Check D): Virtually all mass is packed in the tiny central nucleus. D is CORRECT."
+      ],
+      "commonMistake": "Watch Option C carefully! Light atoms like $^{12}_6\\text{C}$ and $^{16}_8\\text{O}$ happen to have $p = n$, tricking students into thinking $p = n$ is a universal rule—NO! Only **$p = e$** is universal for neutral atoms!",
+      "explanation": "Protons and neutrons reside in the nucleus (A), electrons orbit outside with negligible mass (B), and virtually all atomic mass sits in the nucleus (D). Neutral atoms must have equal protons and electrons, NOT necessarily equal protons and neutrons (C false). Correct choices: A, B, D.",
       "hint": "Check whether protons MUST equal neutrons in every neutral atom (think of Sodium-23 or Hydrogen-1!).",
       "marks": 2,
       "negativeMarking": false,
@@ -1141,10 +1375,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815569641-27b64d",
+      "id": "q-wbbse8-chem1-20",
       "order": 20,
       "question": "Which statements about oxidation, reduction, and redox reactions are TRUE?",
       "type": "msq",
@@ -1157,7 +1392,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Correct. All three definitions of oxidation (gain O, lose H, lose $e^-$) are consistent."
+          "explanation": "Correct. All three definitions (gain O, lose H, lose $e^-$) are unified under Oxidation."
         },
         {
           "letter": "B",
@@ -1165,7 +1400,7 @@
           "isCorrect": true,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Correct. All three definitions of reduction (lose O, gain H, gain $e^-$) are consistent."
+          "explanation": "Correct. All three definitions (lose O, gain H, gain $e^-$) are unified under Reduction."
         },
         {
           "letter": "C",
@@ -1173,7 +1408,7 @@
           "isCorrect": true,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Correct. Electrons lost in oxidation must simultaneously be gained in reduction—oxidation and reduction always occur together."
+          "explanation": "Correct. Whenever one substance loses electrons/oxygen, another substance MUST gain them simultaneously!"
         },
         {
           "letter": "D",
@@ -1181,7 +1416,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Incorrect. An oxidising agent oxidises the OTHER substance and therefore gets REDUCED itself!"
+          "explanation": "Incorrect. Classic trap! An oxidising agent oxidises the OTHER reactant and therefore gets **REDUCED** itself!"
         }
       ],
       "answer": "",
@@ -1192,7 +1427,19 @@
         "B",
         "C"
       ],
-      "explanation": "(A) True—oxidation is gain of oxygen, loss of hydrogen, OR loss of electrons. (B) True—reduction is loss of oxygen, gain of hydrogen, OR gain of electrons. (C) True—oxidation and reduction ALWAYS occur simultaneously in a redox reaction (electrons lost by one species must be gained by another!). (D) False—the OXIDISING AGENT gets REDUCED itself (it takes electrons/gives oxygen to oxidise the other substance!).",
+      "shortAnswer": "A, B, C",
+      "keyConcept": "Unified Classical + Electronic Redox Rules: **Oxidation:** $+\\text{O} \\; | \\; -\\text{H} \\; | \\; -e^-$. **Reduction:** $-\\text{O} \\; | \\; +\\text{H} \\; | \\; +e^-$. Oxidation and reduction ALWAYS happen hand-in-hand (**Redox**), and the **Oxidising Agent gets REDUCED**!",
+      "formulasUsed": [
+        "\\text{Oxidation } (+\\text{O}, -\\text{H}, -e^-) \\iff \\text{Reducing Agent}",
+        "\\text{Reduction } (-\\text{O}, +\\text{H}, +e^-) \\iff \\text{Oxidising Agent}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Check A & B): Complete classical + electronic definitions of oxidation and reduction. A and B are CORRECT.",
+        "Step 2 (Check C): Free electrons cannot pile up in a beaker—loss by one species equals gain by another simultaneously! C is CORRECT.",
+        "Step 3 (Check D): An oxidising agent gets REDUCED itself (never oxidised!). D is INCORRECT."
+      ],
+      "commonMistake": "Don't fall for the verbal trap in Option D ('oxidising agent gets oxidised')—just like a travel agent sends *others* travelling, an oxidising agent oxidises the *other* reactant and gets **REDUCED** itself!",
+      "explanation": "Oxidation (A) and reduction (B) encompass O, H, and electron transfer and always occur simultaneously (C). An oxidising agent gets reduced—not oxidised—itself (D false). Correct choices: A, B, C.",
       "hint": "Remember both classical (O/H) and electronic (OIL RIG) definitions, and watch Option D's agent trap!",
       "marks": 2,
       "negativeMarking": false,
@@ -1200,10 +1447,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815569641-efd3a8",
+      "id": "q-wbbse8-chem1-21",
       "order": 21,
       "question": "Select ALL chemical formulae that are written CORRECTLY using valencies and radicals:",
       "type": "msq",
@@ -1216,7 +1464,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Correct. $\\text{Ca}^{2+}$ and $\\text{CO}_3^{2-}$ cancel $2:2$ to give $\\text{CaCO}_3$."
+          "explanation": "Correct. Equal valencies ($2 : 2$) cancel to $1 : 1 \\implies \\text{CaCO}_3$."
         },
         {
           "letter": "B",
@@ -1224,7 +1472,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Incorrect. Criss-crossing $\\text{Mg}^{2+}$ and $\\text{Cl}^-$ gives $\\text{MgCl}_2$, NOT $\\text{Mg}_2\\text{Cl}$!"
+          "explanation": "Incorrect. Criss-crossing $\\text{Mg}^{2+}$ and $\\text{Cl}^-$ puts subscript $2$ on $\\text{Cl}$, giving **$\\text{MgCl}_2$**, NOT $\\text{Mg}_2\\text{Cl}$!"
         },
         {
           "letter": "C",
@@ -1232,7 +1480,7 @@
           "isCorrect": true,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Correct. $\\text{NH}_4^+$ (valency 1) and $\\text{NO}_3^-$ (valency 1) give $\\text{NH}_4\\text{NO}_3$."
+          "explanation": "Correct. Both radicals have valency $1$ ($+1$ and $-1$), combining $1 : 1$ as $\\text{NH}_4\\text{NO}_3$."
         },
         {
           "letter": "D",
@@ -1240,7 +1488,7 @@
           "isCorrect": true,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Correct. $\\text{Na}^+$ (valency 1) and $\\text{CO}_3^{2-}$ (valency 2) criss-cross to $\\text{Na}_2\\text{CO}_3$."
+          "explanation": "Correct. Criss-crossing $\\text{Na}^+$ ($1$) and $\\text{CO}_3^{2-}$ ($2$) gives $\\text{Na}_2\\text{CO}_3$!"
         }
       ],
       "answer": "",
@@ -1251,7 +1499,19 @@
         "C",
         "D"
       ],
-      "explanation": "Check every formula by criss-crossing valencies: (A) $\\text{Ca}^{2+}$ and $\\text{CO}_3^{2-}$ (ratio $2:2 = 1:1$) $\\implies \\text{CaCO}_3$ — CORRECT! (B) $\\text{Mg}^{2+}$ and $\\text{Cl}^{-}$ $\\implies \\text{MgCl}_2$ (NOT $\\text{Mg}_2\\text{Cl}$!) — FALSE. (C) $\\text{NH}_4^+$ and $\\text{NO}_3^-$ ($1:1$) $\\implies \\text{NH}_4\\text{NO}_3$ — CORRECT! (D) $\\text{Na}^+$ and $\\text{CO}_3^{2-}$ $\\implies \\text{Na}_2\\text{CO}_3$ — CORRECT!",
+      "shortAnswer": "A, C, D",
+      "keyConcept": "Charge-Balance Verification Check: Every valid ionic formula MUST have **Total Positive Charge $+$ Total Negative Charge $= 0$** (and simplify common factors like $\\text{Ca}_2(\\text{CO}_3)_2 \\to \\text{CaCO}_3$!).",
+      "formulasUsed": [
+        "\\text{Ca}^{2+} + \\text{CO}_3^{2-} \\to \\text{CaCO}_3, \\quad \\text{Mg}^{2+} + 2\\text{Cl}^- \\to \\text{MgCl}_2, \\quad 2\\text{Na}^+ + \\text{CO}_3^{2-} \\to \\text{Na}_2\\text{CO}_3"
+      ],
+      "detailedSteps": [
+        "Step 1 (Check A): $+2 + (-2) = 0 \\implies \\text{CaCO}_3$. A is CORRECT.",
+        "Step 2 (Check B): In $\\text{Mg}_2\\text{Cl}$, charge $= 2(+2) + (-1) = +3 \\neq 0$! Should be $\\text{MgCl}_2$. B is INCORRECT.",
+        "Step 3 (Check C): $+1 + (-1) = 0 \\implies \\text{NH}_4\\text{NO}_3$. C is CORRECT.",
+        "Step 4 (Check D): $2(+1) + (-2) = 0 \\implies \\text{Na}_2\\text{CO}_3$. D is CORRECT."
+      ],
+      "commonMistake": "Option B ($\\text{Mg}_2\\text{Cl}$) is the most common mistake when beginners forget to **CROSS** the valencies—always double-check that net charge sums to ZERO!",
+      "explanation": "$\\text{CaCO}_3$ (A), $\\text{NH}_4\\text{NO}_3$ (C), and $\\text{Na}_2\\text{CO}_3$ (D) are accurately criss-crossed and electrically neutral. Magnesium chloride is $\\text{MgCl}_2$, not $\\text{Mg}_2\\text{Cl}$ (B false). Correct choices: A, C, D.",
       "hint": "Criss-cross the exact valencies of every cation and anion/radical!",
       "marks": 2,
       "negativeMarking": false,
@@ -1259,10 +1519,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815569641-d9ff3a",
+      "id": "q-wbbse8-chem1-22",
       "order": 22,
       "question": "Which statements about electrolytes and electrolysis are CORRECT?",
       "type": "msq",
@@ -1275,7 +1536,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Correct. Electrolytes conduct current via mobile positive and negative ions in solution or molten state, accompanied by chemical decomposition."
+          "explanation": "Correct. Unlike metals (which conduct via free electrons), electrolytes conduct via mobile positive and negative ions!"
         },
         {
           "letter": "B",
@@ -1283,7 +1544,7 @@
           "isCorrect": true,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Correct. Opposites attract: positive cations move to negative cathode; negative anions move to positive anode."
+          "explanation": "Correct. Opposite charges attract: **Cat**ions ($+$) $\\to$ **Cat**hode ($-$); **An**ions ($-$) $\\to$ **An**ode ($+$)!"
         },
         {
           "letter": "C",
@@ -1291,7 +1552,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Incorrect. In dry solid $\\text{NaCl}$ crystals, $\\text{Na}^+$ and $\\text{Cl}^-$ ions are locked tightly in place and cannot move—solid salt is an INSULATOR!"
+          "explanation": "Incorrect. In solid dry $\\text{NaCl}$, $\\text{Na}^+$ and $\\text{Cl}^-$ ions are locked rigidly in a crystal lattice and CANNOT move—so solid $\\text{NaCl}$ is a NON-CONDUCTOR!"
         },
         {
           "letter": "D",
@@ -1299,7 +1560,7 @@
           "isCorrect": true,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Correct. Electroplating, metal purification (electrorefining), and extraction of reactive metals ($\\text{Al, Na}$) are key industrial applications of electrolysis."
+          "explanation": "Correct. Electroplating, electrorefining (Cu), and electrometallurgy (Al, Na, Mg) are the three giant industrial pillars of electrolysis!"
         }
       ],
       "answer": "",
@@ -1310,7 +1571,18 @@
         "B",
         "D"
       ],
-      "explanation": "(A) True—an electrolyte conducts electricity in molten state or aqueous solution via free mobile ions (NOT free electrons!). (B) True—cations ($+$) migrate to the cathode ($-$) and anions ($-$) migrate to the anode ($+$). (C) False—solid $\\text{NaCl}$ crystals have ions locked rigidly in a crystal lattice so they CANNOT conduct electricity until melted or dissolved! (D) True—electrolysis is used industrially for electroplating, electrorefining of impure copper, and extracting reactive metals like aluminium and sodium!",
+      "shortAnswer": "A, B, D",
+      "keyConcept": "Why Solid $\\text{NaCl}$ Is an Insulator While Molten/Aqueous $\\text{NaCl}$ Conducts: Ionic conduction requires **FREE MOBILE IONS**! Melting or dissolving breaks the rigid electrostatic lattice, freeing $\\text{Na}^+$ and $\\text{Cl}^-$ to migrate toward opposite electrodes!",
+      "formulasUsed": [
+        "\\text{Solid NaCl (Ions Locked)} \\to \\text{Insulator} \\quad | \\quad \\text{Molten / Aq. NaCl (Ions Free)} \\to \\text{Strong Electrolyte!}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Check A & B): Mobile ions carry charge in electrolytes, with Cations $\\to$ Cathode ($-$) and Anions $\\to$ Anode ($+$). A and B are CORRECT.",
+        "Step 2 (Check C): Dry solid $\\text{NaCl}$ has zero mobile ions and CANNOT conduct electricity! C is INCORRECT.",
+        "Step 3 (Check D): Electroplating, copper electrorefining, and aluminium extraction all rely on electrolysis. D is CORRECT."
+      ],
+      "commonMistake": "Remember the classic WBBSE 2-mark question: 'Why doesn't solid $\\text{NaCl}$ conduct electricity even though it contains ions?' Answer: Because its ions are held tightly by strong electrostatic forces and are **NOT free to move**!",
+      "explanation": "Electrolytes conduct via free mobile ions in molten/aqueous states (A), cations move to cathode and anions to anode (B), and electrolysis drives electroplating, refining, and aluminium extraction (D). Solid dry $\\text{NaCl}$ has immovable locked ions and does not conduct (C false). Correct choices: A, B, D.",
       "hint": "Check whether solid $\\text{NaCl}$ crystals conduct electricity, and remember: Cations $\\to$ Cathode, Anions $\\to$ Anode!",
       "marks": 2,
       "negativeMarking": false,
@@ -1318,10 +1590,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815569641-17d1df",
+      "id": "q-wbbse8-chem1-23",
       "order": 23,
       "question": "Select ALL true statements about catalysts and conditions affecting chemical reactions:",
       "type": "msq",
@@ -1334,7 +1607,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Correct. Positive catalysts accelerate reaction rates (e.g., $\\text{MnO}_2$ for $\\text{KClO}_3$ or $\\text{H}_2\\text{O}_2$)."
+          "explanation": "Correct. Positive catalysts (like $\\text{MnO}_2$ for $\\text{KClO}_3$/$\\text{H}_2\\text{O}_2$, or $\\text{Fe}$ in Haber process) accelerate reaction speed and stay chemically unchanged."
         },
         {
           "letter": "B",
@@ -1342,7 +1615,7 @@
           "isCorrect": true,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Correct. Negative catalysts (inhibitors) like phosphoric acid ($\\text{H}_3\\text{PO}_4$) slow down the unwanted decomposition of hydrogen peroxide ($\\text{H}_2\\text{O}_2$)."
+          "explanation": "Correct. Exact WBBSE Class 8 textbook example: trace $\\text{H}_3\\text{PO}_4$ or glycerol acts as a **negative catalyst (*Rinatmak Anughatak*)** slowing down $\\text{H}_2\\text{O}_2$ decomposition!"
         },
         {
           "letter": "C",
@@ -1350,7 +1623,7 @@
           "isCorrect": true,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Correct. Different reactions require specific triggers: heat, sunlight, electricity, pressure, or solution contact."
+          "explanation": "Correct. Thermal, photochemical, electrolytic, pressure, and catalytic conditions drive distinct chemical reactions."
         },
         {
           "letter": "D",
@@ -1358,7 +1631,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Incorrect. A catalyst alters reaction speed only—it NEVER changes the chemical nature of the products formed!"
+          "explanation": "Incorrect. A catalyst alters ONLY the **rate (speed)** of the reaction—it NEVER changes the chemical formula of the products!"
         }
       ],
       "answer": "",
@@ -1369,7 +1642,19 @@
         "B",
         "C"
       ],
-      "explanation": "(A) True—positive catalysts ($\\text{MnO}_2$ in $\\text{KClO}_3$, Fe in Haber process) speed up reactions. (B) True—negative catalysts / inhibitors (like phosphoric acid or glycerol added to $\\text{H}_2\\text{O}_2$) slow down unwanted decomposition! (C) True—heating, light (photochemical), electricity (electrolysis), pressure, or intimate contact can initiate chemical reactions. (D) False—a catalyst NEVER changes the chemical identity of the final products, only the rate!",
+      "shortAnswer": "A, B, C",
+      "keyConcept": "Positive vs. Negative Catalysts (WBBSE *Paribesh O Bigyan* Ch 2): **Positive Catalyst (*Dhanatmok*):** speeds up reaction (e.g., $\\text{MnO}_2$ in $2\\text{H}_2\\text{O}_2 \\to 2\\text{H}_2\\text{O} + \\text{O}_2$). **Negative Catalyst (*Rinatmak*):** slows down unwanted reaction (e.g., $\\text{H}_3\\text{PO}_4$ stabilising $\\text{H}_2\\text{O}_2$)! Neither alters the final product identity!",
+      "formulasUsed": [
+        "2\\text{H}_2\\text{O}_2 \\xrightarrow{\\text{MnO}_2\\; (\\text{Positive Catalyst — Fast!})} 2\\text{H}_2\\text{O} + \\text{O}_2",
+        "2\\text{H}_2\\text{O}_2 \\xrightarrow{\\text{H}_3\\text{PO}_4\\; (\\text{Negative Catalyst — Slow!})} 2\\text{H}_2\\text{O} + \\text{O}_2"
+      ],
+      "detailedSteps": [
+        "Step 1 (Check A & B): Both positive catalysts (speed up) and negative catalysts/inhibitors (slow down) are covered explicitly in WBBSE Class 8. A and B are CORRECT.",
+        "Step 2 (Check C): Heat, light, electricity, pressure, solution state, and catalysts all govern reaction progress. C is CORRECT.",
+        "Step 3 (Check D): A catalyst never changes the chemical identity of the products. D is INCORRECT."
+      ],
+      "commonMistake": "Students often think ALL catalysts only speed up reactions! Remember **Negative Catalysts** (like $\\text{H}_3\\text{PO}_4$ in $\\text{H}_2\\text{O}_2$) are a staple WBBSE exam question!",
+      "explanation": "Positive catalysts speed up reactions (A), negative catalysts like $\\text{H}_3\\text{PO}_4$ slow unwanted decomposition of $\\text{H}_2\\text{O}_2$ (B), and heat/light/electricity/catalysts trigger reactions (C). Catalysts never alter product formulae (D false). Correct choices: A, B, C.",
       "hint": "Remember WBBSE Class 8 covers BOTH positive catalysts AND negative catalysts (like $\\text{H}_3\\text{PO}_4$ stabilising $\\text{H}_2\\text{O}_2$)!",
       "marks": 2,
       "negativeMarking": false,
@@ -1377,10 +1662,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815569641-f676fe",
+      "id": "q-wbbse8-chem1-24",
       "order": 24,
       "question": "Which comparative statements on metals, non-metals, conduction, and compounds are CORRECT?",
       "type": "msq",
@@ -1393,7 +1679,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Correct. Copper wires conduct via free electrons with no chemical breakdown, whereas electrolytes conduct via ions and decompose chemically."
+          "explanation": "Correct. Exact textbook contrast between Electronic Conductors (metals: free $e^-$, physical process) and Electrolytic Conductors (ions, chemical decomposition)!"
         },
         {
           "letter": "B",
@@ -1401,7 +1687,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Incorrect. Metals LOSE electrons to form positive CATIONS ($\\text{Na}^+, \\text{Ca}^{2+}$), NOT negative anions!"
+          "explanation": "Incorrect. Completely reversed! Metals are electropositive—they **LOSE** electrons to form positive **CATIONS** ($\\text{Na}^+, \\text{Mg}^{2+}, \\text{Al}^{3+}$)!"
         },
         {
           "letter": "C",
@@ -1409,7 +1695,7 @@
           "isCorrect": true,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Correct. Non-metals (like $\\text{Cl}, \\text{O}$) accept electrons to form anions or share electrons in covalent bonds."
+          "explanation": "Correct. Electronegative non-metals ($\\text{Cl}, \\text{O}, \\text{N}$) either accept electrons ($\\text{Cl}^-, \\text{O}^{2-}$) or share electrons covalently ($\\text{H}_2\\text{O}, \\text{CH}_4$)."
         },
         {
           "letter": "D",
@@ -1417,7 +1703,7 @@
           "isCorrect": true,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Correct. Pure compounds have definite fixed melting/boiling points and fixed mass ratios of elements."
+          "explanation": "Correct. Fixed elemental mass ratio + sharp melting/boiling point distinguish pure compounds from mixtures!"
         }
       ],
       "answer": "",
@@ -1428,7 +1714,19 @@
         "C",
         "D"
       ],
-      "explanation": "(A) True—metallic conductors (like copper wire) conduct via free electrons WITHOUT any chemical change; electrolytes conduct via ions WITH chemical decomposition! (B) False—metals typically LOSE valence electrons to form POSITIVE ions (cations, e.g., $\\text{Na}^+, \\text{Mg}^{2+}$), NOT anions! (C) True—non-metals typically GAIN electrons to form NEGATIVE ions (anions, e.g., $\\text{Cl}^-, \\text{O}^{2-}$) or share electrons covalently. (D) True—a compound has a fixed melting/boiling point and homogeneous composition, unlike a mixture.",
+      "shortAnswer": "A, C, D",
+      "keyConcept": "Metallic vs. Electrolytic Conduction & Electropositive Metals vs. Electronegative Non-Metals: **Metals** = lose $e^-$ $\\to$ **Cations ($+$)**; conduct via free $e^-$ (no chemical change). **Non-Metals** = gain/share $e^-$ $\\to$ **Anions ($-$) / covalent bonds**. **Electrolytes** = conduct via ions + chemical breakdown!",
+      "formulasUsed": [
+        "\\text{Metal } (M) \\longrightarrow M^{n+} + ne^- \\; (\\text{Cation}) \\quad | \\quad \\text{Non-Metal } (X) + ne^- \\longrightarrow X^{n-} \\; (\\text{Anion})"
+      ],
+      "detailedSteps": [
+        "Step 1 (Check A): Contrasts electronic conduction in copper wire vs ionic conduction + decomposition in electrolytes cleanly. A is CORRECT.",
+        "Step 2 (Check B): Metals LOSE electrons to form positive cations (never anions!). B is INCORRECT.",
+        "Step 3 (Check C): Non-metals gain electrons (anions) or share electrons (covalent). C is CORRECT.",
+        "Step 4 (Check D): Pure compounds exhibit fixed composition by mass and sharp melting/boiling points. D is CORRECT."
+      ],
+      "commonMistake": "Remember the WBBSE 2-mark board difference: when current passes through a **copper wire**, the copper stays unchanged copper; when current passes through **acidulated water**, the water chemically decomposes into $\\text{H}_2$ and $\\text{O}_2$!",
+      "explanation": "Metals conduct via free electrons without chemical change while electrolytes conduct via ions with decomposition (A), non-metals form anions or covalent bonds (C), and pure compounds have definite composition and sharp melting/boiling points (D). Metals lose—not gain—electrons to form cations (B false). Correct choices: A, C, D.",
       "hint": "Distinguish metallic conduction (electrons, no chemical change) from electrolytic conduction (ions, chemical change), and check metal vs non-metal ion formation!",
       "marks": 2,
       "negativeMarking": false,
@@ -1436,10 +1734,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815569641-9b918d",
+      "id": "q-wbbse8-chem1-25",
       "order": 25,
       "question": "Classify each chemical equation below and select ALL accurately described reactions:",
       "type": "msq",
@@ -1452,7 +1751,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Correct. Heating limestone absorbs heat to decompose one compound into $\\text{CaO}$ and $\\text{CO}_2$."
+          "explanation": "Correct. One compound absorbs heat to split into two simpler compounds—classic endothermic thermal decomposition!"
         },
         {
           "letter": "B",
@@ -1460,7 +1759,7 @@
           "isCorrect": true,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Correct. Burning carbon in oxygen combines two elements into one compound while releasing heat."
+          "explanation": "Correct. Two elements merge into one single compound while releasing abundant heat—exothermic combination!"
         },
         {
           "letter": "C",
@@ -1468,7 +1767,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Incorrect. $\\text{Zn} + \\text{CuSO}_4 \\to \\text{ZnSO}_4 + \\text{Cu}$ is a SINGLE DISPLACEMENT reaction, NOT a double decomposition!"
+          "explanation": "Incorrect. One free element ($\\text{Zn}$) replaces another ($\\text{Cu}$)—that is a **SINGLE DISPLACEMENT (*Pratisthapan*) reaction**, NOT double decomposition (*Bini-moy*)!"
         },
         {
           "letter": "D",
@@ -1476,7 +1775,7 @@
           "isCorrect": true,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Correct. Acid + Base $\\to$ Salt + Water + Heat is an exothermic neutralization (double displacement) reaction."
+          "explanation": "Correct. Acid + Base $\\to$ Salt + Water + Heat is a classic exothermic neutralisation (double displacement) reaction!"
         }
       ],
       "answer": "",
@@ -1487,7 +1786,20 @@
         "B",
         "D"
       ],
-      "explanation": "Check each equation carefully: (A) $\\text{CaCO}_3 \\xrightarrow{\\Delta} \\text{CaO} + \\text{CO}_2$ absorbs heat to split one compound into two—Endothermic Thermal Decomposition! TRUE! (B) $\\text{C} + \\text{O}_2 \\to \\text{CO}_2 + \\text{Heat}$ combines two reactants releasing heat—Exothermic Combination! TRUE! (C) $\\text{Zn} + \\text{CuSO}_4 \\to \\text{ZnSO}_4 + \\text{Cu}$ is a DISPLACEMENT reaction (not double decomposition!) — FALSE. (D) $\\text{HCl} + \\text{NaOH} \\to \\text{NaCl} + \\text{H}_2\\text{O} + \\text{Heat}$ is an exothermic neutralization (double displacement) reaction — TRUE!",
+      "shortAnswer": "A, B, D",
+      "keyConcept": "Four Major Chemical Reaction Patterns: (1) **Combination:** $A + B \\to AB$; (2) **Decomposition:** $AB \\to A + B$ (endothermic); (3) **Single Displacement:** $A + BC \\to AC + B$ (element + compound); (4) **Double Decomposition / Neutralisation:** $AB + CD \\to AD + CB$ (two compounds exchange ions!).",
+      "formulasUsed": [
+        "\\text{Single Displacement: } A + BC \\to AC + B \\; (\\text{Zn} + \\text{CuSO}_4)",
+        "\\text{Double Decomposition / Neutralisation: } AB + CD \\to AD + CB \\; (\\text{HCl} + \\text{NaOH})"
+      ],
+      "detailedSteps": [
+        "Step 1 (Check A): Single reactant $\\text{CaCO}_3$ breaks down on heating $\\implies$ Endothermic thermal decomposition. A is CORRECT.",
+        "Step 2 (Check B): $\\text{C} + \\text{O}_2 \\to \\text{CO}_2 + \\text{Heat}$ $\\implies$ Exothermic combination. B is CORRECT.",
+        "Step 3 (Check C): $\\text{Zn} + \\text{CuSO}_4$ involves ONE free element and ONE compound $\\implies$ Single Displacement (NOT double decomposition!). C is INCORRECT.",
+        "Step 4 (Check D): Strong acid + strong base releases heat forming salt + water $\\implies$ Exothermic neutralisation. D is CORRECT."
+      ],
+      "commonMistake": "Don't confuse **Single Displacement** (1 element + 1 compound: $\\text{Zn} + \\text{CuSO}_4$) with **Double Decomposition** (2 compounds swapping ions: $\\text{AgNO}_3 + \\text{NaCl}$)!",
+      "explanation": "Limestone heating is endothermic thermal decomposition (A), carbon combustion is exothermic combination (B), and $\\text{HCl} + \\text{NaOH}$ is exothermic neutralisation (D). $\\text{Zn} + \\text{CuSO}_4$ is single displacement, not double decomposition (C false). Correct choices: A, B, D.",
       "hint": "Classify every reaction accurately by type (combination, decomposition, displacement, neutralization) and heat flow!",
       "marks": 2,
       "negativeMarking": false,
@@ -1495,7 +1807,8 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     }
   ],
   "tags": [],
@@ -1503,7 +1816,7 @@
   "showCorrectAnswers": true,
   "randomizeQuestions": false,
   "isPublic": true,
-  "publishedAt": "2027-01-01T14:59:29.876Z",
+  "publishedAt": "2027-01-01T14:54:00.000Z",
   "publishedBy": "69edeed60cbdb69536343b6b",
   "publishedByName": "PrepGuide Officials",
   "isAdmin": true,
@@ -1511,5 +1824,5 @@
   "aiGrantId": "user-ai:69edeed60cbdb69536343b6b",
   "isAnonymous": false,
   "githubPath": "data/admin/west-bengal-class-8/tests/guide-my-prep-test-series-wbbse-class-8-chemistry-eb7189eb.json",
-  "cdnUrl": "https://prepguidedata.launchyourconcept.com/data/admin/west-bengal-class-8/tests/guide-my-prep-test-series-wbbse-class-8-chemistry-eb7189eb.json"
+  "cdnUrl": "https:\\/\\/prepguidedata.launchyourconcept.com\\/data\\/admin\\/west-bengal-class-8\\/tests\\/guide-my-prep-test-series-wbbse-class-8-chemistry-eb7189eb.json"
 }
