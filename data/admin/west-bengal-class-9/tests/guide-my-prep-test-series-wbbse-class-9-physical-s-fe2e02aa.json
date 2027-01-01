@@ -70,7 +70,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. $[MLT^{-2}]$ is the dimensional formula of FORCE ($F = ma$), not Pressure."
         },
         {
           "letter": "B",
@@ -78,7 +78,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. $[ML^2T^{-2}]$ is the dimensional formula of WORK / ENERGY ($F \\times d$)."
         },
         {
           "letter": "C",
@@ -86,7 +86,7 @@
           "isCorrect": true,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. $\\text{Pressure} = \\frac{\\text{Force}}{\\text{Area}} = \\frac{[MLT^{-2}]}{[L^2]} = [ML^{1-2}T^{-2}] = [ML^{-1}T^{-2}]$."
         },
         {
           "letter": "D",
@@ -94,7 +94,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Exponent of $L$ is $1 - 2 = -1$ and exponent of $T$ stays $-2$, not $-1$."
         }
       ],
       "answer": "C",
@@ -103,7 +103,20 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "Pressure $= \\frac{\\text{Force}}{\\text{Area}} = \\frac{[MLT^{-2}]}{[L^2]} = [ML^{-1}T^{-2}]$. Notice $[MLT^{-2}]$ is Force, $[ML^2T^{-2}]$ is Work/Energy, and $[ML^{-3}]$ is Density.",
+      "shortAnswer": "C ($[ML^{-1}T^{-2}]$)",
+      "keyConcept": "Dimensional Formula Derivation from Base Quantities ($M, L, T$): Build any derived dimension step-by-step from its defining physical equation using exponent subtraction rules ($L^a / L^b = L^{a-b}$).",
+      "formulasUsed": [
+        "P = \\frac{F}{A} = \\frac{m \\times a}{A}",
+        "[P] = \\frac{[MLT^{-2}]}{[L^2]} = [ML^{-1}T^{-2}]"
+      ],
+      "detailedSteps": [
+        "Step 1 (Write Defining Formula): $\\text{Pressure} = \\frac{\\text{Force}}{\\text{Area}}$.",
+        "Step 2 (Substitute Known Dimensions): $[\\text{Force}] = [\\text{Mass}] \\times [\\text{Acceleration}] = [M][LT^{-2}] = [MLT^{-2}]$; $[\\text{Area}] = [L^2]$.",
+        "Step 3 (Simplify Exponents): $[P] = \\frac{[ML^1T^{-2}]}{[L^2]} = [ML^{1-2}T^{-2}] = [ML^{-1}T^{-2}]$."
+      ],
+      "commonMistake": "Keep the three golden mechanics dimensions crystal clear: Force $= [MLT^{-2}]$, Work/Energy $= [ML^2T^{-2}]$, Pressure $= [ML^{-1}T^{-2}]$!",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='220' fill='#f8fafc' rx='10'/><text x='210' y='24' font-family='sans-serif' font-size='14' font-weight='bold' fill='#0f172a' text-anchor='middle'>Step-by-Step Dimensional Derivation of Pressure</text><rect x='25' y='52' width='115' height='58' rx='8' fill='#dbeafe' stroke='#0284c7' stroke-width='2'/><text x='82' y='76' font-family='sans-serif' font-size='12' font-weight='bold' fill='#0369a1' text-anchor='middle'>Force (F = ma)</text><text x='82' y='96' font-family='sans-serif' font-size='13' font-weight='bold' fill='#1e3a8a' text-anchor='middle'>[M L¹ T⁻²]</text><text x='155' y='88' font-family='sans-serif' font-size='22' font-weight='bold' fill='#475569' text-anchor='middle'>÷</text><rect x='170' y='52' width='95' height='58' rx='8' fill='#fef3c7' stroke='#d97706' stroke-width='2'/><text x='217' y='76' font-family='sans-serif' font-size='12' font-weight='bold' fill='#92400e' text-anchor='middle'>Area (A)</text><text x='217' y='96' font-family='sans-serif' font-size='13' font-weight='bold' fill='#78350f' text-anchor='middle'>[L²]</text><text x='280' y='88' font-family='sans-serif' font-size='22' font-weight='bold' fill='#475569' text-anchor='middle'>=</text><rect x='295' y='52' width='105' height='58' rx='8' fill='#dcfce7' stroke='#16a34a' stroke-width='2'/><text x='347' y='76' font-family='sans-serif' font-size='12' font-weight='bold' fill='#166534' text-anchor='middle'>Pressure (P)</text><text x='347' y='96' font-family='sans-serif' font-size='13' font-weight='bold' fill='#166534' text-anchor='middle'>[M L⁻¹ T⁻²]</text><rect x='35' y='136' width='350' height='56' rx='8' fill='#ffffff' stroke='#cbd5e1' stroke-width='1.5'/><text x='210' y='158' font-family='sans-serif' font-size='11' font-weight='bold' fill='#334155' text-anchor='middle'>Quick Comparison:  Force [MLT⁻²]  |  Work [ML²T⁻²]  |  Pressure [ML⁻¹T⁻²]</text><text x='210' y='178' font-family='sans-serif' font-size='11' fill='#0284c7' text-anchor='middle'>SI Unit: kg·m⁻¹·s⁻² = N/m² = Pascal (Pa)</text></svg>",
+      "explanation": "Pressure $= \\frac{\\text{Force}}{\\text{Area}} = \\frac{[MLT^{-2}]}{[L^2]} = [ML^{-1}T^{-2}]$.",
       "hint": "Divide the dimensional formula of Force ($[MLT^{-2}]$) by Area ($[L^2]$).",
       "marks": 1,
       "negativeMarking": false,
@@ -111,7 +124,8 @@
       "imageUrl": "",
       "subject": "Physical Science",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606552125-c32ad2",
@@ -127,7 +141,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Density has SI unit $\\text{kg/m}^3$ and dimension $[ML^{-3}]$."
         },
         {
           "letter": "B",
@@ -135,7 +149,7 @@
           "isCorrect": true,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. Ratio of two densities ($\\frac{\\rho_{\\text{substance}}}{\\rho_{\\text{water at } 4^\\circ\\text{C}}}$), so all units and dimensions cancel completely ($[M^0L^0T^0]$)."
         },
         {
           "letter": "C",
@@ -143,7 +157,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Classic WBBSE trap! Plane angle ($\\theta = \\text{arc}/\\text{radius}$) is DIMENSIONLESS, yet it STILL HAS A UNIT—the radian ($\\text{rad}$) or degree!"
         },
         {
           "letter": "D",
@@ -151,7 +165,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Momentum ($mv$) has SI unit $\\text{kg}\\cdot\\text{m/s}$ and dimension $[MLT^{-1}]$."
         }
       ],
       "answer": "B",
@@ -160,7 +174,18 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "Relative density (specific gravity) $= \\frac{\\text{Density of substance}}{\\text{Density of water at } 4^\\circ\\text{C}}$. Because it is the ratio of two identical physical quantities (densities), all units and dimensions cancel completely, making it BOTH unitless and dimensionless!",
+      "shortAnswer": "B (Relative density / Specific gravity)",
+      "keyConcept": "Unitless Quantities (Chhaya/Santra WBBSE Favourite): Any ratio of two identical physical quantities—like **Relative Density (Specific Gravity)**, **Refractive Index**, **Relative Atomic Mass**, or **Strain**—has NO unit and NO dimension ($[M^0L^0T^0]$).",
+      "formulasUsed": [
+        "\\text{Relative Density} = \\frac{\\text{Density of Substance}}{\\text{Density of Water at } 4^\\circ\\text{C}} \\implies \\text{Unitless, } [M^0L^0T^0]"
+      ],
+      "detailedSteps": [
+        "Step 1 (Check Relative Density): Both numerator and denominator have unit $\\text{g/cm}^3$ (or $\\text{kg/m}^3$), which cancel out completely leaving a pure number.",
+        "Step 2 (Check the Plane Angle Trap — Option C): Plane angle $= \\frac{\\text{arc length } [L]}{\\text{radius } [L]} = [M^0L^0T^0]$ (dimensionless), BUT it HAS a unit (radian/degree), so it is NOT unitless!",
+        "Step 3 (Conclusion): Relative density is BOTH unitless and dimensionless (Option B)."
+      ],
+      "commonMistake": "Remember the classic WBBSE 1-mark exam question: 'Name a dimensionless quantity that HAS a unit!' Answer: **Plane angle (radian)** or **Solid angle (steradian)**!",
+      "explanation": "Relative density is the ratio of a substance's density to the density of water at $4^\\circ\\text{C}$, so all units and dimensions cancel, making it completely unitless and dimensionless (unlike plane angle, which has the unit radian).",
       "hint": "Look for a quantity defined as a ratio of two identical physical quantities.",
       "marks": 1,
       "negativeMarking": false,
@@ -168,7 +193,8 @@
       "imageUrl": "",
       "subject": "Physical Science",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606552125-843eba",
@@ -184,7 +210,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. $V = 50 - 30 = 20\\text{ cm}^3$; $\\rho = \\frac{54\\text{ g}}{20\\text{ cm}^3} = 2.7\\text{ g/cm}^3 = 2700\\text{ kg/m}^3$."
         },
         {
           "letter": "B",
@@ -192,7 +218,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. $1.08$ comes from dividing $54\\text{ g}$ by the FINAL water reading $50\\text{ mL}$ instead of the DISPLACED volume ($50 - 30 = 20\\text{ mL}$)!"
         },
         {
           "letter": "C",
@@ -200,7 +226,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. $1.8$ comes from dividing $54\\text{ g}$ by the INITIAL water volume $30\\text{ mL}$!"
         },
         {
           "letter": "D",
@@ -208,7 +234,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Wrong unit! $2.7$ is in $\\text{g/cm}^3$; multiply by $1000$ to get $2700\\text{ kg/m}^3$ in SI!"
         }
       ],
       "answer": "A",
@@ -217,7 +243,22 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Volume of the irregular stone $= V_2 - V_1 = 50\\text{ mL} - 30\\text{ mL} = 20\\text{ cm}^3$. Density $\\rho = \\frac{m}{V} = \\frac{54\\text{ g}}{20\\text{ cm}^3} = 2.7\\text{ g/cm}^3 = 2700\\text{ kg/m}^3$.",
+      "shortAnswer": "A ($2.7\\text{ g/cm}^3 = 2700\\text{ kg/m}^3$)",
+      "keyConcept": "Density of an Irregular Solid via Water Displacement: An insoluble solid submerged in water displaces a volume of water strictly equal to its own volume: $V_{\\text{solid}} = V_2 - V_1$ (with $1\\text{ mL} = 1\\text{ cm}^3$).",
+      "formulasUsed": [
+        "V = V_2 - V_1 \\quad (1\\text{ mL} = 1\\text{ cm}^3)",
+        "\\rho = \\frac{m}{V}",
+        "1\\text{ g/cm}^3 = 1000\\text{ kg/m}^3"
+      ],
+      "detailedSteps": [
+        "Step 1 (Given Data): Mass $m = 54\\text{ g}$, Initial water volume $V_1 = 30\\text{ mL}$, Final volume $V_2 = 50\\text{ mL}$.",
+        "Step 2 (Find Volume of Stone): $V = V_2 - V_1 = 50\\text{ mL} - 30\\text{ mL} = 20\\text{ mL} = 20\\text{ cm}^3$.",
+        "Step 3 (Calculate CGS Density): $\\rho = \\frac{m}{V} = \\frac{54\\text{ g}}{20\\text{ cm}^3} = 2.7\\text{ g/cm}^3$.",
+        "Step 4 (Convert to SI): $\\rho_{\\text{SI}} = 2.7 \\times 1000 = 2700\\text{ kg/m}^3$ (note: same density as aluminium/granite!)."
+      ],
+      "commonMistake": "Never divide mass by $V_2$ ($50\\text{ mL}$) directly—always subtract $V_2 - V_1$ first! And never forget to multiply $\\text{g/cm}^3$ by $1000$ for $\\text{kg/m}^3$.",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='220' fill='#f8fafc' rx='10'/><text x='210' y='22' font-family='sans-serif' font-size='13' font-weight='bold' fill='#0f172a' text-anchor='middle'>Measuring Cylinder: Finding Density of a 54 g Stone</text><rect x='75' y='48' width='65' height='128' fill='#ffffff' stroke='#475569' stroke-width='2.5'/><rect x='77' y='112' width='61' height='62' fill='#bae6fd'/><text x='107' y='105' font-family='sans-serif' font-size='11' font-weight='bold' fill='#0369a1' text-anchor='middle'>V₁ = 30 mL</text><text x='107' y='194' font-family='sans-serif' font-size='11' fill='#334155' text-anchor='middle'>Before Stone</text><line x1='155' y1='115' x2='215' y2='115' stroke='#0284c7' stroke-width='3'/><polygon points='213,110 224,115 213,120' fill='#0284c7'/><text x='188' y='104' font-family='sans-serif' font-size='11' font-weight='bold' fill='#0369a1' text-anchor='middle'>+ 54 g Stone</text><rect x='240' y='48' width='65' height='128' fill='#ffffff' stroke='#475569' stroke-width='2.5'/><rect x='242' y='74' width='61' height='100' fill='#bae6fd'/><ellipse cx='272' cy='155' rx='18' ry='12' fill='#64748b' stroke='#1e293b' stroke-width='1.5'/><text x='272' y='67' font-family='sans-serif' font-size='11' font-weight='bold' fill='#dc2626' text-anchor='middle'>V₂ = 50 mL</text><text x='272' y='194' font-family='sans-serif' font-size='11' fill='#334155' text-anchor='middle'>After Stone</text><text x='362' y='104' font-family='sans-serif' font-size='11' font-weight='bold' fill='#166534' text-anchor='middle'>V = 50 − 30</text><text x='362' y='120' font-family='sans-serif' font-size='11' font-weight='bold' fill='#166534' text-anchor='middle'>= 20 cm³</text><text x='362' y='145' font-family='sans-serif' font-size='12' font-weight='bold' fill='#0f172a' text-anchor='middle'>ρ = 54 / 20</text><text x='362' y='162' font-family='sans-serif' font-size='12' font-weight='bold' fill='#dc2626' text-anchor='middle'>= 2.7 g/cm³</text></svg>",
+      "explanation": "Volume of the stone $= 50\\text{ mL} - 30\\text{ mL} = 20\\text{ cm}^3$. Density $= \\frac{54\\text{ g}}{20\\text{ cm}^3} = 2.7\\text{ g/cm}^3 = 2700\\text{ kg/m}^3$.",
       "hint": "Subtract initial water level from final level to get stone volume in $\\text{cm}^3$, then divide mass by volume.",
       "marks": 1,
       "negativeMarking": false,
@@ -225,7 +266,8 @@
       "imageUrl": "",
       "subject": "Physical Science",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606552125-da5566",
@@ -241,7 +283,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Standard Indian currency & lab weight boxes use the $5 : 2 : 2 : 1$ decimal grouping, not $4 : 3 : 2 : 1$."
         },
         {
           "letter": "B",
@@ -249,7 +291,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. $5 + 3 + 2 + 1 = 11$ (awkward decimal carry), whereas $5 + 2 + 2 + 1 = 10$!"
         },
         {
           "letter": "C",
@@ -257,7 +299,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Without TWO $2\\text{ g}$ weights, you cannot form $4\\text{ g}$ or $9\\text{ g}$ using addition alone!"
         },
         {
           "letter": "D",
@@ -265,7 +307,7 @@
           "isCorrect": true,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. $5 : 2 : 2 : 1$ (e.g., $50, 20, 20, 10, 5, 2, 2, 1\\text{ g}$) forms EVERY integer from $1$ to $10$ with just $4$ weights!"
         }
       ],
       "answer": "D",
@@ -274,7 +316,17 @@
       "correctAnswers": [
         "D"
       ],
-      "explanation": "In a standard laboratory weight box used with a common beam balance, the gram weights are arranged in the ratio $5 : 2 : 2 : 1$ (e.g., $50\\text{ g}, 20\\text{ g}, 20\\text{ g}, 10\\text{ g}, 5\\text{ g}, 2\\text{ g}, 2\\text{ g}, 1\\text{ g}$). This minimal set lets you form EVERY integer mass from $1\\text{ g}$ up to $100\\text{ g}$!",
+      "shortAnswer": "D ($5 : 2 : 2 : 1$)",
+      "keyConcept": "Laboratory Weight Box Ratio ($5 : 2 : 2 : 1$ — Classic WBBSE Ch 1 Question): Notice $5 + 2 + 2 + 1 = 10$, and every single digit from $1$ to $10$ can be assembled cleanly with minimum pieces: $1$, $2$, $2+1=3$, $2+2=4$, $5$, $5+1=6$, $5+2=7$, $5+2+1=8$, $5+2+2=9$, $5+2+2+1=10$!",
+      "formulasUsed": [
+        "\\text{Weight Box Denominations Ratio} = 5 : 2 : 2 : 1 \\quad (\\text{e.g. } 50, 20, 20, 10, 5, 2, 2, 1\\text{ g})"
+      ],
+      "detailedSteps": [
+        "Step 1 (Test All Digits $1$–$10$ Using $\\{5, 2, 2, 1\\}$): $1$, $2$, $3=2+1$, $4=2+2$, $5$, $6=5+1$, $7=5+2$, $8=5+2+1$, $9=5+2+2$, $10=5+2+2+1$.",
+        "Step 2 (Scale by Powers of 10): Repeating $5 : 2 : 2 : 1$ in tens ($50, 20, 20, 10\\text{ g}$) and milligrams ($500, 200, 200, 100\\text{ mg}$) lets you measure ANY mass from $10\\text{ mg}$ to $200\\text{ g}$ with the minimum number of weights!"
+      ],
+      "commonMistake": "Don't miss the SECOND '2' in `$5 : 2 : 2 : 1$`! Without two `2`s, you couldn't make `4 g` or `9 g` on a single pan.",
+      "explanation": "A standard laboratory weight box keeps masses in the ratio $5 : 2 : 2 : 1$ (e.g., $50, 20, 20, 10, 5, 2, 2, 1\\text{ g}$) so every integer mass from $1\\text{ g}$ to $100\\text{ g}$ can be formed with minimum weights.",
       "hint": "Check which combination lets you make $1, 2, 3, 4, 5, 6, 7, 8, 9, 10$ using the fewest weights.",
       "marks": 1,
       "negativeMarking": false,
@@ -282,7 +334,8 @@
       "imageUrl": "",
       "subject": "Physical Science",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606552125-d5a1d2",
@@ -298,7 +351,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. At $0^\\circ\\text{C}$, liquid water is slightly expanded (density $\\approx 0.9998\\text{ g/cm}^3 < 1\\text{ g/cm}^3$)."
         },
         {
           "letter": "B",
@@ -306,7 +359,7 @@
           "isCorrect": true,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. Due to anomalous expansion of water, $4^\\circ\\text{C}$ ($277\\text{ K}$) is the exact temperature where pure water has MAXIMUM density ($1\\text{ g/cm}^3 = 1000\\text{ kg/m}^3$) and minimum volume!"
         },
         {
           "letter": "C",
@@ -314,7 +367,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. At $25^\\circ\\text{C}$, water expands thermally and its density drops to $\\approx 0.997\\text{ g/cm}^3$."
         },
         {
           "letter": "D",
@@ -322,7 +375,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. At $100^\\circ\\text{C}$, water density drops to $\\approx 0.958\\text{ g/cm}^3$."
         }
       ],
       "answer": "B",
@@ -331,7 +384,18 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "Pure water exhibits anomalous expansion and reaches its MAXIMUM density ($1\\text{ g/cm}^3 = 1000\\text{ kg/m}^3$) at $4^\\circ\\text{C}$ ($277\\text{ K}$). Defining $1\\text{ litre}$ using water at $4^\\circ\\text{C}$ guarantees that $1\\text{ litre}$ of pure water has an exact mass of $1\\text{ kg}$ ($1000\\text{ g}$).",
+      "shortAnswer": "B ($4^\\circ\\text{C}$, where pure water attains its maximum density of $1\\text{ g/cm}^3$)",
+      "keyConcept": "Why $4^\\circ\\text{C}$ ($277\\text{ K}$) Is Used in Defining the Litre (Classic WBBSE 2-Mark Question): Because liquids expand/contract with temperature, volume of $1\\text{ kg}$ of water varies with $T$. At $4^\\circ\\text{C}$, pure water reaches its unique **MAXIMUM density** ($1\\text{ g/cm}^3$) and **MINIMUM volume**, giving a sharp, reproducible standard ($1\\text{ L} = 1000\\text{ cm}^3$)!)",
+      "formulasUsed": [
+        "\\rho_{\\text{water, max}} = 1\\text{ g/cm}^3 = 1000\\text{ kg/m}^3 \\quad \\text{at } 4^\\circ\\text{C } (277\\text{ K})"
+      ],
+      "detailedSteps": [
+        "Step 1 (Temperature Effect on Liquids): Changing temperature changes the volume of a fixed $1\\text{ kg}$ mass of water, so a specific reference temperature MUST be stated.",
+        "Step 2 (Anomalous Behaviour of Water): Between $0^\\circ\\text{C}$ and $4^\\circ\\text{C}$, water contracts on heating; above $4^\\circ\\text{C}$, it expands. Thus at exactly $4^\\circ\\text{C}$, water has MAXIMUM density ($1.000\\text{ g/cm}^3$) and MINIMUM volume.",
+        "Step 3 (Exact Mass–Volume Link): Therefore, at $4^\\circ\\text{C}$, $1\\text{ kg}$ of pure water occupies exactly $1000\\text{ cm}^3 = 1\\text{ litre}$."
+      ],
+      "commonMistake": "Remember the Kelvin equivalent too: $4^\\circ\\text{C} = 4 + 273 = 277\\text{ K}$! WBBSE MCQs sometimes write `$277\\text{ K}$` instead of `$4^\\circ\\text{C}$`!",
+      "explanation": "Pure water achieves its maximum density ($1\\text{ g/cm}^3 = 1000\\text{ kg/m}^3$) and minimum volume at $4^\\circ\\text{C}$ ($277\\text{ K}$), ensuring a reproducible standard where $1\\text{ kg}$ of pure water equals $1\\text{ litre}$ ($1000\\text{ cm}^3$).",
       "hint": "At what temperature is the density of pure water at its maximum?",
       "marks": 1,
       "negativeMarking": false,
@@ -339,7 +403,8 @@
       "imageUrl": "",
       "subject": "Physical Science",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606552125-abb80c",
@@ -355,7 +420,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Completely reversed! Common balance measures MASS; spring balance measures WEIGHT."
         },
         {
           "letter": "B",
@@ -363,7 +428,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Only the spring balance drops to $\\frac{1}{6}$; on a beam balance, $g_{\\text{Moon}}$ acts equally on both pans and cancels out!"
         },
         {
           "letter": "C",
@@ -371,7 +436,7 @@
           "isCorrect": true,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. $m_1 g = m_2 g \\implies m_1 = m_2$ (common balance reading unchanged); $W = mg$ (spring balance drops to $\\frac{1}{6}$ on Moon)."
         },
         {
           "letter": "D",
@@ -379,7 +444,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. A spring stretches in proportion to downward gravitational pull $W = mg$, so it stretches only $\\frac{1}{6}$ as much on the Moon!"
         }
       ],
       "answer": "C",
@@ -388,7 +453,19 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "A common beam balance compares the unknown mass against standard known masses; since local $g$ acts equally on both pans and cancels out, it measures MASS (giving the exact same reading on Earth and Moon). A spring balance measures the downward gravitational pull ($W = mg$), so it measures WEIGHT and reads $\\frac{1}{6}$ on the Moon!",
+      "shortAnswer": "C (Common balance measures mass — unchanged; spring balance measures weight — becomes $\\frac{1}{6}$)",
+      "keyConcept": "Common Beam Balance vs. Spring Balance: Beam balance equates $m_{\\text{gold}} \\cdot g = m_{\\text{std}} \\cdot g$ (local $g$ cancels out $\\implies$ measures MASS!). Spring balance balances spring force against gravity $kx = mg$ (depends directly on $g$ $\\implies$ measures WEIGHT!).",
+      "formulasUsed": [
+        "\\text{Common Balance: } m_{\\text{obj}} g = m_{\\text{std}} g \\implies m_{\\text{obj}} = m_{\\text{std}} \\; (g \\text{ cancels!})",
+        "\\text{Spring Balance: } F_{\\text{spring}} = W = m g \\implies W_{\\text{Moon}} = \\frac{1}{6} W_{\\text{Earth}}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Common Balance on Moon): Both the gold bar AND the standard brass weights lose $\\frac{5}{6}$ of their weight equally on the Moon. Since $g_{\\text{Moon}}$ cancels on both pans, the exact same standard masses balance the gold bar—reading is UNCHANGED!",
+        "Step 2 (Spring Balance on Moon): The metal spring's stiffness $k$ does NOT change on the Moon, while downward pull drops to $\\frac{1}{6}mg$. Thus the spring stretches only $\\frac{1}{6}$ as far—reading drops to $\\frac{1}{6}$!"
+      ],
+      "commonMistake": "Don't forget a sneaky corollary: a beam balance works on the Moon ($g \\neq 0$), whereas in a **weightless orbiting spacecraft ($g_{\\text{eff}} = 0$)** NEITHER balance works because $0 = 0$ gives no tilt!",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='220' fill='#f8fafc' rx='10'/><text x='210' y='24' font-family='sans-serif' font-size='14' font-weight='bold' fill='#0f172a' text-anchor='middle'>Common Balance vs. Spring Balance on the Moon</text><rect x='25' y='48' width='175' height='148' rx='8' fill='#dbeafe' stroke='#0284c7' stroke-width='2'/><text x='112' y='72' font-family='sans-serif' font-size='12' font-weight='bold' fill='#0369a1' text-anchor='middle'>Common Beam Balance</text><line x1='55' y1='102' x2='170' y2='102' stroke='#334155' stroke-width='3'/><polygon points='112,102 104,118 120,118' fill='#334155'/><text x='112' y='140' font-family='sans-serif' font-size='11' fill='#1e3a8a' text-anchor='middle'>Measures: MASS (m)</text><text x='112' y='160' font-family='sans-serif' font-size='11' fill='#1e3a8a' text-anchor='middle'>m₁g = m₂g ⇒ g cancels!</text><text x='112' y='182' font-family='sans-serif' font-size='12' font-weight='bold' fill='#166534' text-anchor='middle'>Moon Reading: UNCHANGED</text><rect x='220' y='48' width='175' height='148' rx='8' fill='#fef3c7' stroke='#d97706' stroke-width='2'/><text x='307' y='72' font-family='sans-serif' font-size='12' font-weight='bold' fill='#92400e' text-anchor='middle'>Spring Balance</text><polyline points='307,84 297,92 317,100 297,108 317,116 307,122' fill='none' stroke='#334155' stroke-width='2'/><text x='307' y='140' font-family='sans-serif' font-size='11' fill='#78350f' text-anchor='middle'>Measures: WEIGHT (W = mg)</text><text x='307' y='160' font-family='sans-serif' font-size='11' fill='#78350f' text-anchor='middle'>Depends directly on local g</text><text x='307' y='182' font-family='sans-serif' font-size='12' font-weight='bold' fill='#dc2626' text-anchor='middle'>Moon Reading: 1/6 of Earth</text></svg>",
+      "explanation": "A common balance compares masses so local $g$ cancels out (unchanged on Moon), whereas a spring balance measures gravitational pull $W = mg$, dropping to $\\frac{1}{6}$ on the Moon.",
       "hint": "On which instrument does local gravity $g$ cancel out on both sides?",
       "marks": 1,
       "negativeMarking": false,
@@ -396,7 +473,8 @@
       "imageUrl": "",
       "subject": "Physical Science",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606552125-104db2",
@@ -412,7 +490,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. Displacement requires BOTH magnitude and direction (e.g., $10\\text{ m}$ North) and obeys vector addition."
         },
         {
           "letter": "B",
@@ -420,7 +498,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Density ($\\text{mass}/\\text{volume}$) has magnitude only — strictly scalar."
         },
         {
           "letter": "C",
@@ -428,7 +506,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Mass has no direction — strictly scalar (unlike Weight, which is a vector!)."
         },
         {
           "letter": "D",
@@ -436,7 +514,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Volume measures 3D space occupied — strictly scalar."
         }
       ],
       "answer": "A",
@@ -445,7 +523,17 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Displacement has both magnitude and a definite direction, making it a VECTOR quantity. Mass, volume, and density have only magnitude and no direction (scalars).",
+      "shortAnswer": "A (Displacement)",
+      "keyConcept": "Scalar vs. Vector Quantities: **Scalars** are fully specified by magnitude + unit alone (mass, volume, density, time, speed, work, energy). **Vectors** require magnitude + unit + direction and obey vector addition (displacement, velocity, acceleration, force, weight, momentum).",
+      "formulasUsed": [
+        "\\text{Vector} = \\text{Magnitude} + \\text{Direction} \\; (\\text{Displacement } \\vec{s})"
+      ],
+      "detailedSteps": [
+        "Step 1 (Test Each Option for Direction): Does '5 kg East' or '2 litres North' make physical sense? No! Mass, volume, and density are scalars.",
+        "Step 2 (Check Displacement): Saying 'walked $50\\text{ m}$ East' completely specifies position change—Displacement is a vector."
+      ],
+      "commonMistake": "Remember the tricky scalar exception taught in WBBSE Class 9: **Electric current** has magnitude and flows along a wire, yet it is a SCALAR because it obeys ordinary algebraic addition (not vector addition)!",
+      "explanation": "Displacement possesses both magnitude and a definite direction (vector), whereas density, mass, and volume possess magnitude only (scalars).",
       "hint": "Which quantity requires specifying direction (e.g., $5\\text{ m}$ East)?",
       "marks": 1,
       "negativeMarking": false,
@@ -453,7 +541,8 @@
       "imageUrl": "",
       "subject": "Physical Science",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606552125-1e8e19",
@@ -469,7 +558,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Completely reversed! Water curves DOWN in the middle (read lower tangent), mercury curves UP (read upper tangent)."
         },
         {
           "letter": "B",
@@ -477,7 +566,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Reading the upper edge of water overestimates volume because water climbs the glass walls."
         },
         {
           "letter": "C",
@@ -485,7 +574,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Mercury forms a bulging CONVEX dome, so its flat central tangent is the UPPER meniscus!"
         },
         {
           "letter": "D",
@@ -493,7 +582,7 @@
           "isCorrect": true,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. Water wets glass (concave $\\cup$-shape $\\to$ read lower meniscus); mercury does not wet glass (convex $\\cap$-shape $\\to$ read upper meniscus)."
         }
       ],
       "answer": "D",
@@ -502,7 +591,19 @@
       "correctAnswers": [
         "D"
       ],
-      "explanation": "Water wets glass (adhesion $>$ cohesion), forming a CONCAVE meniscus—so we read the LOWER meniscus at eye level to avoid parallax error. Mercury does not wet glass (cohesion $>$ adhesion), forming a CONVEX meniscus—so we read its UPPER meniscus!",
+      "shortAnswer": "D (Lower meniscus for water; upper meniscus for mercury)",
+      "keyConcept": "Meniscus Reading Rule in Glass Cylinders: Always align your eye horizontally with the **centre (flat tangent) of the meniscus**—that is the **LOWER meniscus** for concave wetting liquids (water, alcohol) and the **UPPER meniscus** for convex non-wetting liquids (mercury)!",
+      "formulasUsed": [
+        "\\text{Water (Concave } \\cup\\text{)} \\rightarrow \\text{Lower Meniscus} \\quad | \\quad \\text{Mercury (Convex } \\cap\\text{)} \\rightarrow \\text{Upper Meniscus}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Water in Glass): Adhesion (water–glass) $>$ Cohesion (water–water), pulling edges upward into a concave ($\\cup$) curve $\\rightarrow$ read the bottom tangent (**Lower Meniscus**).",
+        "Step 2 (Mercury in Glass): Cohesion (Hg–Hg) $>$ Adhesion (Hg–glass), pulling mercury into a convex ($\\cap$) dome $\\rightarrow$ read the top tangent (**Upper Meniscus**).",
+        "Step 3 (Eye Level Check): Always keep your eye strictly horizontal to the meniscus tangent to eliminate parallax error."
+      ],
+      "commonMistake": "Also note for dark/opaque wetting liquids like potassium permanganate ($\\text{KMnO}_4$) solution: even though it's concave, you sometimes read the upper edge if the lower meniscus isn't visible—but for pure transparent water vs mercury, it is ALWAYS **Lower for water, Upper for mercury**!",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='220' fill='#f8fafc' rx='10'/><text x='210' y='24' font-family='sans-serif' font-size='14' font-weight='bold' fill='#0f172a' text-anchor='middle'>Correct Meniscus Reading at Eye Level</text><rect x='75' y='48' width='70' height='122' fill='#ffffff' stroke='#475569' stroke-width='2.5'/><path d='M 76 92 Q 110 118 144 92 L 144 169 L 76 169 Z' fill='#38bdf8'/><line x1='45' y1='105' x2='175' y2='105' stroke='#dc2626' stroke-width='2' stroke-dasharray='4,3'/><text x='110' y='188' font-family='sans-serif' font-size='12' font-weight='bold' fill='#0369a1' text-anchor='middle'>Water (Concave)</text><text x='110' y='205' font-family='sans-serif' font-size='11' font-weight='bold' fill='#dc2626' text-anchor='middle'>Read LOWER Meniscus</text><rect x='275' y='48' width='70' height='122' fill='#ffffff' stroke='#475569' stroke-width='2.5'/><path d='M 276 112 Q 310 84 344 112 L 344 169 L 276 169 Z' fill='#94a3b8'/><line x1='245' y1='98' x2='375' y2='98' stroke='#dc2626' stroke-width='2' stroke-dasharray='4,3'/><text x='310' y='188' font-family='sans-serif' font-size='12' font-weight='bold' fill='#334155' text-anchor='middle'>Mercury (Convex)</text><text x='310' y='205' font-family='sans-serif' font-size='11' font-weight='bold' fill='#dc2626' text-anchor='middle'>Read UPPER Meniscus</text></svg>",
+      "explanation": "Water forms a concave meniscus in glass (adhesion $>$ cohesion), so its lower meniscus is read; mercury forms a convex meniscus (cohesion $>$ adhesion), so its upper meniscus is read.",
       "hint": "Contrast water's concave meniscus with mercury's convex meniscus.",
       "marks": 1,
       "negativeMarking": false,
@@ -510,7 +611,8 @@
       "imageUrl": "",
       "subject": "Physical Science",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606552126-ce4941",
@@ -526,7 +628,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Force $= [MLT^{-2}]$ vs Pressure $= [ML^{-1}T^{-2}]$ (differ by $[L^2]$)."
         },
         {
           "letter": "B",
@@ -534,7 +636,7 @@
           "isCorrect": true,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. Both Work ($F \\cdot s$) and Kinetic Energy ($\\frac{1}{2}mv^2$) have the exact same dimensional formula $[ML^2T^{-2}]$ (and unit Joule)!"
         },
         {
           "letter": "C",
@@ -542,7 +644,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Speed $= [LT^{-1}]$ vs Acceleration $= [LT^{-2}]$ (differ by $[T]$)."
         },
         {
           "letter": "D",
@@ -550,7 +652,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Mass $= [M]$ vs Weight (a force!) $= [MLT^{-2}]$."
         }
       ],
       "answer": "B",
@@ -559,7 +661,19 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "Momentum $p = m \\times v \\implies [M][LT^{-1}] = [MLT^{-1}]$. Impulse $J = F \\times t = [MLT^{-2}][T] = [MLT^{-1}]$. Meanwhile Work $= [ML^2T^{-2}]$ and Force $= [MLT^{-2}]$. Checking options: Momentum and Velocity differ by $[M]$; Work and Energy share $[ML^2T^{-2}]$! Let's check option B: Work ($F \\cdot d$) and Energy (e.g., $\\frac{1}{2}mv^2$) BOTH have dimensions $[ML^2T^{-2}]$. Verified!",
+      "shortAnswer": "B (Work and Kinetic Energy — both $[ML^2T^{-2}]$)",
+      "keyConcept": "Dimensionally Equivalent Pairs (WBBSE Exam Must-Know): (1) **Work, Energy & Torque** $= [ML^2T^{-2}]$; (2) **Speed & Velocity** $= [LT^{-1}]$; (3) **Force & Weight** $= [MLT^{-2}]$; (4) **Momentum & Impulse** $= [MLT^{-1}]$.",
+      "formulasUsed": [
+        "[\\text{Work}] = [F \\cdot s] = [MLT^{-2}][L] = [ML^2T^{-2}]",
+        "[\\text{KE}] = \\left[\\frac{1}{2}mv^2\\right] = [M][LT^{-1}]^2 = [ML^2T^{-2}]"
+      ],
+      "detailedSteps": [
+        "Step 1 (Work): $W = F \\times s \\implies [MLT^{-2}] \\times [L] = [ML^2T^{-2}]$.",
+        "Step 2 (Kinetic Energy): $\\text{KE} = \\frac{1}{2}mv^2$ (pure constant $\\frac{1}{2}$ has no dimension) $\\implies [M][LT^{-1}]^2 = [ML^2T^{-2}]$.",
+        "Step 3 (Verify Other Pairs): Force $[MLT^{-2}] \\neq$ Pressure $[ML^{-1}T^{-2}]$; Speed $[LT^{-1}] \\neq$ Acceleration $[LT^{-2}]$; Mass $[M] \\neq$ Weight $[MLT^{-2}]$."
+      ],
+      "commonMistake": "Watch out for Option D (Mass vs Weight): in everyday speech people mix them up, but in Physics Mass is $[M]$ while Weight is a gravitational force $[MLT^{-2}]$!",
+      "explanation": "Both Work ($F \\cdot s$) and Kinetic Energy ($\\frac{1}{2}mv^2$) reduce to the identical dimensional formula $[ML^2T^{-2}]$ (SI unit: Joule).",
       "hint": "Compute the dimensional formula of both quantities in every pair.",
       "marks": 1,
       "negativeMarking": false,
@@ -567,7 +681,8 @@
       "imageUrl": "",
       "subject": "Physical Science",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606552126-309830",
@@ -583,7 +698,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Your finger also displaces water, adding an unknown extra error to the reading!"
         },
         {
           "letter": "B",
@@ -591,7 +706,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. A floating cork is only PARTIALLY submerged, so water rises by only a small fraction of the cork's true volume!"
         },
         {
           "letter": "C",
@@ -599,7 +714,7 @@
           "isCorrect": true,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. The sinker drags the cork completely underwater, and subtracting $V_1$ (water + sinker) from $V_2$ (water + sinker + cork) cancels out the sinker's own volume exactly!"
         },
         {
           "letter": "D",
@@ -607,7 +722,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Cork is insoluble in water."
         }
       ],
       "answer": "C",
@@ -616,7 +731,18 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "To find the volume of an irregular solid lighter than water (like cork, which floats), tie a heavy insoluble sinker (like a glass stopper) to it. Measure water level with ONLY the sinker submerged ($V_1$), then with BOTH sinker and cork submerged ($V_2$). The volume of cork is $V_2 - V_1$!",
+      "shortAnswer": "C (Tie a sinker and compute $V_{\\text{cork}} = V_{\\text{water + sinker + cork}} - V_{\\text{water + sinker}}$)",
+      "keyConcept": "Sinker Method for Floating Irregular Solids (Standard Chhaya/Santra Lab Procedure): Attach a heavy insoluble sinker (like a glass stopper or brass bob) via thin thread so the floating cork is fully submerged, while eliminating the sinker's volume by subtraction!",
+      "formulasUsed": [
+        "V_{\\text{cork}} = V_2 (\\text{water + sinker + cork}) - V_1 (\\text{water + sinker})"
+      ],
+      "detailedSteps": [
+        "Step 1 (Submerge Sinker Only): Lower the sinker completely into water (cork hanging dry above water) and note reading $V_1 = V_{\\text{water}} + V_{\\text{sinker}}$.",
+        "Step 2 (Submerge Both): Tie the cork close to the sinker and submerge BOTH completely underwater; note reading $V_2 = V_{\\text{water}} + V_{\\text{sinker}} + V_{\\text{cork}}$.",
+        "Step 3 (Subtract): $V_2 - V_1 = V_{\\text{cork}}$ cleanly cancels out both $V_{\\text{water}}$ and $V_{\\text{sinker}}$!"
+      ],
+      "commonMistake": "Also remember to coat dry porous cork lightly with wax if soaking for long so it doesn't absorb water, and keep the thread ultra-thin!",
+      "explanation": "Tie an insoluble heavy sinker to submerge the floating cork completely. Recording $V_1$ (water + submerged sinker) and $V_2$ (water + submerged sinker + cork) gives exact cork volume $V = V_2 - V_1$.",
       "hint": "How do you force a floating cork completely underwater without counting the sinker's own volume?",
       "marks": 1,
       "negativeMarking": false,
@@ -624,7 +750,8 @@
       "imageUrl": "",
       "subject": "Physical Science",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606552126-b3ca6b",
@@ -640,7 +767,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. $1\\text{ g/cm}^3 = 1000\\text{ kg/m}^3 \\implies 13.6 \\times 1000 = 13,600\\text{ kg/m}^3$."
         },
         {
           "letter": "B",
@@ -648,7 +775,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Multiplied by $100$ instead of $1000$."
         },
         {
           "letter": "C",
@@ -656,7 +783,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Multiplied by $10$ instead of $1000$."
         },
         {
           "letter": "D",
@@ -664,7 +791,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Divided by $1000$ instead of multiplying by $1000$! Remember $1\\text{ m}^3$ holds $10^6\\text{ cm}^3$ of mercury—a MASSIVE mass in kg!"
         }
       ],
       "answer": "A",
@@ -673,7 +800,19 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "$1\\text{ g/cm}^3 = \\frac{10^{-3}\\text{ kg}}{(10^{-2}\\text{ m})^3} = \\frac{10^{-3}}{10^{-6}}\\text{ kg/m}^3 = 10^3\\text{ kg/m}^3 = 1000\\text{ kg/m}^3$. Hence $13.6\\text{ g/cm}^3 = 13,600\\text{ kg/m}^3$.",
+      "shortAnswer": "A ($13,600\\text{ kg/m}^3$)",
+      "keyConcept": "CGS-to-SI Density Conversion: $1\\text{ g/cm}^3 = \\frac{10^{-3}\\text{ kg}}{(10^{-2}\\text{ m})^3} = \\frac{10^{-3}}{10^{-6}}\\text{ kg/m}^3 = 10^3\\text{ kg/m}^3 = 1000\\text{ kg/m}^3$. Always multiply CGS density by $1000$ to get SI density!",
+      "formulasUsed": [
+        "1\\text{ g/cm}^3 = 1000\\text{ kg/m}^3",
+        "\\rho_{\\text{Hg}} = 13.6 \\times 1000 = 13,600\\text{ kg/m}^3"
+      ],
+      "detailedSteps": [
+        "Step 1 (Derive Conversion Factor): $1\\text{ g} = 10^{-3}\\text{ kg}$ and $1\\text{ cm}^3 = (10^{-2}\\text{ m})^3 = 10^{-6}\\text{ m}^3$.",
+        "Step 2 (Divide): $1\\text{ g/cm}^3 = \\frac{10^{-3}\\text{ kg}}{10^{-6}\\text{ m}^3} = 10^3\\text{ kg/m}^3 = 1000\\text{ kg/m}^3$.",
+        "Step 3 (Multiply): $13.6\\text{ g/cm}^3 = 13.6 \\times 1000 = 13,600\\text{ kg/m}^3$."
+      ],
+      "commonMistake": "Students often think 'kg is bigger than g so divide by 1000' (Option D)—forgetting that $\\text{m}^3$ is **ONE MILLION ($10^6$)** times bigger than $\\text{cm}^3$, so the net factor is $\\times 1000$!",
+      "explanation": "Since $1\\text{ g/cm}^3 = 1000\\text{ kg/m}^3$, mercury's density of $13.6\\text{ g/cm}^3$ equals $13.6 \\times 1000 = 13,600\\text{ kg/m}^3$.",
       "hint": "Multiply CGS density ($\\text{g/cm}^3$) by $1000$ to get SI density ($\\text{kg/m}^3$).",
       "marks": 1,
       "negativeMarking": false,
@@ -681,7 +820,8 @@
       "imageUrl": "",
       "subject": "Physical Science",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606552126-df9d5f",
@@ -697,7 +837,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Short heavy arms and a short pointer make the balance SLUGGISH and INSENSITIVE."
         },
         {
           "letter": "B",
@@ -705,7 +845,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. A large restoring distance $h$ resists tilting—making the balance overly stiff and LESS sensitive!"
         },
         {
           "letter": "C",
@@ -713,7 +853,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Friction at the fulcrum stops the beam from swinging freely; lab balances use a razor-sharp agate knife-edge!"
         },
         {
           "letter": "D",
@@ -721,7 +861,7 @@
           "isCorrect": true,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. From $\\tan\\theta = \\frac{\\Delta m \\cdot l}{M h}$, maximizing arm length $l$ and minimizing beam mass $M$ and CG-fulcrum gap $h$ maximizes deflection $\\theta$!"
         }
       ],
       "answer": "D",
@@ -730,7 +870,18 @@
       "correctAnswers": [
         "D"
       ],
-      "explanation": "A common balance is MORE SENSITIVE (deflects visibly for a tiny mass difference) when: (1) its beam arms are long, (2) the beam itself is light, (3) the pointer is long, and (4) the centre of gravity of the beam lies very close below the fulcrum! Making the beam heavy and short REDUCES sensitivity.",
+      "shortAnswer": "D (Long light beam arms, long pointer, and CG very close below the fulcrum)",
+      "keyConcept": "Conditions for a SENSITIVE Beam Balance (WBBSE Ch 1 Classic 3-Mark Question): Sensitivity $= \\frac{\\text{Tilt } \\theta}{\\text{Tiny excess mass } \\Delta m} \\propto \\frac{l}{M h}$. Thus a balance is maximally sensitive when: (1) arms are **LONG** ($l \\uparrow$), (2) beam is **LIGHT** ($M \\downarrow$), (3) CG lies **VERY CLOSE BELOW** the fulcrum ($h \\downarrow$), and (4) pointer is **LONG** (amplifies visible swing).",
+      "formulasUsed": [
+        "\\text{Sensitivity } \\left(\\frac{\\theta}{\\Delta m}\\right) \\propto \\frac{\\text{Arm Length } (l)}{\\text{Beam Mass } (M) \\times \\text{CG-Fulcrum Distance } (h)}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Understand Sensitivity): A sensitive balance shows a clear visible tilt even for a $1\\text{ mg}$ mass difference.",
+        "Step 2 (Apply Torque Balance): Deflecting torque $= \\Delta m \\cdot g \\cdot l$; Restoring torque of beam $= M g h \\sin\\theta$. Equating gives $\\theta \\propto \\frac{\\Delta m \\cdot l}{M h}$.",
+        "Step 3 (Optimize All 4 Factors): Increase $l$ (long arms), decrease $M$ (light beam), decrease $h$ (CG very close below fulcrum), and use a long pointer + frictionless agate knife-edge!"
+      ],
+      "commonMistake": "Don't confuse **TRUE/ACCURATE** balance (equal arms & equal pans) with **SENSITIVE** balance (long light beam, long pointer, CG close below fulcrum)!",
+      "explanation": "Sensitivity scales with $\\frac{l}{Mh}$, so long light beam arms, a long pointer, and placing the centre of gravity very close below the sharp fulcrum maximize deflection for tiny mass differences.",
       "hint": "Think about what makes a beam balance respond dramatically even to a $1\\text{ mg}$ difference!",
       "marks": 1,
       "negativeMarking": false,
@@ -738,7 +889,8 @@
       "imageUrl": "",
       "subject": "Physical Science",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606552126-8a279b",
@@ -754,7 +906,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. $[MLT^{-1}]$ is Momentum ($\\text{Force} \\times \\text{Time}$); here $L$ cancels out completely ($L^1 / L^1 = L^0$)!"
         },
         {
           "letter": "B",
@@ -762,7 +914,7 @@
           "isCorrect": true,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. $[X] = \\frac{[MLT^{-2}]}{[LT^{-1}]} = [M L^{1-1} T^{-2 - (-1)}] = [MT^{-1}]$."
         },
         {
           "letter": "C",
@@ -770,7 +922,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. $[ML^2T^{-3}]$ is POWER ($\\text{Force} \\times \\text{Velocity}$), not Force DIVIDED by Velocity!"
         },
         {
           "letter": "D",
@@ -778,7 +930,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. $[MT^{-2}]$ is Surface Tension ($\\text{Force}/\\text{Length}$), missing the cancellation of $T^{-1}$."
         }
       ],
       "answer": "B",
@@ -787,7 +939,18 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "In a dimensionally valid equation $X = \\frac{\\text{Force}}{\\text{Velocity}}$, dimensions of $X = \\frac{[MLT^{-2}]}{[LT^{-1}]} = [MT^{-1}]$. (This corresponds to mass flow rate $\\text{kg/s}$ or damping coefficient.) Verified cleanly!",
+      "shortAnswer": "B ($[MT^{-1}]$)",
+      "keyConcept": "Dimensional Quotient Rule: Subtract the denominator's exponents from the numerator's exponents carefully—especially negative exponents like $-2 - (-1) = -2 + 1 = -1$!",
+      "formulasUsed": [
+        "[X] = \\frac{[\\text{Force}]}{[\\text{Velocity}]} = \\frac{[M^1 L^1 T^{-2}]}{[L^1 T^{-1}]} = [M^1 L^0 T^{-1}] = [MT^{-1}]"
+      ],
+      "detailedSteps": [
+        "Step 1 (Write Dimensions of Numerator & Denominator): $[\\text{Force}] = [MLT^{-2}]$; $[\\text{Velocity}] = [LT^{-1}]$.",
+        "Step 2 (Divide Exponents): Mass: $M^1$; Length: $L^{1 - 1} = L^0 = 1$; Time: $T^{-2 - (-1)} = T^{-2 + 1} = T^{-1}$.",
+        "Step 3 (Final Result): $[X] = [MT^{-1}]$ (SI unit: $\\text{kg/s}$)."
+      ],
+      "commonMistake": "Watch the double-negative on time: $\\frac{T^{-2}}{T^{-1}} = T^{-2 - (-1)} = T^{-1}$ (NOT $T^{-3}$, which happens if you wrongly add $-2 + (-1)$!).",
+      "explanation": "Dividing $[\\text{Force}] = [MLT^{-2}]$ by $[\\text{Velocity}] = [LT^{-1}]$ cancels $L$ and gives $T^{-2 - (-1)} = T^{-1}$, yielding $[MT^{-1}]$.",
       "hint": "Cancel $L$ and subtract exponents of $T$: $T^{-2 - (-1)} = T^{-1}$.",
       "marks": 1,
       "negativeMarking": false,
@@ -795,7 +958,8 @@
       "imageUrl": "",
       "subject": "Physical Science",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606552126-e116bb",
@@ -811,7 +975,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Zero error arises from a broken/shifted $0$ mark, not from oblique viewing."
         },
         {
           "letter": "B",
@@ -819,7 +983,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Backlash occurs in worn screw threads, not wooden rulers."
         },
         {
           "letter": "C",
@@ -827,7 +991,7 @@
           "isCorrect": true,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. Parallax error is the apparent shift in the position of a pointer/edge relative to a thick scale when viewed at an angle."
         },
         {
           "letter": "D",
@@ -835,7 +999,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Calibration error is a manufacturing flaw in the scale markings, not an observer eye-position error."
         }
       ],
       "answer": "C",
@@ -844,7 +1008,18 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "Parallax error occurs when the observer's eye is NOT positioned vertically straight (perpendicular) above the scale mark being read, causing an apparent shift in the reading. Keeping the line of sight strictly perpendicular to the scale eliminates parallax error.",
+      "shortAnswer": "C (Parallax error caused by oblique viewing)",
+      "keyConcept": "Parallax Error (*Lombobhrom*) & How to Avoid It: When a gap exists between the ruler's engraved markings and the object (thick wooden scale), viewing from the left reads too high and from the right reads too low. Fix: place the ruler's graduated edge flush on the object AND keep your eye strictly **perpendicular** ($90^\\circ$) above the mark!",
+      "formulasUsed": [
+        "\\text{Avoid Parallax Error} \\implies \\text{Line of Sight } \\perp \\text{ Scale Surface}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Cause of Parallax): Thick ruler edge separates the scale graduations vertically from the pencil tip.",
+        "Step 2 (Effect of Oblique Sightline): Looking from the left projects the pencil tip onto a higher mark; looking from the right projects it onto a lower mark.",
+        "Step 3 (Remedy): Keep the eye directly vertically above ($90^\\circ$) the exact mark being read (and use thin bevelled edges or mirror-backed meters)."
+      ],
+      "commonMistake": "Remember the exact Bengali/English pair for WBBSE students: **Parallax Error (*Lombobhrom*)** = eye not vertically above the mark!",
+      "explanation": "Viewing a thick scale obliquely rather than perpendicularly creates an apparent shift in the scale reading known as Parallax Error.",
       "hint": "Why does reading a thick wooden ruler from an angle give two different numbers?",
       "marks": 1,
       "negativeMarking": false,
@@ -852,7 +1027,8 @@
       "imageUrl": "",
       "subject": "Physical Science",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606552126-d6de6f",
@@ -868,7 +1044,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. Force uses ALL THREE fundamental units: Mass ($\\text{kg}$), Length ($\\text{m}$), and Time ($\\text{s}$)."
         },
         {
           "letter": "B",
@@ -876,7 +1052,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Density uses only TWO distinct fundamental units: Mass ($\\text{kg}$) and Length ($\\text{m}$)."
         },
         {
           "letter": "C",
@@ -884,7 +1060,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Velocity uses only TWO distinct fundamental units: Length ($\\text{m}$) and Time ($\\text{s}$)."
         },
         {
           "letter": "D",
@@ -892,7 +1068,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Area uses ONLY ONE fundamental unit: Length ($\\text{m}$) repeated twice!"
         }
       ],
       "answer": "A",
@@ -901,7 +1077,21 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "For a single physical quantity like Force ($F = ma$), its derived SI unit ($\\text{N} = \\text{kg}\\cdot\\text{m/s}^2$) is built from $3$ fundamental units (mass, length, time). Density ($\\text{kg/m}^3$) uses $2$ fundamental units (mass, length). Velocity ($\\text{m/s}$) uses $2$ fundamental units (length, time). Area ($\\text{m}^2$) uses ONLY $1$ fundamental unit (length)!",
+      "shortAnswer": "A (Force: $\\text{kg}\\cdot\\text{m}\\cdot\\text{s}^{-2}$ — uses Mass, Length, and Time)",
+      "keyConcept": "Counting Distinct Fundamental Units in Derived Units (Classic WBBSE Ch 1 Board Question): Always expand named units (like Newton, Joule, Pascal, Watt) into base units ($\\text{kg}, \\text{m}, \\text{s}$) and count the DISTINCT base units present!",
+      "formulasUsed": [
+        "\\text{1 Base Unit: Area } (\\text{m}^2), \\text{ Volume } (\\text{m}^3)",
+        "\\text{2 Base Units: Velocity } (\\text{m/s}), \\text{ Density } (\\text{kg/m}^3)",
+        "\\text{3 Base Units: Force } (\\text{kg}\\cdot\\text{m/s}^2), \\text{ Momentum, Work, Power, Pressure}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Count for Force): $\\text{kg},\\; \\text{m},\\; \\text{s} \\rightarrow$ **3 distinct fundamental units**!",
+        "Step 2 (Count for Density): $\\text{kg},\\; \\text{m} \\rightarrow$ 2 distinct fundamental units.",
+        "Step 3 (Count for Velocity): $\\text{m},\\; \\text{s} \\rightarrow$ 2 distinct fundamental units.",
+        "Step 4 (Count for Area): $\\text{m}$ only $\\rightarrow$ 1 distinct fundamental unit."
+      ],
+      "commonMistake": "Watch the word **DISTINCT**! Volume ($\\text{m}^3$) uses the unit of length THREE times, yet only **ONE** distinct fundamental unit (length)!",
+      "explanation": "Force ($\\text{N} = \\text{kg}\\cdot\\text{m}\\cdot\\text{s}^{-2}$) combines all three fundamental units of mass, length, and time, whereas density (2), velocity (2), and area (1) use fewer.",
       "hint": "Express each unit in terms of $\\text{kg}$, $\\text{m}$, and $\\text{s}$ and count how many distinct base units appear.",
       "marks": 1,
       "negativeMarking": false,
@@ -909,7 +1099,8 @@
       "imageUrl": "",
       "subject": "Physical Science",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606552126-ec491b",
@@ -925,7 +1116,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. $3600\\text{ s}$ is ONE HOUR ($60 \\times 60$), not a full 24-hour day!"
         },
         {
           "letter": "B",
@@ -933,7 +1124,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. $14,400\\text{ s}$ is only $4\\text{ hours}$ ($1440$ is the number of MINUTES in a day!)."
         },
         {
           "letter": "C",
@@ -941,7 +1132,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. $43,200\\text{ s}$ is half a day ($12\\text{ hours}$)."
         },
         {
           "letter": "D",
@@ -949,7 +1140,7 @@
           "isCorrect": true,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. $1\\text{ mean solar day} = 24 \\times 60 \\times 60 = 86,400\\text{ s}$."
         }
       ],
       "answer": "D",
@@ -958,7 +1149,17 @@
       "correctAnswers": [
         "D"
       ],
-      "explanation": "$1\\text{ solar day} = 24\\text{ hours} = 24 \\times 60 \\times 60\\text{ s} = 86,400\\text{ s}$. Therefore, $1\\text{ mean solar second} = \\frac{1}{86,400}$ of a mean solar day.",
+      "shortAnswer": "D ($86,400\\text{ s}$)",
+      "keyConcept": "Mean Solar Day & Classical Definition of the Second: $1\\text{ mean solar day} = 24\\text{ h} = 1440\\text{ min} = 86,400\\text{ s}$, so $1\\text{ second} = \\frac{1}{86,400}$ of a mean solar day.",
+      "formulasUsed": [
+        "1\\text{ mean solar day} = 24 \\times 60 \\times 60\\text{ s} = 86,400\\text{ s}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Hours to Minutes): $24\\text{ hours} \\times 60\\text{ min/h} = 1440\\text{ minutes}$.",
+        "Step 2 (Minutes to Seconds): $1440\\text{ min} \\times 60\\text{ s/min} = 86,400\\text{ seconds}$."
+      ],
+      "commonMistake": "Don't confuse $1440$ (minutes in a day), $43,200$ (seconds in 12 hours), and $86,400$ (seconds in a full 24-hour day)!",
+      "explanation": "$1\\text{ mean solar day} = 24\\text{ h} \\times 60\\text{ min/h} \\times 60\\text{ s/min} = 86,400\\text{ s}$.",
       "hint": "Multiply $24 \\times 60 \\times 60$.",
       "marks": 1,
       "negativeMarking": false,
@@ -966,7 +1167,8 @@
       "imageUrl": "",
       "subject": "Physical Science",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606552126-fcdf33",
@@ -982,7 +1184,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. $14.7\\text{ cm}$ is the final mark only—forgetting to subtract the starting mark ($2.0\\text{ cm}$)!"
         },
         {
           "letter": "B",
@@ -990,7 +1192,7 @@
           "isCorrect": true,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. $\\text{True Length} = x_2 - x_1 = 14.7\\text{ cm} - 2.0\\text{ cm} = 12.7\\text{ cm}$."
         },
         {
           "letter": "C",
@@ -998,7 +1200,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Adding $14.7 + 2.0$ instead of subtracting makes no physical sense."
         },
         {
           "letter": "D",
@@ -1006,7 +1208,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Any intact whole-number mark (like $1.0\\text{ cm}$ or $2.0\\text{ cm}$) works identically to zero as long as you subtract it!"
         }
       ],
       "answer": "B",
@@ -1015,7 +1217,17 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "If the $0\\text{ cm}$ edge of a wooden scale is broken, you can still measure accurately by aligning one end of the object with a clean whole-number mark (say $2.0\\text{ cm}$) and subtracting $2.0\\text{ cm}$ from the reading at the other end ($14.7 - 2.0 = 12.7\\text{ cm}$).",
+      "shortAnswer": "B ($12.7\\text{ cm}$)",
+      "keyConcept": "Measuring with a Broken-Zero Scale: Start at any clear integer mark $x_1$ (e.g., $2.0\\text{ cm}$), read the other end $x_2$, and compute exact length as the difference $L = x_2 - x_1$.",
+      "formulasUsed": [
+        "L = x_{\\text{final}} - x_{\\text{initial}} = 14.7\\text{ cm} - 2.0\\text{ cm} = 12.7\\text{ cm}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Given Readings): Starting scale mark $x_1 = 2.0\\text{ cm}$; Ending scale mark $x_2 = 14.7\\text{ cm}$.",
+        "Step 2 (Subtract): $\\text{True Length} = 14.7\\text{ cm} - 2.0\\text{ cm} = 12.7\\text{ cm}$."
+      ],
+      "commonMistake": "Always remember to subtract the starting offset mark—never report the final scale number directly!",
+      "explanation": "When using a non-zero starting mark on a worn scale, true length equals final reading minus initial reading: $14.7\\text{ cm} - 2.0\\text{ cm} = 12.7\\text{ cm}$.",
       "hint": "Subtract the starting mark from the ending mark!",
       "marks": 1,
       "negativeMarking": false,
@@ -1023,7 +1235,8 @@
       "imageUrl": "",
       "subject": "Physical Science",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606552126-db0af4",
@@ -1039,7 +1252,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Unequal arm lengths ($l_1 \\neq l_2$) make it a FALSE (cheating/inaccurate) balance where $m_1 l_1 = m_2 l_2 \\implies m_1 \\neq m_2$!"
         },
         {
           "letter": "B",
@@ -1047,7 +1260,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Unequal pan weights tilt the empty beam off horizontal, giving systematic error!"
         },
         {
           "letter": "C",
@@ -1055,7 +1268,7 @@
           "isCorrect": true,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. Equal arm lengths ($l_1 = l_2$) and equal pan masses ($w_1 = w_2$) ensure the beam stays horizontal both when empty and when equal masses are placed in both pans."
         },
         {
           "letter": "D",
@@ -1063,7 +1276,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. A good balance should be STABLE and return smoothly to equilibrium."
         }
       ],
       "answer": "C",
@@ -1072,7 +1285,18 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "A good beam balance must be both TRUE (accurate: equal-length arms and equal-mass pans, so the beam stays horizontal with empty pans or equal masses) AND SENSITIVE (noticeable tilt for tiny mass differences). Unequal arm lengths make a balance FALSE (inaccurate), even if it looks sensitive!",
+      "shortAnswer": "C (Both arms strictly equal in length AND both pans strictly equal in mass)",
+      "keyConcept": "Four Qualities of a Good Common Balance (Chhaya/Santra WBBSE Standard): (1) **True/Accurate** ($l_1 = l_2$ and $w_1 = w_2$), (2) **Sensitive** (tilts visibly for tiny $\\Delta m$), (3) **Stable** (CG lies below fulcrum so beam returns to horizontal), (4) **Rigid** (beam doesn't bend under load).",
+      "formulasUsed": [
+        "\\text{Principle of Moments: } m_1 l_1 = m_2 l_2 \\implies \\text{If } l_1 = l_2, \\text{ then } m_1 = m_2"
+      ],
+      "detailedSteps": [
+        "Step 1 (Empty Beam Check): With empty pans, beam stays horizontal ONLY if $w_1 l_1 = w_2 l_2$.",
+        "Step 2 (Loaded Beam Check): With equal masses $m$ on both pans, balance stays horizontal ONLY if $l_1 = l_2$ (and hence $w_1 = w_2$).",
+        "Step 3 (Bonus False-Balance Trick): If a dishonest shopkeeper uses unequal arms $l_1 \\neq l_2$ and weighs an item on the left pan ($m_1$) and right pan ($m_2$), its TRUE mass is the geometric mean $m = \\sqrt{m_1 m_2}$!"
+      ],
+      "commonMistake": "Don't confuse **TRUE** (equal arms + equal pans) with **SENSITIVE** (long light beam + CG close below fulcrum)!",
+      "explanation": "A common balance is TRUE (accurate) only when both arms have strictly equal lengths and both scale pans have strictly equal masses, ensuring equal masses balance horizontally.",
       "hint": "What happens if the left arm of a beam balance is slightly longer than the right arm?",
       "marks": 1,
       "negativeMarking": false,
@@ -1080,7 +1304,8 @@
       "imageUrl": "",
       "subject": "Physical Science",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606552126-c54540",
@@ -1096,7 +1321,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. $a = \\frac{\\Delta v}{t} = \\frac{[LT^{-1}]}{[T]} = [LT^{-2}]$."
         },
         {
           "letter": "B",
@@ -1104,7 +1329,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Force $= ma = [MLT^{-2}]$! $[ML^2T^{-2}]$ is Work/Energy, NOT Force!"
         },
         {
           "letter": "C",
@@ -1112,7 +1337,7 @@
           "isCorrect": true,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. $\\rho = \\frac{m}{V} = \\frac{[M]}{[L^3]} = [ML^{-3}]$."
         },
         {
           "letter": "D",
@@ -1120,7 +1345,7 @@
           "isCorrect": true,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. $p = mv = [M][LT^{-1}] = [MLT^{-1}]$."
         }
       ],
       "answer": "",
@@ -1131,7 +1356,19 @@
         "C",
         "D"
       ],
-      "explanation": "(A) True—Velocity $[LT^{-1}]$, Acceleration $[LT^{-2}]$. (B) False—Force is $[MLT^{-2}]$, NOT $[ML^2T^{-2}]$ (which is Work/Energy). (C) True—Density $= \\text{Mass}/\\text{Volume} = [ML^{-3}]$. (D) True—Momentum $p = mv = [MLT^{-1}]$.",
+      "shortAnswer": "A, C, D",
+      "keyConcept": "Core Mechanics Dimensional Formulas: Acceleration $[LT^{-2}]$, Force $[MLT^{-2}]$, Momentum $[MLT^{-1}]$, Density $[ML^{-3}]$, Work/Energy $[ML^2T^{-2}]$, Power $[ML^2T^{-3}]$.",
+      "formulasUsed": [
+        "[a] = [LT^{-2}], \\quad [F] = [MLT^{-2}], \\quad [\\rho] = [ML^{-3}], \\quad [p] = [MLT^{-1}]"
+      ],
+      "detailedSteps": [
+        "Step 1 (Check A): Acceleration $= \\frac{\\text{m/s}}{\\text{s}} = [LT^{-2}]$. A is CORRECT.",
+        "Step 2 (Check B): Force $= ma = [MLT^{-2}] \\neq [ML^2T^{-2}]$. B is INCORRECT.",
+        "Step 3 (Check C): Density $= \\frac{\\text{Mass}}{\\text{Volume}} = [ML^{-3}]$. C is CORRECT.",
+        "Step 4 (Check D): Momentum $= mv = [MLT^{-1}]$. D is CORRECT."
+      ],
+      "commonMistake": "Look closely at the exponent of $L$ in Option B! One tiny `2` turns Force ($[MLT^{-2}]$) into Work ($[ML^2T^{-2}]$)!",
+      "explanation": "Acceleration $[LT^{-2}]$ (A), density $[ML^{-3}]$ (C), and momentum $[MLT^{-1}]$ (D) are exact. Force is $[MLT^{-2}]$, not $[ML^2T^{-2}]$ (B false). Correct choices: A, C, D.",
       "hint": "Verify the exponent of $L$ in Force ($ma$) vs Work ($F \\cdot d$).",
       "marks": 2,
       "negativeMarking": false,
@@ -1139,7 +1376,8 @@
       "imageUrl": "",
       "subject": "Physical Science",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606552126-5c6680",
@@ -1155,7 +1393,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. $\\mu = \\frac{c}{v}$ (ratio of two speeds) has no unit and dimension $[M^0L^0T^0]$."
         },
         {
           "letter": "B",
@@ -1163,7 +1401,7 @@
           "isCorrect": true,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. Ratio of two densities cancels all units completely."
         },
         {
           "letter": "C",
@@ -1171,7 +1409,7 @@
           "isCorrect": true,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. Ratio of atomic mass to $\\frac{1}{12}$ of a $^{12}\\text{C}$ atom's mass—pure ratio with no unit."
         },
         {
           "letter": "D",
@@ -1179,7 +1417,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Plane angle IS dimensionless ($[L]/[L] = [M^0L^0T^0]$), BUT it DOES have a supplementary SI unit: the **radian ($\\text{rad}$)**!"
         }
       ],
       "answer": "",
@@ -1190,7 +1428,17 @@
         "B",
         "C"
       ],
-      "explanation": "(A) True—Refractive index ($\\mu = c/v$) is unitless and dimensionless. (B) True—Relative density (ratio of densities) is unitless and dimensionless. (C) True—Atomic weight (ratio of atomic mass to $\\frac{1}{12}$ mass of C-12) is unitless. (D) False—Plane angle is dimensionless ($[M^0L^0T^0]$), BUT it DOES have a supplementary SI unit: the radian ($\\text{rad}$)! Classic WBBSE conceptual trap!",
+      "shortAnswer": "A, B, C",
+      "keyConcept": "Unitless vs. Dimensionless Distinction: Every unitless quantity is dimensionless, **BUT** not every dimensionless quantity is unitless! Plane angle ($\\text{rad}$) and Solid angle ($\\text{sr}$) are dimensionless yet HAVE units!",
+      "formulasUsed": [
+        "\\theta = \\frac{\\text{Arc } [L]}{\\text{Radius } [L]} = [M^0L^0T^0], \\quad \\text{SI Unit: radian (rad)}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Check A, B, C): Refractive index, relative density, and relative atomic mass are all pure ratios of identical quantities—BOTH unitless and dimensionless. A, B, C are CORRECT.",
+        "Step 2 (Check D): Plane angle has NO dimensions, yet HAS the SI unit radian ($\\text{rad}$). Thus saying it has 'no unit' is FALSE."
+      ],
+      "commonMistake": "Never assume 'dimensionless = unitless'! Always remember the two famous exceptions: **Plane Angle (radian)** and **Solid Angle (steradian)**!",
+      "explanation": "Refractive index (A), relative density (B), and relative atomic mass (C) are unitless and dimensionless. Plane angle is dimensionless yet HAS the supplementary SI unit radian (D false). Correct choices: A, B, C.",
       "hint": "Watch out for Plane Angle—it is dimensionless, yet does it have a unit (radian)?",
       "marks": 2,
       "negativeMarking": false,
@@ -1198,7 +1446,8 @@
       "imageUrl": "",
       "subject": "Physical Science",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606552126-a99f2c",
@@ -1214,7 +1463,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Time, mass, and temperature have magnitude only—all three are SCALARS!"
         },
         {
           "letter": "B",
@@ -1222,7 +1471,7 @@
           "isCorrect": true,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. Every one of these four requires both magnitude and direction."
         },
         {
           "letter": "C",
@@ -1230,7 +1479,7 @@
           "isCorrect": true,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. Mass has no direction (scalar); weight is a gravitational force directed toward Earth's centre (vector)."
         },
         {
           "letter": "D",
@@ -1238,7 +1487,7 @@
           "isCorrect": true,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. Even though work is computed from two vectors ($\\vec{F} \\cdot \\vec{s}$), work and energy have NO direction—they are strictly SCALARS!"
         }
       ],
       "answer": "",
@@ -1249,7 +1498,19 @@
         "C",
         "D"
       ],
-      "explanation": "(A) False—Time, mass, and temperature are SCALARS. (B) True—Force, displacement, velocity, and acceleration are VECTORS. (C) True—Weight is a gravitational force directed toward Earth's centre, so weight is a vector (whereas mass is scalar). (D) True—Energy and work are scalar quantities even though work is computed from force and displacement.",
+      "shortAnswer": "B, C, D",
+      "keyConcept": "Scalar vs. Vector Classification: Watch the classic pairs—Distance (scalar) vs Displacement (vector); Speed (scalar) vs Velocity (vector); Mass (scalar) vs Weight (vector); Work/Energy/Power (scalars) vs Force/Momentum (vectors).",
+      "formulasUsed": [
+        "W = \\vec{F} \\cdot \\vec{s} = Fs\\cos\\theta \\; (\\text{Scalar!})"
+      ],
+      "detailedSteps": [
+        "Step 1 (Check A): Time, mass, and temperature are pure scalars. A is INCORRECT.",
+        "Step 2 (Check B): Displacement, velocity, acceleration, and force are all true vectors. B is CORRECT.",
+        "Step 3 (Check C): Mass = scalar, Weight = vector (force downward). C is CORRECT.",
+        "Step 4 (Check D): Speed, density, work, and energy are all scalars. D is CORRECT."
+      ],
+      "commonMistake": "Students often wrongly classify **Work** as a vector because Force and Displacement are vectors. Remember: the dot product of two vectors is a **SCALAR**!",
+      "explanation": "Displacement/velocity/acceleration/force are vectors (B), mass is scalar while weight is vector (C), and speed/density/work/energy are scalars (D). Time, mass, and temperature are scalars, not vectors (A false). Correct choices: B, C, D.",
       "hint": "Distinguish mass (scalar) from weight (vector), and check work/energy.",
       "marks": 2,
       "negativeMarking": false,
@@ -1257,7 +1518,8 @@
       "imageUrl": "",
       "subject": "Physical Science",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606552126-7b8902",
@@ -1273,7 +1535,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. Unlike FPS ($12\\text{ in} = 1\\text{ ft}$, $16\\text{ oz} = 1\\text{ lb}$), SI and CGS are base-10 decimal metric systems."
         },
         {
           "letter": "B",
@@ -1281,7 +1543,7 @@
           "isCorrect": true,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. The 'S' in CGS, FPS, and MKS/SI all stand for the exact same unit: **Second ($\\text{s}$)**!"
         },
         {
           "letter": "C",
@@ -1289,7 +1551,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Completely swapped! SI unit of force is **Newton ($\\text{N}$)** and CGS unit of force is **dyne** ($1\\text{ N} = 10^5\\text{ dyne}$)."
         },
         {
           "letter": "D",
@@ -1297,7 +1559,7 @@
           "isCorrect": true,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. Since $1\\text{ dm} = 10\\text{ cm} = 0.1\\text{ m}$, cubing gives $1\\text{ dm}^3 = 1000\\text{ cm}^3 = 10^{-3}\\text{ m}^3 = 1\\text{ L}$."
         }
       ],
       "answer": "",
@@ -1308,7 +1570,20 @@
         "B",
         "D"
       ],
-      "explanation": "(A) True—$1\\text{ m} = 100\\text{ cm}$ and $1\\text{ kg} = 1000\\text{ g}$ (metric decimal system makes SI/CGS conversions simple powers of 10). (B) True—both SI and CGS use the SECOND ($\\text{s}$) as the base unit of time. (C) False—CGS unit of force is DYNE, while SI unit of force is NEWTON ($1\\text{ N} = 10^5\\text{ dyne}$). (D) True—$1\\text{ litre} = 1000\\text{ cm}^3 = 1\\text{ dm}^3 = 10^{-3}\\text{ m}^3$.",
+      "shortAnswer": "A, B, D",
+      "keyConcept": "Comparison of Unit Systems (CGS, FPS, SI): All three share **second ($\\text{s}$)** for time. SI and CGS are decimal metric systems with clean power-of-10 prefixes; $1\\text{ L} = 1\\text{ dm}^3 = 1000\\text{ cm}^3 = 10^{-3}\\text{ m}^3$.",
+      "formulasUsed": [
+        "1\\text{ N (SI)} = 10^5\\text{ dyne (CGS)}",
+        "1\\text{ L} = 1\\text{ dm}^3 = 10^3\\text{ cm}^3 = 10^{-3}\\text{ m}^3"
+      ],
+      "detailedSteps": [
+        "Step 1 (Check A): SI and CGS scale by powers of $10$ (milli, centi, kilo, etc.). A is CORRECT.",
+        "Step 2 (Check B): Second ($\\text{s}$) is the sole common base unit across CGS, FPS, and SI. B is CORRECT.",
+        "Step 3 (Check C): Newton is SI and dyne is CGS—Option C swaps them. C is INCORRECT.",
+        "Step 4 (Check D): $1\\text{ dm}^3 = (10\\text{ cm})^3 = 1000\\text{ cm}^3 = 1\\text{ L} = 10^{-3}\\text{ m}^3$. D is CORRECT."
+      ],
+      "commonMistake": "Remember `$1\\text{ dm}^3 = 1\\text{ litre}$`—this equivalence shows up constantly in Chemistry Gas Laws & Solutions numericals in Classes 9 and 10!",
+      "explanation": "SI and CGS are metric decimal systems (A), second is common across CGS/FPS/SI (B), and $1\\text{ L} = 1\\text{ dm}^3 = 1000\\text{ cm}^3 = 10^{-3}\\text{ m}^3$ (D). Newton is SI while dyne is CGS (C false). Correct choices: A, B, D.",
       "hint": "Check which base unit is identical across SI, CGS, and FPS systems (time = second!).",
       "marks": 2,
       "negativeMarking": false,
@@ -1316,7 +1591,8 @@
       "imageUrl": "",
       "subject": "Physical Science",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606552126-bcaee0",
@@ -1332,7 +1608,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. Dissolving sugar disappears into intermolecular spaces of water, giving an inaccurate, far too small volume rise."
         },
         {
           "letter": "B",
@@ -1340,7 +1616,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. The cylinder MUST rest vertically on a flat horizontal table; tilting slants the liquid surface across multiple graduations, ruining the reading!"
         },
         {
           "letter": "C",
@@ -1348,7 +1624,7 @@
           "isCorrect": true,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. $1\\text{ L} = 1000\\text{ mL} = 1000\\text{ cm}^3 \\implies 1\\text{ mL} = 1\\text{ cm}^3$ ($1\\text{ cc}$)."
         },
         {
           "letter": "D",
@@ -1356,7 +1632,7 @@
           "isCorrect": true,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. Sugar and common salt do NOT dissolve in kerosene/saturated brine, so using kerosene gives the exact displaced volume!"
         }
       ],
       "answer": "",
@@ -1367,7 +1643,19 @@
         "C",
         "D"
       ],
-      "explanation": "(A) True—measuring cylinder cannot measure the volume of sugar or common salt using water because they dissolve in water (use kerosene/oil in which they are insoluble instead!). (B) False—pouring water slowly and reading at eye level is needed, and the cylinder must rest on a horizontal flat table, NOT tilted! (C) True—a measuring cylinder measures volume directly in $\\text{mL}$ ($1\\text{ mL} = 1\\text{ cm}^3$). (D) True—using a non-solvent liquid like kerosene allows finding the volume of water-soluble solids like rock salt.",
+      "shortAnswer": "A, C, D",
+      "keyConcept": "Measuring Cylinder Precautions & Soluble-Solid Trick: (1) Place vertically on a flat table, (2) Read meniscus at eye level, (3) $1\\text{ mL} = 1\\text{ cm}^3$, (4) For water-soluble solids (salt/sugar), replace water with a non-solvent liquid like **kerosene** or a **saturated solution** of the same solid!",
+      "formulasUsed": [
+        "1\\text{ mL} = 1\\text{ cm}^3 = 1\\text{ cc}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Check A): Sugar dissolves in water $\\implies$ water cannot be used. A is CORRECT.",
+        "Step 2 (Check B): Cylinder must stay strictly vertical on a flat surface, NEVER tilted. B is INCORRECT.",
+        "Step 3 (Check C): $1\\text{ mL} = 1\\text{ cm}^3$. C is CORRECT.",
+        "Step 4 (Check D): Use kerosene (in which salt/sugar is insoluble) to measure displaced volume accurately. D is CORRECT."
+      ],
+      "commonMistake": "Remember BOTH valid alternatives for measuring the volume of water-soluble solids (like common salt): (1) **Kerosene** (insoluble), OR (2) a **saturated solution of salt in water** (no further salt can dissolve)!",
+      "explanation": "Water cannot measure water-soluble sugar (A), $1\\text{ mL} = 1\\text{ cm}^3$ (C), and kerosene can be used for water-soluble solids (D). A measuring cylinder must never be tilted (B false). Correct choices: A, C, D.",
       "hint": "What happens if you drop a lump of salt into water inside a measuring cylinder?",
       "marks": 2,
       "negativeMarking": false,
@@ -1375,7 +1663,8 @@
       "imageUrl": "",
       "subject": "Physical Science",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606552126-b44683",
@@ -1391,7 +1680,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. Principle of Dimensional Homogeneity: every term on LHS and RHS must share identical dimensions."
         },
         {
           "letter": "B",
@@ -1399,7 +1688,7 @@
           "isCorrect": true,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. You can add distance to distance ($ut + \\frac{1}{2}at^2$), NEVER mass to velocity!"
         },
         {
           "letter": "C",
@@ -1407,7 +1696,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Major limitation of dimensional analysis! Pure numbers ($\\frac{1}{2}, 2\\pi, \\sqrt{2}$) have dimension $[M^0L^0T^0]$ and CANNOT be found by dimensional analysis!"
         },
         {
           "letter": "D",
@@ -1415,7 +1704,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Counterexample: $s = ut + 9at^2$ is dimensionally consistent ($[L] = [L] + [L]$), yet physically COMPLETELY WRONG because the numerical factor must be $\\frac{1}{2}$, not $9$!"
         }
       ],
       "answer": "",
@@ -1425,7 +1714,20 @@
         "A",
         "B"
       ],
-      "explanation": "(A) True—dimensional analysis can verify whether a physical equation is dimensionally homogeneous (consistent). (B) True—dimensional analysis can derive relationships among physical quantities up to a dimensionless constant. (C) False—dimensional analysis CANNOT determine pure dimensionless numerical constants (like $\\frac{1}{2}$ in $\\frac{1}{2}mv^2$ or $2\\pi$ in $2\\pi\\sqrt{l/g}$)! (D) False—a dimensionally correct equation like $s = ut + 5at^2$ can still be physically WRONG because of wrong numerical constants.",
+      "shortAnswer": "A, B",
+      "keyConcept": "Powers vs. Limitations of Dimensional Analysis: **Can Do:** check dimensional consistency, convert units, derive formulas up to a constant. **Cannot Do:** find dimensionless constants ($\\frac{1}{2}, 2\\pi$), guarantee full physical truth (wrong numerical constant still passes!), or handle $\\sin\\theta, \\log x, e^x$.",
+      "formulasUsed": [
+        "\\text{Dimensionally Wrong} \\implies \\text{Definitely Physically Wrong}",
+        "\\text{Dimensionally Right} \\implies \\text{MAY or MAY NOT be Physically Right!}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Check A): Checking dimensional homogeneity of equations is a primary application. A is CORRECT.",
+        "Step 2 (Check B): Only like-dimensioned quantities can be added or subtracted. B is CORRECT.",
+        "Step 3 (Check C): Dimensionless constants like $\\frac{1}{2}$ or $2\\pi$ CANNOT be found dimensionally. C is INCORRECT.",
+        "Step 4 (Check D): A dimensionally consistent equation like $\\text{KE} = 5mv^2$ is still physically WRONG. D is INCORRECT."
+      ],
+      "commonMistake": "Remember the golden logic rule: **Every physically correct equation MUST be dimensionally correct, but a dimensionally correct equation need NOT be physically correct!**",
+      "explanation": "Dimensional analysis checks dimensional consistency (A) and enforces that only like-dimensioned quantities can be added/subtracted (B). It cannot determine dimensionless constants like $\\frac{1}{2}$ or $2\\pi$ (C false) and cannot guarantee an equation with wrong constants is physically true (D false). Correct choices: A, B.",
       "hint": "Remember both the powers AND the key limitations of dimensional analysis!",
       "marks": 2,
       "negativeMarking": false,
@@ -1433,7 +1735,8 @@
       "imageUrl": "",
       "subject": "Physical Science",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606552126-c7fe15",
@@ -1449,7 +1752,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. Unlike a wall clock (time of day), a stopwatch starts/stops on demand to measure exact elapsed intervals."
         },
         {
           "letter": "B",
@@ -1457,7 +1760,7 @@
           "isCorrect": true,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. Classic indirect averaging trick from WBBSE Class 9: $t_{\\text{1 sheet}} = \\frac{\\text{Total stack thickness}}{N}$!"
         },
         {
           "letter": "C",
@@ -1465,7 +1768,7 @@
           "isCorrect": true,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. Winding $N$ tightly touching turns gives coil width $L = N \\cdot d \\implies d = \\frac{L}{N}$."
         },
         {
           "letter": "D",
@@ -1473,7 +1776,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Inside a weightless spacecraft ($g_{\\text{eff}} = 0$), neither pan feels any downward gravitational torque ($m_1 \\cdot 0 = m_2 \\cdot 0$ for ANY masses!), so a common balance completely FAILS in zero-g!"
         }
       ],
       "answer": "",
@@ -1484,7 +1787,20 @@
         "B",
         "C"
       ],
-      "explanation": "(A) True—a stopwatch measures short elapsed time intervals accurately (unlike a wall clock which tells time of day). (B) True—to find the average thickness of one thin page in a textbook, measure the total thickness of $100$ sheets ($200$ pages) with a ruler/callipers and divide by $100$. (C) True—the diameter of a thin wire can be estimated with an ordinary scale by winding $N$ closely packed turns around a pencil, measuring total coil width $L$, and dividing $L/N$. (D) False—a common beam balance DOES NOT work in a weightless orbiting space station ($g_{\\text{eff}} = 0$) because gravity is needed to create torque on both pans!",
+      "shortAnswer": "A, B, C",
+      "keyConcept": "Indirect Measurement Tricks & Zero-Gravity Failure of Beam Balances: Averaging $N$ identical items ($N$ pages, $N$ wire turns) lets an ordinary $1\\text{ mm}$ ruler measure sub-millimetre lengths! Meanwhile, a beam balance needs NON-ZERO gravity ($g \\neq 0$) to operate (it works on the Moon, FAILS in zero-g orbit!).",
+      "formulasUsed": [
+        "t_{\\text{sheet}} = \\frac{T_{\\text{stack}}}{N}, \\quad d_{\\text{wire}} = \\frac{L_{\\text{coil}}}{N}",
+        "\\text{In zero-}g\\text{ orbit: } m_1(0) = m_2(0) \\implies \\text{Beam Balance Fails!}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Check A): Stopwatch measures elapsed time intervals accurately. A is CORRECT.",
+        "Step 2 (Check B): Measuring $100$ pressed sheets (note: $100$ sheets = $200$ numbered book pages!) and dividing by $100$ gives 1 sheet's thickness. B is CORRECT.",
+        "Step 3 (Check C): Measuring $50$ closely touching wire turns and dividing by $50$ gives wire diameter $d$. C is CORRECT.",
+        "Step 4 (Check D): A beam balance cancels $g$ ONLY when $g \\neq 0$ (dividing by $0$ is invalid!). In weightlessness ($g_{\\text{eff}} = 0$), a $1\\text{ kg}$ weight and a $100\\text{ kg}$ rock both float—the beam never tilts! D is INCORRECT."
+      ],
+      "commonMistake": "Option D is a brilliant deep-thinking trap! Students remember 'beam balance is independent of $g$' and assume it works at $g = 0$ too—NO! $m_1 g = m_2 g$ implies $m_1 = m_2$ ONLY when **$g \\neq 0$**!",
+      "explanation": "Stopwatches measure event duration (A), stacking $100$ sheets finds single-sheet thickness (B), and winding $50$ touching turns finds wire diameter (C). A beam balance fails in zero-gravity orbit because $g_{\\text{eff}} = 0$ produces zero torque on both pans (D false). Correct choices: A, B, C.",
       "hint": "Think about clever indirect measurement tricks from WBBSE Class 9 AND whether a beam balance works in zero gravity!",
       "marks": 2,
       "negativeMarking": false,
@@ -1492,7 +1808,8 @@
       "imageUrl": "",
       "subject": "Physical Science",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     }
   ],
   "tags": [],
