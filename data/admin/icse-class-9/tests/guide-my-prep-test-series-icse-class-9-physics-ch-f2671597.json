@@ -69,7 +69,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. $3.29\\text{ cm}$ comes from ADDING $+0.03\\text{ cm}$ instead of subtracting a positive zero error."
         },
         {
           "letter": "B",
@@ -77,7 +77,7 @@
           "isCorrect": true,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. Observed $= 3.2 + (6 \\times 0.01) = 3.26\\text{ cm}$; True $= 3.26 - (+0.03) = 3.23\\text{ cm}$."
         },
         {
           "letter": "C",
@@ -85,7 +85,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. $3.26\\text{ cm}$ is the UNCORRECTED observed reading before removing the $+0.03\\text{ cm}$ zero error."
         },
         {
           "letter": "D",
@@ -93,7 +93,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Subtracting $0.03$ from $3.20$ ignores the Vernier scale reading ($+0.06\\text{ cm}$)."
         }
       ],
       "answer": "B",
@@ -102,7 +102,21 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "Observed reading $= \\text{MSR} + (\\text{VSR} \\times \\text{LC}) = 3.2\\text{ cm} + (6 \\times 0.01\\text{ cm}) = 3.26\\text{ cm}$. Since the instrument has a POSITIVE zero error of $+0.03\\text{ cm}$, corrected reading $= \\text{Observed} - (\\text{Zero Error}) = 3.26 - (+0.03) = 3.23\\text{ cm}$.",
+      "shortAnswer": "B ($3.23\\text{ cm}$)",
+      "keyConcept": "Vernier Callipers True Reading Formula: Always compute Observed Reading first, then algebraically SUBTRACT Zero Error with its sign—a positive zero error means the instrument over-reads, so you must subtract it.",
+      "formulasUsed": [
+        "\\text{Observed Reading} = \\text{MSR} + (\\text{VSR} \\times \\text{LC})",
+        "\\text{True Reading} = \\text{Observed Reading} - (\\text{Zero Error with sign})"
+      ],
+      "detailedSteps": [
+        "Step 1 (Given Data): $\\text{MSR} = 3.2\\text{ cm}$, coinciding Vernier division $p = 6$, $\\text{LC} = 0.01\\text{ cm}$, Zero Error $= +0.03\\text{ cm}$.",
+        "Step 2 (Calculate Vernier Scale Contribution): $\\text{VSR} \\times \\text{LC} = 6 \\times 0.01\\text{ cm} = 0.06\\text{ cm}$.",
+        "Step 3 (Find Observed Reading): $3.2\\text{ cm} + 0.06\\text{ cm} = 3.26\\text{ cm}$.",
+        "Step 4 (Apply Zero Error Correction): $\\text{True Diameter} = 3.26\\text{ cm} - (+0.03\\text{ cm}) = 3.23\\text{ cm}$."
+      ],
+      "commonMistake": "Students often add positive zero errors because of the '$+$' sign! Remember: a POSITIVE zero error means the scale already starts ahead of zero, so every reading is too big and must have the error SUBTRACTED.",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='220' fill='#f8fafc' rx='10'/><text x='210' y='24' font-family='sans-serif' font-size='14' font-weight='bold' fill='#0f172a' text-anchor='middle'>Vernier Callipers Reading &amp; Zero-Error Flow</text><rect x='25' y='52' width='110' height='62' rx='8' fill='#dbeafe' stroke='#2563eb' stroke-width='2'/><text x='80' y='76' font-family='sans-serif' font-size='12' font-weight='bold' fill='#1e3a8a' text-anchor='middle'>MSR + VSR×LC</text><text x='80' y='98' font-family='sans-serif' font-size='11' fill='#1e40af' text-anchor='middle'>3.2 + 0.06 = 3.26</text><line x1='135' y1='83' x2='162' y2='83' stroke='#475569' stroke-width='2.5'/><polygon points='160,78 170,83 160,88' fill='#475569'/><rect x='170' y='52' width='112' height='62' rx='8' fill='#fef3c7' stroke='#d97706' stroke-width='2'/><text x='226' y='76' font-family='sans-serif' font-size='12' font-weight='bold' fill='#92400e' text-anchor='middle'>− (Zero Error)</text><text x='226' y='98' font-family='sans-serif' font-size='11' fill='#92400e' text-anchor='middle'>− (+0.03 cm)</text><line x1='282' y1='83' x2='308' y2='83' stroke='#475569' stroke-width='2.5'/><polygon points='306,78 316,83 306,88' fill='#475569'/><rect x='316' y='52' width='80' height='62' rx='8' fill='#dcfce7' stroke='#16a34a' stroke-width='2'/><text x='356' y='78' font-family='sans-serif' font-size='13' font-weight='bold' fill='#166534' text-anchor='middle'>3.23 cm</text><text x='356' y='98' font-family='sans-serif' font-size='10' fill='#166534' text-anchor='middle'>True Value</text><rect x='45' y='142' width='330' height='54' rx='8' fill='#f1f5f9' stroke='#cbd5e1' stroke-width='1.5'/><text x='210' y='164' font-family='sans-serif' font-size='12' font-weight='bold' fill='#0f172a' text-anchor='middle'>Universal Sign Rule (Vernier &amp; Screw Gauge)</text><text x='210' y='184' font-family='sans-serif' font-size='11' fill='#334155' text-anchor='middle'>Positive Error (+e) ⇒ SUBTRACT  |  Negative Error (−e) ⇒ ADD</text></svg>",
+      "explanation": "Observed reading $= 3.2\\text{ cm} + (6 \\times 0.01\\text{ cm}) = 3.26\\text{ cm}$. Subtracting the positive zero error $+0.03\\text{ cm}$ gives true diameter $= 3.26 - 0.03 = 3.23\\text{ cm}$.",
       "hint": "Always apply: Corrected Reading = Observed Reading $-$ (Zero Error with its sign).",
       "marks": 1,
       "negativeMarking": false,
@@ -110,7 +124,8 @@
       "imageUrl": "",
       "subject": "Physics",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606551103-abc999",
@@ -126,7 +141,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Pitch is $0.5\\text{ mm}$, but $\\frac{0.5}{50} = 0.01\\text{ mm}$, not $0.05\\text{ mm}$."
         },
         {
           "letter": "B",
@@ -134,7 +149,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. $2.5\\text{ mm} / 5\\text{ turns} = 0.5\\text{ mm}$, not $1.0\\text{ mm}$."
         },
         {
           "letter": "C",
@@ -142,7 +157,7 @@
           "isCorrect": true,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. $\\text{Pitch} = \\frac{2.5\\text{ mm}}{5} = 0.5\\text{ mm}$, and $\\text{LC} = \\frac{0.5\\text{ mm}}{50} = 0.01\\text{ mm} = 0.001\\text{ cm}$."
         },
         {
           "letter": "D",
@@ -150,7 +165,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. $2.5\\text{ mm}$ is the advance for FIVE turns—pitch is strictly the distance advanced in ONE single turn!"
         }
       ],
       "answer": "C",
@@ -159,7 +174,19 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "Pitch $= \\frac{\\text{Distance advanced}}{\\text{Number of rotations}} = \\frac{2.5\\text{ mm}}{5} = 0.5\\text{ mm}$. Least Count $= \\frac{\\text{Pitch}}{\\text{Number of circular scale divisions}} = \\frac{0.5\\text{ mm}}{50} = 0.01\\text{ mm} = 0.001\\text{ cm}$.",
+      "shortAnswer": "C ($\\text{Pitch} = 0.5\\text{ mm},\\; \\text{LC} = 0.01\\text{ mm}$)",
+      "keyConcept": "Pitch & Least Count of a Screw Gauge: Pitch is the linear distance moved by the screw tip in ONE complete rotation. Least count is Pitch divided by total divisions on the circular head scale.",
+      "formulasUsed": [
+        "\\text{Pitch} = \\frac{\\text{Distance moved by screw}}{\\text{Number of full rotations}}",
+        "\\text{Least Count (LC)} = \\frac{\\text{Pitch}}{\\text{Total circular scale divisions}}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Given Data): Distance advanced $= 2.5\\text{ mm}$ in $N_{\\text{turns}} = 5$ rotations; Circular scale divisions $N = 50$.",
+        "Step 2 (Calculate Pitch): $\\text{Pitch} = \\frac{2.5\\text{ mm}}{5} = 0.5\\text{ mm}$.",
+        "Step 3 (Calculate Least Count): $\\text{LC} = \\frac{0.5\\text{ mm}}{50} = \\frac{5}{500}\\text{ mm} = 0.01\\text{ mm} = 0.001\\text{ cm}$."
+      ],
+      "commonMistake": "Watch the decimal in $\\frac{0.5}{50}$! Write it as $\\frac{0.5}{50} = \\frac{5}{500} = \\frac{1}{100} = 0.01\\text{ mm}$ so you don't accidentally pick $0.05\\text{ mm}$ (Option A).",
+      "explanation": "Pitch $= \\frac{2.5\\text{ mm}}{5} = 0.5\\text{ mm}$, and Least Count $= \\frac{\\text{Pitch}}{50} = \\frac{0.5}{50} = 0.01\\text{ mm}$.",
       "hint": "First calculate pitch (distance per 1 full rotation), then divide by $50$ circular scale divisions.",
       "marks": 1,
       "negativeMarking": false,
@@ -167,7 +194,8 @@
       "imageUrl": "",
       "subject": "Physics",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606551103-5a0ce3",
@@ -183,7 +211,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. $4.74\\text{ mm}$ comes from subtracting $0.04\\text{ mm}$ instead of subtracting $(-0.04\\text{ mm})$!"
         },
         {
           "letter": "B",
@@ -191,7 +219,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. $4.78\\text{ mm}$ is the uncorrected observed reading before applying zero-error correction."
         },
         {
           "letter": "C",
@@ -199,7 +227,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Arithmetic error—$4.78 + 0.04 = 4.82\\text{ mm}$, not $4.90\\text{ mm}$."
         },
         {
           "letter": "D",
@@ -207,7 +235,7 @@
           "isCorrect": true,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. Observed $= 4.5 + (28 \\times 0.01) = 4.78\\text{ mm}$; Corrected $= 4.78 - (-0.04) = 4.78 + 0.04 = 4.82\\text{ mm}$."
         }
       ],
       "answer": "D",
@@ -216,7 +244,19 @@
       "correctAnswers": [
         "D"
       ],
-      "explanation": "Observed reading $= \\text{MSR} + (\\text{CSR} \\times \\text{LC}) = 4.5\\text{ mm} + (28 \\times 0.01\\text{ mm}) = 4.78\\text{ mm}$. Since the zero error is NEGATIVE ($-0.04\\text{ mm}$), Corrected Reading $= 4.78 - (-0.04) = 4.78 + 0.04 = 4.82\\text{ mm}$.",
+      "shortAnswer": "D ($4.82\\text{ mm}$)",
+      "keyConcept": "Negative Zero Error Correction: A negative zero error ($-0.04\\text{ mm}$) means the instrument starts behind zero and UNDER-READS by $0.04\\text{ mm}$. Subtracting a negative error ADDS its magnitude: $R_{\\text{true}} = R_{\\text{obs}} - (-e) = R_{\\text{obs}} + e$.",
+      "formulasUsed": [
+        "\\text{Observed Reading} = \\text{MSR} + (\\text{CSR} \\times \\text{LC})",
+        "\\text{Corrected Reading} = \\text{Observed} - (-\\text{Negative Zero Error}) = \\text{Observed} + |e|"
+      ],
+      "detailedSteps": [
+        "Step 1 (Given Data): $\\text{MSR} = 4.5\\text{ mm}$, $\\text{CSR} = 28$, $\\text{LC} = 0.01\\text{ mm}$, Zero Error $= -0.04\\text{ mm}$.",
+        "Step 2 (Observed Reading): $4.5\\text{ mm} + (28 \\times 0.01\\text{ mm}) = 4.5 + 0.28 = 4.78\\text{ mm}$.",
+        "Step 3 (Apply Negative Zero Error): $\\text{Corrected Thickness} = 4.78\\text{ mm} - (-0.04\\text{ mm}) = 4.78 + 0.04 = 4.82\\text{ mm}$."
+      ],
+      "commonMistake": "Seeing '$-0.04$' tricks hurried students into writing $4.78 - 0.04 = 4.74\\text{ mm}$ (Option A). Always write the double minus explicitly: $4.78 - (-0.04) = 4.82\\text{ mm}$!",
+      "explanation": "Observed reading $= 4.5 + (28 \\times 0.01) = 4.78\\text{ mm}$. Subtracting the negative zero error gives $4.78 - (-0.04) = 4.82\\text{ mm}$.",
       "hint": "Subtracting a negative zero error ADDS its magnitude to the observed reading.",
       "marks": 1,
       "negativeMarking": false,
@@ -224,7 +264,8 @@
       "imageUrl": "",
       "subject": "Physics",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606551103-94109a",
@@ -240,7 +281,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. As water first starts draining from the top of the sphere, the combined Centre of Gravity drops DOWNWARD, lengthening $l$ and INCREASING $T$ first!"
         },
         {
           "letter": "B",
@@ -248,7 +289,7 @@
           "isCorrect": true,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. CG starts at the sphere's centre (full), lowers as top empties ($l \\uparrow \\Rightarrow T \\uparrow$), and finally returns to the sphere's centre when completely empty ($T$ returns to original!)."
         },
         {
           "letter": "C",
@@ -256,7 +297,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. True, $T$ is independent of mass—but $T$ DOES depend on effective length $l$ (distance from pivot to Centre of Gravity), which shifts downward and then back up!"
         },
         {
           "letter": "D",
@@ -264,7 +305,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Reverses the shift of the Centre of Gravity and ignores that an empty hollow sphere has its CG right back at the centre!"
         }
       ],
       "answer": "B",
@@ -273,7 +314,19 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "For a simple pendulum, $T = 2\\pi\\sqrt{\\frac{l}{g}}$, so $T \\propto \\sqrt{l}$. When a hollow bob filled with water leaks through a tiny pinhole at the bottom, the centre of gravity (CG) initially moves DOWNWARD, increasing the effective length $l$ (from pivot to CG), so $T$ INCREASES. Once most water drains out, the CG shifts back UP toward the geometric centre of the empty sphere, so $l$ and $T$ return to their original values!",
+      "shortAnswer": "B (First increases to a maximum, then decreases back to its original value when empty)",
+      "keyConcept": "Effective Length $l$ = Pivot to Centre of Gravity (Iconic ICSE/JEE Conceptual Puzzle): Although $T = 2\\pi\\sqrt{\\frac{l}{g}}$ does NOT depend on bob mass, draining water shifts the CG downward (increasing $l$) before the CG snaps back up to the geometric centre once the hollow sphere is completely empty!",
+      "formulasUsed": [
+        "T = 2\\pi\\sqrt{\\frac{l_{\\text{eff}}}{g}}, \\quad l_{\\text{eff}} = \\text{Distance from pivot to Centre of Gravity (CG)}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Completely Full): Symmetric full sphere $\\implies$ CG is at the geometric centre $O$, so $l = L + r$ and $T = T_0$.",
+        "Step 2 (Partially Drained): Water leaves from the upper half while remaining water sits in the lower half $\\implies$ CG moves BELOW $O$, increasing $l_{\\text{eff}} > L + r$, so $T$ INCREASES to a maximum.",
+        "Step 3 (Almost Empty $\\to$ Completely Empty): As the last water drips out, the empty symmetric hollow shell dominates again, pulling CG back UP to $O$. When completely empty, $l_{\\text{eff}} = L + r$ again, so $T$ returns exactly to $T_0$!"
+      ],
+      "commonMistake": "Option C is the classic trap for students who memorize '$T$ does not depend on mass' without checking whether the **Centre of Gravity ($l_{\\text{eff}}$)** shifts!",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='220' fill='#f8fafc' rx='10'/><text x='210' y='22' font-family='sans-serif' font-size='13' font-weight='bold' fill='#0f172a' text-anchor='middle'>Leaking Hollow Bob: How Centre of Gravity (l_eff) Shifts</text><line x1='30' y1='42' x2='390' y2='42' stroke='#334155' stroke-width='3'/><line x1='85' y1='42' x2='85' y2='105' stroke='#475569' stroke-width='2'/><circle cx='85' cy='130' r='25' fill='#38bdf8' stroke='#0369a1' stroke-width='2'/><circle cx='85' cy='130' r='4' fill='#dc2626'/><text x='85' y='175' font-family='sans-serif' font-size='11' font-weight='bold' fill='#0369a1' text-anchor='middle'>1. Full</text><text x='85' y='192' font-family='sans-serif' font-size='10' fill='#334155' text-anchor='middle'>CG at Centre (T = T₀)</text><line x1='210' y1='42' x2='210' y2='105' stroke='#475569' stroke-width='2'/><circle cx='210' cy='130' r='25' fill='#ffffff' stroke='#0369a1' stroke-width='2'/><path d='M 186 134 A 25 25 0 0 0 234 134 Z' fill='#38bdf8'/><circle cx='210' cy='142' r='4' fill='#dc2626'/><text x='210' y='175' font-family='sans-serif' font-size='11' font-weight='bold' fill='#dc2626' text-anchor='middle'>2. Half Drained</text><text x='210' y='192' font-family='sans-serif' font-size='10' fill='#dc2626' text-anchor='middle'>CG Lower (l ↑ ⇒ T ↑)</text><line x1='335' y1='42' x2='335' y2='105' stroke='#475569' stroke-width='2'/><circle cx='335' cy='130' r='25' fill='#ffffff' stroke='#0369a1' stroke-width='2'/><circle cx='335' cy='130' r='4' fill='#dc2626'/><text x='335' y='175' font-family='sans-serif' font-size='11' font-weight='bold' fill='#166534' text-anchor='middle'>3. Empty</text><text x='335' y='192' font-family='sans-serif' font-size='10' fill='#166534' text-anchor='middle'>CG Back at Centre (T = T₀)</text></svg>",
+      "explanation": "As water drains from the bottom, the Centre of Gravity first shifts downward (increasing effective length $l$ and time period $T$), then rises back to the geometric centre once the hollow sphere is empty (returning $T$ to its original value).",
       "hint": "Track how the position of the Centre of Gravity (effective length $l$) shifts as the water drains out.",
       "marks": 1,
       "negativeMarking": false,
@@ -281,7 +334,8 @@
       "imageUrl": "",
       "subject": "Physics",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606551103-b8d70a",
@@ -297,7 +351,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. Squaring $T = 2\\pi\\sqrt{l/g}$ gives $T^2 = \\left(\\frac{4\\pi^2}{g}\\right)l$, so slope $S = \\frac{4\\pi^2}{g} \\implies g = \\frac{4\\pi^2}{S}$."
         },
         {
           "letter": "B",
@@ -305,7 +359,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. $g = 4\\pi^2 S$ would apply ONLY if $l$ were on the y-axis and $T^2$ on the x-axis!"
         },
         {
           "letter": "C",
@@ -313,7 +367,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Forgot to square $2\\pi$ into $4\\pi^2$ when squaring both sides!"
         },
         {
           "letter": "D",
@@ -321,7 +375,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. That gives $\\frac{1}{g}$, the reciprocal of $g$."
         }
       ],
       "answer": "A",
@@ -330,7 +384,19 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "From $T = 2\\pi\\sqrt{\\frac{l}{g}}$, squaring both sides gives $T^2 = \\left(\\frac{4\\pi^2}{g}\\right) l$. Plotting $T^2$ on the $y$-axis and $l$ on the $x$-axis gives a straight line through the origin with slope $S = \\frac{4\\pi^2}{g}$. Hence $g = \\frac{4\\pi^2}{S}$.",
+      "shortAnswer": "A ($g = \\frac{4\\pi^2}{S}$)",
+      "keyConcept": "Graphical Determination of $g$ (ICSE Lab Core): Plotting $T^2$ (y-axis) against $l$ (x-axis) yields a straight line through the origin with slope $S = \\frac{T^2}{l} = \\frac{4\\pi^2}{g}$.",
+      "formulasUsed": [
+        "T = 2\\pi\\sqrt{\\frac{l}{g}} \\implies T^2 = \\left(\\frac{4\\pi^2}{g}\\right) l",
+        "\\text{Slope } S = \\frac{T^2}{l} = \\frac{4\\pi^2}{g} \\implies g = \\frac{4\\pi^2}{S}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Square the Pendulum Equation): Starting from $T = 2\\pi\\sqrt{\\frac{l}{g}}$, square both sides: $T^2 = 4\\pi^2 \\frac{l}{g}$.",
+        "Step 2 (Compare with $y = mx$): Here $y = T^2$ and $x = l$, so the slope $m = S = \\frac{4\\pi^2}{g}$.",
+        "Step 3 (Rearrange for $g$): Multiply both sides by $g$ and divide by $S$: $g = \\frac{4\\pi^2}{S}$."
+      ],
+      "commonMistake": "Always check WHICH variable is on the y-axis! If $T^2$ is on y-axis ($T^2$ vs $l$), $g = \\frac{4\\pi^2}{S}$. If $l$ is on y-axis ($l$ vs $T^2$), $g = 4\\pi^2 S$!",
+      "explanation": "Squaring $T = 2\\pi\\sqrt{l/g}$ gives $T^2 = \\left(\\frac{4\\pi^2}{g}\\right)l$. Since $T^2$ is on the y-axis and $l$ on the x-axis, slope $S = \\frac{4\\pi^2}{g}$, giving $g = \\frac{4\\pi^2}{S}$.",
       "hint": "Square $T = 2\\pi\\sqrt{l/g}$ and compare with $y = mx$.",
       "marks": 1,
       "negativeMarking": false,
@@ -338,7 +404,8 @@
       "imageUrl": "",
       "subject": "Physics",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606551103-4d9491",
@@ -354,7 +421,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. $T = 2\\pi\\sqrt{l/g}$ depends strongly on local gravity $g$ as well as length $l$!"
         },
         {
           "letter": "B",
@@ -362,7 +429,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Weaker gravity means a WEAKER restoring force, so each swing takes LONGER (larger $T$), making the clock run SLOWER, not faster!"
         },
         {
           "letter": "C",
@@ -370,7 +437,7 @@
           "isCorrect": true,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. $T_{\\text{Moon}} = \\sqrt{6}\\,T_{\\text{Earth}} \\approx 2.45\\,T_{\\text{Earth}}$. Longer swing time means fewer ticks per minute—the clock runs slow (loses time)."
         },
         {
           "letter": "D",
@@ -378,7 +445,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. A pendulum relies on GRAVITY (which is non-zero on the Moon), not air! Absence of air actually reduces damping."
         }
       ],
       "answer": "C",
@@ -387,7 +454,18 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "$T = 2\\pi\\sqrt{\\frac{l}{g}}$. On the Moon, $g$ is $\\frac{1}{6}$ of Earth's gravity, so $T_{\\text{Moon}} = \\sqrt{6}\\,T_{\\text{Earth}}$ (the pendulum takes longer per swing!). Because each tick takes longer, the pendulum clock runs SLOW (loses time).",
+      "shortAnswer": "C (Runs slower / loses time because $T$ increases by $\\sqrt{6}$)",
+      "keyConcept": "Gravity Dependence of Pendulum Clocks: $T \\propto \\frac{1}{\\sqrt{g}}$. Lower $g$ $\\implies$ LARGER time period $T$ $\\implies$ slower swings $\\implies$ clock **LOSES TIME (runs slow)**!",
+      "formulasUsed": [
+        "\\frac{T_{\\text{Moon}}}{T_{\\text{Earth}}} = \\sqrt{\\frac{g_{\\text{Earth}}}{g_{\\text{Moon}}}} = \\sqrt{6} \\approx 2.45"
+      ],
+      "detailedSteps": [
+        "Step 1 (Compare $g$): $g_{\\text{Moon}} = \\frac{1}{6} g_{\\text{Earth}}$.",
+        "Step 2 (Find New Time Period): $T_{\\text{Moon}} = 2\\pi\\sqrt{\\frac{l}{g_{\\text{Earth}}/6}} = \\sqrt{6}\\left(2\\pi\\sqrt{\\frac{l}{g_{\\text{Earth}}}}\\right) = \\sqrt{6}\\,T_{\\text{Earth}}$.",
+        "Step 3 (Interpret Clock Speed): A seconds pendulum that took $2\\text{ s}$ on Earth now takes $2\\sqrt{6} \\approx 4.9\\text{ s}$ per full swing—meaning it ticks much more slowly and LOSES time!"
+      ],
+      "commonMistake": "Students often confuse 'Larger Time Period ($T \\uparrow$)' with 'Faster Clock!' Remember the exact opposite: **Larger $T$ = Slower ticks = Clock LOSES time**; **Smaller $T$ = Faster ticks = Clock GAINS time**!",
+      "explanation": "Because $T \\propto \\frac{1}{\\sqrt{g}}$, reducing gravity to $\\frac{1}{6}$ on the Moon multiplies the time period by $\\sqrt{6}$. Longer swing duration means slower ticks, so the clock runs slower (loses time).",
       "hint": "If $g$ decreases, does the time period $T$ become larger or smaller? Larger $T$ means slower ticks!",
       "marks": 1,
       "negativeMarking": false,
@@ -395,7 +473,8 @@
       "imageUrl": "",
       "subject": "Physics",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606551103-9299b0",
@@ -411,7 +490,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. The word 'year' is a classic distractor—a light year is the DISTANCE light travels in one year, NOT time!"
         },
         {
           "letter": "B",
@@ -419,7 +498,7 @@
           "isCorrect": true,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. Both light year ($9.46 \\times 10^{15}\\text{ m}$) and parsec ($3.08 \\times 10^{16}\\text{ m}$) measure vast interstellar distances."
         },
         {
           "letter": "C",
@@ -427,7 +506,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Speed of light is $c = 3 \\times 10^8\\text{ m/s}$, whereas light year $= c \\times 1\\text{ year}$ (a distance)."
         },
         {
           "letter": "D",
@@ -435,7 +514,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Luminous intensity is measured in candela ($\\text{cd}$)."
         }
       ],
       "answer": "B",
@@ -444,7 +523,19 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "A light year ($\\text{ly}$) is the DISTANCE travelled by light in vacuum in one year ($\\approx 9.46 \\times 10^{15}\\text{ m}$). Despite having the word \"year\" in its name, it is strictly a unit of LENGTH/DISTANCE, never time!",
+      "shortAnswer": "B (Distance / Length)",
+      "keyConcept": "Big Units of Length (Selina Ch 1): (1) **Astronomical Unit ($1\\text{ AU}$)** $= 1.496 \\times 10^{11}\\text{ m}$; (2) **Light Year ($1\\text{ ly}$)** $= 9.46 \\times 10^{15}\\text{ m}$; (3) **Parsec** $= 3.26\\text{ ly} = 3.08 \\times 10^{16}\\text{ m}$. All three measure DISTANCE!",
+      "formulasUsed": [
+        "1\\text{ ly} = c \\times 1\\text{ year} = (3 \\times 10^8\\text{ m/s}) \\times (365 \\times 86400\\text{ s}) \\approx 9.46 \\times 10^{15}\\text{ m}",
+        "1\\text{ parsec} = 3.26\\text{ ly} \\approx 3.08 \\times 10^{16}\\text{ m}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Define Light Year): Distance travelled by light in vacuum in $1\\text{ year} = \\text{speed} \\times \\text{time} = 9.46 \\times 10^{15}\\text{ m}$.",
+        "Step 2 (Define Parsec): Distance from which $1\\text{ AU}$ subtends an angle of $1\\text{ arcsecond}$ ($3.26\\text{ light years}$).",
+        "Step 3 (Conclusion): Both strictly measure **Distance (Length)**."
+      ],
+      "commonMistake": "Never fall for 'light YEAR $\\to$ time' or 'parSEC $\\to$ seconds/time'! Both are huge astronomical units of **LENGTH**!",
+      "explanation": "Both Light Year ($9.46 \\times 10^{15}\\text{ m}$) and Parsec ($3.26\\text{ ly} = 3.08 \\times 10^{16}\\text{ m}$) are large astronomical units of Distance (Length), never time.",
       "hint": "Don't get fooled by the word \"year\"—what does light travel in one year?",
       "marks": 1,
       "negativeMarking": false,
@@ -452,7 +543,8 @@
       "imageUrl": "",
       "subject": "Physics",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606551103-47638e",
@@ -468,7 +560,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. $1\\text{ \\AA} = 10^{-8}\\text{ cm}$ (centimetres!), which equals $10^{-10}\\text{ m}$!"
         },
         {
           "letter": "B",
@@ -476,7 +568,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Reversed! $1\\text{ nm} = 10\\text{ \\AA}$, so $1\\text{ \\AA} = 0.1\\text{ nm}$."
         },
         {
           "letter": "C",
@@ -484,7 +576,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. $10^{-15}\\text{ m}$ is $1\\text{ fermi (fm)}$, not $1\\text{ \\AA}$."
         },
         {
           "letter": "D",
@@ -492,7 +584,7 @@
           "isCorrect": true,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. Since $1\\text{ \\AA} = 10^{-10}\\text{ m}$ and $1\\text{ nm} = 10^{-9}\\text{ m}$, $1\\text{ \\AA} = 10^{-1}\\text{ nm} = 0.1\\text{ nm}$."
         }
       ],
       "answer": "D",
@@ -501,7 +593,19 @@
       "correctAnswers": [
         "D"
       ],
-      "explanation": "$1\\text{ \\AA (angstrom)} = 10^{-10}\\text{ m}$, $1\\text{ nm} = 10^{-9}\\text{ m}$, $1\\text{ \\mu m} = 10^{-6}\\text{ m}$, and $1\\text{ fermi (fm)} = 10^{-15}\\text{ m}$. Thus $1\\text{ nm} = 10\\text{ \\AA}$ and $1\\text{ \\AA} = 10^5\\text{ fm}$. Let's check option D: $1\\text{ \\AA} = 10^{-10}\\text{ m} = 10^{-8}\\text{ cm} = 0.1\\text{ nm}$. Verified!",
+      "shortAnswer": "D ($1\\text{ \\AA} = 0.1\\text{ nm} = 10^{-10}\\text{ m}$)",
+      "keyConcept": "Microscopic Length Ladder (ICSE Must-Know): $1\\text{ \\mu m} = 10^{-6}\\text{ m} > 1\\text{ nm} = 10^{-9}\\text{ m} > 1\\text{ \\AA} = 10^{-10}\\text{ m} > 1\\text{ fm} = 10^{-15}\\text{ m}$.",
+      "formulasUsed": [
+        "1\\text{ \\AA} = 10^{-10}\\text{ m} = 10^{-8}\\text{ cm} = 0.1\\text{ nm}",
+        "1\\text{ nm} = 10\\text{ \\AA}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Write Base Value of Angstrom): $1\\text{ \\AA} = 10^{-10}\\text{ m}$ (used for wavelengths of light & atomic sizes).",
+        "Step 2 (Convert to Nanometres): Since $1\\text{ nm} = 10^{-9}\\text{ m}$, write $10^{-10}\\text{ m} = 0.1 \\times 10^{-9}\\text{ m} = 0.1\\text{ nm}$.",
+        "Step 3 (Verify Other Options): Option A mixes up $\\text{cm}$ with $\\text{m}$; Option B inverts $10\\text{ \\AA} = 1\\text{ nm}$; Option C is $1\\text{ fermi}$. Only Option D is exact!"
+      ],
+      "commonMistake": "Watch Option A ($10^{-8}\\text{ m}$ vs $10^{-8}\\text{ cm}$) and Option B ($1\\text{ nm} = 10\\text{ \\AA}$ vs $1\\text{ \\AA} = 0.1\\text{ nm}$)—these two traps appear on nearly every ICSE Class 9 exam!",
+      "explanation": "$1\\text{ \\AA} = 10^{-10}\\text{ m} = 10^{-8}\\text{ cm} = 0.1\\text{ nm}$ (because $1\\text{ nm} = 10^{-9}\\text{ m} = 10\\text{ \\AA}$).",
       "hint": "Recall $1\\text{ \\AA} = 10^{-10}\\text{ m}$ and $1\\text{ nm} = 10^{-9}\\text{ m}$.",
       "marks": 1,
       "negativeMarking": false,
@@ -509,7 +613,8 @@
       "imageUrl": "",
       "subject": "Physics",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606551103-e3a473",
@@ -525,7 +630,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. $\\text{LC} = 1\\text{ MSD} - 1\\text{ VSD} = \\frac{1\\text{ MSD}}{20} = \\frac{0.5\\text{ mm}}{20} = 0.025\\text{ mm}$."
         },
         {
           "letter": "B",
@@ -533,7 +638,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. $0.05\\text{ mm}$ assumes $1\\text{ MSD} = 1\\text{ mm}$ instead of $0.5\\text{ mm}$!"
         },
         {
           "letter": "C",
@@ -541,7 +646,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. $0.01\\text{ mm}$ is a standard screw gauge LC, not this custom Vernier callipers."
         },
         {
           "letter": "D",
@@ -549,7 +654,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Off by a factor of $10$: $\\frac{0.5}{20} = 0.025\\text{ mm}$, not $0.25\\text{ mm}$."
         }
       ],
       "answer": "A",
@@ -558,7 +663,20 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Least count of a Vernier scale is $\\text{LC} = 1\\text{ MSD} - 1\\text{ VSD}$. Here $20\\text{ VSD} = 19\\text{ MSD} \\implies 1\\text{ VSD} = \\frac{19}{20}\\text{ MSD}$. Therefore, $\\text{LC} = 1\\text{ MSD} - \\frac{19}{20}\\text{ MSD} = \\frac{1}{20}\\text{ MSD} = \\frac{0.5\\text{ mm}}{20} = 0.025\\text{ mm}$.",
+      "shortAnswer": "A ($0.025\\text{ mm}$)",
+      "keyConcept": "General Vernier Least Count Formula: $\\text{LC} = 1\\text{ MSD} - 1\\text{ VSD}$. Whenever $N\\text{ VSD} = (N - 1)\\text{ MSD}$, this simplifies cleanly to $\\text{LC} = \\frac{\\text{Value of } 1\\text{ MSD}}{N}$.",
+      "formulasUsed": [
+        "\\text{LC} = 1\\text{ MSD} - 1\\text{ VSD}",
+        "\\text{LC} = \\frac{\\text{Value of } 1\\text{ MSD}}{N} \\quad (\\text{when } N\\text{ VSD} = (N-1)\\text{ MSD})"
+      ],
+      "detailedSteps": [
+        "Step 1 (Given Data): $1\\text{ MSD} = 0.5\\text{ mm}$; $20\\text{ VSD} = 19\\text{ MSD}$.",
+        "Step 2 (Express $1\\text{ VSD}$ in terms of MSD): $1\\text{ VSD} = \\frac{19}{20}\\text{ MSD}$.",
+        "Step 3 (Apply $\\text{LC} = 1\\text{ MSD} - 1\\text{ VSD}$): $\\text{LC} = \\left(1 - \\frac{19}{20}\\right)\\text{MSD} = \\frac{1}{20}\\text{ MSD}$.",
+        "Step 4 (Substitute $1\\text{ MSD} = 0.5\\text{ mm}$): $\\text{LC} = \\frac{0.5\\text{ mm}}{20} = \\frac{5}{200}\\text{ mm} = 0.025\\text{ mm}$ ($0.0025\\text{ cm}$)."
+      ],
+      "commonMistake": "Never assume $1\\text{ MSD}$ is always $1\\text{ mm}$! Always read the exact value of $1\\text{ MSD}$ stated in the problem ($0.5\\text{ mm}$ here).",
+      "explanation": "Since $20\\text{ VSD} = 19\\text{ MSD}$, $\\text{LC} = 1\\text{ MSD} - \\frac{19}{20}\\text{ MSD} = \\frac{1}{20}(0.5\\text{ mm}) = 0.025\\text{ mm}$.",
       "hint": "Use $\\text{LC} = \\frac{\\text{Value of } 1\\text{ MSD}}{\\text{Total number of VSD}}$ when $N\\text{ VSD} = (N-1)\\text{ MSD}$.",
       "marks": 1,
       "negativeMarking": false,
@@ -566,7 +684,8 @@
       "imageUrl": "",
       "subject": "Physics",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606551103-ea71ec",
@@ -582,7 +701,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Parallax is a line-of-sight reading error, not a mechanical screw-thread play error."
         },
         {
           "letter": "B",
@@ -590,7 +709,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Room-temperature rotation does not cause sudden spindle lag via thermal expansion."
         },
         {
           "letter": "C",
@@ -598,7 +717,7 @@
           "isCorrect": true,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. Worn/loose screw threads create free play (backlash) upon reversing rotation; rotating strictly in ONE direction while measuring eliminates it."
         },
         {
           "letter": "D",
@@ -606,7 +725,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Zero error is a static offset at closure, and the ratchet actually prevents over-tightening."
         }
       ],
       "answer": "C",
@@ -615,7 +734,18 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "Backlash error occurs in a screw gauge due to wear and tear (looseness) of the threads: when the direction of rotation of the thimble is suddenly reversed, the screw does not immediately move linearly. It is avoided by always turning the screw in ONE direction while taking a measurement.",
+      "shortAnswer": "C (Backlash error due to worn threads; avoided by turning the screw in one direction only)",
+      "keyConcept": "Backlash Error in Screw Instruments (Selina Ch 1 Classic 2-Mark Q): Due to wear and tear, gaps form between screw and nut threads. Reversing rotation wastes motion taking up this slack before the spindle moves. Prevention: always turn the screw in ONE direction when approaching a reading.",
+      "formulasUsed": [
+        "\\text{Backlash Prevention: Always advance the screw in ONE direction only}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Cause): Repeated lab use wears down the metallic screw threads, creating tiny clearance (play) between male and female threads.",
+        "Step 2 (Symptom): When rotation is reversed suddenly, the circular scale turns while the linear spindle pauses momentarily—corrupting the reading.",
+        "Step 3 (Remedy): Always rotate the screw in ONE single direction while closing onto the wire (if you overshoot, back off well away and approach forward cleanly again)."
+      ],
+      "commonMistake": "Don't confuse **Backlash Error** (mechanical thread looseness on reversal) with **Zero Error** (scale zero mismatch when jaws touch)!",
+      "explanation": "Spindle lag upon reversing a worn screw gauge is called Backlash Error, caused by loose/worn threads. It is avoided by always rotating the screw in one direction while taking measurements.",
       "hint": "Why are students instructed never to reverse the thimble right before taking a reading?",
       "marks": 1,
       "negativeMarking": false,
@@ -623,7 +753,8 @@
       "imageUrl": "",
       "subject": "Physics",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606551103-1a630f",
@@ -639,7 +770,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. The #1 trap! A seconds pendulum takes $1\\text{ s}$ for ONE HALF-oscillation (left to right), so a FULL oscillation (there and back) takes $2\\text{ s}$!"
         },
         {
           "letter": "B",
@@ -647,7 +778,7 @@
           "isCorrect": true,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. By definition, $T = 2\\text{ s}$, so $f = \\frac{1}{T} = \\frac{1}{2} = 0.5\\text{ Hz}$ (effective length on Earth $\\approx 1\\text{ m}$)."
         },
         {
           "letter": "C",
@@ -655,7 +786,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Swaps $T$ and $f$ backwards!"
         },
         {
           "letter": "D",
@@ -663,7 +794,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. A $4\\text{ s}$ pendulum would be nearly $4\\text{ m}$ long, not a seconds pendulum."
         }
       ],
       "answer": "B",
@@ -672,7 +803,19 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "A seconds pendulum is defined as a simple pendulum with a time period $T = 2\\text{ s}$ (taking $1\\text{ s}$ to swing from one extreme to the other). Its frequency is $f = \\frac{1}{T} = \\frac{1}{2} = 0.5\\text{ Hz}$, and its effective length on Earth ($g \\approx 9.8\\text{ m/s}^2$) is $l = \\frac{g T^2}{4\\pi^2} \\approx 0.993\\text{ m} \\approx 1\\text{ m}$.",
+      "shortAnswer": "B ($T = 2\\text{ s},\\; f = 0.5\\text{ Hz}$)",
+      "keyConcept": "Seconds Pendulum Definition: A pendulum whose time period is exactly **$2\\text{ seconds}$** (so each half-swing 'tick' or 'tock' from one extreme to the other takes exactly $1\\text{ second}$!).",
+      "formulasUsed": [
+        "T = 2\\text{ s}, \\quad f = \\frac{1}{T} = 0.5\\text{ Hz}",
+        "l = \\frac{g T^2}{4\\pi^2} = \\frac{9.8 \\times 4}{4 \\times 9.87} \\approx 0.993\\text{ m} \\approx 1\\text{ m}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Time Period): One 'tick' (extreme A $\\to$ extreme B) $= 1\\text{ s}$; one 'tock' (B $\\to$ A) $= 1\\text{ s}$. Therefore, 1 complete oscillation takes $T = 2\\text{ s}$.",
+        "Step 2 (Frequency): $f = \\frac{1}{T} = \\frac{1}{2\\text{ s}} = 0.5\\text{ s}^{-1} = 0.5\\text{ Hz}$.",
+        "Step 3 (Bonus Exam Fact): On Earth ($g = 9.8\\text{ m/s}^2$), a seconds pendulum has an effective length of approximately $1\\text{ m}$ ($0.993\\text{ m}$)."
+      ],
+      "commonMistake": "Almost every beginner picks Option A ($T = 1\\text{ s}$) because of the word 'seconds'! Remember grandfather clocks: **TICK ($1\\text{ s}$) + TOCK ($1\\text{ s}$) = $2\\text{ s}$ full period**!",
+      "explanation": "A seconds pendulum takes $1\\text{ s}$ per half-swing, giving a full time period $T = 2\\text{ s}$ and frequency $f = \\frac{1}{2} = 0.5\\text{ Hz}$.",
       "hint": "Does a seconds pendulum have $T = 1\\text{ s}$ or $T = 2\\text{ s}$? Recall $1\\text{ s}$ is ONE half-swing (extreme to extreme)!",
       "marks": 1,
       "negativeMarking": false,
@@ -680,7 +823,8 @@
       "imageUrl": "",
       "subject": "Physics",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606551103-c0368c",
@@ -696,7 +840,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. $T$ is independent of bob mass, so $\\frac{T_1}{T_2} = \\sqrt{\\frac{l_1}{l_2}} = \\sqrt{\\frac{1}{9}} = 1 : 3$."
         },
         {
           "letter": "B",
@@ -704,7 +848,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Forgot the square root! $T \\propto \\sqrt{l}$, NOT $T \\propto l$."
         },
         {
           "letter": "C",
@@ -712,7 +856,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Inverted ratio—the shorter pendulum ($l_1$) swings faster (smaller $T_1$)."
         },
         {
           "letter": "D",
@@ -720,7 +864,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Mixing the irrelevant bob mass ratio ($4 : 1$) into the formula causes this error."
         }
       ],
       "answer": "A",
@@ -729,7 +873,18 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "$T \\propto \\sqrt{l}$, so $\\frac{T_1}{T_2} = \\sqrt{\\frac{l_1}{l_2}} = \\sqrt{\\frac{1}{9}} = \\frac{1}{3}$. Hence $T_1 : T_2 = 1 : 3$. Notice mass and bob material do not affect the ratio at all!",
+      "shortAnswer": "A ($1 : 3$)",
+      "keyConcept": "Law of Length & Mass Independence: $T = 2\\pi\\sqrt{\\frac{l}{g}}$ has NO mass term $m$! Therefore bob mass is a pure red herring; at the same location ($g$ constant), $\\frac{T_1}{T_2} = \\sqrt{\\frac{l_1}{l_2}}$.",
+      "formulasUsed": [
+        "\\frac{T_1}{T_2} = \\sqrt{\\frac{l_1}{l_2}} \\quad (\\text{mass } m \\text{ does NOT affect } T)"
+      ],
+      "detailedSteps": [
+        "Step 1 (Filter Out Irrelevant Data): Bob mass ratio $4 : 1$ has ZERO effect on time period $T$.",
+        "Step 2 (Apply Square-Root Law): Since both pendulums are at the same place ($g_1 = g_2$), $\\frac{T_1}{T_2} = \\sqrt{\\frac{l_1}{l_2}}$.",
+        "Step 3 (Substitute $l_1 : l_2 = 1 : 9$): $\\frac{T_1}{T_2} = \\sqrt{\\frac{1}{9}} = \\frac{1}{3} \\implies T_1 : T_2 = 1 : 3$."
+      ],
+      "commonMistake": "ICSE examiners love adding bob mass or material ('iron bob vs brass bob') to test whether you know mass cancels out completely in $T = 2\\pi\\sqrt{l/g}$!",
+      "explanation": "Time period $T = 2\\pi\\sqrt{l/g}$ is independent of bob mass. Thus $\\frac{T_1}{T_2} = \\sqrt{\\frac{l_1}{l_2}} = \\sqrt{\\frac{1}{9}} = 1 : 3$.",
       "hint": "Use $\\frac{T_1}{T_2} = \\sqrt{\\frac{l_1}{l_2}}$; remember mass cancels out.",
       "marks": 1,
       "negativeMarking": false,
@@ -737,7 +892,8 @@
       "imageUrl": "",
       "subject": "Physics",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606551103-713be6",
@@ -753,7 +909,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Temperature ($\text{K}$) IS one of the 7 SI base quantities."
         },
         {
           "letter": "B",
@@ -761,7 +917,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Luminous intensity ($\text{cd}$) IS one of the 7 SI base quantities."
         },
         {
           "letter": "C",
@@ -769,7 +925,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Amount of substance ($\text{mol}$) IS one of the 7 SI base quantities."
         },
         {
           "letter": "D",
@@ -777,7 +933,7 @@
           "isCorrect": true,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. Electric CURRENT (ampere, $\\text{A}$) is the SI base quantity—Electric CHARGE ($1\\text{ C} = 1\\text{ A}\\cdot\\text{s}$) is a DERIVED quantity!"
         }
       ],
       "answer": "D",
@@ -786,7 +942,18 @@
       "correctAnswers": [
         "D"
       ],
-      "explanation": "In the SI system, the $7$ fundamental quantities are length ($\\text{m}$), mass ($\\text{kg}$), time ($\\text{s}$), electric current ($\\text{A}$), thermodynamic temperature ($\\text{K}$), luminous intensity ($\\text{cd}$), and amount of substance ($\\text{mol}$). Electric charge ($\\text{Coulomb} = \\text{A}\\cdot\\text{s}$) is a DERIVED quantity, not a fundamental quantity!",
+      "shortAnswer": "D (Electric charge — coulomb is derived: $1\\text{ C} = 1\\text{ A}\\cdot\\text{s}$)",
+      "keyConcept": "The 7 Fundamental (Base) SI Quantities: Length ($\text{m}$), Mass ($\text{kg}$), Time ($\text{s}$), **Electric Current ($\text{A}$)**, Temperature ($\text{K}$), Luminous Intensity ($\text{cd}$), and Amount of Substance ($\text{mol}$).",
+      "formulasUsed": [
+        "Q = I \\times t \\implies 1\\text{ C} = 1\\text{ A}\\cdot\\text{s} \\; (\\text{Derived Unit!})"
+      ],
+      "detailedSteps": [
+        "Step 1 (List All 7 SI Base Units): $\\text{m, kg, s, A, K, cd, mol}$.",
+        "Step 2 (Check Each Option): Kelvin (A), Candela (B), and Mole (C) are all on the base list.",
+        "Step 3 (Verify Electric Charge): Coulomb is defined from base units Ampere and Second ($1\\text{ C} = 1\\text{ A}\\cdot\\text{s}$), so Electric Charge is DERIVED—not fundamental!"
+      ],
+      "commonMistake": "Almost every student assumes 'charge' is more basic than 'current'! Historically, electric current (ampere) was far easier to measure accurately via magnetic force between wires, so SI chose **Ampere** as base and **Coulomb** as derived.",
+      "explanation": "The 7 SI base quantities include electric current (ampere), kelvin, candela, and mole—NOT electric charge (coulomb $= \\text{A}\\cdot\\text{s}$), which is derived.",
       "hint": "Check whether electric current (Ampere) or electric charge (Coulomb) is one of the 7 SI base units.",
       "marks": 1,
       "negativeMarking": false,
@@ -794,7 +961,8 @@
       "imageUrl": "",
       "subject": "Physics",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606551103-d7882c",
@@ -810,7 +978,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Outside (lower) jaws measure external length or outer diameter of rods/spheres."
         },
         {
           "letter": "B",
@@ -818,7 +986,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Inside (upper) jaws measure the INTERNAL DIAMETER (bore) of hollow tubes, not depth."
         },
         {
           "letter": "C",
@@ -826,7 +994,7 @@
           "isCorrect": true,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. The narrow sliding metallic tail/strip extending from the rear end slides straight to the bottom of narrow test tubes/beakers to read depth."
         },
         {
           "letter": "D",
@@ -834,7 +1002,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. The locking screw merely clamps the Vernier slide in place while you note down the reading."
         }
       ],
       "answer": "C",
@@ -843,7 +1011,17 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "On a Vernier callipers, the OUTSIDE (lower) jaws measure external diameter/length, the INSIDE (upper) jaws measure internal diameter of hollow pipes/cylinders, and the thin sliding metallic STRIP (tail) protruding at the rear measures the depth of a small beaker or hole.",
+      "shortAnswer": "C (Thin sliding metallic strip / depth probe at the back)",
+      "keyConcept": "Three Functions of Vernier Callipers Parts: (1) **Outside (Lower) Jaws** $\\to$ External diameter/length; (2) **Inside (Upper) Jaws** $\\to$ Internal diameter of hollow cylinder; (3) **Rear Metallic Strip (Tail)** $\\to$ Internal depth of beaker/test tube.",
+      "formulasUsed": [
+        "\\text{Outside Jaws (Outer } D\\text{)} \\; | \\; \\text{Inside Jaws (Inner } d\\text{)} \\; | \\; \\text{Strip (Depth } h\\text{)}"
+      ],
+      "detailedSteps": [
+        "Step 1 (How the Depth Strip Works): Rest the flat rear edge of the main scale squarely on the test tube's rim and slide the movable Vernier jaw until the thin metallic strip touches the tube's bottom.",
+        "Step 2 (Read Scale): The distance extended by the strip equals the exact gap between the main jaws, read identically via $\\text{MSR} + (\\text{VSR} \\times \\text{LC})$."
+      ],
+      "commonMistake": "Don't mix up **Inside Jaws** (measures internal WIDTH/DIAMETER) with the **Rear Strip** (measures internal DEPTH)!",
+      "explanation": "Vernier callipers measure external dimensions with lower outside jaws, internal diameters with upper inside jaws, and internal depths with the thin sliding metallic strip protruding from the rear.",
       "hint": "Match the three measuring attachments of a Vernier callipers to outer diameter, inner diameter, and depth.",
       "marks": 1,
       "negativeMarking": false,
@@ -851,7 +1029,8 @@
       "imageUrl": "",
       "subject": "Physics",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606551103-53f3b4",
@@ -867,7 +1046,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Least count depends only on pitch and number of circular scale divisions, not the ratchet."
         },
         {
           "letter": "B",
@@ -875,7 +1054,7 @@
           "isCorrect": true,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. The ratchet slips with a clicking sound once the spindle touches the object gently, ensuring uniform pressure without squashing soft wires or stripping threads."
         },
         {
           "letter": "C",
@@ -883,7 +1062,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Zero error must still be checked manually and applied mathematically."
         },
         {
           "letter": "D",
@@ -891,7 +1070,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Screw gauges measure external thicknesses/diameters; internal diameters use Vernier inside jaws."
         }
       ],
       "answer": "B",
@@ -900,7 +1079,17 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "The ratchet (slip clutch) at the rear end of a screw gauge clicks and slips once the spindle gently touches the object. This ensures uniform, gentle pressure is applied without crushing soft wires or damaging the fine screw threads.",
+      "shortAnswer": "B (Advances the screw with uniform gentle pressure to prevent over-tightening or thread damage)",
+      "keyConcept": "Function of the Ratchet (Slip Clutch): Turning the screw by the ratchet ensures repeatable, gentle clamping force—when contact is made, the ratchet slips ('clicks') so the wire is neither flattened nor are fine screw threads damaged.",
+      "formulasUsed": [
+        "\\text{Ratchet Clicks} \\implies \\text{Gentle, Uniform Clamping Pressure (No Wire Compression)}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Risk Without Ratchet): Directly gripping the main thimble lets a student apply excessive torque, flattening soft copper/lead wires (causing falsely small readings!) and wearing out threads.",
+        "Step 2 (How Ratchet Protects): The spring-loaded ratchet slips freely with an audible click the moment gentle contact is reached—guaranteeing consistent, accurate readings."
+      ],
+      "commonMistake": "Never confuse the **Ratchet** (prevents over-tightening/crushing) with **one-way rotation** (prevents backlash error)!",
+      "explanation": "The ratchet slips with a click once the spindle gently holds the wire, guaranteeing uniform gentle pressure so neither the soft wire nor the precision screw threads get damaged.",
       "hint": "Why should you always turn a screw gauge by its ratchet rather than directly gripping the thimble?",
       "marks": 1,
       "negativeMarking": false,
@@ -908,7 +1097,8 @@
       "imageUrl": "",
       "subject": "Physics",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606551103-676ada",
@@ -924,7 +1114,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. $1.496 \\times 10^{11}\\text{ m} < 9.46 \\times 10^{15}\\text{ m} < 3.08 \\times 10^{16}\\text{ m}$."
         },
         {
           "letter": "B",
@@ -932,7 +1122,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. $1\\text{ AU}$ is only ~8.3 light-MINUTES (Earth-Sun distance), vastly smaller than $1\\text{ light year}$!"
         },
         {
           "letter": "C",
@@ -940,7 +1130,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. That is the DECREASING order, not increasing!"
         },
         {
           "letter": "D",
@@ -948,7 +1138,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. $1\\text{ parsec} = 3.26\\text{ light years}$, so parsec is LARGER than light year!"
         }
       ],
       "answer": "A",
@@ -957,7 +1147,19 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "$1\\text{ parsec} \\approx 3.26\\text{ light years} \\approx 3.08 \\times 10^{16}\\text{ m}$, $1\\text{ light year} \\approx 9.46 \\times 10^{15}\\text{ m}$, and $1\\text{ AU} \\approx 1.496 \\times 10^{11}\\text{ m}$. Hence increasing order is $\\text{AU} < \\text{Light year} < \\text{Parsec}$.",
+      "shortAnswer": "A ($1\\text{ AU} < 1\\text{ light year} < 1\\text{ parsec}$)",
+      "keyConcept": "Astronomical Distance Scale: **AU** (Earth–Sun, $\\approx 1.5 \\times 10^{11}\\text{ m}$) $<$ **Light Year** ($\\approx 9.46 \\times 10^{15}\\text{ m}$) $<$ **Parsec** ($= 3.26\\text{ ly} \\approx 3.08 \\times 10^{16}\\text{ m}$).",
+      "formulasUsed": [
+        "1\\text{ AU} = 1.496 \\times 10^{11}\\text{ m}",
+        "1\\text{ ly} = 9.46 \\times 10^{15}\\text{ m} \\approx 63,240\\text{ AU}",
+        "1\\text{ parsec} = 3.26\\text{ ly} = 3.08 \\times 10^{16}\\text{ m}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Compare Powers of 10): $\\text{AU} \\sim 10^{11}\\text{ m}$; $\\text{ly} \\sim 10^{16}\\text{ m}$ ($9.46 \\times 10^{15}$); $\\text{parsec} \\sim 3.08 \\times 10^{16}\\text{ m}$.",
+        "Step 2 (Order Smallest to Largest): $1\\text{ AU} < 1\\text{ light year} < 1\\text{ parsec}$ (Option A)."
+      ],
+      "commonMistake": "Remember the easy alphabetical-like scale ladder: **A**U $<$ **L**ight Year $<$ **P**arsec (A $\\to$ L $\\to$ P is in strict alphabetical AND increasing size order!).",
+      "explanation": "Comparing magnitudes: $1\\text{ AU} (1.496 \\times 10^{11}\\text{ m}) < 1\\text{ ly} (9.46 \\times 10^{15}\\text{ m}) < 1\\text{ parsec} (3.08 \\times 10^{16}\\text{ m})$.",
       "hint": "Compare $1.5 \\times 10^{11}\\text{ m}$, $9.46 \\times 10^{15}\\text{ m}$, and $3.08 \\times 10^{16}\\text{ m}$.",
       "marks": 1,
       "negativeMarking": false,
@@ -965,7 +1167,8 @@
       "imageUrl": "",
       "subject": "Physics",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606551103-65ab87",
@@ -981,7 +1184,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Expansion increases length $l$, which INCREASES $T$ (not decreases it!)."
         },
         {
           "letter": "B",
@@ -989,7 +1192,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Metals EXPAND in summer and CONTRACT in winter!"
         },
         {
           "letter": "C",
@@ -997,7 +1200,7 @@
           "isCorrect": true,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. Summer heat expands brass ($l \\uparrow \\implies T = 2\\pi\\sqrt{l/g} \\uparrow$), so each swing takes longer and the clock loses time."
         },
         {
           "letter": "D",
@@ -1005,7 +1208,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Heating does NOT change mass—it expands the rod's LENGTH $l$!"
         }
       ],
       "answer": "C",
@@ -1014,7 +1217,18 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "In hot summer weather, the metallic pendulum rod expands thermally, INCREASING its effective length $l$. Since $T = 2\\pi\\sqrt{l/g}$, a longer length increases the time period $T$, so each swing takes slightly longer and the clock runs SLOW (loses time).",
+      "shortAnswer": "C (Brass expands in summer $\\implies l \\uparrow \\implies T \\uparrow \\implies$ clock runs slow / loses time)",
+      "keyConcept": "Seasonal Thermal Drift of Pendulum Clocks: **Summer (Hot)** $\\to$ Rod expands ($l \\uparrow$) $\\to$ $T \\uparrow$ $\\to$ Clock **LOSES time (runs slow)**. **Winter (Cold)** $\\to$ Rod contracts ($l \\downarrow$) $\\to$ $T \\downarrow$ $\\to$ Clock **GAINS time (runs fast)**! (Precision clocks use **Invar** alloy with near-zero thermal expansion.)",
+      "formulasUsed": [
+        "\\text{Summer } (\\Delta T > 0) \\implies l \\uparrow \\implies T = 2\\pi\\sqrt{\\frac{l}{g}} \\uparrow \\implies \\text{Runs Slow}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Thermal Expansion): High summer temperature expands the brass rod, increasing effective length $l$.",
+        "Step 2 (Apply Pendulum Formula): Since $T = 2\\pi\\sqrt{\\frac{l}{g}}$, larger $l$ makes time period $T$ longer.",
+        "Step 3 (Effect on Clock): Because each oscillation takes slightly more than $2\\text{ s}$, the clock completes fewer swings per hour—so it runs SLOW (loses time)."
+      ],
+      "commonMistake": "Remember the opposite season too! In **WINTER**, the rod contracts ($l \\downarrow \\implies T \\downarrow$), so the clock runs **FAST (gains time)**!",
+      "explanation": "In hot summers, brass expands thermally, lengthening the pendulum ($l \\uparrow$). By $T = 2\\pi\\sqrt{l/g}$, the time period increases, so each swing takes longer and the clock runs slow (loses time).",
       "hint": "Metals expand when heated. How does a longer pendulum rod affect $T$?",
       "marks": 1,
       "negativeMarking": false,
@@ -1022,7 +1236,8 @@
       "imageUrl": "",
       "subject": "Physics",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606551103-b86b2e",
@@ -1038,7 +1253,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Positive zero error occurs when Vernier zero lies to the RIGHT of main scale zero."
         },
         {
           "letter": "B",
@@ -1046,7 +1261,7 @@
           "isCorrect": true,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. Vernier zero to the LEFT of main zero means negative zero error; subtracting $(-e)$ adds $|e|$ to observed reading."
         },
         {
           "letter": "C",
@@ -1054,7 +1269,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Backlash is a screw-gauge thread error, and a non-zero offset MUST be corrected."
         },
         {
           "letter": "D",
@@ -1062,7 +1277,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Both error type and sign correction are wrong here."
         }
       ],
       "answer": "B",
@@ -1071,7 +1286,19 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "When the jaws of a Vernier callipers are closed tightly and the zero mark of the Vernier scale lies to the LEFT of the zero mark of the main scale, the instrument reads LESS than actual length—this is a NEGATIVE zero error. (If Vernier zero lies to the RIGHT of main scale zero, it is a POSITIVE zero error.)",
+      "shortAnswer": "B (Negative zero error; add its magnitude to the observed reading)",
+      "keyConcept": "Visual Sign Convention for Vernier Zero Error: Think of a standard number line! Vernier zero to the **RIGHT** of Main $0$ ($> 0$) $\\to$ **Positive** (subtract). Vernier zero to the **LEFT** of Main $0$ ($< 0$) $\\to$ **Negative** (add)!",
+      "formulasUsed": [
+        "\\text{Vernier } 0 \\text{ LEFT of Main } 0 \\implies \\text{Negative Zero Error } (-e)",
+        "\\text{True Reading} = \\text{Observed} - (-e) = \\text{Observed} + |e|"
+      ],
+      "detailedSteps": [
+        "Step 1 (Compare Against Number Line): To the left of $0$ on a ruler is the NEGATIVE side $\\implies$ Negative Zero Error.",
+        "Step 2 (How to Compute Negative Error Magnitude): On a 10-division Vernier, if the $k$-th division coincides, $\\text{Negative Zero Error} = -(10 - k) \\times \\text{LC}$.",
+        "Step 3 (Apply Correction): Since the scale starts behind zero (under-reads), we ADD its magnitude $|e|$ to the observed reading."
+      ],
+      "commonMistake": "Also remember the calculation difference in Selina: for a NEGATIVE Vernier zero error, multiply $(N - \\text{coinciding division}) \\times \\text{LC}$, NOT $(\\text{coinciding division}) \\times \\text{LC}$!",
+      "explanation": "When closed jaws leave the Vernier zero to the LEFT of the main-scale zero, the instrument has a Negative Zero Error (it under-reads), so its magnitude must be ADDED to the observed reading.",
       "hint": "Right of main zero = Positive error; Left of main zero = Negative error.",
       "marks": 1,
       "negativeMarking": false,
@@ -1079,7 +1306,8 @@
       "imageUrl": "",
       "subject": "Physics",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606551103-7fd9c8",
@@ -1095,7 +1323,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. $1\\text{ J} = 1\\text{ N}\\cdot\\text{m} = (1\\text{ kg}\\cdot\\text{m}\\cdot\\text{s}^{-2})\\cdot\\text{m} = 1\\text{ kg}\\cdot\\text{m}^2\\cdot\\text{s}^{-2}$."
         },
         {
           "letter": "B",
@@ -1103,7 +1331,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Strict SI convention: spelled-out unit names ALWAYS start with a LOWERCASE letter (`5 newton` or `5 joule`)—ONLY their symbols are capitalised (`5 N`, `5 J`)!"
         },
         {
           "letter": "C",
@@ -1111,7 +1339,7 @@
           "isCorrect": true,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. Alongside the 7 base units, radian and steradian are the 2 supplementary SI units."
         },
         {
           "letter": "D",
@@ -1119,7 +1347,7 @@
           "isCorrect": true,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. $1\\text{ quintal} = 100\\text{ kg}$ and $1\\text{ metric tonne} = 10 \\times 100\\text{ kg} = 1000\\text{ kg}$."
         }
       ],
       "answer": "",
@@ -1130,7 +1358,20 @@
         "C",
         "D"
       ],
-      "explanation": "(A) True—SI units of derived quantities like Joule ($\\text{kg}\\cdot\\text{m}^2/\\text{s}^2$) are built from base units. (B) False—unit symbols named after scientists are capitalised as symbols ($\\text{N}$, $\\text{J}$, $\\text{W}$), but written in LOWERCASE when spelled out in full (newton, joule, watt), and NEVER pluralised as symbols (`5 m`, never `5 ms` or `5 mts`). (C) True—radian (plane angle) and steradian (solid angle) are the two supplementary SI units. (D) True—$1\\text{ quintal} = 100\\text{ kg}$ and $1\\text{ metric tonne} = 1000\\text{ kg}$.",
+      "shortAnswer": "A, C, D",
+      "keyConcept": "SI Writing Conventions (Selina Rules): (1) Spelled-out scientist units are LOWERCASE (`newton`, `joule`, `watt`); (2) Symbols for scientist units are UPPERCASE (`N`, `J`, `W`); (3) Symbols are NEVER pluralised (`5 kg`, never `5 kgs`) and take NO full stop unless at sentence end.",
+      "formulasUsed": [
+        "1\\text{ J} = 1\\text{ kg}\\cdot\\text{m}^2\\cdot\\text{s}^{-2}",
+        "1\\text{ metric tonne} = 10\\text{ quintals} = 1000\\text{ kg}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Check A): Derive Joule from $W = F \\cdot d = ma \\cdot d \\implies \\text{kg}\\cdot\\text{m}^2\\cdot\\text{s}^{-2}$. A is CORRECT.",
+        "Step 2 (Check B): Spelled-out names must begin with lowercase (`newton`, NOT `Newton`). B is INCORRECT.",
+        "Step 3 (Check C): Radian (plane angle) and steradian (solid angle) are the 2 supplementary SI units. C is CORRECT.",
+        "Step 4 (Check D): $1\\text{ tonne} = 10\\text{ quintals} = 1000\\text{ kg}$. D is CORRECT."
+      ],
+      "commonMistake": "Option B catches almost every student in ICSE Class 9! Remember: `5 N` (capital symbol) OR `5 newton` (lowercase full word)—NEVER `5 Newton`!",
+      "explanation": "Statements A ($1\\text{ J} = 1\\text{ kg}\\cdot\\text{m}^2\\cdot\\text{s}^{-2}$), C (radian & steradian), and D ($1\\text{ tonne} = 10\\text{ quintals} = 1000\\text{ kg}$) are true. Statement B violates SI convention because spelled-out scientist units start with a lowercase letter. Correct choices: A, C, D.",
       "hint": "Check the exact SI writing rules for units named after scientists!",
       "marks": 2,
       "negativeMarking": false,
@@ -1138,7 +1379,8 @@
       "imageUrl": "",
       "subject": "Physics",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606551103-117db0",
@@ -1154,7 +1396,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. Mass $m$ cancels out of the restoring torque equation, so $T = 2\\pi\\sqrt{l/g}$ has no dependence on mass or bob material."
         },
         {
           "letter": "B",
@@ -1162,7 +1404,7 @@
           "isCorrect": true,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. Isochronism holds for small angular amplitudes ($\\le 10^\\circ$)."
         },
         {
           "letter": "C",
@@ -1170,7 +1412,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Since $T \\propto \\sqrt{l}$, doubling $l$ multiplies $T$ by $\\sqrt{2} \\approx 1.414$! To DOUBLE $T$, you must QUADRUPLE $l$ ($4l$)!"
         },
         {
           "letter": "D",
@@ -1178,7 +1420,7 @@
           "isCorrect": true,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. $l = l_{\\text{string}} + r_{\\text{bob}}$ (plus hook length if any), measured from point of suspension to the bob's CG."
         }
       ],
       "answer": "",
@@ -1189,7 +1431,19 @@
         "B",
         "D"
       ],
-      "explanation": "For a simple pendulum performing small-amplitude oscillations ($T = 2\\pi\\sqrt{l/g}$): (A) True—independent of mass and material of the bob. (B) True—independent of amplitude as long as angular amplitude is small ($\\le 10^\\circ$). (C) False—$T \\propto \\sqrt{l}$, NOT directly proportional to $l$! (D) True—effective length $l$ is measured from the point of suspension to the CENTRE OF GRAVITY (centre) of the spherical bob, i.e., $l = \\text{length of string} + \\text{radius of bob}$.",
+      "shortAnswer": "A, B, D",
+      "keyConcept": "Four Laws of a Simple Pendulum ($T = 2\\pi\\sqrt{\\frac{l}{g}}$): (1) $T \\propto \\sqrt{l}$; (2) $T \\propto \\frac{1}{\\sqrt{g}}$; (3) Independent of bob mass/material; (4) Independent of small amplitude.",
+      "formulasUsed": [
+        "T = 2\\pi\\sqrt{\\frac{l}{g}}, \\quad l = l_{\\text{thread}} + r_{\\text{bob}}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Check A): Mass & material independence—TRUE.",
+        "Step 2 (Check B): Small-angle amplitude independence—TRUE.",
+        "Step 3 (Check C): $l \\to 2l \\implies T \\to \\sqrt{2}\\,T \\neq 2T$. C is INCORRECT.",
+        "Step 4 (Check D): Effective length goes to the bob's CG (centre) $= l_{\\text{thread}} + r_{\\text{bob}}$. D is CORRECT."
+      ],
+      "commonMistake": "Don't forget the square root! $l \\times 4 \\implies T \\times 2$; $l \\times 9 \\implies T \\times 3$; $l \\times 2 \\implies T \\times \\sqrt{2}$.",
+      "explanation": "A simple pendulum's time period is independent of bob mass (A) and small amplitude (B), with effective length measured to the bob's CG (D). Doubling length multiplies $T$ by $\\sqrt{2}$, not $2$ (C false). Correct choices: A, B, D.",
       "hint": "Check the exact definition of effective length $l$ and the square-root dependence in $T = 2\\pi\\sqrt{l/g}$.",
       "marks": 2,
       "negativeMarking": false,
@@ -1197,7 +1451,8 @@
       "imageUrl": "",
       "subject": "Physics",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606551103-edd5d1",
@@ -1213,7 +1468,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. Smaller least count detects finer differences, yielding greater measurement precision."
         },
         {
           "letter": "B",
@@ -1221,7 +1476,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Exactly backwards! The screw gauge ($0.01\\text{ mm}$) is $10\\times$ MORE precise than the Vernier callipers ($0.1\\text{ mm}$)."
         },
         {
           "letter": "C",
@@ -1229,7 +1484,7 @@
           "isCorrect": true,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. With $0.01\\text{ mm}$ resolution, a screw gauge accurately measures sub-millimetre wires and paper sheets."
         },
         {
           "letter": "D",
@@ -1237,7 +1492,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. An ordinary metre rule has $1\\text{ mm}$ ($0.1\\text{ cm}$) as its smallest division—$100\\times$ coarser than $0.01\\text{ mm}$!"
         }
       ],
       "answer": "",
@@ -1247,7 +1502,19 @@
         "A",
         "C"
       ],
-      "explanation": "Compare precision (least count): Metre rule $= 0.1\\text{ cm} = 1\\text{ mm}$; Standard Vernier callipers $= 0.01\\text{ cm} = 0.1\\text{ mm}$; Standard Screw gauge $= 0.001\\text{ cm} = 0.01\\text{ mm}$. Thus (A) True—smaller least count means higher precision! (B) False—screw gauge is MORE precise than Vernier callipers (10 times smaller LC). (C) True—a screw gauge can measure the thickness of a human hair or thin paper sheet cleanly. (D) False—a metre rule has LC $= 1\\text{ mm}$, NOT $0.01\\text{ mm}$.",
+      "shortAnswer": "A, C",
+      "keyConcept": "Precision Hierarchy of Lab Length Instruments: **Metre Rule** ($1\\text{ mm} = 0.1\\text{ cm}$) $<$ **Vernier Callipers** ($0.1\\text{ mm} = 0.01\\text{ cm}$) $<$ **Screw Gauge** ($0.01\\text{ mm} = 0.001\\text{ cm}$). Smaller LC = Higher Precision!",
+      "formulasUsed": [
+        "\\text{LC: Metre Rule } (0.1\\text{ cm}) > \\text{Vernier } (0.01\\text{ cm}) > \\text{Screw Gauge } (0.001\\text{ cm})"
+      ],
+      "detailedSteps": [
+        "Step 1 (Check A): Smaller LC = finer resolution = higher precision. A is CORRECT.",
+        "Step 2 (Check B): Screw gauge ($0.01\\text{ mm}$) beats Vernier ($0.1\\text{ mm}$) by $10\\times$. B is INCORRECT.",
+        "Step 3 (Check C): Thin wires and paper sheets require $0.01\\text{ mm}$ screw-gauge precision. C is CORRECT.",
+        "Step 4 (Check D): Metre rule LC is $1\\text{ mm}$, NOT $0.01\\text{ mm}$. D is INCORRECT."
+      ],
+      "commonMistake": "Watch the units $\\text{mm}$ vs $\\text{cm}$! Standard LCs in **cm**: $0.1, 0.01, 0.001\\text{ cm}$. Standard LCs in **mm**: $1, 0.1, 0.01\\text{ mm}$!",
+      "explanation": "Smaller least count means higher precision (A), making a screw gauge ($0.01\\text{ mm}$) ideal for thin wires/paper (C) and $10\\times$ more precise than Vernier callipers ($0.1\\text{ mm}$, B false), while a metre rule has $\\text{LC} = 1\\text{ mm}$ (D false). Correct choices: A, C.",
       "hint": "Remember: Smaller Least Count = Greater Precision!",
       "marks": 2,
       "negativeMarking": false,
@@ -1255,7 +1522,8 @@
       "imageUrl": "",
       "subject": "Physics",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606551103-121e58",
@@ -1271,7 +1539,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Since $\\text{LC} = \\frac{\\text{Pitch}}{N}$, decreasing pitch DECREASES the least count (making it MORE precise!)."
         },
         {
           "letter": "B",
@@ -1279,7 +1547,7 @@
           "isCorrect": true,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. Larger denominator $N$ makes $\\text{LC} = \\frac{\\text{Pitch}}{N}$ smaller (higher precision)."
         },
         {
           "letter": "C",
@@ -1287,7 +1555,7 @@
           "isCorrect": true,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. Circular zero below base line means a positive division already aligns with the base line (over-reading $\\implies$ positive zero error)."
         },
         {
           "letter": "D",
@@ -1295,7 +1563,7 @@
           "isCorrect": true,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. Circular zero crossing above the base line means the screw closed past zero (under-reading $\\implies$ negative zero error)."
         }
       ],
       "answer": "",
@@ -1306,7 +1574,19 @@
         "C",
         "D"
       ],
-      "explanation": "In a screw gauge: (A) False—decreasing pitch DECREASES least count (making it MORE precise, not less!). (B) True—increasing the number of circular scale divisions reduces $\\text{LC} = \\frac{\\text{Pitch}}{N}$. (C) True—when the anvil and spindle touch, if the zero of the circular scale stays BELOW the base line, the zero error is POSITIVE. (D) True—if zero of the circular scale crosses ABOVE the base line, the zero error is NEGATIVE.",
+      "shortAnswer": "B, C, D",
+      "keyConcept": "Improving Screw Gauge Precision & Zero-Error Identification: To decrease LC (increase precision), either **decrease Pitch** OR **increase Circular Scale Divisions ($N$)**. When studs touch: Circular $0$ **below** base line $\\to$ Positive; Circular $0$ **above** base line $\\to$ Negative.",
+      "formulasUsed": [
+        "\\text{LC} = \\frac{\\text{Pitch}}{N} \\quad (\\text{Decrease Pitch or Increase } N \\Rightarrow \\text{Smaller LC})"
+      ],
+      "detailedSteps": [
+        "Step 1 (Check A): Pitch is in the numerator, so decreasing pitch DECREASES LC. A is INCORRECT.",
+        "Step 2 (Check B): $N$ is in the denominator, so increasing $N$ DECREASES LC. B is CORRECT.",
+        "Step 3 (Check C): Circular zero BELOW reference line = Positive Zero Error. C is CORRECT.",
+        "Step 4 (Check D): Circular zero ABOVE reference line = Negative Zero Error. D is CORRECT."
+      ],
+      "commonMistake": "Remember the counter-intuitive vertical visual on a screw gauge: circular numbers increase going DOWNWARD as you open the screw, so zero **BELOW** the base line is **POSITIVE** and zero **ABOVE** is **NEGATIVE**!",
+      "explanation": "Increasing circular scale divisions lowers LC (B), circular zero below base line is positive zero error (C), and circular zero above base line is negative zero error (D). Decreasing pitch decreases—not increases—LC (A false). Correct choices: B, C, D.",
       "hint": "Recall $\\text{LC} = \\frac{\\text{Pitch}}{\\text{Number of divisions on circular scale}}$ and the circular scale zero position relative to the base line.",
       "marks": 2,
       "negativeMarking": false,
@@ -1314,7 +1594,8 @@
       "imageUrl": "",
       "subject": "Physics",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606551103-d6e673",
@@ -1330,7 +1611,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. $1\\text{ fm} = 10^{-15}\\text{ m}$ (e.g., proton radius $\\approx 0.84\\text{ fm}$)."
         },
         {
           "letter": "B",
@@ -1338,7 +1619,7 @@
           "isCorrect": true,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. $10^{-6}\\text{ m} \\times 10^2\\text{ cm/m} = 10^{-4}\\text{ cm}$."
         },
         {
           "letter": "C",
@@ -1346,7 +1627,7 @@
           "isCorrect": true,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. Defined as $\\frac{1}{12}$ the mass of one $^{12}\\text{C}$ atom ($\\approx 1.66 \\times 10^{-27}\\text{ kg}$)."
         },
         {
           "letter": "D",
@@ -1354,7 +1635,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. $100\\text{ years} = 1\\text{ century}$; $1\\text{ millennium} = 1000\\text{ years}$ ($10\\text{ centuries}$)!"
         }
       ],
       "answer": "",
@@ -1365,7 +1646,19 @@
         "B",
         "C"
       ],
-      "explanation": "Check exact powers of $10$: (A) $1\\text{ fermi} = 10^{-15}\\text{ m}$ — TRUE (used for nuclear radii). (B) $1\\text{ micron (\\mu m)} = 10^{-6}\\text{ m} = 10^{-4}\\text{ cm}$ — TRUE. (C) $1\\text{ amu (u)} \\approx 1.66 \\times 10^{-27}\\text{ kg}$ — TRUE (used for atomic masses). (D) $1\\text{ millennium} = 1000\\text{ years}$ (NOT $100\\text{ years}$, which is a century!).",
+      "shortAnswer": "A, B, C",
+      "keyConcept": "Essential Selina Table of Tiny & Large Units: $1\\text{ fm} = 10^{-15}\\text{ m}$, $1\\text{ \\mu m} = 10^{-6}\\text{ m}$, $1\\text{ u} = 1.66 \\times 10^{-27}\\text{ kg}$, $1\\text{ decade} = 10\\text{ yr}$, $1\\text{ century} = 100\\text{ yr}$, $1\\text{ millennium} = 1000\\text{ yr}$.",
+      "formulasUsed": [
+        "1\\text{ fm} = 10^{-15}\\text{ m}, \\quad 1\\text{ \\mu m} = 10^{-6}\\text{ m}, \\quad 1\\text{ u} = 1.66 \\times 10^{-27}\\text{ kg}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Check A): $1\\text{ fermi} = 10^{-15}\\text{ m}$. A is CORRECT.",
+        "Step 2 (Check B): $1\\text{ \\mu m} = 10^{-6}\\text{ m} = 10^{-4}\\text{ cm}$. B is CORRECT.",
+        "Step 3 (Check C): $1\\text{ u} \\approx 1.66 \\times 10^{-27}\\text{ kg}$. C is CORRECT.",
+        "Step 4 (Check D): Millennium means $1000$ years (from Latin *mille* = thousand), not $100$. D is INCORRECT."
+      ],
+      "commonMistake": "Also watch $1\\text{ solar mass} = 2 \\times 10^{30}\\text{ kg}$ (largest mass unit in Selina) and $1\\text{ leap year} = 366\\text{ days}$!",
+      "explanation": "Conversions A (fermi), B (micron), and C (amu) are exact. Statement D is false because $1\\text{ millennium} = 1000\\text{ years}$ ($100\\text{ years}$ is a century). Correct choices: A, B, C.",
       "hint": "Check every exponent carefully, and distinguish century ($100\\text{ yr}$) from millennium ($1000\\text{ yr}$).",
       "marks": 2,
       "negativeMarking": false,
@@ -1373,7 +1666,8 @@
       "imageUrl": "",
       "subject": "Physics",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606551103-109125",
@@ -1389,7 +1683,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. $T = \\frac{40\\text{ s}}{20} = 2\\text{ s}$ and $f = \\frac{1}{2} = 0.5\\text{ Hz}$."
         },
         {
           "letter": "B",
@@ -1397,7 +1691,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Since $T \\propto \\sqrt{l}$, quadrupling $l$ ($4l$) only DOUBLES $T$ ($\\sqrt{4} = 2$)."
         },
         {
           "letter": "C",
@@ -1405,7 +1699,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. $g$ is in the DENOMINATOR of $T = 2\\pi\\sqrt{l/g}$! When $g \\to 0$, $T \\to \\infty$ (infinite—the pendulum never swings back!)"
         },
         {
           "letter": "D",
@@ -1413,7 +1707,7 @@
           "isCorrect": true,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. Since $g_{\\text{poles}} > g_{\\text{equator}}$ and $T \\propto \\frac{1}{\\sqrt{g}}$, $T_{\\text{poles}} < T_{\\text{equator}}$ (clock runs slightly faster at the poles!)."
         }
       ],
       "answer": "",
@@ -1423,7 +1717,20 @@
         "A",
         "D"
       ],
-      "explanation": "Check each pendulum numerical: (A) $T = \\frac{40\\text{ s}}{20\\text{ osc}} = 2.0\\text{ s}$, so $f = \\frac{1}{2} = 0.5\\text{ Hz}$ — TRUE! (B) If $l$ increases by $4$ times, $T$ doubles (not quadruples) — FALSE. (C) At the centre of the Earth, $g = 0$, so $T = 2\\pi\\sqrt{l/0} = \\infty$ (the pendulum stops oscillating; it does NOT become zero!) — FALSE. (D) Since $g$ is slightly greater at the poles than at the equator, $T_{\\text{pole}} < T_{\\text{equator}}$, so a pendulum clock taken from equator to pole runs slightly FASTER — TRUE!",
+      "shortAnswer": "A, D",
+      "keyConcept": "Extreme & Geographical Cases of $T = 2\\pi\\sqrt{\\frac{l}{g}}$: (1) At Earth's centre or inside a weightless spacecraft ($g = 0$), $T = \\infty$ (stops oscillating); (2) Poles have slightly larger $g$ than the equator $\\implies$ shorter $T$ at the poles.",
+      "formulasUsed": [
+        "T = \\frac{\\text{Total Time}}{\\text{Number of Oscillations}}, \\quad f = \\frac{1}{T}",
+        "g = 0 \\implies T = 2\\pi\\sqrt{\\frac{l}{0}} = \\infty"
+      ],
+      "detailedSteps": [
+        "Step 1 (Check A): $T = 40/20 = 2\\text{ s}$, $f = 1/2 = 0.5\\text{ Hz}$. A is CORRECT.",
+        "Step 2 (Check B): $l \\to 4l \\implies T \\to \\sqrt{4}\\,T = 2T$ (doubles, not quadruples). B is INCORRECT.",
+        "Step 3 (Check C): Dividing by $g = 0$ makes $T = \\infty$ (NOT $0$!). Without gravity there is zero restoring force, so a displaced bob stays where you put it forever. C is INCORRECT.",
+        "Step 4 (Check D): Earth is slightly flattened at the poles ($R_{\\text{pole}} < R_{\\text{eq}} \\implies g_{\\text{pole}} > g_{\\text{eq}} \\implies T_{\\text{pole}} < T_{\\text{eq}}$). D is CORRECT."
+      ],
+      "commonMistake": "Option C ('at $g = 0$, $T = 0$') is a classic exam killer! Always check whether a variable is in the numerator or DENOMINATOR: $\\frac{l}{0} = \\infty$, NEVER $0$!",
+      "explanation": "20 swings in 40 s gives $T = 2\\text{ s}, f = 0.5\\text{ Hz}$ (A true), and higher $g$ at the poles shortens $T$ (D true). Quadrupling $l$ doubles $T$ (B false), and at $g = 0$, $T = \\infty$ rather than $0$ (C false). Correct choices: A, D.",
       "hint": "Check what happens when $g = 0$ (denominator!) and compare $g$ at Earth's poles vs equator.",
       "marks": 2,
       "negativeMarking": false,
@@ -1431,7 +1738,8 @@
       "imageUrl": "",
       "subject": "Physics",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606551103-f7e51d",
@@ -1447,7 +1755,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. $1\\text{ MSD} = 0.1\\text{ cm}$, $1\\text{ VSD} = 0.09\\text{ cm}$, so $\\text{LC} = 0.1 - 0.09 = 0.01\\text{ cm}$."
         },
         {
           "letter": "B",
@@ -1455,7 +1763,7 @@
           "isCorrect": true,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. If human stopwatch reaction error is $\\pm 0.2\\text{ s}$, dividing across $20$ swings shrinks the error per period to just $\\pm 0.01\\text{ s}$!"
         },
         {
           "letter": "C",
@@ -1463,7 +1771,7 @@
           "isCorrect": true,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. Example: $2000\\text{ m} = 2\\text{ km}$—since $\\text{km} > \\text{m}$, the numerical value shrinks ($2 < 2000$)."
         },
         {
           "letter": "D",
@@ -1471,7 +1779,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. $1\\text{ m}^3 = (100\\text{ cm})^3 = 10^6\\text{ cm}^3 = 1000\\text{ litres}$ (NOT $100\\text{ litres}$)!"
         }
       ],
       "answer": "",
@@ -1482,7 +1790,20 @@
         "B",
         "C"
       ],
-      "explanation": "(A) True—a Vernier callipers' Vernier scale has $10$ divisions equal to $9\\text{ mm}$ ($1\\text{ VSD} = 0.9\\text{ mm}$), so $\\text{LC} = 1\\text{ mm} - 0.9\\text{ mm} = 0.1\\text{ mm} = 0.01\\text{ cm}$. (B) True—measuring $20$ oscillations instead of $1$ divides human reaction-time error by $20$, drastically improving accuracy! (C) True—a physical measurement always needs both a numerical magnitude $n$ and a unit $u$ ($Q = n \\cdot u$), where $n \\propto \\frac{1}{u}$ (larger unit gives smaller numerical value). (D) False—$1\\text{ m}^3 = 10^6\\text{ cm}^3 = 1000\\text{ litres}$ (NOT $100\\text{ litres}$).",
+      "shortAnswer": "A, B, C",
+      "keyConcept": "Core Measurement Principles: (1) Standard Vernier LC $= 0.01\\text{ cm}$; (2) Multi-oscillation averaging shrinks random reaction error by $1/N$; (3) $Q = n \\cdot u \\implies n \\propto \\frac{1}{u}$; (4) $1\\text{ m}^3 = 1000\\text{ L}$.",
+      "formulasUsed": [
+        "Q = n_1 u_1 = n_2 u_2 \\implies n \\propto \\frac{1}{u}",
+        "1\\text{ m}^3 = 1000\\text{ L} = 10^6\\text{ cm}^3"
+      ],
+      "detailedSteps": [
+        "Step 1 (Check A): $10\\text{ VSD} = 9\\text{ mm} \\implies \\text{LC} = 0.1\\text{ mm} = 0.01\\text{ cm}$. A is CORRECT.",
+        "Step 2 (Check B): Timing $20$ oscillations divides stopwatch start/stop reaction error by $20$. B is CORRECT.",
+        "Step 3 (Check C): $n \\propto \\frac{1}{u}$ (bigger unit $\\implies$ smaller number). C is CORRECT.",
+        "Step 4 (Check D): $1\\text{ m}^3 = 1000\\text{ L}$, NOT $100\\text{ L}$. D is INCORRECT."
+      ],
+      "commonMistake": "Remember the tank visualization for $1\\text{ m}^3 = 1000\\text{ L}$: a standard rooftop Sintex $1000\\text{-litre}$ water tank is about $1\\text{ m} \\times 1\\text{ m} \\times 1\\text{ m}$!",
+      "explanation": "Statements A (standard Vernier LC $= 0.01\\text{ cm}$), B (20-oscillation error reduction), and C ($n_1 u_1 = n_2 u_2$) are all true. Statement D is false because $1\\text{ m}^3 = 1000\\text{ litres}$. Correct choices: A, B, C.",
       "hint": "Check why teachers make you time 20 oscillations instead of 1, and recall $1\\text{ m}^3 = 1000\\text{ L}$.",
       "marks": 2,
       "negativeMarking": false,
@@ -1490,7 +1811,8 @@
       "imageUrl": "",
       "subject": "Physics",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     }
   ],
   "tags": [],
