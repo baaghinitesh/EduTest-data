@@ -52,12 +52,12 @@
   ],
   "isAiGenerated": true,
   "aiAgentLabel": "Google",
-  "id": "d620a8f0-5707-4b63-84a0-902c43ce3632",
+  "id": "d620a8f0-5a12-4b88-9c31-6b37bf47ecda",
   "totalMarks": 32,
   "totalQuestions": 25,
   "questions": [
     {
-      "id": "q-1798815556617-e7944c",
+      "id": "q-icse8-chem1-01",
       "order": 1,
       "question": "When $100\\text{ g}$ of pure calcium carbonate ($\\text{CaCO}_3$) is strongly heated in a sealed vessel, it decomposes completely to leave $56\\text{ g}$ of solid calcium oxide ($\\text{CaO}$) and carbon dioxide ($\\text{CO}_2$) gas. What exact mass of $\\text{CO}_2$ is formed?",
       "type": "mcq",
@@ -70,7 +70,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Incorrect. $56\\text{ g}$ is the mass of calcium oxide ($\\text{CaO}$), not $\\text{CO}_2$."
+          "explanation": "Incorrect. $56\\text{ g}$ is the mass of solid calcium oxide ($\\text{CaO}$), not $\\text{CO}_2$."
         },
         {
           "letter": "B",
@@ -78,7 +78,7 @@
           "isCorrect": true,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Correct. $100\\text{ g} - 56\\text{ g} = 44\\text{ g}$ of $\\text{CO}_2$ gas by conservation of mass."
+          "explanation": "Correct. By Lavoisier's Law of Conservation of Mass: $m_{\\text{CO}_2} = 100\\text{ g} - 56\\text{ g} = 44\\text{ g}$!"
         },
         {
           "letter": "C",
@@ -86,7 +86,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Incorrect. Adding $100 + 56 = 156\\text{ g}$ violates conservation of mass!"
+          "explanation": "Incorrect. Adding $100 + 56 = 156\\text{ g}$ violates conservation of mass—products cannot weigh more than reactants!"
         },
         {
           "letter": "D",
@@ -94,7 +94,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Incorrect. Gas molecules still have exact conserved mass—$44\\text{ g}$ does not vanish!"
+          "explanation": "Incorrect. Gases are matter and have exact conserved mass—$44\\text{ g}$ of $\\text{CO}_2$ gas is trapped inside the sealed vessel!"
         }
       ],
       "answer": "B",
@@ -103,7 +103,19 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "According to Lavoisier's Law of Conservation of Mass, total mass of reactants equals total mass of products in any closed chemical reaction: $\\text{Mass}(\\text{CaCO}_3) = \\text{Mass}(\\text{CaO}) + \\text{Mass}(\\text{CO}_2) \\implies 100\\text{ g} = 56\\text{ g} + m_{\\text{CO}_2} \\implies m_{\\text{CO}_2} = 44\\text{ g}$.",
+      "shortAnswer": "B ($44\\text{ g}$ of $\\text{CO}_2$)",
+      "keyConcept": "Law of Conservation of Mass (Antoine Lavoisier, 1774): Matter can neither be created nor destroyed in any chemical reaction. Therefore, $\\sum \\text{Mass of Reactants} = \\sum \\text{Mass of Products}$!",
+      "formulasUsed": [
+        "\\text{CaCO}_3(s) \\xrightarrow{\\Delta} \\text{CaO}(s) + \\text{CO}_2(g)",
+        "m_{\\text{CaCO}_3} = m_{\\text{CaO}} + m_{\\text{CO}_2} \\implies m_{\\text{CO}_2} = 100 - 56 = 44\\text{ g}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Write Reaction & Given Masses): $\\text{CaCO}_3\\; (100\\text{ g}) \\to \\text{CaO}\\; (56\\text{ g}) + \\text{CO}_2\\; (x\\text{ g})$.",
+        "Step 2 (Apply Law of Conservation of Mass): Total Reactant Mass $= $ Total Product Mass $\\implies 100\\text{ g} = 56\\text{ g} + x$.",
+        "Step 3 (Solve for $x$): $x = 100\\text{ g} - 56\\text{ g} = 44\\text{ g}$ of $\\text{CO}_2$ (note: also matches exact molar masses $100 = 56 + 44$!)."
+      ],
+      "commonMistake": "Remember why the question specifies a **sealed vessel**: in an OPEN crucible, the $44\\text{ g}$ of invisible $\\text{CO}_2$ escapes into the room, making the crucible look $44\\text{ g}$ lighter—yet the Law of Conservation of Mass STILL holds!",
+      "explanation": "By the Law of Conservation of Mass, total reactant mass equals total product mass: $100\\text{ g} = 56\\text{ g} + m_{\\text{CO}_2} \\implies m_{\\text{CO}_2} = 44\\text{ g}$.",
       "hint": "Apply Lavoisier's Law of Conservation of Mass: Total Reactant Mass = Total Product Mass.",
       "marks": 1,
       "negativeMarking": false,
@@ -111,10 +123,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815556617-729d56",
+      "id": "q-icse8-chem1-02",
       "order": 2,
       "question": "Under a microscope, tiny pollen grains suspended in still water (or dust particles in a beam of sunlight) move continuously in irregular zig-zag paths (Brownian motion). What causes this motion?",
       "type": "mcq",
@@ -127,7 +140,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Incorrect. Pollen grains are non-motile—even dead smoke or ink particles show identical Brownian motion!"
+          "explanation": "Incorrect. Robert Brown checked dead century-old pollen and lifeless carbon/dust particles and saw the EXACT same zig-zag jittering!"
         },
         {
           "letter": "B",
@@ -135,7 +148,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Incorrect. Gravity pulls steadily straight downward, not in random zig-zag directions."
+          "explanation": "Incorrect. Gravity pulls in one steady downward direction, NEVER in random multi-directional zig-zags."
         },
         {
           "letter": "C",
@@ -143,7 +156,7 @@
           "isCorrect": true,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Correct. Unequal random collisions by invisible, rapidly moving molecules of the surrounding fluid push suspended particles in zig-zag paths."
+          "explanation": "Correct. Invisible fast-moving fluid molecules bombard the microscopic suspended grain unequally from all sides, knocking it along a random zig-zag trajectory!"
         },
         {
           "letter": "D",
@@ -151,7 +164,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Incorrect. Brownian motion occurs even with electrically neutral particles in neutral liquids."
+          "explanation": "Incorrect. Glass and pollen are non-magnetic; Brownian motion is purely thermal molecular bombardment."
         }
       ],
       "answer": "C",
@@ -160,7 +173,19 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "Brownian motion (discovered by Robert Brown in 1827 using pollen grains in water) is the continuous, random zig-zag movement of microscopic suspended particles caused by unequal bombardment by fast-moving invisible molecules of the surrounding fluid (liquid or gas).",
+      "shortAnswer": "C (Continuous unequal collisions by invisible, rapidly moving fluid molecules)",
+      "keyConcept": "Brownian Motion (Robert Brown, 1827 — Direct Proof of Kinetic Theory): At any microsecond, slightly more fast-moving water (or air) molecules strike one side of a tiny suspended speck than the opposite side, kicking the speck unpredictably in a continuous **zig-zag path**!",
+      "formulasUsed": [
+        "\\text{Unequal Fluid Molecule Impacts} \\implies \\text{Random Zig-Zag Brownian Motion}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Observe Phenomenon): Microscopic specks (pollen in water, smoke in air) dance endlessly in jagged zig-zags even in completely still water.",
+        "Step 2 (Identify Microscopic Cause): Water/air molecules are far too small to see, yet they move rapidly at high thermal speeds and collide unevenly against the visible speck from random directions.",
+        "Step 3 (Scientific Significance): Provides direct experimental proof that (1) matter consists of tiny discrete particles, AND (2) those particles are in ceaseless random motion!"
+      ],
+      "commonMistake": "Don't forget that **smoke particles in air** (viewed in a smoke cell) show Brownian motion too—it happens in BOTH liquids AND gases!",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='220' fill='#f8fafc' rx='10'/><text x='210' y='22' font-family='sans-serif' font-size='13' font-weight='bold' fill='#0f172a' text-anchor='middle'>Brownian Motion: Unequal Molecular Bombardment</text><rect x='25' y='44' width='180' height='142' rx='8' fill='#ffffff' stroke='#0284c7' stroke-width='2'/><polyline points='55,150 85,112 72,78 118,95 148,66 165,120 132,155 178,140' fill='none' stroke='#dc2626' stroke-width='2.5'/><circle cx='55' cy='150' r='5' fill='#0284c7'/><circle cx='178' cy='140' r='6' fill='#dc2626'/><text x='115' y='178' font-family='sans-serif' font-size='10' font-weight='bold' fill='#0369a1' text-anchor='middle'>Random Zig-Zag Path</text><rect x='225' y='44' width='170' height='142' rx='8' fill='#fef3c7' stroke='#d97706' stroke-width='2'/><circle cx='310' cy='115' r='22' fill='#f59e0b' stroke='#92400e' stroke-width='2'/><text x='310' y='119' font-family='sans-serif' font-size='10' font-weight='bold' fill='#ffffff' text-anchor='middle'>Pollen</text><circle cx='274' cy='98' r='4' fill='#0284c7'/><circle cx='270' cy='115' r='4' fill='#0284c7'/><circle cx='276' cy='132' r='4' fill='#0284c7'/><circle cx='348' cy='108' r='4' fill='#0284c7'/><line x1='282' y1='115' x2='286' y2='115' stroke='#dc2626' stroke-width='2.5'/><text x='310' y='172' font-family='sans-serif' font-size='10' font-weight='bold' fill='#92400e' text-anchor='middle'>More hits on left → Kicked right!</text><text x='210' y='208' font-family='sans-serif' font-size='11' font-weight='bold' fill='#334155' text-anchor='middle'>Proves molecules are tiny and in ceaseless random motion</text></svg>",
+      "explanation": "Brownian motion is caused by continuous, unequal bombardment of microscopic suspended particles by fast, randomly moving invisible molecules of the surrounding liquid or gas.",
       "hint": "Why do tiny pollen grains in water or dust motes in a sunbeam jitter randomly in zig-zag paths?",
       "marks": 1,
       "negativeMarking": false,
@@ -168,10 +193,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815556617-f6ff31",
+      "id": "q-icse8-chem1-03",
       "order": 3,
       "question": "In Landolt's sealed H-shaped glass tube experiment, barium chloride ($\\text{BaCl}_2$) solution in one limb is mixed with sodium sulphate ($\\text{Na}_2\\text{SO}_4$) solution in the other limb to form a dense white precipitate of $\\text{BaSO}_4$. How does the total mass of the sealed tube compare before and after mixing?",
       "type": "mcq",
@@ -184,7 +210,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Correct. In a sealed Landolt tube, no matter enters or escapes; atoms merely rearrange, so total mass stays exactly identical."
+          "explanation": "Correct. Inside the hermetically sealed Landolt H-tube, no matter enters or leaves—existing atoms simply recombine into $\\text{BaSO}_4\\downarrow + 2\\text{NaCl}$, so total mass stays identical!"
         },
         {
           "letter": "B",
@@ -192,7 +218,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Incorrect. Forming a solid precipitate from dissolved ions rearranges existing atoms without creating extra mass."
+          "explanation": "Incorrect. Precipitating solid $\\text{BaSO}_4$ uses the EXACT $\\text{Ba}^{2+}$ and $\\text{SO}_4^{2-}$ ions already weighed inside the liquids—zero extra mass is created!"
         },
         {
           "letter": "C",
@@ -200,7 +226,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Incorrect. No gas escapes from a hermetically sealed Landolt tube, so mass cannot drop."
+          "explanation": "Incorrect. No measurable mass is lost in chemical precipitation."
         },
         {
           "letter": "D",
@@ -208,7 +234,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Incorrect. Conservation of mass holds identically for both physical and chemical changes."
+          "explanation": "Incorrect. Two reactants form two products by ion exchange, preserving total mass strictly."
         }
       ],
       "answer": "A",
@@ -217,7 +243,20 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "In the classic Landolt H-tube experiment verifying the Law of Conservation of Mass, aqueous $\\text{BaCl}_2$ and $\\text{Na}_2\\text{SO}_4$ (or $\\text{AgNO}_3$ and $\\text{NaCl}$) are sealed in separate limbs, weighed, tilted to mix and form a white precipitate ($\\text{BaSO}_4$ or $\\text{AgCl}$), and re-weighed. Total mass remains STRICTLY UNCHANGED because the tube is sealed and no atoms are created or destroyed!",
+      "shortAnswer": "A (Total mass remains strictly unchanged before and after precipitation)",
+      "keyConcept": "Landolt's H-Tube Experimental Verification (Selina Ch 1 Classic Experiment): Two clear aqueous solutions ($\\text{BaCl}_2$ and $\\text{Na}_2\\text{SO}_4$, or $\\text{AgNO}_3$ and $\\text{NaCl}$) are sealed in the two limbs of an H-tube, weighed, tilted to mix and precipitate, and re-weighed—proving **$\\text{Mass before} = \\text{Mass after}$**!",
+      "formulasUsed": [
+        "\\text{BaCl}_2(aq) + \\text{Na}_2\\text{SO}_4(aq) \\longrightarrow \\text{BaSO}_4(s)\\downarrow\\; [\\text{White ppt}] + 2\\text{NaCl}(aq)",
+        "m_{\\text{before tilting}} = m_{\\text{after precipitation}}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Before Tilting): Weigh the sealed H-tube holding separate clear $\\text{BaCl}_2$ and $\\text{Na}_2\\text{SO}_4$ solutions; record mass $W_1$.",
+        "Step 2 (Tilt & React): Tilt the H-tube so both solutions mix, forming an instant dense white precipitate of insoluble $\\text{BaSO}_4$.",
+        "Step 3 (Re-weigh): Weigh the sealed tube again ($W_2$). Finding $W_1 = W_2$ experimentally verifies Lavoisier's Law of Conservation of Mass!"
+      ],
+      "commonMistake": "Students sometimes think forming a heavy solid precipitate makes the flask weigh MORE (Option B)! Remember: the $\\text{Ba}^{2+}$ and $\\text{SO}_4^{2-}$ ions were ALREADY dissolved and weighed inside the liquid before mixing!",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='220' fill='#f8fafc' rx='10'/><text x='210' y='20' font-family='sans-serif' font-size='13' font-weight='bold' fill='#0f172a' text-anchor='middle'>Landolt's H-Tube Experiment (Conservation of Mass)</text><rect x='48' y='46' width='26' height='118' rx='4' fill='#ffffff' stroke='#334155' stroke-width='2'/><rect x='114' y='46' width='26' height='118' rx='4' fill='#ffffff' stroke='#334155' stroke-width='2'/><rect x='74' y='80' width='40' height='16' fill='#ffffff' stroke='#334155' stroke-width='2'/><rect x='50' y='112' width='22' height='50' fill='#bae6fd'/><rect x='116' y='112' width='22' height='50' fill='#fef3c7'/><text x='61' y='138' font-family='sans-serif' font-size='8' font-weight='bold' fill='#0369a1' text-anchor='middle'>BaCl₂</text><text x='127' y='138' font-family='sans-serif' font-size='8' font-weight='bold' fill='#92400e' text-anchor='middle'>Na₂SO₄</text><text x='94' y='184' font-family='sans-serif' font-size='11' font-weight='bold' fill='#0f172a' text-anchor='middle'>Before: Mass = W₁</text><line x1='164' y1='106' x2='236' y2='106' stroke='#16a34a' stroke-width='3'/><polygon points='234,101 246,106 234,111' fill='#16a34a'/><text x='204' y='96' font-family='sans-serif' font-size='10' font-weight='bold' fill='#166534' text-anchor='middle'>Tilt &amp; Mix</text><text x='204' y='124' font-family='sans-serif' font-size='10' fill='#475569' text-anchor='middle'>(Sealed!)</text><rect x='272' y='46' width='26' height='118' rx='4' fill='#ffffff' stroke='#334155' stroke-width='2'/><rect x='338' y='46' width='26' height='118' rx='4' fill='#ffffff' stroke='#334155' stroke-width='2'/><rect x='298' y='80' width='40' height='16' fill='#ffffff' stroke='#334155' stroke-width='2'/><rect x='274' y='112' width='22' height='32' fill='#e2e8f0'/><rect x='274' y='144' width='22' height='18' fill='#ffffff' stroke='#94a3b8' stroke-width='1'/><rect x='340' y='112' width='22' height='32' fill='#e2e8f0'/><rect x='340' y='144' width='22' height='18' fill='#ffffff' stroke='#94a3b8' stroke-width='1'/><text x='318' y='184' font-family='sans-serif' font-size='11' font-weight='bold' fill='#166534' text-anchor='middle'>After: W₂ = W₁ (Exact!)</text><text x='210' y='208' font-family='sans-serif' font-size='11' font-weight='bold' fill='#0369a1' text-anchor='middle'>BaCl₂ + Na₂SO₄ → White BaSO₄↓ + 2NaCl  (Zero Mass Change)</text></svg>",
+      "explanation": "In a hermetically sealed Landolt H-tube, no matter enters or escapes during precipitation of $\\text{BaSO}_4$, so the total mass remains strictly identical before and after mixing.",
       "hint": "In a closed Landolt tube where no gas can escape, does chemical precipitation change total mass?",
       "marks": 1,
       "negativeMarking": false,
@@ -225,10 +264,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815556617-a9a472",
+      "id": "q-icse8-chem1-04",
       "order": 4,
       "question": "When a weighed ribbon of magnesium is burned in an open crucible, the resulting white ash ($\\text{MgO}$) weighs MORE than the original magnesium ribbon. How does this reconcile with the Law of Conservation of Mass?",
       "type": "mcq",
@@ -241,7 +281,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Incorrect. Law of Conservation of Mass is NEVER violated in any chemical reaction!"
+          "explanation": "Incorrect. The Law of Conservation of Mass holds 100% in EVERY combustion reaction when all gaseous reactants and products are accounted for!"
         },
         {
           "letter": "B",
@@ -249,7 +289,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Incorrect. Heat energy from a Bunsen flame does not add measurable grams of matter to ash."
+          "explanation": "Incorrect. Flame heat supplies activation energy; it does not create new magnesium atoms."
         },
         {
           "letter": "C",
@@ -257,7 +297,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Incorrect. Ash is actually magnesium oxide ($\\text{MgO}$), not pure magnesium."
+          "explanation": "Incorrect. White ash is primarily magnesium OXIDE ($\\text{MgO}$), formed by combining with atmospheric oxygen."
         },
         {
           "letter": "D",
@@ -265,7 +305,7 @@
           "isCorrect": true,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Correct. Magnesium chemically combines with atmospheric oxygen ($2\\text{Mg} + \\text{O}_2 \\to 2\\text{MgO}$), so the mass of $\\text{MgO}$ equals mass of $\\text{Mg}$ PLUS mass of oxygen combined!"
+          "explanation": "Correct. $2\\text{Mg} + \\text{O}_2 \\to 2\\text{MgO}$: $\\text{Mass}(\\text{MgO}) = \\text{Mass}(\\text{Mg}) + \\text{Mass}(\\text{O}_2\\text{ absorbed from air})$!"
         }
       ],
       "answer": "D",
@@ -274,7 +314,19 @@
       "correctAnswers": [
         "D"
       ],
-      "explanation": "When a wooden log or magnesium ribbon burns in an OPEN dish, mass appears to change ONLY because gaseous reactants/products ($\\text{O}_2$ absorbed from air, or $\\text{CO}_2$ and $\\text{H}_2\\text{O}$ vapour escaping into air) were NOT weighed! For burning magnesium ($2\\text{Mg} + \\text{O}_2 \\to 2\\text{MgO}$), white $\\text{MgO}$ ash weighs MORE than the starting Mg strip because atmospheric oxygen combined with it. Law of Conservation of Mass still holds 100%!",
+      "shortAnswer": "D (Magnesium combines chemically with atmospheric $\\text{O}_2$, so $\\text{MgO}$ includes the mass of oxygen)",
+      "keyConcept": "Apparent Mass Gain/Loss in Open-Air Combustion (Selina Board Favourite): Burning **Magnesium** appears to GAIN mass because invisible atmospheric $\\text{O}_2$ is absorbed into solid $\\text{MgO}$. Burning a **Candle/Wood** appears to LOSE mass because gaseous $\\text{CO}_2$ and $\\text{H}_2\\text{O}$ escape into the room! In BOTH cases, total mass is 100% conserved!",
+      "formulasUsed": [
+        "2\\text{Mg}(s) + \\text{O}_2(g) \\longrightarrow 2\\text{MgO}(s)",
+        "m_{\\text{MgO}} = m_{\\text{Mg}} + m_{\\text{O}_2} > m_{\\text{Mg}}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Account for All Reactants): Magnesium doesn't react alone—it pulls invisible $\\text{O}_2$ gas out of the surrounding air!",
+        "Step 2 (Compare Masses): For example, $24\\text{ g}$ of $\\text{Mg}$ combines with $16\\text{ g}$ of atmospheric $\\text{O}_2$ to form $40\\text{ g}$ of white $\\text{MgO}$ ash ($40\\text{ g} > 24\\text{ g}$).",
+        "Step 3 (Verify Conservation): $\\text{Mass}(\\text{Mg}) + \\text{Mass}(\\text{O}_2) = 24 + 16 = 40\\text{ g} = \\text{Mass}(\\text{MgO})$ — Law of Conservation of Mass holds EXACTLY!"
+      ],
+      "commonMistake": "Never claim the Law of Conservation of Mass 'fails in open air'—it NEVER fails; open air simply makes it hard to weigh the invisible gases entering or leaving!",
+      "explanation": "Magnesium combines chemically with atmospheric oxygen ($2\\text{Mg} + \\text{O}_2 \\to 2\\text{MgO}$), so the white $\\text{MgO}$ ash equals the mass of magnesium PLUS the mass of oxygen absorbed from air—strictly obeying conservation of mass.",
       "hint": "Account for invisible gaseous oxygen absorbed from air during combustion of magnesium!",
       "marks": 1,
       "negativeMarking": false,
@@ -282,10 +334,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815556617-45d6c6",
+      "id": "q-icse8-chem1-05",
       "order": 5,
       "question": "Cotton plugs soaked in concentrated $\\text{NH}_3$ (mol. mass $17$) and concentrated $\\text{HCl}$ (mol. mass $36.5$) are inserted simultaneously into opposite ends of a horizontal glass tube. Where does the white ring of solid $\\text{NH}_4\\text{Cl}$ appear, and why?",
       "type": "mcq",
@@ -298,7 +351,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Incorrect. The ring forms at the exact midpoint ONLY if both gases had identical molecular masses."
+          "explanation": "Incorrect. The white ring would form at the midpoint ONLY if both gases had identical molecular masses and diffusion speeds!"
         },
         {
           "letter": "B",
@@ -306,7 +359,7 @@
           "isCorrect": true,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Correct. Lighter $\\text{NH}_3$ ($M = 17$) diffuses faster and travels farther than heavier $\\text{HCl}$ ($M = 36.5$), so the white $\\text{NH}_4\\text{Cl}$ ring forms closer to the $\\text{HCl}$ end!"
+          "explanation": "Correct. Lighter $\\text{NH}_3$ ($M = 17$) travels much farther down the tube before meeting slower, heavier $\\text{HCl}$ ($M = 36.5$), forming the white $\\text{NH}_4\\text{Cl}$ ring closer to the $\\text{HCl}$ plug!"
         },
         {
           "letter": "C",
@@ -314,7 +367,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Incorrect. Heavier $\\text{HCl}$ ($36.5$) moves SLOWER, not faster, than $\\text{NH}_3$ ($17$)."
+          "explanation": "Incorrect. Reversed! Heavier molecules ($\text{HCl}$, $36.5$) move SLOWER at the same temperature than lighter molecules ($\\text{NH}_3$, $17$)."
         },
         {
           "letter": "D",
@@ -322,7 +375,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Incorrect. Ammonia and hydrogen chloride react immediately upon meeting to form a dense white ring of solid $\\text{NH}_4\\text{Cl}$."
+          "explanation": "Incorrect. Gas molecules diffuse rapidly in all directions even in still air and immediately form dense white fumes of $\\text{NH}_4\\text{Cl}$ upon meeting!"
         }
       ],
       "answer": "B",
@@ -331,7 +384,20 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "Rate of diffusion of a gas is INVERSELY proportional to the square root of its molecular mass (Graham's insight: lighter molecules move much faster at the same temperature!). $\\text{NH}_3$ (molecular mass $17$) is much lighter and diffuses faster than $\\text{HCl}$ ($36.5$). Therefore, the white ring of solid ammonium chloride ($\\text{NH}_4\\text{Cl}$) forms CLOSER to the $\\text{HCl}$ cotton plug! Classic ICSE Chemistry diffusion experiment!",
+      "shortAnswer": "B (Closer to the $\\text{HCl}$ end — lighter $\\text{NH}_3$ diffuses faster than heavier $\\text{HCl}$)",
+      "keyConcept": "Mass Dependence of Gas Diffusion (Graham's Principle): At the same temperature, all gas molecules share the same average kinetic energy ($\\frac{1}{2}mv^2$), so **LIGHTER molecules move FASTER** and diffuse farther! Thus $\\text{NH}_3$ ($17$) outruns $\\text{HCl}$ ($36.5$), meeting near the $\\text{HCl}$ plug!",
+      "formulasUsed": [
+        "\\text{NH}_3(g) + \\text{HCl}(g) \\longrightarrow \\text{NH}_4\\text{Cl}(s)\\; [\\text{Dense White Ring}]",
+        "\\text{Diffusion Rate } r \\propto \\frac{1}{\\sqrt{M}} \\implies r_{\\text{NH}_3} > r_{\\text{HCl}}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Compare Molecular Masses): $M(\\text{NH}_3) = 14 + 3 = 17$; $M(\\text{HCl}) = 1 + 35.5 = 36.5$ ($\\text{HCl}$ is more than TWICE as heavy as $\\text{NH}_3$!).",
+        "Step 2 (Compare Speeds): Lighter $\\text{NH}_3$ molecules zip down the tube $\\sqrt{36.5 / 17} \\approx 1.47$ times faster than sluggish $\\text{HCl}$ molecules.",
+        "Step 3 (Locate Meeting Point): Because $\\text{NH}_3$ covers ~60% of the tube length while $\\text{HCl}$ covers only ~40%, they collide and form the white $\\text{NH}_4\\text{Cl}$ ring **CLOSER to the $\\text{HCl}$ end**!"
+      ],
+      "commonMistake": "Many students correctly realize $\\text{NH}_3$ is faster and then accidentally write 'closer to the $\\text{NH}_3$ end' (Option C)! Visualize a fast sprinter vs a slow walker starting at opposite ends—they always meet **closer to the SLOWER walker ($\\text{HCl}$)**!",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='220' fill='#f8fafc' rx='10'/><text x='210' y='22' font-family='sans-serif' font-size='13' font-weight='bold' fill='#0f172a' text-anchor='middle'>Diffusion Race: NH₃ (M = 17) vs. HCl (M = 36.5)</text><rect x='40' y='78' width='340' height='46' rx='6' fill='#ffffff' stroke='#334155' stroke-width='2.5'/><rect x='42' y='80' width='22' height='42' fill='#bae6fd'/><rect x='356' y='80' width='22' height='42' fill='#fee2e2'/><text x='53' y='66' font-family='sans-serif' font-size='11' font-weight='bold' fill='#0369a1' text-anchor='middle'>NH₃ (17)</text><text x='367' y='66' font-family='sans-serif' font-size='11' font-weight='bold' fill='#dc2626' text-anchor='middle'>HCl (36.5)</text><line x1='70' y1='101' x2='236' y2='101' stroke='#0284c7' stroke-width='3'/><polygon points='234,96 244,101 234,106' fill='#0284c7'/><text x='155' y='94' font-family='sans-serif' font-size='10' font-weight='bold' fill='#0369a1' text-anchor='middle'>Lighter → Faster (60%)</text><line x1='350' y1='101' x2='266' y2='101' stroke='#dc2626' stroke-width='3'/><polygon points='268,96 258,101 268,106' fill='#dc2626'/><text x='308' y='94' font-family='sans-serif' font-size='10' font-weight='bold' fill='#dc2626' text-anchor='middle'>Slower (40%)</text><rect x='246' y='79' width='10' height='44' fill='#cbd5e1' stroke='#475569' stroke-width='1.5'/><line x1='251' y1='126' x2='251' y2='154' stroke='#16a34a' stroke-width='2'/><text x='251' y='170' font-family='sans-serif' font-size='11' font-weight='bold' fill='#166534' text-anchor='middle'>White NH₄Cl Ring</text><text x='251' y='186' font-family='sans-serif' font-size='10' fill='#166534' text-anchor='middle'>(Closer to HCl end!)</text><text x='210' y='210' font-family='sans-serif' font-size='11' font-weight='bold' fill='#334155' text-anchor='middle'>Lighter gas diffuses farther → Meets closer to the heavier gas</text></svg>",
+      "explanation": "Lighter $\\text{NH}_3$ molecules ($M = 17$) diffuse faster and travel farther down the tube than heavier $\\text{HCl}$ molecules ($M = 36.5$), so the white ring of solid $\\text{NH}_4\\text{Cl}$ forms closer to the $\\text{HCl}$ end.",
       "hint": "Compare molecular masses: $\\text{NH}_3 = 17$ vs $\\text{HCl} = 36.5$. Which gas travels farther down the tube before they meet?",
       "marks": 1,
       "negativeMarking": false,
@@ -339,10 +405,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815556617-603196",
+      "id": "q-icse8-chem1-06",
       "order": 6,
       "question": "When a spoonful of sugar is dissolved completely in a glass of water, the water level remains practically unchanged. Which postulate of the Kinetic Molecular Theory does this directly prove?",
       "type": "mcq",
@@ -355,7 +422,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Incorrect. Sugar does not evaporate during dissolving; you can taste its sweetness throughout the water."
+          "explanation": "Incorrect. Sugar stays dissolved inside the water (giving it a sweet taste everywhere)—it does not evaporate!"
         },
         {
           "letter": "B",
@@ -363,7 +430,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Incorrect. Dissolving sugar in water is a physical change; no gas is released."
+          "explanation": "Incorrect. Dissolving sugar in water is a reversible physical change producing no gas."
         },
         {
           "letter": "C",
@@ -371,7 +438,7 @@
           "isCorrect": true,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Correct. Sugar molecules occupy the empty intermolecular spaces between water molecules, proving matter has particulate spaces."
+          "explanation": "Correct. Dissociated sugar molecules tuck neatly into the empty intermolecular spaces between liquid water molecules, so total volume stays almost unchanged!"
         },
         {
           "letter": "D",
@@ -379,7 +446,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Incorrect. Water molecules do not shrink in size; only the empty gaps between them get filled."
+          "explanation": "Incorrect. Individual molecules keep their exact size—only the empty voids between them get filled!"
         }
       ],
       "answer": "C",
@@ -388,7 +455,17 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "When $50\\text{ g}$ of sugar dissolves in $200\\text{ mL}$ of water, the liquid level barely rises because tiny dissociated sugar molecules fit neatly into the empty INTERMOLECULAR SPACES present between water molecules—direct experimental proof that liquids have intermolecular spaces!",
+      "shortAnswer": "C (Sugar molecules occupy the empty intermolecular spaces between water molecules)",
+      "keyConcept": "Existence of Intermolecular Spaces (Selina Activity 1): Matter is NOT continuous—molecules of liquids have empty gaps (**intermolecular spaces**) between them, allowing dissolved sugar/salt particles to slip in without noticeably raising the liquid level!",
+      "formulasUsed": [
+        "V_{\\text{water}} + V_{\\text{sugar dissolved}} \\approx V_{\\text{water}} \\implies \\text{Intermolecular Spaces Exist!}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Observe): Mark initial water meniscus on a glass beaker, stir in 2 teaspoons of sugar/salt, and re-check the mark—the level stays virtually identical!",
+        "Step 2 (Deduce Microscopic Structure): Because sugar molecules are still present (the water tastes sweet and total mass increased!), they must be sitting INSIDE the empty intermolecular spaces between water molecules!"
+      ],
+      "commonMistake": "Remember the twin fact: total **VOLUME** stays nearly unchanged, while total **MASS** DOES INCREASE by the exact mass of sugar added ($m_{\\text{solution}} = m_{\\text{water}} + m_{\\text{sugar}}$)!",
+      "explanation": "Dissolved sugar molecules fit into the empty intermolecular spaces between liquid water molecules, proving directly that matter is particulate and contains empty spaces between molecules.",
       "hint": "Where do the dissolved sugar particles go without raising the water level noticeably?",
       "marks": 1,
       "negativeMarking": false,
@@ -396,10 +473,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815556617-5c7ffd",
+      "id": "q-icse8-chem1-07",
       "order": 7,
       "question": "Equal tiny crystals of potassium permanganate ($\\text{KMnO}_4$) are dropped gently into two beakers—one with cold water ($10^\\circ\\text{C}$) and one with hot water ($70^\\circ\\text{C}$) without stirring. What is observed?",
       "type": "mcq",
@@ -412,7 +490,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Correct. Higher temperature increases molecular kinetic energy and speed, making $\\text{KMnO}_4$ diffuse much faster in hot water."
+          "explanation": "Correct. Higher temperature gives water and $\\text{KMnO}_4$ particles greater average kinetic energy, accelerating intermixing (diffusion) dramatically!"
         },
         {
           "letter": "B",
@@ -420,7 +498,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Incorrect. Cold water molecules move slower, so diffusion is slower in cold water."
+          "explanation": "Incorrect. Stronger attraction and lower kinetic energy in cold water SLOW DOWN diffusion!"
         },
         {
           "letter": "C",
@@ -428,7 +506,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Incorrect. Diffusion rate depends strongly on temperature."
+          "explanation": "Incorrect. Diffusion rate increases strongly with temperature."
         },
         {
           "letter": "D",
@@ -436,7 +514,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Incorrect. $\\text{KMnO}_4$ is readily soluble in both cold and hot water."
+          "explanation": "Incorrect. $\\text{KMnO}_4$ dissolves even MORE readily and quickly in hot water than in cold water!"
         }
       ],
       "answer": "A",
@@ -445,7 +523,17 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "A crystal of potassium permanganate ($\\text{KMnO}_4$) dissolves and spreads its purple colour throughout a beaker of hot water MUCH faster than in cold water because higher temperature increases the average kinetic energy and speed of molecules, accelerating diffusion!",
+      "shortAnswer": "A (Purple colour spreads much faster in hot water due to higher molecular KE)",
+      "keyConcept": "Temperature Dependence of Diffusion: Temperature is directly proportional to the **average kinetic energy** of molecules. Raising temperature speeds up random molecular motion, causing diffusion to accelerate rapidly!",
+      "formulasUsed": [
+        "T \\uparrow \\implies \\text{Average Kinetic Energy } \\uparrow \\implies \\text{Rate of Diffusion } \\uparrow"
+      ],
+      "detailedSteps": [
+        "Step 1 (Compare Molecular Motion at $10^\\circ\\text{C}$ vs $70^\\circ\\text{C}$): Hot water molecules move significantly faster than cold water molecules.",
+        "Step 2 (Observe Diffusion): Rapid collisions in $70^\\circ\\text{C}$ water quickly break up the $\\text{KMnO}_4$ crystal and carry purple $\\text{MnO}_4^-$ ions throughout the entire beaker far faster than at $10^\\circ\\text{C}$!"
+      ],
+      "commonMistake": "Don't confuse diffusion (spontaneous spreading driven by thermal motion—NO stirring needed!) with mechanical stirring.",
+      "explanation": "Higher temperature increases the average kinetic energy and speed of molecules, so the purple colour of $\\text{KMnO}_4$ diffuses throughout hot water ($70^\\circ\\text{C}$) much faster than in cold water ($10^\\circ\\text{C}$).",
       "hint": "How does temperature affect molecular speed and diffusion rate?",
       "marks": 1,
       "negativeMarking": false,
@@ -453,10 +541,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815556617-83f9e1",
+      "id": "q-icse8-chem1-08",
       "order": 8,
       "question": "According to the Kinetic Theory of Matter, what causes a confined gas inside a balloon or cylinder to exert pressure uniformly in all directions?",
       "type": "mcq",
@@ -469,7 +558,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Incorrect. Gas molecules have negligible intermolecular attraction."
+          "explanation": "Incorrect. Intermolecular attraction in gases is negligible, and gas pressure pushes walls OUTWARD, not inward."
         },
         {
           "letter": "B",
@@ -477,7 +566,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Incorrect. Gas pressure acts equally in ALL directions (even upward on the ceiling of a balloon), not just downward due to weight."
+          "explanation": "Incorrect. Gas molecules are never stationary, and gas exerts equal pressure on the TOP, SIDES, and BOTTOM of a balloon!"
         },
         {
           "letter": "C",
@@ -485,7 +574,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Incorrect. Gas molecules do not expand in physical size inside a balloon."
+          "explanation": "Incorrect. Individual gas molecules remain tiny and widely separated."
         },
         {
           "letter": "D",
@@ -493,7 +582,7 @@
           "isCorrect": true,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Correct. Billions of continuous elastic collisions by fast, randomly moving gas molecules against the container walls produce uniform gas pressure."
+          "explanation": "Correct. Billions of continuous elastic impacts by fast, randomly moving gas molecules per second exert steady outward force per unit area (gas pressure) in all directions!"
         }
       ],
       "answer": "D",
@@ -502,7 +591,17 @@
       "correctAnswers": [
         "D"
       ],
-      "explanation": "In gases, molecules move rapidly in all random directions and continuously collide with the inner walls of the container. Each collision exerts a tiny force; the collective force per unit area exerted by billions of molecular impacts per second is GAS PRESSURE!",
+      "shortAnswer": "D (Continuous rapid collisions of randomly moving gas molecules against the container walls)",
+      "keyConcept": "Microscopic Origin of Gas Pressure (Kinetic Theory): Fast-moving gas molecules travel in all directions and constantly strike and rebound off the container walls. Force per unit wall area from these endless collisions = **Gas Pressure ($P = F/A$)**!",
+      "formulasUsed": [
+        "\\text{Gas Pressure } P = \\frac{\\text{Total Collision Force on Walls}}{\\text{Wall Area}}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Motion of Gas Molecules): Gas molecules move chaotically in every 3D direction at hundreds of metres per second.",
+        "Step 2 (Wall Collisions): Each molecule hitting the inner rubber wall of a balloon exerts a tiny outward impulse; summed over trillions of collisions per second, this produces smooth, uniform outward pressure in ALL directions!"
+      ],
+      "commonMistake": "Remember what happens if you pump MORE air in OR HEAT a closed balloon: MORE molecules or FASTER molecules $\\implies$ harder/more frequent wall collisions $\\implies$ HIGHER gas pressure!",
+      "explanation": "Gas pressure arises from the continuous rapid bombardment of randomly moving gas molecules colliding with the inner walls of the container equally in all directions.",
       "hint": "How do fast-moving gas molecules exert force on the walls of an inflated football or balloon?",
       "marks": 1,
       "negativeMarking": false,
@@ -510,10 +609,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815556617-69e159",
+      "id": "q-icse8-chem1-09",
       "order": 9,
       "question": "Which scientist experimentally established the Law of Conservation of Mass in 1774 by heating metals in sealed glass vessels?",
       "type": "mcq",
@@ -526,7 +626,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Incorrect. John Dalton proposed the Atomic Theory (1808)."
+          "explanation": "Incorrect. John Dalton proposed Dalton's Atomic Theory (1808)."
         },
         {
           "letter": "B",
@@ -534,7 +634,7 @@
           "isCorrect": true,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Correct. Antoine Lavoisier experimentally established the Law of Conservation of Mass in 1774."
+          "explanation": "Correct. French chemist Antoine-Laurent Lavoisier (1774) proved the Law of Conservation of Mass and is honoured as the Father of Modern Chemistry!"
         },
         {
           "letter": "C",
@@ -542,7 +642,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Incorrect. Robert Brown discovered Brownian motion (1827)."
+          "explanation": "Incorrect. Botanist Robert Brown discovered Brownian motion in 1827."
         },
         {
           "letter": "D",
@@ -550,7 +650,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Incorrect. Dmitri Mendeleev formulated the Periodic Law (1869)."
+          "explanation": "Incorrect. Dmitri Mendeleev created the Periodic Table in 1869."
         }
       ],
       "answer": "B",
@@ -559,7 +659,17 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "Antoine Lavoisier (1774) formulated the Law of Conservation of Mass—often honoured as the 'Father of Modern Chemistry' for his quantitative sealed-vessel experiments (heating tin/mercury in closed retorts) proving matter is neither created nor destroyed in chemical reactions!",
+      "shortAnswer": "B (Antoine Lavoisier, 1774)",
+      "keyConcept": "Historical Landmarks in Selina Class 8 Chemistry: **Antoine Lavoisier (1774)** $\\to$ Law of Conservation of Mass; **John Dalton (1808)** $\\to$ Atomic Theory; **Robert Brown (1827)** $\\to$ Brownian Motion; **Hans Landolt (1893)** $\\to$ H-Tube verification!",
+      "formulasUsed": [
+        "\\text{Antoine Lavoisier (1774)} \\longrightarrow \\text{Law of Conservation of Mass}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Lavoisier's Experiment): Lavoisier heated tin/mercury inside hermetically sealed glass retorts and showed with precision balances that the total mass of the sealed flask stayed strictly constant even after metallic calx (oxide) formed.",
+        "Step 2 (Impact): Overturned the false 'phlogiston' theory and established quantitative modern chemistry!"
+      ],
+      "commonMistake": "Don't mix up **Lavoisier** (formulated the Law of Conservation of Mass in 1774) with **Landolt** (verified it to 1 part in 10 million using the H-tube in 1893)!",
+      "explanation": "Antoine Lavoisier experimentally established the Law of Conservation of Mass in 1774 using sealed-retort heating experiments, earning the title Father of Modern Chemistry.",
       "hint": "Recall the French chemist honoured as the 'Father of Modern Chemistry' (1774).",
       "marks": 1,
       "negativeMarking": false,
@@ -567,10 +677,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815556617-b41cb4",
+      "id": "q-icse8-chem1-10",
       "order": 10,
       "question": "Under which pair of physical conditions can a gas like ammonia or petroleum gas (LPG) be liquefied most easily?",
       "type": "mcq",
@@ -583,7 +694,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Incorrect. High temperature and low pressure make gas molecules move EVEN faster and farther apart!"
+          "explanation": "Incorrect. High temperature and low pressure push molecules FURTHER apart and faster—the exact opposite of liquefaction!"
         },
         {
           "letter": "B",
@@ -591,7 +702,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Incorrect. High temperature increases molecular kinetic energy, opposing liquefaction."
+          "explanation": "Incorrect. High temperature gives molecules too much kinetic energy to stick together into a liquid."
         },
         {
           "letter": "C",
@@ -599,7 +710,7 @@
           "isCorrect": true,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Correct. Cooling (low temperature) slows molecules down and compressing (high pressure) forces them close enough to liquefy."
+          "explanation": "Correct. Cooling (low $T$) slows gas molecules down and compressing (high $P$) squeezes them close enough for intermolecular forces to bind them into a liquid!"
         },
         {
           "letter": "D",
@@ -607,7 +718,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Incorrect. Low pressure lets molecules expand apart rather than condense."
+          "explanation": "Incorrect. Low pressure keeps molecules widely separated."
         }
       ],
       "answer": "C",
@@ -616,7 +727,17 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "Liquefaction (condensation) of a gas into a liquid requires bringing fast, widely separated gas molecules closer together so intermolecular attraction takes hold. This is achieved by BOTH **lowering temperature** (cooling slows molecules down) AND **increasing pressure** (squeezing intermolecular spaces smaller)—the exact principle used to fill LPG and CNG cylinders!",
+      "shortAnswer": "C (Low temperature and high pressure)",
+      "keyConcept": "Dual Condition for Liquefaction of Gases: To turn a gas into a liquid, you must **decrease molecular kinetic energy (LOW temperature)** AND **decrease intermolecular distance (HIGH pressure)** simultaneously!",
+      "formulasUsed": [
+        "\\text{Gas} \\xrightarrow{\\text{Low Temperature + High Pressure}} \\text{Liquid (e.g., LPG, Liquid N}_2\\text{)}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Role of Low Temperature): Cooling strips kinetic energy from rapid gas molecules so they move slowly enough to be captured by intermolecular attractions.",
+        "Step 2 (Role of High Pressure): Compressing forces widely separated gas molecules into close proximity where short-range intermolecular attractions lock them into a compact liquid!"
+      ],
+      "commonMistake": "Remember the exact opposite pair: **Boiling/Vaporisation** is aided by **High $T$ + Low $P$**; **Liquefaction/Condensation** is aided by **Low $T$ + High $P$**!",
+      "explanation": "Lowering temperature slows gas molecules down while applying high pressure squeezes them close together so intermolecular forces bind them into a liquid.",
       "hint": "How do you slow fast gas molecules down AND push them closer together?",
       "marks": 1,
       "negativeMarking": false,
@@ -624,10 +745,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815556617-e53434",
+      "id": "q-icse8-chem1-11",
       "order": 11,
       "question": "Modern physics merges the Law of Conservation of Mass with the Law of Conservation of Energy into a unified Law of Conservation of Mass–Energy. Why is this modification significant in nuclear reactions but negligible in ordinary chemical reactions?",
       "type": "mcq",
@@ -640,7 +762,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Correct. Only in nuclear reactions is measurable mass converted into huge energy ($E = \\Delta m c^2$); in chemical reactions mass loss is negligible ($\\sim 10^{-11}\\text{ g}$)."
+          "explanation": "Correct. Because $c^2 = 9 \\times 10^{16}\\text{ m}^2/\\text{s}^2$ is colossal, ordinary chemical energy changes alter mass by $\\sim 10^{-11}\\text{ g}$ (undetectable), whereas nuclear fission/fusion releases millions of times more energy with measurable mass defect $\\Delta m$!"
         },
         {
           "letter": "B",
@@ -648,7 +770,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Incorrect. Dissolving salt is a physical change where mass is strictly conserved."
+          "explanation": "Incorrect. Physical dissolution conserves mass strictly."
         },
         {
           "letter": "C",
@@ -656,7 +778,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Incorrect. Chemical reactions strictly conserve all atoms and mass."
+          "explanation": "Incorrect. Chemical combustion rearranges atoms without losing any measurable fraction of mass."
         },
         {
           "letter": "D",
@@ -664,7 +786,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Incorrect. Melting ice strictly conserves mass ($10\\text{ g}$ ice $= 10\\text{ g}$ water)."
+          "explanation": "Incorrect. $10\\text{ g}$ of ice melts into strictly $10\\text{ g}$ of liquid water."
         }
       ],
       "answer": "A",
@@ -673,7 +795,17 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "In Einstein's special relativity ($E = mc^2$), mass and energy are interconvertible in NUCLEAR reactions (fission/fusion), so the broadest universal law is the Law of Conservation of Mass–Energy. However, in ALL ordinary CHEMICAL reactions, energy changes are so tiny that $\\Delta m = \\Delta E/c^2 \\approx 10^{-11}\\text{ g}$ (completely undetectable), so the Law of Conservation of Mass holds with extraordinary accuracy in Chemistry!",
+      "shortAnswer": "A (Nuclear reactions convert measurable mass via $E = \\Delta m c^2$; chemical mass change is immeasurably tiny)",
+      "keyConcept": "Limitation / Modern Revision of Lavoisier's Law (Selina Class 8 Enrichment): Albert Einstein's equation **$E = \\Delta m c^2$** shows mass and energy are interconvertible. In **nuclear reactions**, $\\Delta E$ is huge so mass loss $\\Delta m$ is measurable; in **chemical reactions**, $\\Delta m = \\Delta E / c^2 \\approx 10^{-11}\\text{ g}$ (totally negligible)!",
+      "formulasUsed": [
+        "E = \\Delta m c^2 \\implies \\Delta m = \\frac{\\Delta E}{c^2} \\quad (c = 3 \\times 10^8\\text{ m/s})"
+      ],
+      "detailedSteps": [
+        "Step 1 (Apply $E = \\Delta m c^2$ to Chemical Combustion): Burning $12\\text{ g}$ of carbon releases $\\sim 394\\text{ kJ}$, corresponding to $\\Delta m = \\frac{3.94 \\times 10^5}{9 \\times 10^{16}} \\approx 4.4 \\times 10^{-12}\\text{ kg}$ — far below any chemical balance's sensitivity!",
+        "Step 2 (Compare with Nuclear Fission/Fusion): Splitting $1\\text{ kg}$ of $^{235}\\text{U}$ releases $\\sim 8 \\times 10^{13}\\text{ J}$, converting roughly $1\\text{ g}$ of mass directly into energy—clearly measurable!"
+      ],
+      "commonMistake": "Remember the exact Selina Class 8 exam sentence: Lavoisier's law is strictly restated today as the **Law of Conservation of Mass and Energy**, yet classical mass conservation remains exact for all chemical reactions!",
+      "explanation": "By Einstein's $E = \\Delta m c^2$, nuclear reactions involve huge energies producing measurable mass defects, whereas ordinary chemical reactions involve tiny energies whose equivalent mass change ($\\sim 10^{-11}\\text{ g}$) is completely negligible.",
       "hint": "Think about Einstein's $E = mc^2$: why is the law modified only for nuclear reactions, not chemical reactions?",
       "marks": 1,
       "negativeMarking": false,
@@ -681,10 +813,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815556617-f2ff70",
+      "id": "q-icse8-chem1-12",
       "order": 12,
       "question": "Which of the following is NOT classified as MATTER in chemistry?",
       "type": "mcq",
@@ -697,7 +830,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Incorrect. Air has mass (an inflated balloon weighs more than a deflated one) and occupies space—so air IS matter!"
+          "explanation": "Incorrect. Air has mass (an inflated football weighs more than a deflated one!) and occupies space—so air IS matter."
         },
         {
           "letter": "B",
@@ -705,7 +838,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Incorrect. Invisible water vapour consists of $\\text{H}_2\\text{O}$ molecules with mass and volume—it IS matter!"
+          "explanation": "Incorrect. Even though invisible, steam/water vapour consists of $\\text{H}_2\\text{O}$ molecules with mass and volume—it IS matter!"
         },
         {
           "letter": "C",
@@ -713,7 +846,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Incorrect. Smoke consists of tiny solid carbon particles + gases—it IS matter!"
+          "explanation": "Incorrect. Smoke contains solid carbon particulates + gases with mass and volume—it IS matter."
         },
         {
           "letter": "D",
@@ -721,7 +854,7 @@
           "isCorrect": true,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Correct. Heat and light are forms of energy with zero mass and zero volume—they are NOT matter!"
+          "explanation": "Correct. Heat, light, sound, electricity, shadows, and thoughts have ZERO mass and occupy ZERO space—they are forms of ENERGY/non-matter, NOT matter!"
         }
       ],
       "answer": "D",
@@ -730,7 +863,17 @@
       "correctAnswers": [
         "D"
       ],
-      "explanation": "Matter is strictly anything that has MASS and occupies SPACE (VOLUME). Heat, light, sound, electricity, and emotions have neither rest mass nor volume—they are forms of ENERGY (not matter!), whereas air, smoke, and water vapour all have mass and occupy space (matter!).",
+      "shortAnswer": "D (Heat and light from a candle flame — forms of energy, not matter)",
+      "keyConcept": "Two-Part Definition of Matter: Anything that (1) **has MASS** and (2) **occupies SPACE (volume)** is **MATTER** (even invisible gases like air & water vapour!). Forms of energy (**heat, light, sound, electricity, magnetism**) and abstract feelings (**love, smell sensation, cold**) are **NOT matter**!",
+      "formulasUsed": [
+        "\\text{Matter} \\iff \\text{Has Mass} + \\text{Occupies Space (Volume)}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Test A, B, C): Air, water vapour, and smoke are all made of atoms/molecules with measurable mass and volume $\\implies$ all are MATTER.",
+        "Step 2 (Test D): Heat and light are electromagnetic/thermal ENERGY with zero rest mass and zero volume $\\implies$ NOT matter!"
+      ],
+      "commonMistake": "Many students wrongly assume 'invisible' means 'not matter' and pick Air or Water Vapour! Always test BOTH criteria: **Mass + Volume**!",
+      "explanation": "Air, water vapour, and smoke all possess mass and occupy space (matter). Heat and light are forms of energy with neither mass nor volume, so they are NOT matter.",
       "hint": "Test each choice against the two-part definition: Does it have MASS and occupy SPACE?",
       "marks": 1,
       "negativeMarking": false,
@@ -738,10 +881,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815556617-30cd20",
+      "id": "q-icse8-chem1-13",
       "order": 13,
       "question": "An inverted gas jar full of colourless air is placed directly over a lower gas jar containing dense reddish-brown bromine vapour, separated by a glass plate. What happens after the glass plate is carefully removed?",
       "type": "mcq",
@@ -754,7 +898,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Incorrect. Despite bromine being denser than air, random molecular collisions drive bromine upward against gravity!"
+          "explanation": "Incorrect. Even though bromine vapour is ~5.5× denser than air, rapid random thermal collisions drive bromine UPWARD against gravity!"
         },
         {
           "letter": "B",
@@ -762,7 +906,7 @@
           "isCorrect": true,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Correct. Rapid random molecular motion drives bromine upward and air downward against gravity until both jars become uniformly pale reddish-brown."
+          "explanation": "Correct. Random high-speed molecular motion causes dense bromine vapour to diffuse UPWARD and lighter air to diffuse DOWNWARD until both jars achieve a uniform pale reddish-brown mixture!"
         },
         {
           "letter": "C",
@@ -770,7 +914,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Incorrect. All the air does not vanish—air and bromine mix homogeneously throughout both jars."
+          "explanation": "Incorrect. Diffusion produces a UNIFORM homogeneous mixture across BOTH jars—not a swap!"
         },
         {
           "letter": "D",
@@ -778,7 +922,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Incorrect. Bromine vapour does not chemically react with air at room temperature."
+          "explanation": "Incorrect. Bromine does not react chemically with air at room temperature—this is purely physical gas diffusion!"
         }
       ],
       "answer": "B",
@@ -787,7 +931,19 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "When reddish-brown bromine vapour (which is much DENSER than air!) is placed in the LOWER jar and colourless air in the UPPER inverted jar, removing the glass lid still results in reddish-brown colour spreading UPWARD against gravity until both jars turn uniformly pale brown! This proves gas diffusion is driven by rapid random thermal motion of molecules—overcoming gravity!",
+      "shortAnswer": "B (Both jars turn uniformly pale reddish-brown as bromine diffuses upward against gravity)",
+      "keyConcept": "Gas Diffusion Against Gravity (Selina Classic Bromine-Jar Experiment): Dense reddish-brown bromine vapour ($M = 160$, ~5.5× heavier than air!) STILL diffuses **UPWARD against gravity** into the upper air jar—dramatic proof that gas molecules are in vigorous, random 3D thermal motion!",
+      "formulasUsed": [
+        "\\text{Dense Br}_2\\text{ (bottom)} \\xleftrightarrow{\\text{Diffusion against gravity}} \\text{Air (top)} \\implies \\text{Uniform Mixture}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Initial Setup): Heavy reddish-brown $\\text{Br}_2$ vapour sits in the lower jar; colourless air sits in the upper inverted jar.",
+        "Step 2 (Remove Separating Glass Plate): High-speed random collisions shoot $\\text{Br}_2$ molecules upward and air molecules downward into each other's empty intermolecular spaces.",
+        "Step 3 (Final Equilibrium): After several minutes, BOTH jars become uniformly pale reddish-brown—proving diffusion overcomes gravity!"
+      ],
+      "commonMistake": "Students who think only of buoyancy/gravity pick Option A! Remember: for gases, rapid **thermal kinetic energy** easily beats gravity over jar-sized heights!",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='220' fill='#f8fafc' rx='10'/><text x='210' y='20' font-family='sans-serif' font-size='13' font-weight='bold' fill='#0f172a' text-anchor='middle'>Gas Diffusion Against Gravity: Dense Bromine + Air</text><rect x='70' y='38' width='76' height='66' fill='#ffffff' stroke='#334155' stroke-width='2'/><text x='108' y='74' font-family='sans-serif' font-size='11' fill='#475569' text-anchor='middle'>Colourless Air</text><line x1='62' y1='106' x2='154' y2='106' stroke='#0284c7' stroke-width='4'/><rect x='70' y='108' width='76' height='66' fill='#c2410c' stroke='#334155' stroke-width='2'/><text x='108' y='145' font-family='sans-serif' font-size='11' font-weight='bold' fill='#ffffff' text-anchor='middle'>Dense Br₂</text><text x='108' y='192' font-family='sans-serif' font-size='11' font-weight='bold' fill='#0f172a' text-anchor='middle'>With Glass Plate</text><line x1='168' y1='106' x2='242' y2='106' stroke='#dc2626' stroke-width='3'/><polygon points='240,101 252,106 240,111' fill='#dc2626'/><text x='208' y='95' font-family='sans-serif' font-size='10' font-weight='bold' fill='#dc2626' text-anchor='middle'>Remove Plate</text><rect x='274' y='38' width='76' height='66' fill='#fdba74' stroke='#334155' stroke-width='2'/><rect x='274' y='104' width='76' height='70' fill='#fdba74' stroke='#334155' stroke-width='2'/><text x='312' y='76' font-family='sans-serif' font-size='10' font-weight='bold' fill='#9a3412' text-anchor='middle'>Uniform Pale</text><text x='312' y='144' font-family='sans-serif' font-size='10' font-weight='bold' fill='#9a3412' text-anchor='middle'>Brown Mixture</text><text x='312' y='192' font-family='sans-serif' font-size='11' font-weight='bold' fill='#166534' text-anchor='middle'>Br₂ Diffused UP!</text></svg>",
+      "explanation": "Despite bromine vapour being much denser than air, rapid random thermal collisions cause bromine molecules to diffuse upward against gravity and air molecules downward until both jars turn uniformly pale reddish-brown.",
       "hint": "Even though heavy bromine sits in the bottom jar, does its brown vapour stay at the bottom or climb upward into the air jar?",
       "marks": 1,
       "negativeMarking": false,
@@ -795,10 +951,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815556617-4f200b",
+      "id": "q-icse8-chem1-14",
       "order": 14,
       "question": "Why does a solid iron rail expand slightly in length on a hot summer afternoon according to the Kinetic Molecular Model?",
       "type": "mcq",
@@ -811,7 +968,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Incorrect. Heating does not create new atoms (violates conservation of mass!)."
+          "explanation": "Incorrect. Heating never creates new atoms (violates conservation of mass!)."
         },
         {
           "letter": "B",
@@ -819,7 +976,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Incorrect. Individual atoms keep their size; only the spacing between vibrating atoms expands!"
+          "explanation": "Incorrect. Classic misconception! Individual iron atoms stay the same size—only the AVERAGE DISTANCE between vibrating atoms increases!"
         },
         {
           "letter": "C",
@@ -827,7 +984,7 @@
           "isCorrect": true,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Correct. Heated atoms gain kinetic energy, vibrate more vigorously with larger amplitude, and push slightly farther apart, increasing intermolecular space."
+          "explanation": "Correct. Absorbed heat increases vibrational kinetic energy and amplitude, pushing neighbouring atoms slightly farther apart and expanding the rail!"
         },
         {
           "letter": "D",
@@ -835,7 +992,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Incorrect. Heating weakens intermolecular attraction slightly; it never increases it."
+          "explanation": "Incorrect. Stronger attraction would pull atoms CLOSER (contraction), not push them apart!"
         }
       ],
       "answer": "C",
@@ -844,7 +1001,17 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "During thermal expansion of a metal rod (like railway tracks expanding in summer), heating increases the average kinetic energy of molecules so they vibrate with LARGER AMPLITUDE, pushing neighbouring molecules slightly farther apart (increasing intermolecular space). The number and size of individual atoms NEVER change!",
+      "shortAnswer": "C (Molecules gain KE, vibrate with larger amplitude, and increase intermolecular separation)",
+      "keyConcept": "Kinetic Explanation of Thermal Expansion: Heating a solid increases the **amplitude of atomic vibrations** about their fixed mean positions—increasing **average intermolecular spacing** while keeping atom size and atom count unchanged!",
+      "formulasUsed": [
+        "\\text{Heat Supplied} \\implies \\text{Vibration Amplitude } \\uparrow \\implies \\text{Intermolecular Space } \\uparrow \\implies \\text{Expansion}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Before Heating): Iron atoms oscillate gently about fixed lattice positions.",
+        "Step 2 (On Heating): Thermal energy converts into higher vibrational kinetic energy, so atoms swing wider and push neighbouring atoms slightly farther apart—causing the entire steel rail to lengthen slightly (hence expansion gaps between railway tracks!)."
+      ],
+      "commonMistake": "Never write 'atoms themselves expand in size' (Option B)—ONLY the **intermolecular space** between atoms increases!",
+      "explanation": "Heating gives iron atoms more kinetic energy so they vibrate with larger amplitude about their mean positions, increasing average intermolecular separation and lengthening the rail.",
       "hint": "Does heating make individual atoms swell up, or does it make them vibrate wider apart?",
       "marks": 1,
       "negativeMarking": false,
@@ -852,10 +1019,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815556617-7b6d10",
+      "id": "q-icse8-chem1-15",
       "order": 15,
       "question": "Which phase-transition method cleanly separates a dry solid mixture of iodine crystals and common salt ($\\text{NaCl}$) in the school laboratory?",
       "type": "mcq",
@@ -868,7 +1036,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Correct. Iodine sublimes into violet vapour and deposits as pure crystals on the cool funnel wall, leaving $\\text{NaCl}$ behind."
+          "explanation": "Correct. On gentle warming, sublimable iodine converts straight into violet vapour and deposits as pure crystals on the cool inverted funnel, leaving non-sublimable $\\text{NaCl}$ in the china dish!"
         },
         {
           "letter": "B",
@@ -876,7 +1044,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Incorrect. Both are solids and neither is magnetic."
+          "explanation": "Incorrect. Neither iodine nor $\\text{NaCl}$ is magnetic."
         },
         {
           "letter": "C",
@@ -884,7 +1052,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Incorrect. Centrifugation separates fine insoluble suspended particles from a liquid, not two dry solids."
+          "explanation": "Incorrect. Centrifugation separates suspended solids from liquids (like cream from milk), not dry solid mixtures."
         },
         {
           "letter": "D",
@@ -892,7 +1060,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Incorrect. Fractional distillation separates miscible liquids with different boiling points."
+          "explanation": "Incorrect. $\\text{NaCl}$ melts at $801^\\circ\\text{C}$ (not $100^\\circ\\text{C}$), and fractional distillation separates miscible liquids."
         }
       ],
       "answer": "A",
@@ -901,7 +1069,17 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "A mixture of iodine (or camphor / $\\text{NH}_4\\text{Cl}$) and common salt ($\\text{NaCl}$) is cleanly separated by SUBLIMATION: on gentle heating in a china dish covered with an inverted cotton-plugged funnel, iodine sublimes directly into purple vapour and deposits as pure shiny crystals on the cool funnel walls, leaving non-sublimable $\\text{NaCl}$ behind!",
+      "shortAnswer": "A (Sublimation — iodine sublimes and deposits on the cool funnel, leaving $\\text{NaCl}$ behind)",
+      "keyConcept": "Sublimation Separation (Selina Standard Apparatus): Used whenever ONE solid is **sublimable** (Iodine, Camphor, Naphthalene, Ammonium chloride $\\text{NH}_4\\text{Cl}$) and the other is **non-sublimable** ($\\text{NaCl}$, sand)!",
+      "formulasUsed": [
+        "\\text{I}_2(s) \\xrightarrow{\\text{Heat (Sublimation)}} \\text{I}_2(g)\\; [\\text{Violet Vapour}] \\xrightarrow{\\text{Cool Funnel (Deposition)}} \\text{I}_2(s)\\; [\\text{Pure Crystals}]"
+      ],
+      "detailedSteps": [
+        "Step 1 (Setup): Place the $\\text{I}_2 + \\text{NaCl}$ mixture in a china dish covered by an inverted glass funnel with a cotton plug in its stem (to stop violet vapour escaping).",
+        "Step 2 (Gentle Heating): Iodine sublimes directly into dense violet vapour and re-solidifies (**sublimate**) on the cool upper walls of the funnel, while pure $\\text{NaCl}$ remains untouched in the dish!"
+      ],
+      "commonMistake": "Remember the exact vocabulary distinction: **Sublimation** = process; **Sublimate** = the pure solid crystals deposited on the cool funnel walls!",
+      "explanation": "Sublimation separates iodine from $\\text{NaCl}$ cleanly: iodine turns straight into violet vapour on gentle heating and deposits as pure crystals on the cool inverted funnel, leaving $\\text{NaCl}$ behind.",
       "hint": "Which solid turns straight into purple vapour on warming while $\\text{NaCl}$ stays solid?",
       "marks": 1,
       "negativeMarking": false,
@@ -909,10 +1087,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815556617-5b6696",
+      "id": "q-icse8-chem1-16",
       "order": 16,
       "question": "In a neutralization reaction, $4.0\\text{ g}$ of sodium hydroxide ($\\text{NaOH}$) reacts completely with $3.65\\text{ g}$ of hydrochloric acid ($\\text{HCl}$) to produce $5.85\\text{ g}$ of sodium chloride ($\\text{NaCl}$) and water ($\\text{H}_2\\text{O}$). Calculate the exact mass of water produced.",
       "type": "mcq",
@@ -925,7 +1104,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Incorrect. $0.90\\text{ g}$ is half the actual mass of water formed."
+          "explanation": "Incorrect. $0.90\\text{ g}$ is half the actual mass of water produced."
         },
         {
           "letter": "B",
@@ -933,7 +1112,7 @@
           "isCorrect": true,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Correct. $(4.0 + 3.65) - 5.85 = 7.65 - 5.85 = 1.80\\text{ g}$ of water."
+          "explanation": "Correct. $(4.0 + 3.65) - 5.85 = 7.65 - 5.85 = 1.80\\text{ g}$ of water!"
         },
         {
           "letter": "C",
@@ -941,7 +1120,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Incorrect. $2.20\\text{ g}$ is an arithmetic error ($7.65 - 5.85 = 1.80$)."
+          "explanation": "Incorrect. Subtraction slip: $7.65 - 5.85 = 1.80$, not $2.20$."
         },
         {
           "letter": "D",
@@ -949,7 +1128,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Incorrect. $7.65\\text{ g}$ is the TOTAL mass of BOTH products combined ($\\text{NaCl} + \\text{H}_2\\text{O}$)!"
+          "explanation": "Incorrect. $7.65\\text{ g}$ is the TOTAL mass of BOTH products ($\\text{NaCl} + \\text{H}_2\\text{O}$) before subtracting $5.85\\text{ g}$ of $\\text{NaCl}$!"
         }
       ],
       "answer": "B",
@@ -958,7 +1137,19 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "Let's apply conservation of mass to the neutralization reaction: $\\text{Mass}(\\text{NaOH}) + \\text{Mass}(\\text{HCl}) = \\text{Mass}(\\text{NaCl}) + \\text{Mass}(\\text{H}_2\\text{O}) \\implies 4.0\\text{ g} + 3.65\\text{ g} = 5.85\\text{ g} + m_{\\text{water}} \\implies 7.65\\text{ g} = 5.85\\text{ g} + m_{\\text{water}} \\implies m_{\\text{water}} = 7.65 - 5.85 = 1.80\\text{ g}$!",
+      "shortAnswer": "B ($1.80\\text{ g}$ of water)",
+      "keyConcept": "Conservation of Mass in Neutralisation: $\\text{Mass}(\\text{Acid}) + \\text{Mass}(\\text{Base}) = \\text{Mass}(\\text{Salt}) + \\text{Mass}(\\text{Water})$.",
+      "formulasUsed": [
+        "\\text{NaOH} + \\text{HCl} \\longrightarrow \\text{NaCl} + \\text{H}_2\\text{O}",
+        "m_{\\text{H}_2\\text{O}} = (m_{\\text{NaOH}} + m_{\\text{HCl}}) - m_{\\text{NaCl}}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Sum Reactant Masses): $m_{\\text{reactants}} = 4.00\\text{ g} + 3.65\\text{ g} = 7.65\\text{ g}$.",
+        "Step 2 (Apply Conservation of Mass): $m_{\\text{products}} = m_{\\text{NaCl}} + m_{\\text{H}_2\\text{O}} = 7.65\\text{ g}$.",
+        "Step 3 (Solve for Water Mass): $m_{\\text{H}_2\\text{O}} = 7.65\\text{ g} - 5.85\\text{ g} = 1.80\\text{ g}$ (exact $0.1\\text{ mol}$ of every species: $4.0 + 3.65 = 5.85 + 1.80$!)."
+      ],
+      "commonMistake": "Watch Option D ($7.65\\text{ g}$)—always subtract the known product mass ($5.85\\text{ g}$) from the reactant sum ($7.65\\text{ g}$)!",
+      "explanation": "By the Law of Conservation of Mass, total reactant mass $= 4.0 + 3.65 = 7.65\\text{ g}$. Subtracting $5.85\\text{ g}$ of $\\text{NaCl}$ leaves $7.65 - 5.85 = 1.80\\text{ g}$ of water.",
       "hint": "Add both reactant masses ($4.0 + 3.65$) and subtract the salt mass ($5.85$).",
       "marks": 1,
       "negativeMarking": false,
@@ -966,10 +1157,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815556617-ec2c43",
+      "id": "q-icse8-chem1-17",
       "order": 17,
       "question": "Assertion (A): The aroma of hot samosas or a lit incense stick reaches the far corner of a room within seconds, even when no fan is running. Reason (R): Gas molecules possess very high kinetic energy, huge intermolecular spaces, and move rapidly in all directions, causing very fast diffusion.",
       "type": "mcq",
@@ -982,7 +1174,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Incorrect. Reason directly explains why fragrance spreads quickly in air."
+          "explanation": "Incorrect. R directly gives the kinetic molecular cause of rapid room-wide aroma diffusion."
         },
         {
           "letter": "B",
@@ -990,7 +1182,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Incorrect. Gases genuinely have maximum intermolecular spaces and highest molecular speeds."
+          "explanation": "Incorrect. Gas molecules genuinely possess high KE, huge intermolecular spaces, and rapid multi-directional motion."
         },
         {
           "letter": "C",
@@ -998,7 +1190,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Incorrect. Hot samosas or perfume genuinely spread scent across a room within seconds."
+          "explanation": "Incorrect. Hot food aromas genuinely spread across a still room within seconds."
         },
         {
           "letter": "D",
@@ -1006,7 +1198,7 @@
           "isCorrect": true,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Correct. Both A and R are true, and high gas molecular speed + large intermolecular space directly explain rapid gaseous diffusion."
+          "explanation": "Correct. Both A and R are true, and high molecular KE + huge empty spaces directly explain rapid gaseous diffusion!"
         }
       ],
       "answer": "D",
@@ -1015,7 +1207,18 @@
       "correctAnswers": [
         "D"
       ],
-      "explanation": "Both Assertion and Reason are true, and Reason explains Assertion! In solids, molecules vibrate about fixed sites (almost zero diffusion); in liquids, they slide past each other slowly; in gases, huge intermolecular spaces and speeds of hundreds of $\\text{m/s}$ let aroma molecules spread across a room in seconds!",
+      "shortAnswer": "D (Both A and R are true, and R is the correct explanation of A)",
+      "keyConcept": "Why Gaseous Diffusion Is Fastest: Gas molecules have **negligible intermolecular attraction**, **maximum empty space**, and **highest kinetic energy**—allowing vapour molecules from hot food/perfume to intermix swiftly with air across an entire room!",
+      "formulasUsed": [
+        "\\text{Diffusion Rate: } \\text{Gases} \\gg \\text{Liquids} \\gg \\text{Solids}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Verify A): Hot samosa aroma and incense smoke spread rapidly across a still room. A is TRUE.",
+        "Step 2 (Verify R): High kinetic energy + vast empty spaces let vapour molecules zip through air rapidly. R is TRUE.",
+        "Step 3 (Link): R directly explains A!"
+      ],
+      "commonMistake": "Also note why **HOT** samosas smell from metres away while **COLD** food doesn't: higher temperature boosts vaporisation AND molecular diffusion speed!",
+      "explanation": "Both A and R are true, and R directly explains A: high kinetic energy, huge empty intermolecular spaces, and rapid multi-directional gas motion cause fragrances to diffuse across a room within seconds.",
       "hint": "Compare molecular speed and empty space in gases vs liquids and solids.",
       "marks": 1,
       "negativeMarking": false,
@@ -1023,10 +1226,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815556617-5e17d9",
+      "id": "q-icse8-chem1-18",
       "order": 18,
       "question": "Solids are generally incompressible, yet a dry kitchen sponge can be squeezed easily in your palm. How does Chemistry explain this?",
       "type": "mcq",
@@ -1039,7 +1243,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Incorrect. Sponge is a solid polymer—not a liquid."
+          "explanation": "Incorrect. A sponge does not flow—it has a fixed solid elastic polymer skeleton."
         },
         {
           "letter": "B",
@@ -1047,7 +1251,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Incorrect. Sponge molecules themselves remain tightly packed like any solid."
+          "explanation": "Incorrect. Inside the polymer walls of the sponge, molecules are tightly packed like any ordinary solid—the gaps are MACROSCOPIC air pores, not intermolecular spaces!"
         },
         {
           "letter": "C",
@@ -1055,7 +1259,7 @@
           "isCorrect": true,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Correct. A sponge is a solid containing tiny macroscopic air-filled pores; pressing squeezes out the trapped air while the solid itself stays incompressible."
+          "explanation": "Correct. A sponge is a porous solid; squeezing pushes out the compressible air inside its minute holes, and it springs back when released!"
         },
         {
           "letter": "D",
@@ -1063,7 +1267,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Incorrect. Pressing a sponge does not change its chemical state into a gas."
+          "explanation": "Incorrect. No phase change occurs when squeezing a sponge."
         }
       ],
       "answer": "C",
@@ -1072,7 +1276,17 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "A sponge is a SOLID even though you can easily compress it by hand! It has a definite shape and volume of its own rubbery framework; the compressibility comes purely from macroscopic AIR trapped inside tiny pores, which gets squeezed out when pressed and re-enters when released.",
+      "shortAnswer": "C (Porous solid filled with tiny air-trapping holes; squeezing expels trapped air)",
+      "keyConcept": "Why a Sponge Is Still a Solid: Distinguish **macroscopic air pores** (visible tiny holes holding compressible air) from **microscopic intermolecular spaces**! The solid rubber/cellulose framework of a sponge itself remains incompressible.",
+      "formulasUsed": [
+        "\\text{Sponge Compression} = \\text{Expulsion of Trapped Air from Macroscopic Pores (Solid Framework Uncompressed!)}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Examine Structure): A dry sponge is a network of solid polymer walls surrounding thousands of tiny air-filled cavities.",
+        "Step 2 (Explain Squeezing): Pressing expels the trapped air from those cavities; releasing lets air rush back in so the solid sponge restores its definite shape and volume!"
+      ],
+      "commonMistake": "Watch Option B! Never say sponge molecules have 'gas-like intermolecular spaces'—the holes are **macroscopic air-filled pores**, NOT intermolecular gaps!",
+      "explanation": "A sponge is a porous solid containing tiny air-trapping pores; pressing simply squeezes out the trapped air while the solid polymer material itself remains incompressible.",
       "hint": "What fills the tiny visible holes inside a dry sponge?",
       "marks": 1,
       "negativeMarking": false,
@@ -1080,10 +1294,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815556617-eb6ec9",
+      "id": "q-icse8-chem1-19",
       "order": 19,
       "question": "Select ALL valid postulates of the Kinetic Molecular Theory of Matter:",
       "type": "msq",
@@ -1096,7 +1311,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Correct. Particulate nature + empty intermolecular spaces are core postulates."
+          "explanation": "Correct. Particulate structure + empty intermolecular spaces are foundational postulates of Kinetic Theory."
         },
         {
           "letter": "B",
@@ -1104,7 +1319,7 @@
           "isCorrect": true,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Correct. Intermolecular forces are short-range and weaken rapidly as separation increases."
+          "explanation": "Correct. Intermolecular forces are short-range: strongest in tight solids, moderate in liquids, negligible in wide-spaced gases."
         },
         {
           "letter": "C",
@@ -1112,7 +1327,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Incorrect. Solid molecules vibrate continuously at room temperature—they are NEVER completely at rest!"
+          "explanation": "Incorrect. Molecules in a solid vibrate CONTINUOUSLY about their fixed mean positions at room temperature—they are NEVER motionless!"
         },
         {
           "letter": "D",
@@ -1120,7 +1335,7 @@
           "isCorrect": true,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Correct. Supplying heat raises temperature, which directly increases average molecular kinetic energy."
+          "explanation": "Correct. Temperature directly measures average molecular kinetic energy ($\\text{KE}_{\\text{avg}} \\propto T$)."
         }
       ],
       "answer": "",
@@ -1131,7 +1346,19 @@
         "B",
         "D"
       ],
-      "explanation": "(A) True—all matter consists of tiny particles (atoms/molecules/ions) with empty intermolecular spaces between them. (B) True—intermolecular force decreases sharply as intermolecular distance increases. (C) False—at a given temperature, molecules are in continuous motion (NEVER stationary at room temperature!). (D) True—heating raises average kinetic energy of molecules.",
+      "shortAnswer": "A, B, D",
+      "keyConcept": "Five Pillars of Kinetic Molecular Theory (Selina Ch 1): (1) Matter = tiny particles, (2) Intermolecular spaces exist, (3) Particles are in **ceaseless motion** (even in solids: vibration!), (4) Short-range intermolecular attractions weaken with distance, (5) Heating increases average molecular kinetic energy.",
+      "formulasUsed": [
+        "\\text{Solid: Vibrate in place} \\; | \\; \\text{Liquid: Slide freely} \\; | \\; \\text{Gas: Zip randomly in all directions}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Check A & B): Discrete particles, empty spaces, and distance-weakening attractions are core postulates. A and B are CORRECT.",
+        "Step 2 (Check C): Even cold solids have vibrating molecules—they never sit completely motionless at room temperature! C is INCORRECT.",
+        "Step 3 (Check D): Raising temperature directly increases average molecular KE. D is CORRECT."
+      ],
+      "commonMistake": "Students often picture solid particles as 'frozen still'—remember they ALWAYS **vibrate about fixed mean positions**!",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='220' fill='#f8fafc' rx='10'/><text x='210' y='22' font-family='sans-serif' font-size='13' font-weight='bold' fill='#0f172a' text-anchor='middle'>Kinetic Molecular Comparison: Solid vs. Liquid vs. Gas</text><rect x='20' y='44' width='118' height='148' rx='8' fill='#dbeafe' stroke='#0284c7' stroke-width='2'/><text x='79' y='66' font-family='sans-serif' font-size='12' font-weight='bold' fill='#0369a1' text-anchor='middle'>SOLID</text><circle cx='55' cy='92' r='8' fill='#0284c7'/><circle cx='79' cy='92' r='8' fill='#0284c7'/><circle cx='103' cy='92' r='8' fill='#0284c7'/><circle cx='55' cy='116' r='8' fill='#0284c7'/><circle cx='79' cy='116' r='8' fill='#0284c7'/><circle cx='103' cy='116' r='8' fill='#0284c7'/><text x='79' y='148' font-family='sans-serif' font-size='10' fill='#1e3a8a' text-anchor='middle'>Vibrate in place</text><text x='79' y='164' font-family='sans-serif' font-size='10' font-weight='bold' fill='#1e3a8a' text-anchor='middle'>Max Force • Min Space</text><rect x='151' y='44' width='118' height='148' rx='8' fill='#dcfce7' stroke='#16a34a' stroke-width='2'/><text x='210' y='66' font-family='sans-serif' font-size='12' font-weight='bold' fill='#166534' text-anchor='middle'>LIQUID</text><circle cx='182' cy='92' r='8' fill='#16a34a'/><circle cx='212' cy='86' r='8' fill='#16a34a'/><circle cx='238' cy='98' r='8' fill='#16a34a'/><circle cx='192' cy='118' r='8' fill='#16a34a'/><circle cx='226' cy='120' r='8' fill='#16a34a'/><text x='210' y='148' font-family='sans-serif' font-size='10' fill='#14532d' text-anchor='middle'>Slide past each other</text><text x='210' y='164' font-family='sans-serif' font-size='10' font-weight='bold' fill='#14532d' text-anchor='middle'>Moderate Force &amp; Space</text><rect x='282' y='44' width='118' height='148' rx='8' fill='#fef3c7' stroke='#d97706' stroke-width='2'/><text x='341' y='66' font-family='sans-serif' font-size='12' font-weight='bold' fill='#92400e' text-anchor='middle'>GAS</text><circle cx='306' cy='88' r='7' fill='#d97706'/><circle cx='372' cy='94' r='7' fill='#d97706'/><circle cx='336' cy='124' r='7' fill='#d97706'/><text x='341' y='148' font-family='sans-serif' font-size='10' fill='#78350f' text-anchor='middle'>Rapid random motion</text><text x='341' y='164' font-family='sans-serif' font-size='10' font-weight='bold' fill='#78350f' text-anchor='middle'>Min Force • Max Space</text></svg>",
+      "explanation": "Matter consists of discrete particles with empty spaces (A), intermolecular forces weaken with distance (B), and heating increases average molecular KE (D). Solid molecules vibrate continuously rather than staying motionless (C false). Correct choices: A, B, D.",
       "hint": "Check all core Selina postulates of the Kinetic Molecular Theory of Matter.",
       "marks": 2,
       "negativeMarking": false,
@@ -1139,10 +1366,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815556617-eb529f",
+      "id": "q-icse8-chem1-20",
       "order": 20,
       "question": "Which of the following statements about the Law of Conservation of Mass are TRUE?",
       "type": "msq",
@@ -1155,7 +1383,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Correct. Total mass of reactants equals total mass of products in every closed chemical reaction."
+          "explanation": "Correct. Core statement of Lavoisier's Law of Conservation of Mass."
         },
         {
           "letter": "B",
@@ -1163,7 +1391,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Incorrect. Burning a candle converts wax + $\\text{O}_2$ into invisible $\\text{CO}_2$ and $\\text{H}_2\\text{O}$ vapour—total mass is completely conserved if trapped!"
+          "explanation": "Incorrect. Wax does NOT vanish—it reacts with $\\text{O}_2$ to form invisible $\\text{CO}_2$ and $\\text{H}_2\\text{O}$ vapour! If trapped in a soda-lime absorption tube, total mass is 100% conserved!"
         },
         {
           "letter": "C",
@@ -1171,7 +1399,7 @@
           "isCorrect": true,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Correct. Atomic rearrangement (never creation/destruction of atoms) is the microscopic reason mass is conserved."
+          "explanation": "Correct. Dalton's atomic explanation of mass conservation: atoms are indestructible in chemical reactions and only change partners."
         },
         {
           "letter": "D",
@@ -1179,7 +1407,7 @@
           "isCorrect": true,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Correct. Physical phase changes also strictly conserve mass: $10\\text{ g}$ ice $= 10\\text{ g}$ water $= 10\\text{ g}$ steam."
+          "explanation": "Correct. Physical phase changes also strictly obey mass conservation ($10\\text{ g}$ ice $= 10\\text{ g}$ water $= 10\\text{ g}$ steam)."
         }
       ],
       "answer": "",
@@ -1190,7 +1418,18 @@
         "C",
         "D"
       ],
-      "explanation": "(A) True—total mass of reactants equals total mass of products in any closed physical or chemical process. (B) False—burning a candle in an open room ONLY *appears* to lose mass because invisible $\\text{CO}_2$ and $\\text{H}_2\\text{O}$ vapour escape into the air; weighed in a sealed flask, total mass is 100% conserved! (C) True—atoms are neither created nor destroyed in chemical reactions, only rearranged into new bonds. (D) True—$10\\text{ g}$ of solid ice melts into strictly $10\\text{ g}$ of liquid water.",
+      "shortAnswer": "A, C, D",
+      "keyConcept": "Burning Candle Verification (Selina Ch 1 Classic Question): When a candle burns inside a closed apparatus with soda lime ($\text{NaOH} + \text{CaO}$) trapping escaping $\\text{CO}_2$ and $\\text{H}_2\\text{O}$, total mass stays strictly conserved—mass NEVER disappears!",
+      "formulasUsed": [
+        "\\text{Wax} + \\text{O}_2 \\longrightarrow \\text{CO}_2\\uparrow + \\text{H}_2\\text{O}\\uparrow \\quad (\\sum m_{\\text{reactants}} = \\sum m_{\\text{products}})"
+      ],
+      "detailedSteps": [
+        "Step 1 (Check A & C): Closed reactions conserve mass strictly because atoms are rearranged, never created/destroyed. A and C are CORRECT.",
+        "Step 2 (Check B): Burning a candle only *seems* to lose mass when $\\text{CO}_2$ and $\\text{H}_2\\text{O}$ escape unweighed. B is INCORRECT.",
+        "Step 3 (Check D): Melting $10\\text{ g}$ ice strictly produces $10\\text{ g}$ water (volume changes slightly, mass NEVER changes!). D is CORRECT."
+      ],
+      "commonMistake": "Remember Option D's subtle distinction: melting $10\\text{ g}$ of ice **DECREASES volume** (ice is less dense than water), yet **MASS stays strictly $10\\text{ g}$**!",
+      "explanation": "Total reactant mass equals total product mass (A) via atomic rearrangement (C), and melting conserves mass strictly (D). A burning candle obeys conservation of mass once gaseous $\\text{CO}_2$ and $\\text{H}_2\\text{O}$ are weighed (B false). Correct choices: A, C, D.",
       "hint": "Watch out for the open-candle illusion—does burning a candle truly destroy mass?",
       "marks": 2,
       "negativeMarking": false,
@@ -1198,10 +1437,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815556617-434038",
+      "id": "q-icse8-chem1-21",
       "order": 21,
       "question": "Select ALL true statements regarding Brownian motion:",
       "type": "msq",
@@ -1214,7 +1454,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Correct. Zig-zag jittering directly proves fluid molecules are constantly moving and colliding."
+          "explanation": "Correct. Random zig-zag kicks prove invisible fluid molecules are constantly moving and colliding."
         },
         {
           "letter": "B",
@@ -1222,7 +1462,7 @@
           "isCorrect": true,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Correct. Warmer fluid molecules strike faster and harder, making Brownian motion noticeably more rapid."
+          "explanation": "Correct. Warmer fluid molecules move faster and hit suspended particles harder, speeding up Brownian jittering!"
         },
         {
           "letter": "C",
@@ -1230,7 +1470,7 @@
           "isCorrect": true,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Correct. Lighter, smaller suspended particles experience greater acceleration from unequal molecular impacts."
+          "explanation": "Correct. Tiny low-mass specks accelerate far more from unbalanced impacts than large heavy grains (where billions of hits average out symmetrically!)."
         },
         {
           "letter": "D",
@@ -1238,7 +1478,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Incorrect. Brownian motion occurs in BOTH liquids (pollen in water) AND gases (smoke particles in air)!"
+          "explanation": "Incorrect. Dust motes dancing in a sunbeam or smoke particles in an illuminated smoke cell are famous examples of Brownian motion in GASES!"
         }
       ],
       "answer": "",
@@ -1249,7 +1489,19 @@
         "B",
         "C"
       ],
-      "explanation": "(A) True—Brownian motion provides direct visual evidence that fluid molecules are in continuous random motion. (B) True—raising fluid temperature makes fluid molecules collide faster and harder, making Brownian zig-zag motion MORE vigorous! (C) True—smaller suspended particles get knocked around more violently by unequal impacts than huge heavy ones. (D) False—Brownian motion occurs in BOTH liquids (pollen in water) AND gases (smoke/dust in air), NOT liquids alone!",
+      "shortAnswer": "A, B, C",
+      "keyConcept": "Factors Governing Brownian Motion: Occurs in **BOTH liquids AND gases** (all fluids); becomes **MORE vigorous** when (1) **temperature increases**, (2) **suspended particle size/mass is smaller**, and (3) **fluid viscosity is lower**!",
+      "formulasUsed": [
+        "\\text{Brownian Motion } \\uparrow \\text{ when: } T \\uparrow, \\; \\text{Particle Size } \\downarrow, \\; \\text{Fluid = Liquid or Gas}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Check A): Direct evidence of continuous random fluid molecular motion. A is CORRECT.",
+        "Step 2 (Check B): Higher temperature = faster fluid collisions = faster Brownian motion. B is CORRECT.",
+        "Step 3 (Check C): Smaller particles experience larger net random kicks (why a floating football doesn't show Brownian motion while a microscopic pollen grain does!). C is CORRECT.",
+        "Step 4 (Check D): Occurs in BOTH liquids and gases (smoke/dust in air). D is INCORRECT."
+      ],
+      "commonMistake": "Remember the smoke-cell microscope demo: Brownian motion is actually EVEN MORE vigorous in **gases (smoke in air)** than in liquids!",
+      "explanation": "Brownian motion proves continuous molecular motion (A), speeds up with temperature (B), and is stronger for smaller particles (C). It occurs in both liquids and gases—not liquids alone (D false). Correct choices: A, B, C.",
       "hint": "Remember seeing dust motes jittering in a beam of sunlight—that is Brownian motion in a GAS!",
       "marks": 2,
       "negativeMarking": false,
@@ -1257,10 +1509,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815556617-a1deb5",
+      "id": "q-icse8-chem1-22",
       "order": 22,
       "question": "Which statements about DIFFUSION across states of matter are CORRECT?",
       "type": "msq",
@@ -1273,7 +1526,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Correct. Diffusion speed follows Gas $\\gg$ Liquid $\\gg$ Solid (even two clamped metal blocks interdiffuse very slightly over years!)."
+          "explanation": "Correct. Diffusion scales with molecular freedom & empty space: Gases $\\gg$ Liquids $\\gg$ Solids (clamped gold & lead blocks weld slightly over years!)."
         },
         {
           "letter": "B",
@@ -1281,7 +1534,7 @@
           "isCorrect": true,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Correct. Higher temperature gives molecules greater kinetic energy, speeding up intermixing."
+          "explanation": "Correct. Higher temperature raises average kinetic energy and molecular speed."
         },
         {
           "letter": "C",
@@ -1289,7 +1542,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Incorrect. Heavier gas molecules move SLOWER at the same temperature—lighter gases ($\\text{H}_2, \\text{NH}_3$) diffuse much faster!"
+          "explanation": "Incorrect. Completely backwards! LIGHTER gas molecules ($\\text{H}_2, \\text{NH}_3$) diffuse MUCH faster than heavier molecules ($\\text{HCl}, \\text{CO}_2, \\text{Br}_2$)!"
         },
         {
           "letter": "D",
@@ -1297,7 +1550,7 @@
           "isCorrect": true,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Correct. Diffusion is the spontaneous net intermixing of particles from high concentration to low concentration without external stirring."
+          "explanation": "Correct. Exact textbook definition of diffusion—spontaneous net spreading down a concentration gradient until uniform."
         }
       ],
       "answer": "",
@@ -1308,7 +1561,19 @@
         "B",
         "D"
       ],
-      "explanation": "(A) True—diffusion occurs fastest in gases, slower in liquids, and extraordinarily slowly in solids (e.g., tightly clamped gold and lead blocks slowly interdiffuse over years!). (B) True—higher temperature increases molecular speed and speeds up diffusion. (C) False—LIGHTER gas molecules ($\\text{H}_2$, $\\text{NH}_3$) diffuse FASTER than heavier gas molecules ($\\text{CO}_2$, $\\text{Cl}_2$, $\\text{Br}_2$)! (D) True—diffusion proceeds spontaneously from higher concentration to lower concentration without needing stirring.",
+      "shortAnswer": "A, B, D",
+      "keyConcept": "Three Laws of Diffusion: (1) Rate: **Gas $\\gg$ Liquid $\\gg$ Solid** (even solids diffuse slightly over years—e.g., chalk left on a blackboard for weeks becomes hard to erase!); (2) **Higher $T$ $\\implies$ Faster diffusion**; (3) **Lighter molecular mass $\\implies$ Faster diffusion**!",
+      "formulasUsed": [
+        "\\text{Rate of Diffusion } \\propto \\frac{\\sqrt{T}}{\\sqrt{M}}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Check A): Gas $\\gg$ Liquid $\\gg$ Solid diffusion hierarchy is exact. A is CORRECT.",
+        "Step 2 (Check B): Higher temperature speeds up diffusion in all fluids. B is CORRECT.",
+        "Step 3 (Check C): Lighter gases move faster ($r \\propto 1/\\sqrt{M}$), NEVER heavier gases! C is INCORRECT.",
+        "Step 4 (Check D): Spontaneous mixing from high to low concentration without external stirring defines diffusion. D is CORRECT."
+      ],
+      "commonMistake": "Don't think diffusion in solids is strictly ZERO—it is **extremely slow** (clamped gold & lead plates or chalk marks left on a board for months show slight solid-solid diffusion)!",
+      "explanation": "Diffusion is fastest in gases and slowest in solids (A), increases with temperature (B), and proceeds spontaneously from high to low concentration (D). Lighter—not heavier—gas molecules diffuse faster (C false). Correct choices: A, B, D.",
       "hint": "Remember lighter gases move FASTER (think $\\text{NH}_3$ vs $\\text{HCl}$ in the glass tube)!",
       "marks": 2,
       "negativeMarking": false,
@@ -1316,10 +1581,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815556617-7d40f0",
+      "id": "q-icse8-chem1-23",
       "order": 23,
       "question": "Select ALL accurate statements about states of matter and phase interconversion:",
       "type": "msq",
@@ -1332,7 +1598,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Correct. Both liquids and gases can flow and take container shape, so both are called fluids."
+          "explanation": "Correct. Fluidity (ability to flow) is shared by both liquids and gases—both are called FLUIDS."
         },
         {
           "letter": "B",
@@ -1340,7 +1606,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Incorrect. Liquids have very little empty space compared to gases and are practically incompressible (basis of hydraulic brakes!)."
+          "explanation": "Incorrect. Liquid molecules already touch closely with minimal empty space, making liquids practically INCOMPRESSIBLE (why hydraulic car brakes work!)."
         },
         {
           "letter": "C",
@@ -1348,7 +1614,7 @@
           "isCorrect": true,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Correct. Interconversion of states changes only molecular arrangement/energy, keeping chemical composition ($\\text{H}_2\\text{O}$) intact—so it is a reversible physical change."
+          "explanation": "Correct. Ice $\\leftrightarrow$ Water $\\leftrightarrow$ Steam keeps $\\text{H}_2\\text{O}$ chemically identical—purely a reversible physical change!"
         },
         {
           "letter": "D",
@@ -1356,7 +1622,7 @@
           "isCorrect": true,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Correct. Melting, vaporisation, and sublimation absorb heat; freezing, condensation, and deposition release heat."
+          "explanation": "Correct. Breaking/weakening attractions (melting, boiling, sublimation) is ENDOTHERMIC (absorbs heat); forming stronger attractions (freezing, condensation, deposition) is EXOTHERMIC (releases heat)!"
         }
       ],
       "answer": "",
@@ -1367,7 +1633,19 @@
         "C",
         "D"
       ],
-      "explanation": "(A) True—both liquids and gases flow and are classified as FLUIDS. (B) False—solids and liquids have definite volume and are practically INCOMPRESSIBLE; only gases are highly compressible! (C) True—interconversion of states (ice $\\leftrightarrow$ water $\\leftrightarrow$ steam) is a reversible PHYSICAL change (molecular identity $\\text{H}_2\\text{O}$ stays unchanged). (D) True—melting, boiling, and sublimation absorb heat (endothermic), while freezing, condensation, and deposition release heat (exothermic).",
+      "shortAnswer": "A, C, D",
+      "keyConcept": "Phase Interconversion Energy Flow: **Absorb Heat (Endothermic):** Solid $\\to$ Liquid (Melting), Liquid $\\to$ Gas (Vaporisation), Solid $\\to$ Gas (Sublimation). **Release Heat (Exothermic):** Gas $\\to$ Liquid (Condensation), Liquid $\\to$ Solid (Freezing), Gas $\\to$ Solid (Deposition).",
+      "formulasUsed": [
+        "\\text{Solid} \\underset{-\\text{Heat (Freeze)}}{\\overset{+\\text{Heat (Melt)}}{\\rightleftharpoons}} \\text{Liquid} \\underset{-\\text{Heat (Condense)}}{\\overset{+\\text{Heat (Boil)}}{\\rightleftharpoons}} \\text{Gas}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Check A): Both liquids and gases flow and are fluids. A is CORRECT.",
+        "Step 2 (Check B): Only gases are highly compressible; liquids are practically incompressible. B is INCORRECT.",
+        "Step 3 (Check C): Changing physical state creates no new chemical substance and is fully reversible. C is CORRECT.",
+        "Step 4 (Check D): Melting/sublimation absorb heat; freezing/condensation release heat. D is CORRECT."
+      ],
+      "commonMistake": "Students often think freezing/condensation 'absorbs cold'—in science, 'cold' is never absorbed; **HEAT IS RELEASED** to the surroundings!",
+      "explanation": "Liquids and gases are fluids (A), phase interconversion is a reversible physical change (C), and melting/sublimation absorb heat while freezing/condensation release heat (D). Liquids are practically incompressible (B false). Correct choices: A, C, D.",
       "hint": "Check fluids (liquids + gases), compressibility, and whether phase change is physical or chemical.",
       "marks": 2,
       "negativeMarking": false,
@@ -1375,10 +1653,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815556617-76ddf6",
+      "id": "q-icse8-chem1-24",
       "order": 24,
       "question": "Verify each chemical reaction using the Law of Conservation of Mass and select ALL mathematically CORRECT statements:",
       "type": "msq",
@@ -1391,7 +1670,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Incorrect. $24 + 16 = 40\\text{ g}$ of $\\text{MgO}$, NOT $32\\text{ g}$!"
+          "explanation": "Incorrect. $24\\text{ g} + 16\\text{ g} = 40\\text{ g}$ of $\\text{MgO}$, NOT $32\\text{ g}$!"
         },
         {
           "letter": "B",
@@ -1399,7 +1678,7 @@
           "isCorrect": true,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Correct. $12\\text{ g} + 32\\text{ g} = 44\\text{ g}$ of $\\text{CO}_2$ (exact conservation of mass!)."
+          "explanation": "Correct. $12\\text{ g C} + 32\\text{ g O}_2 = 44\\text{ g CO}_2$ (exact conservation of mass!)."
         },
         {
           "letter": "C",
@@ -1407,7 +1686,7 @@
           "isCorrect": true,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Correct. $5.85 + 17.0 = 22.85\\text{ g}$; $22.85 - 8.5 = 14.35\\text{ g}$ of white $\\text{AgCl}$ precipitate!"
+          "explanation": "Correct. Reactants $= 5.85 + 17.0 = 22.85\\text{ g}$; Products $= 8.5 + 14.35 = 22.85\\text{ g}$ (exact!)!"
         },
         {
           "letter": "D",
@@ -1415,7 +1694,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Incorrect. $2\\text{ g} + 16\\text{ g} = 18\\text{ g}$ of water, not $20\\text{ g}$."
+          "explanation": "Incorrect. $2\\text{ g} + 16\\text{ g} = 18\\text{ g}$ of water, NOT $20\\text{ g}$!"
         }
       ],
       "answer": "",
@@ -1425,7 +1704,20 @@
         "B",
         "C"
       ],
-      "explanation": "Let's check every mass-conservation calculation: (A) $24\\text{ g Mg} + 16\\text{ g O}_2 = 40\\text{ g MgO}$ (NOT $32\\text{ g}$!) — FALSE. (B) $12\\text{ g C} + 32\\text{ g O}_2 = 44\\text{ g CO}_2$ — TRUE! (C) $5.85\\text{ g NaCl} + 17.0\\text{ g AgNO}_3 = 22.85\\text{ g}$ total; minus $8.5\\text{ g NaNO}_3 = 14.35\\text{ g AgCl}$ — TRUE! (D) $2\\text{ g H}_2 + 16\\text{ g O}_2 = 18\\text{ g H}_2\\text{O}$ (NOT $20\\text{ g}$!) — FALSE.",
+      "shortAnswer": "B, C",
+      "keyConcept": "Exact Mass Accounting Across 4 Benchmark Reactions: Always sum the reactant masses on LHS and check that the product masses on RHS equal the EXACT same total down to the hundredth of a gram!",
+      "formulasUsed": [
+        "\\text{C }(12\\text{ g}) + \\text{O}_2\\; (32\\text{ g}) \\longrightarrow \\text{CO}_2\\; (44\\text{ g})",
+        "\\text{NaCl }(5.85\\text{ g}) + \\text{AgNO}_3\\; (17.0\\text{ g}) \\longrightarrow \\text{AgCl }(14.35\\text{ g}) + \\text{NaNO}_3\\; (8.5\\text{ g})"
+      ],
+      "detailedSteps": [
+        "Step 1 (Check A): $24 + 16 = 40\\text{ g} \\neq 32\\text{ g}$. A is INCORRECT.",
+        "Step 2 (Check B): $12 + 32 = 44\\text{ g}$. B is CORRECT.",
+        "Step 3 (Check C): $5.85 + 17.00 = 22.85\\text{ g}$; $8.50 + 14.35 = 22.85\\text{ g}$. C is CORRECT.",
+        "Step 4 (Check D): $2 + 16 = 18\\text{ g} \\neq 20\\text{ g}$. D is INCORRECT."
+      ],
+      "commonMistake": "Don't rush decimal addition in Option C: $5.85 + 17.00 = 22.85$ and $22.85 - 8.50 = 14.35\\text{ g}$ (the classic Selina/NCERT Landolt numerical!).",
+      "explanation": "Checking $\\sum m_{\\text{reactants}} = \\sum m_{\\text{products}}$: (A) $24+16=40\\neq 32$ (False); (B) $12+32=44$ (True); (C) $5.85+17.0=22.85=8.5+14.35$ (True); (D) $2+16=18\\neq 20$ (False). Correct choices: B, C.",
       "hint": "Check $\\text{Reactant Mass Sum} = \\text{Product Mass Sum}$ on all four reactions carefully!",
       "marks": 2,
       "negativeMarking": false,
@@ -1433,10 +1725,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815556617-490c84",
+      "id": "q-icse8-chem1-25",
       "order": 25,
       "question": "Evaluate these statements about molecular behaviour and phase transitions, and select ALL that are CORRECT:",
       "type": "msq",
@@ -1449,7 +1742,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Correct. Latent heat is consumed in weakening intermolecular forces rather than raising kinetic energy."
+          "explanation": "Correct. During phase change, latent heat increases molecular POTENTIAL energy (breaking intermolecular bonds) while average KINETIC energy (temperature) stays constant!"
         },
         {
           "letter": "B",
@@ -1457,7 +1750,7 @@
           "isCorrect": true,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Correct. Liquids maintain fixed volume with one free upper surface while adopting container shape."
+          "explanation": "Correct. Solids have infinite free surfaces; liquids have strictly ONE horizontal upper free surface; gases have ZERO free surfaces!"
         },
         {
           "letter": "C",
@@ -1465,7 +1758,7 @@
           "isCorrect": true,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Correct. Faster molecules strike rigid cylinder walls harder and more frequently, increasing gas pressure (why aerosol cans warn against heating!)."
+          "explanation": "Correct. Higher $T$ raises molecular speed $\\implies$ harder and more frequent collisions against rigid walls $\\implies$ higher gas pressure (why aerosol cans warn 'Keep away from fire'!)."
         },
         {
           "letter": "D",
@@ -1473,7 +1766,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Incorrect. Sublimation converts solid DIRECTLY to vapour, completely bypassing the liquid phase!"
+          "explanation": "Incorrect. The EXACT defining feature of sublimation is turning **DIRECTLY from Solid to Gas**, completely skipping the liquid phase!"
         }
       ],
       "answer": "",
@@ -1484,7 +1777,19 @@
         "B",
         "C"
       ],
-      "explanation": "(A) True—temperature stays constant during melting ($0^\\circ\\text{C}$) and boiling ($100^\\circ\\text{C}$) of pure water because latent heat overcomes intermolecular attraction. (B) True—liquids have definite volume and take the shape of the occupied part of their container, with one free horizontal surface. (C) True—heating a gas inside a rigid closed steel cylinder increases molecular speed and collision frequency against the walls, raising internal gas pressure! (D) False—sublimation skips the liquid phase directly ($\\text{Solid} \\to \\text{Gas}$), NOT solid $\\to$ liquid $\\to$ gas!",
+      "shortAnswer": "A, B, C",
+      "keyConcept": "Free Surfaces, Constant-Temperature Phase Change & Sealed-Gas Heating: **Free Surfaces:** Solid (many) $\\to$ Liquid (**1**) $\\to$ Gas (**0**). **Latent Heat:** Constant $T$ during melting/boiling. **Sealed Rigid Gas:** $T \\uparrow \\implies P \\uparrow$ (explosion risk in aerosol cans!).",
+      "formulasUsed": [
+        "\\text{At Constant Volume (Rigid Cylinder): } T \\uparrow \\implies \\text{Molecular Speed } \\uparrow \\implies P \\uparrow"
+      ],
+      "detailedSteps": [
+        "Step 1 (Check A): Supplied latent heat breaks intermolecular forces without raising temperature. A is CORRECT.",
+        "Step 2 (Check B): Liquids possess fixed volume and strictly one upper free horizontal surface. B is CORRECT.",
+        "Step 3 (Check C): Heating a rigid cylinder increases molecular collision speed and frequency, spiking pressure. C is CORRECT.",
+        "Step 4 (Check D): Sublimation bypasses the liquid state completely. D is INCORRECT."
+      ],
+      "commonMistake": "Remember the classic Selina table row on **Number of Free Surfaces**: Solids = **any number**; Liquids = **ONE (top horizontal surface)**; Gases = **ZERO (no free surface)**!",
+      "explanation": "Temperature remains constant during phase change (A), liquids have one free surface with fixed volume (B), and heating a sealed rigid gas raises its pressure via faster collisions (C). Sublimation bypasses the liquid phase completely (D false). Correct choices: A, B, C.",
       "hint": "Think about heating a sealed aerosol can (rigid volume!) and check the exact definition of sublimation.",
       "marks": 2,
       "negativeMarking": false,
@@ -1492,7 +1797,8 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     }
   ],
   "tags": [],
@@ -1500,7 +1806,7 @@
   "showCorrectAnswers": true,
   "randomizeQuestions": false,
   "isPublic": true,
-  "publishedAt": "2027-01-01T14:59:16.852Z",
+  "publishedAt": "2027-01-01T14:53:00.000Z",
   "publishedBy": "69edeed60cbdb69536343b6b",
   "publishedByName": "PrepGuide Officials",
   "isAdmin": true,
@@ -1508,5 +1814,5 @@
   "aiGrantId": "user-ai:69edeed60cbdb69536343b6b",
   "isAnonymous": false,
   "githubPath": "data/admin/icse-class-8/tests/guide-my-prep-test-series-icse-class-8-chemistry-c-d620a8f0.json",
-  "cdnUrl": "https://prepguidedata.launchyourconcept.com/data/admin/icse-class-8/tests/guide-my-prep-test-series-icse-class-8-chemistry-c-d620a8f0.json"
+  "cdnUrl": "https:\\/\\/prepguidedata.launchyourconcept.com\\/data\\/admin\\/icse-class-8\\/tests\\/guide-my-prep-test-series-icse-class-8-chemistry-c-d620a8f0.json"
 }
