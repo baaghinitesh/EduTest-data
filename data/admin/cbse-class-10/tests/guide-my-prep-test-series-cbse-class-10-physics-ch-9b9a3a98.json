@@ -70,7 +70,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Fails both checks: stretching halves the area too (so $R$ quadruples to $40\\,\\Omega$), and resistivity depends only on material and temperature."
         },
         {
           "letter": "B",
@@ -78,7 +78,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. $20\\,\\Omega$ applies only if you add another identical piece of wire WITHOUT thinning it! Stretching conserves volume, halving area and multiplying $R$ by $4$."
         },
         {
           "letter": "C",
@@ -86,7 +86,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Resistance $40\\,\\Omega$ is right, but resistivity $\\rho$ is an intrinsic material constant unaffected by wire dimensions."
         },
         {
           "letter": "D",
@@ -94,7 +94,7 @@
           "isCorrect": true,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. $l' = 2l$ and volume conservation gives $A' = A/2 \\implies R' = \\rho\\frac{2l}{A/2} = 4R = 40\\,\\Omega$, while resistivity $\\rho$ stays unchanged at constant temperature."
         }
       ],
       "answer": "D",
@@ -103,7 +103,22 @@
       "correctAnswers": [
         "D"
       ],
-      "explanation": "When a wire is stretched uniformly to double its length ($l' = 2l$), its volume ($V = A \\cdot l$) remains constant, so cross-sectional area becomes half ($A' = \\frac{A}{2}$). New resistance $R' = \\rho\\frac{l'}{A'} = \\rho\\frac{2l}{A/2} = 4\\left(\\rho\\frac{l}{A}\\right) = 4R = 4 \\times 10 = 40\\,\\Omega$. Resistivity $\\rho$ depends only on material and temperature, so it remains unchanged!",
+      "shortAnswer": "D (Resistance $= 40\\,\\Omega$; Resistivity stays unchanged)",
+      "keyConcept": "Volume Conservation in Wire Stretching ($R' = n^2 R$): When a wire is stretched to $n$ times its original length, volume $V = A \\cdot l$ stays constant, so cross-sectional area shrinks to $A/n$. Resistance scales as $n^2$, while resistivity $\\rho$ depends ONLY on material & temperature!",
+      "formulasUsed": [
+        "R = \\rho\\frac{l}{A}",
+        "V = l \\cdot A = l' \\cdot A' \\implies A' = \\frac{A}{n}",
+        "R' = n^2 R \\quad (\\text{for wire stretched to } n\\text{ times length})"
+      ],
+      "detailedSteps": [
+        "Step 1 (Given Data): Original resistance $R = 10\\,\\Omega$, original length $= l$, area $= A$. Wire is stretched uniformly to $l' = 2l$ at constant temperature.",
+        "Step 2 (Apply Volume Conservation): Since no metal is added or removed, $V' = V \\implies l' A' = l A \\implies (2l)A' = lA \\implies A' = \\frac{A}{2}$.",
+        "Step 3 (Compute New Resistance): $R' = \\rho\\frac{l'}{A'} = \\rho\\frac{2l}{A/2} = 4\\left(\\rho\\frac{l}{A}\\right) = 4R = 4 \\times 10\\,\\Omega = 40\\,\\Omega$.",
+        "Step 4 (Check Resistivity $\\rho$): Resistivity depends exclusively on the nature of the metal and temperature—neither changed, so $\\rho$ remains strictly UNCHANGED."
+      ],
+      "commonMistake": "Option B ($20\\,\\Omega$) is the #1 CBSE Class 10 board exam trap! Always distinguish **'stretched to double length'** ($R' = n^2 R = 4R$) from **'replaced by a wire of double length and same thickness'** ($R' = nR = 2R$)!",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='220' fill='#f8fafc' rx='10'/><text x='210' y='24' font-family='sans-serif' font-size='14' font-weight='bold' fill='#0f172a' text-anchor='middle'>Wire Stretching: Volume Conserved (l' = 2l, A' = A/2)</text><rect x='110' y='52' width='140' height='36' rx='4' fill='#bae6fd' stroke='#0284c7' stroke-width='2'/><text x='180' y='74' font-family='sans-serif' font-size='12' font-weight='bold' fill='#0369a1' text-anchor='middle'>Before: l, A  (R = 10 Ω)</text><line x1='210' y1='94' x2='210' y2='116' stroke='#475569' stroke-width='2.5'/><polygon points='205,114 210,124 215,114' fill='#475569'/><rect x='45' y='130' width='280' height='18' rx='4' fill='#fef3c7' stroke='#d97706' stroke-width='2'/><text x='185' y='168' font-family='sans-serif' font-size='12' font-weight='bold' fill='#92400e' text-anchor='middle'>After Stretching: l' = 2l, A' = A/2 (Half as thick!)</text><text x='210' y='198' font-family='sans-serif' font-size='12' font-weight='bold' fill='#166534' text-anchor='middle'>R' = ρ(2l)/(A/2) = 4R = 40 Ω  |  Resistivity ρ = Unchanged</text></svg>",
+      "explanation": "Stretching conserves volume ($l'A' = lA$), so doubling length halves cross-sectional area ($A' = A/2$). Thus $R' = \\rho\\frac{2l}{A/2} = 4R = 40\\,\\Omega$, while resistivity $\\rho$ stays unchanged at constant temperature.",
       "hint": "Stretching conserves volume ($l'A' = lA$), so doubling length halves cross-sectional area. Does resistivity change?",
       "marks": 1,
       "negativeMarking": false,
@@ -111,7 +126,8 @@
       "imageUrl": "",
       "subject": "Physics",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606800949-05e9e5",
@@ -127,7 +143,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. The #1 trap! Halving voltage cuts BOTH voltage ($V/2$) AND current ($I/2$), so power scales as $V^2$ ($\\frac{1}{4}$), NOT linearly ($\\frac{1}{2}$)!"
         },
         {
           "letter": "B",
@@ -135,7 +151,7 @@
           "isCorrect": true,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. Bulb resistance $R = \\frac{220^2}{100} = 484\\,\\Omega$; at $110\\text{ V}$, $P' = \\frac{110^2}{484} = \\frac{12100}{484} = 25\\text{ W}$."
         },
         {
           "letter": "C",
@@ -143,7 +159,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. $75\\text{ W}$ is the drop in power ($100 - 25 = 75\\text{ W}$), not the power consumed."
         },
         {
           "letter": "D",
@@ -151,7 +167,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. $100\\text{ W}$ is consumed ONLY when supplied with its full rated voltage of $220\\text{ V}$."
         }
       ],
       "answer": "B",
@@ -160,7 +176,20 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "Resistance of the bulb filament is fixed by its rating: $R = \\frac{V_{\\text{rated}}^2}{P_{\\text{rated}}} = \\frac{220^2}{100} = 484\\,\\Omega$. When operated at $V' = 110\\text{ V}$, power consumed is $P' = \\frac{(V')^2}{R} = \\frac{110^2}{484} = \\frac{12100}{484} = 25\\text{ W}$. (Halving the voltage cuts power to one-fourth since $P \\propto V^2$!)",
+      "shortAnswer": "B ($25\\text{ W}$)",
+      "keyConcept": "Bulb Rating & Resistance Invariance (Iconic NCERT Ex 12.2): The ONLY constant property printed implicitly by an appliance's rating ($V_{\\text{rated}}, P_{\\text{rated}}$) is its fixed filament resistance $R = \\frac{V_{\\text{rated}}^2}{P_{\\text{rated}}}$. At any operating voltage $V'$, actual power is $P' = \\frac{(V')^2}{R} = P_{\\text{rated}}\\left(\\frac{V'}{V_{\\text{rated}}}\\right)^2$.",
+      "formulasUsed": [
+        "R = \\frac{V_{\\text{rated}}^2}{P_{\\text{rated}}}",
+        "P_{\\text{actual}} = \\frac{V_{\\text{applied}}^2}{R} = P_{\\text{rated}}\\left(\\frac{V_{\\text{applied}}}{V_{\\text{rated}}}\\right)^2"
+      ],
+      "detailedSteps": [
+        "Step 1 (Given Ratings): $V_{\\text{rated}} = 220\\text{ V}$, $P_{\\text{rated}} = 100\\text{ W}$, Applied voltage $V' = 110\\text{ V}$.",
+        "Step 2 (Calculate Fixed Filament Resistance $R$): $R = \\frac{V_{\\text{rated}}^2}{P_{\\text{rated}}} = \\frac{220 \\times 220}{100} = \\frac{48400}{100} = 484\\,\\Omega$.",
+        "Step 3 (Calculate Power at $110\\text{ V}$): $P' = \\frac{(V')^2}{R} = \\frac{110 \\times 110}{484} = \\frac{12100}{484} = 25\\text{ W}$.",
+        "Step 4 (Quick Ratio Check): Since $V'$ is $\\frac{1}{2}$ of $V_{\\text{rated}}$, $P' = \\left(\\frac{1}{2}\\right)^2 \\times 100\\text{ W} = \\frac{1}{4} \\times 100 = 25\\text{ W}$."
+      ],
+      "commonMistake": "Never assume halving the voltage halves the power (Option A: $50\\text{ W}$)! Because $I = V/R$ ALSO halves when $V$ halves, $P = V \\cdot I$ becomes $\\frac{1}{2} \\times \\frac{1}{2} = \\frac{1}{4}$ ($25\\text{ W}$)!",
+      "explanation": "Filament resistance $R = \\frac{220^2}{100} = 484\\,\\Omega$. Operating at $110\\text{ V}$ gives $P' = \\frac{110^2}{484} = 25\\text{ W}$ (halving voltage quarters power since $P \\propto V^2$).",
       "hint": "First find filament resistance $R = \\frac{V^2}{P}$, then calculate $P' = \\frac{(110)^2}{R}$.",
       "marks": 1,
       "negativeMarking": false,
@@ -168,7 +197,8 @@
       "imageUrl": "",
       "subject": "Physics",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606800949-c54ffc",
@@ -184,7 +214,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. $\\frac{1}{25}$ is the inverted ratio $\\frac{R'}{R}$! Always check which resistance is in the numerator."
         },
         {
           "letter": "B",
@@ -192,7 +222,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. $5$ accounts only for cutting into $5$ pieces ($R/5$), forgetting the extra factor of $5$ when placing those $5$ pieces in parallel!"
         },
         {
           "letter": "C",
@@ -200,7 +230,7 @@
           "isCorrect": true,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. Each part has $r = \\frac{R}{5}$; $5$ identical parts in parallel give $R' = \\frac{r}{5} = \\frac{R}{25} \\implies \\frac{R}{R'} = 25$."
         },
         {
           "letter": "D",
@@ -208,7 +238,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. $\\frac{1}{5}$ is the ratio of ONE single piece to the original wire, not the parallel combination."
         }
       ],
       "answer": "C",
@@ -217,7 +247,20 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "When a wire of resistance $R$ is cut into $5$ equal parts, each piece has resistance $\\frac{R}{5}$. Connecting all $5$ pieces in parallel gives equivalent resistance $R' = \\frac{R/5}{5} = \\frac{R}{25}$. Therefore, the ratio $\\frac{R}{R'} = 25$. Classic NCERT Board exam question!",
+      "shortAnswer": "C ($25$)",
+      "keyConcept": "Cutting a Wire into $n$ Equal Pieces & Connecting in Parallel (NCERT Ex 12.1): Cutting divides resistance by $n$ (each piece $= R/n$), and connecting $n$ identical resistors in parallel divides by $n$ AGAIN: $R' = \\frac{R}{n^2} \\implies \\frac{R}{R'} = n^2$!",
+      "formulasUsed": [
+        "r_{\\text{piece}} = \\frac{R}{n}",
+        "\\frac{1}{R'} = \\frac{1}{r} + \\frac{1}{r} + \\dots + \\frac{1}{r} = \\frac{n}{r} \\implies R' = \\frac{R}{n^2}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Resistance of Each Cut Piece): Since $R \\propto l$, cutting wire of resistance $R$ into $5$ equal lengths gives each piece resistance $r = \\frac{R}{5}$.",
+        "Step 2 (Connect All 5 Pieces in Parallel): $\\frac{1}{R'} = \\frac{1}{R/5} + \\frac{1}{R/5} + \\frac{1}{R/5} + \\frac{1}{R/5} + \\frac{1}{R/5} = \\frac{5}{R} \\times 5 = \\frac{25}{R}$.",
+        "Step 3 (Invert for $R'$): $R' = \\frac{R}{25}$.",
+        "Step 4 (Compute Ratio): $\\frac{R}{R'} = \\frac{R}{R/25} = 25$."
+      ],
+      "commonMistake": "Watch the ratio direction carefully! NCERT Ex 12.1 asks for $\\frac{R}{R'}$ ($= 25$), whereas board variations sometimes ask for $\\frac{R'}{R}$ ($= \\frac{1}{25}$). Always re-read the exact fraction asked!",
+      "explanation": "Cutting into $5$ equal pieces gives each piece resistance $R/5$. Connecting all $5$ in parallel gives $R' = \\frac{R/5}{5} = \\frac{R}{25}$, so $\\frac{R}{R'} = 25$.",
       "hint": "Each cut piece has resistance $R/5$, and $5$ identical resistors in parallel divide that by $5$ again.",
       "marks": 1,
       "negativeMarking": false,
@@ -225,7 +268,8 @@
       "imageUrl": "",
       "subject": "Physics",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606800949-3fb117",
@@ -241,7 +285,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. $R_{40} = \\frac{220^2}{40} = 1210\\,\\Omega > R_{100} = 484\\,\\Omega$. In series, current $I$ is identical, so $P = I^2 R$ is larger for the higher-resistance $40\\text{ W}$ bulb!"
         },
         {
           "letter": "B",
@@ -249,7 +293,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. The $100\\text{ W}$ bulb glows brighter ONLY in PARALLEL (standard home wiring where both get full $220\\text{ V}$), NOT in series!"
         },
         {
           "letter": "C",
@@ -257,7 +301,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Brightness depends on POWER ($I^2 R$), not current alone—different resistances dissipate different powers!"
         },
         {
           "letter": "D",
@@ -265,7 +309,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Series bulbs DO glow (like festival fairy lights)—just dimmer than rated, with the lower-wattage bulb hogging more voltage and glowing brighter!"
         }
       ],
       "answer": "A",
@@ -274,7 +318,21 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "From $R = \\frac{V^2}{P}$, the $40\\text{ W}$ bulb has a HIGHER resistance than the $100\\text{ W}$ bulb ($R_{40} > R_{100}$). In a SERIES circuit, the SAME current $I$ passes through both bulbs. Using $P_{\\text{actual}} = I^2 R$, the bulb with higher resistance dissipates MORE power—so the $40\\text{ W}$ bulb glows BRIGHTER in series!",
+      "shortAnswer": "A (The $40\\text{ W}$ bulb glows brighter in series because it has higher resistance)",
+      "keyConcept": "Series vs. Parallel Bulb Brightness Rule (CBSE Topper Question): Lower rated wattage means HIGHER filament resistance ($R = \\frac{V^2}{P}$). **In SERIES** ($I$ constant): $P = I^2 R \\implies$ **LOWER wattage ($40\\text{ W}$) glows BRIGHTER!** **In PARALLEL** ($V$ constant): $P = \\frac{V^2}{R} \\implies$ **HIGHER wattage ($100\\text{ W}$) glows BRIGHTER!**",
+      "formulasUsed": [
+        "R = \\frac{V_{\\text{rated}}^2}{P_{\\text{rated}}} \\implies R_{40} > R_{100}",
+        "\\text{In Series (same } I\\text{): } P_{\\text{actual}} = I^2 R \\propto R"
+      ],
+      "detailedSteps": [
+        "Step 1 (Compare Filament Resistances): $R_{100} = \\frac{220^2}{100} = 484\\,\\Omega$; $R_{40} = \\frac{220^2}{40} = 1210\\,\\Omega$. Notice $R_{40} = 2.5 \\times R_{100}$!",
+        "Step 2 (Choose Correct Power Formula for SERIES): In series, the EXACT SAME current $I$ passes through both bulbs. Therefore compare $P_{\\text{actual}} = I^2 R$ (do NOT use $V^2/R$ because voltage splits unevenly!).",
+        "Step 3 (Compare Actual Powers): Since $I$ is identical and $R_{40} > R_{100}$, $P_{40,\\text{ actual}} = I^2 R_{40} > P_{100,\\text{ actual}} = I^2 R_{100}$.",
+        "Step 4 (Conclusion): The $40\\text{ W}$ bulb dissipates $2.5$ times MORE power than the $100\\text{ W}$ bulb and glows noticeably BRIGHTER!"
+      ],
+      "commonMistake": "Almost everyone intuitively picks the $100\\text{ W}$ bulb (Option B) because at home (parallel wiring) a $100\\text{ W}$ bulb IS brighter! In **SERIES**, the result FLIPS completely!",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='220' fill='#f8fafc' rx='10'/><text x='210' y='22' font-family='sans-serif' font-size='13' font-weight='bold' fill='#0f172a' text-anchor='middle'>Bulbs in SERIES Across 220 V: Same Current I</text><line x1='55' y1='100' x2='115' y2='100' stroke='#334155' stroke-width='2.5'/><circle cx='145' cy='100' r='30' fill='#fef3c7' stroke='#94a3b8' stroke-width='2.5'/><text x='145' y='96' font-family='sans-serif' font-size='11' font-weight='bold' fill='#475569' text-anchor='middle'>100 W</text><text x='145' y='112' font-family='sans-serif' font-size='10' fill='#64748b' text-anchor='middle'>R = 484 Ω</text><text x='145' y='148' font-family='sans-serif' font-size='11' font-weight='bold' fill='#64748b' text-anchor='middle'>DIMMER</text><line x1='175' y1='100' x2='245' y2='100' stroke='#334155' stroke-width='2.5'/><circle cx='275' cy='100' r='30' fill='#fde047' stroke='#ea580c' stroke-width='3.5'/><text x='275' y='96' font-family='sans-serif' font-size='11' font-weight='bold' fill='#9a3412' text-anchor='middle'>40 W</text><text x='275' y='112' font-family='sans-serif' font-size='10' font-weight='bold' fill='#9a3412' text-anchor='middle'>R = 1210 Ω</text><text x='275' y='148' font-family='sans-serif' font-size='12' font-weight='bold' fill='#ea580c' text-anchor='middle'>BRIGHTER! (2.5× P)</text><line x1='305' y1='100' x2='365' y2='100' stroke='#334155' stroke-width='2.5'/><line x1='55' y1='100' x2='55' y2='178' stroke='#334155' stroke-width='2.5'/><line x1='365' y1='100' x2='365' y2='178' stroke='#334155' stroke-width='2.5'/><line x1='55' y1='178' x2='365' y2='178' stroke='#334155' stroke-width='2.5'/><rect x='175' y='165' width='70' height='24' rx='4' fill='#0284c7'/><text x='210' y='181' font-family='sans-serif' font-size='11' font-weight='bold' fill='#ffffff' text-anchor='middle'>220 V</text><text x='210' y='210' font-family='sans-serif' font-size='11' font-weight='bold' fill='#0f172a' text-anchor='middle'>Series ⇒ Same I ⇒ P = I²R ∝ R ⇒ Higher R (40 W) glows brighter!</text></svg>",
+      "explanation": "From $R = V^2/P$, the $40\\text{ W}$ bulb has higher resistance ($1210\\,\\Omega$) than the $100\\text{ W}$ bulb ($484\\,\\Omega$). In series, both carry the same current $I$, so $P = I^2 R$ is greater for the $40\\text{ W}$ bulb, making it glow brighter.",
       "hint": "Find which bulb has higher resistance ($R = V^2/P$), then compare $P = I^2 R$ for identical series current $I$.",
       "marks": 1,
       "negativeMarking": false,
@@ -282,7 +340,8 @@
       "imageUrl": "",
       "subject": "Physics",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606800949-10987a",
@@ -298,7 +357,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Confuses $e = 1.6 \\times 10^{-19}\\text{ C}$ with its reciprocal $1/e$!"
         },
         {
           "letter": "B",
@@ -306,7 +365,7 @@
           "isCorrect": true,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. $n = \\frac{Q}{e} = \\frac{1\\text{ C}}{1.6 \\times 10^{-19}\\text{ C}} = 0.625 \\times 10^{19} = 6.25 \\times 10^{18}$ electrons."
         },
         {
           "letter": "C",
@@ -314,7 +373,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Off by a factor of $10$: moving the decimal from $0.625$ to $6.25$ lowers the exponent from $10^{19}$ to $10^{18}$!"
         },
         {
           "letter": "D",
@@ -322,7 +381,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. $1.6 \\times 10^{-19}\\text{ C}$ is the CHARGE of one single electron—number of electrons must be a huge integer!"
         }
       ],
       "answer": "B",
@@ -331,7 +390,19 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "Charge of one electron $e = 1.6 \\times 10^{-19}\\text{ C}$. Using $Q = ne$, number of electrons constituting $1\\text{ C}$ of charge is $n = \\frac{1}{1.6 \\times 10^{-19}} = 6.25 \\times 10^{18}$ electrons.",
+      "shortAnswer": "B ($6.25 \\times 10^{18}$ electrons)",
+      "keyConcept": "Quantization of Electric Charge ($Q = ne$): Every observable electric charge is an integral multiple of elementary charge $e = 1.6 \\times 10^{-19}\\text{ C}$. Memorize $1\\text{ C} = 6.25 \\times 10^{18}$ electrons (NCERT Intext Q3)!",
+      "formulasUsed": [
+        "Q = n e \\implies n = \\frac{Q}{e}",
+        "e = 1.6 \\times 10^{-19}\\text{ C}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Given Values): Total charge $Q = 1\\text{ C}$, charge on one electron $e = 1.6 \\times 10^{-19}\\text{ C}$.",
+        "Step 2 (Substitute into $n = Q/e$): $n = \\frac{1}{1.6 \\times 10^{-19}} = \\frac{10^{19}}{1.6} = \\frac{10 \\times 10^{18}}{1.6}$.",
+        "Step 3 (Simplify): $\\frac{10}{1.6} = \\frac{100}{16} = 6.25$, so $n = 6.25 \\times 10^{18}$ electrons."
+      ],
+      "commonMistake": "Watch the power of 10 in Option C ($10^{19}$ vs $10^{18}$)! Because $\\frac{1}{1.6} = 0.625 < 1$, shifting to scientific notation borrows one power of $10$: $0.625 \\times 10^{19} = 6.25 \\times 10^{18}$!",
+      "explanation": "Using $Q = ne$ with $Q = 1\\text{ C}$ and $e = 1.6 \\times 10^{-19}\\text{ C}$: $n = \\frac{1}{1.6 \\times 10^{-19}} = 6.25 \\times 10^{18}$ electrons.",
       "hint": "Apply $n = \\frac{Q}{e}$ with $e = 1.6 \\times 10^{-19}\\text{ C}$.",
       "marks": 1,
       "negativeMarking": false,
@@ -339,7 +410,8 @@
       "imageUrl": "",
       "subject": "Physics",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606800949-75bcea",
@@ -355,7 +427,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. $4\\,\\Omega \\times 1^2 \\times 5\\text{ s} = 20\\text{ J}$, not $5\\text{ J}$."
         },
         {
           "letter": "B",
@@ -363,7 +435,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. $10\\text{ J}$ is the heat dissipated in the $2\\,\\Omega$ resistor ($1^2 \\times 2 \\times 5 = 10\\text{ J}$), NOT the $4\\,\\Omega$ resistor!"
         },
         {
           "letter": "C",
@@ -371,7 +443,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. $30\\text{ J}$ ($10 + 20$) is the TOTAL heat in BOTH resistors combined, whereas the question asks for the $4\\,\\Omega$ resistor ALONE!"
         },
         {
           "letter": "D",
@@ -379,7 +451,7 @@
           "isCorrect": true,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. $R_{\\text{eq}} = 2 + 4 = 6\\,\\Omega \\implies I = \\frac{6}{6} = 1\\text{ A} \\implies H_{4\\Omega} = I^2 R t = 1^2 \\times 4 \\times 5 = 20\\text{ J}$."
         }
       ],
       "answer": "D",
@@ -388,7 +460,21 @@
       "correctAnswers": [
         "D"
       ],
-      "explanation": "Total series resistance $R_{\\text{eq}} = 2\\,\\Omega + 4\\,\\Omega = 6\\,\\Omega$. Current $I = \\frac{V}{R_{\\text{eq}}} = \\frac{6\\text{ V}}{6\\,\\Omega} = 1\\text{ A}$. Heat dissipated in the $4\\,\\Omega$ resistor in $t = 5\\text{ s}$ is $H = I^2 R t = (1)^2 \\times 4 \\times 5 = 20\\text{ J}$.",
+      "shortAnswer": "D ($20\\text{ J}$)",
+      "keyConcept": "Joule's Law in a Series Circuit ($H = I^2 R t$): First find the common circuit current $I = \\frac{V}{R_{\\text{eq}}}$, then plug that SAME current $I$ into $H = I^2 R_2 t$ for the specific target resistor!",
+      "formulasUsed": [
+        "R_{\\text{eq}} = R_1 + R_2",
+        "I = \\frac{V}{R_{\\text{eq}}}",
+        "H = I^2 R t"
+      ],
+      "detailedSteps": [
+        "Step 1 (Total Series Resistance): $R_{\\text{eq}} = 2\\,\\Omega + 4\\,\\Omega = 6\\,\\Omega$.",
+        "Step 2 (Circuit Current via Ohm's Law): $I = \\frac{V}{R_{\\text{eq}}} = \\frac{6\\text{ V}}{6\\,\\Omega} = 1\\text{ A}$ (flows equally through both resistors).",
+        "Step 3 (Joule Heat in $4\\,\\Omega$ Resistor Alone): $H_{4\\Omega} = I^2 R t = (1\\text{ A})^2 \\times 4\\,\\Omega \\times 5\\text{ s} = 20\\text{ J}$.",
+        "Step 4 (Cross-Check via Voltage Divider): Voltage drop across $4\\,\\Omega$ alone is $V_2 = IR_2 = 1 \\times 4 = 4\\text{ V}$, giving $H = \\frac{V_2^2}{R_2}t = \\frac{16}{4}(5) = 20\\text{ J}$!"
+      ],
+      "commonMistake": "NEVER plug the full battery voltage ($6\\text{ V}$) into $\\frac{V^2}{R}t$ for ONE resistor in series ($\\frac{36}{4} \\times 5 = 45\\text{ J}$ is WRONG!)—in series, the $6\\text{ V}$ splits into $2\\text{ V}$ across $2\\,\\Omega$ and $4\\text{ V}$ across $4\\,\\Omega$!",
+      "explanation": "Total series resistance $R_{\\text{eq}} = 2 + 4 = 6\\,\\Omega$, giving current $I = 6/6 = 1\\text{ A}$. Heat in the $4\\,\\Omega$ resistor alone in $5\\text{ s}$ is $H = I^2 R t = 1^2 \\times 4 \\times 5 = 20\\text{ J}$.",
       "hint": "Find series current $I = \\frac{V}{R_1 + R_2}$, then use Joule's Law $H = I^2 R t$ for the $4\\,\\Omega$ resistor only.",
       "marks": 1,
       "negativeMarking": false,
@@ -396,7 +482,8 @@
       "imageUrl": "",
       "subject": "Physics",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606800949-0f807f",
@@ -412,7 +499,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. $288$ is the cost at ₹$3/\\text{kWh}$ (NCERT's old ₹3 rate!), whereas this question specifies ₹$6.00/\\text{kWh}$!"
         },
         {
           "letter": "B",
@@ -420,7 +507,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Arithmetic error—$96 \\times 6 = 576$, not $480$ ($96 \\times 5$)."
         },
         {
           "letter": "C",
@@ -428,7 +515,7 @@
           "isCorrect": true,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. $E = 0.4\\text{ kW} \\times 8\\text{ h/day} \\times 30\\text{ days} = 96\\text{ kWh}$; $\\text{Cost} = 96 \\times ₹6 = ₹576$."
         },
         {
           "letter": "D",
@@ -436,7 +523,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. $960$ would require a tariff of ₹$10/\\text{kWh}$."
         }
       ],
       "answer": "C",
@@ -445,7 +532,20 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "Power $= 400\\text{ W} = 0.4\\text{ kW}$. Energy consumed in $30\\text{ days} = 0.4\\text{ kW} \\times 8\\text{ h/day} \\times 30\\text{ days} = 96\\text{ kWh}$ ($96\\text{ units}$). Total cost $= 96 \\times ₹6 = ₹576$.",
+      "shortAnswer": "C (₹$576$)",
+      "keyConcept": "Electricity Bill Calculation (Commercial Units / $\\text{kWh}$): Always convert Power to **kilowatts ($\\text{kW} = \\text{W} / 1000$)** and Time to **hours**, then multiply $\\text{Energy (kWh)} = P_{\\text{kW}} \\times t_{\\text{hours}}$ and multiply by rate per unit!",
+      "formulasUsed": [
+        "E (\\text{kWh}) = \\frac{P (\\text{W}) \\times t (\\text{h/day}) \\times \\text{days}}{1000}",
+        "\\text{Cost} = E (\\text{kWh}) \\times \\text{Rate per kWh}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Convert Power to kW): $P = 400\\text{ W} = \\frac{400}{1000}\\text{ kW} = 0.4\\text{ kW}$.",
+        "Step 2 (Find Total Hours in 30 Days): $t = 8\\text{ h/day} \\times 30\\text{ days} = 240\\text{ hours}$.",
+        "Step 3 (Calculate Total Commercial Units): $E = P \\times t = 0.4\\text{ kW} \\times 240\\text{ h} = 96\\text{ kWh}$ ($96\\text{ units}$).",
+        "Step 4 (Calculate Electricity Bill): $\\text{Total Cost} = 96\\text{ units} \\times ₹6.00/\\text{unit} = ₹576$."
+      ],
+      "commonMistake": "Watch Option A (₹$288$)! Many students memorize ₹$288$ from NCERT Example 12.13 (which uses ₹$3/\\text{kWh}$) without noticing this question uses ₹$6/\\text{kWh}$! Always compute with the given numbers!",
+      "explanation": "Energy consumed $= \\frac{400 \\times 8 \\times 30}{1000} = 96\\text{ kWh}$. At ₹$6.00/\\text{kWh}$, total cost $= 96 \\times 6 = ₹576$.",
       "hint": "Convert $400\\text{ W}$ to $0.4\\text{ kW}$, multiply by total hours ($8 \\times 30$), then multiply by ₹$6$.",
       "marks": 1,
       "negativeMarking": false,
@@ -453,7 +553,8 @@
       "imageUrl": "",
       "subject": "Physics",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606800949-59f2c9",
@@ -469,7 +570,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. On an $I$ (y) vs $V$ (x) graph, $\\text{Slope} = \\frac{I}{V} = \\frac{1}{R}$. Steeper slope ($T_1$) means SMALLER resistance ($R_1 < R_2$) $\\implies$ LOWER temperature ($T_1 < T_2$)!"
         },
         {
           "letter": "B",
@@ -477,7 +578,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. $T_1 > T_2$ would hold ONLY if $V$ were on the vertical y-axis (where slope $= R$)! Here $I$ is on the y-axis, so slope $= 1/R$!"
         },
         {
           "letter": "C",
@@ -485,7 +586,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Different slopes mean different resistances, hence different temperatures for the same metallic wire."
         },
         {
           "letter": "D",
@@ -493,7 +594,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. For pure metals, electrical resistance INCREASES with temperature due to more frequent lattice collisions."
         }
       ],
       "answer": "A",
@@ -502,7 +603,21 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "On an $I$ (y-axis) vs $V$ (x-axis) graph, the slope equals $\\frac{I}{V} = \\frac{1}{R}$. A STEEPER slope means a SMALLER resistance $R$. Since metallic resistance increases with temperature, the steeper line ($T_1$) corresponds to lower resistance and therefore LOWER temperature ($T_1 < T_2$)! Watch the axes carefully in board exams!",
+      "shortAnswer": "A ($T_1 < T_2$)",
+      "keyConcept": "Axis-Flip Trap on Ohm's Law Graphs (Guaranteed CBSE Board PYQ): **On a $V$-$I$ graph ($V$ on y-axis):** $\\text{Slope} = \\frac{V}{I} = R$ (steeper $\\to$ higher $R \\to$ higher $T$). **On an $I$-$V$ graph ($I$ on y-axis):** $\\text{Slope} = \\frac{I}{V} = \\frac{1}{R}$ (steeper $\\to$ LOWER $R \\to$ LOWER $T$)!",
+      "formulasUsed": [
+        "\\text{Slope of } I\\text{-}V \\text{ graph } (I \\text{ on y-axis}) = \\frac{I}{V} = \\frac{1}{R}",
+        "\\text{For metals: } T \\uparrow \\implies R \\uparrow \\implies \\text{Slope } \\left(\\frac{1}{R}\\right) \\downarrow"
+      ],
+      "detailedSteps": [
+        "Step 1 (Check Axes Immediately!): Vertical y-axis $= I$, horizontal x-axis $= V$.",
+        "Step 2 (Relate Slope to Resistance): $\\text{Slope} = \\frac{\\Delta y}{\\Delta x} = \\frac{I}{V} = \\frac{1}{R}$ (Conductance!).",
+        "Step 3 (Compare Resistances): Given $\\text{Slope}(T_1) > \\text{Slope}(T_2) \\implies \\frac{1}{R_1} > \\frac{1}{R_2} \\implies R_1 < R_2$.",
+        "Step 4 (Relate Resistance to Temperature for Metals): Metallic resistance rises with temperature ($R \\propto T$), so $R_1 < R_2 \\implies T_1 < T_2$!"
+      ],
+      "commonMistake": "CBSE examiners LOVE swapping the $V$ and $I$ axes! Never memorize 'steeper = hotter'—ALWAYS check `Slope = y / x` first (if $I$ is on y-axis, steeper = LESS resistance = COOLER)!",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='220' fill='#f8fafc' rx='10'/><text x='210' y='22' font-family='sans-serif' font-size='13' font-weight='bold' fill='#0f172a' text-anchor='middle'>I-V Graph (I on Y-axis ⇒ Slope = I/V = 1/R)</text><line x1='70' y1='175' x2='365' y2='175' stroke='#334155' stroke-width='2'/><line x1='70' y1='40' x2='70' y2='175' stroke='#334155' stroke-width='2'/><text x='56' y='52' font-family='sans-serif' font-size='12' font-weight='bold' fill='#0f172a' text-anchor='end'>I (A)</text><text x='362' y='193' font-family='sans-serif' font-size='12' font-weight='bold' fill='#0f172a' text-anchor='end'>V (V)</text><line x1='70' y1='175' x2='200' y2='48' stroke='#0284c7' stroke-width='3'/><text x='212' y='58' font-family='sans-serif' font-size='12' font-weight='bold' fill='#0369a1'>T₁ (Steeper ⇒ 1/R₁ larger ⇒ Lower R₁)</text><line x1='70' y1='175' x2='330' y2='100' stroke='#dc2626' stroke-width='3'/><text x='295' y='92' font-family='sans-serif' font-size='12' font-weight='bold' fill='#dc2626' text-anchor='middle'>T₂ (Flatter ⇒ Higher R₂)</text><text x='210' y='208' font-family='sans-serif' font-size='12' font-weight='bold' fill='#166534' text-anchor='middle'>Since R₁ &lt; R₂ for a metal  ⇒  T₁ &lt; T₂</text></svg>",
+      "explanation": "With $I$ on the y-axis and $V$ on the x-axis, $\\text{slope} = I/V = 1/R$. Steeper slope for $T_1$ implies lower resistance ($R_1 < R_2$), and since metallic resistance increases with temperature, $T_1 < T_2$.",
       "hint": "Check which quantity is on the y-axis! Slope of $I$-$V$ graph $= \\frac{1}{R}$, whereas slope of $V$-$I$ graph $= R$.",
       "marks": 1,
       "negativeMarking": false,
@@ -510,7 +625,8 @@
       "imageUrl": "",
       "subject": "Physics",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606800949-adae99",
@@ -526,7 +642,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. All three in series gives $6 + 6 + 6 = 18\\,\\Omega$."
         },
         {
           "letter": "B",
@@ -534,7 +650,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. All three in parallel gives $\\frac{6}{3} = 2\\,\\Omega$."
         },
         {
           "letter": "C",
@@ -542,7 +658,7 @@
           "isCorrect": true,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. $(6 \\parallel 6) + 6 = 3\\,\\Omega + 6\\,\\Omega = 9\\,\\Omega$!"
         },
         {
           "letter": "D",
@@ -550,7 +666,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. $(6 + 6) \\parallel 6 = 12 \\parallel 6 = \\frac{12 \\times 6}{12 + 6} = 4\\,\\Omega$ (the OTHER famous NCERT target!)."
         }
       ],
       "answer": "C",
@@ -559,7 +675,20 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "To obtain $9\\,\\Omega$ from three $6\\,\\Omega$ resistors: connect two $6\\,\\Omega$ resistors in PARALLEL to get $\\frac{6 \\times 6}{6 + 6} = 3\\,\\Omega$, and connect this parallel pair in SERIES with the third $6\\,\\Omega$ resistor: $3\\,\\Omega + 6\\,\\Omega = 9\\,\\Omega$. (Two in series + one in parallel gives $4\\,\\Omega$!)",
+      "shortAnswer": "C (Two $6\\,\\Omega$ resistors in parallel, connected in series with the third $6\\,\\Omega$ resistor)",
+      "keyConcept": "Four Possible Combinations of Three Identical $6\\,\\Omega$ Resistors (NCERT Ex 12.11): All Series $= 18\\,\\Omega$; All Parallel $= 2\\,\\Omega$; **2 Parallel + 1 Series $= 9\\,\\Omega$**; **2 Series $\\parallel$ 1 Parallel $= 4\\,\\Omega$**!",
+      "formulasUsed": [
+        "R_p = \\frac{R_1 R_2}{R_1 + R_2} = \\frac{6 \\times 6}{6 + 6} = 3\\,\\Omega",
+        "R_{\\text{eq}} = R_p + R_3 = 3\\,\\Omega + 6\\,\\Omega = 9\\,\\Omega"
+      ],
+      "detailedSteps": [
+        "Step 1 (Compare Target $9\\,\\Omega$ to Single $6\\,\\Omega$): Since $9\\,\\Omega > 6\\,\\Omega$, we need one $6\\,\\Omega$ resistor in SERIES with an extra $3\\,\\Omega$ block.",
+        "Step 2 (Build $3\\,\\Omega$ from Remaining Two $6\\,\\Omega$ Resistors): Connect two $6\\,\\Omega$ resistors in PARALLEL: $R_p = \\frac{6 \\times 6}{6 + 6} = \\frac{36}{12} = 3\\,\\Omega$.",
+        "Step 3 (Combine in Series): $R_{\\text{eq}} = 3\\,\\Omega + 6\\,\\Omega = 9\\,\\Omega$!"
+      ],
+      "commonMistake": "Remember the shortcut rule for three $6\\,\\Omega$ resistors: Target **$9\\,\\Omega$** ($> 6\\,\\Omega$) $\\to$ **Parallel then Series**; Target **$4\\,\\Omega$** ($< 6\\,\\Omega$) $\\to$ **Series then Parallel**!",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='220' fill='#f8fafc' rx='10'/><text x='210' y='24' font-family='sans-serif' font-size='14' font-weight='bold' fill='#0f172a' text-anchor='middle'>Three 6 Ω Resistors Giving Exact 9 Ω</text><line x1='35' y1='110' x2='85' y2='110' stroke='#334155' stroke-width='2.5'/><line x1='85' y1='72' x2='85' y2='148' stroke='#334155' stroke-width='2.5'/><line x1='85' y1='72' x2='110' y2='72' stroke='#334155' stroke-width='2.5'/><rect x='110' y='58' width='68' height='28' rx='4' fill='#dbeafe' stroke='#0284c7' stroke-width='2'/><text x='144' y='77' font-family='sans-serif' font-size='12' font-weight='bold' fill='#0369a1' text-anchor='middle'>6 Ω</text><line x1='178' y1='72' x2='205' y2='72' stroke='#334155' stroke-width='2.5'/><line x1='85' y1='148' x2='110' y2='148' stroke='#334155' stroke-width='2.5'/><rect x='110' y='134' width='68' height='28' rx='4' fill='#dbeafe' stroke='#0284c7' stroke-width='2'/><text x='144' y='153' font-family='sans-serif' font-size='12' font-weight='bold' fill='#0369a1' text-anchor='middle'>6 Ω</text><line x1='178' y1='148' x2='205' y2='148' stroke='#334155' stroke-width='2.5'/><line x1='205' y1='72' x2='205' y2='148' stroke='#334155' stroke-width='2.5'/><line x1='205' y1='110' x2='265' y2='110' stroke='#334155' stroke-width='2.5'/><rect x='265' y='96' width='75' height='28' rx='4' fill='#fef3c7' stroke='#d97706' stroke-width='2'/><text x='302' y='115' font-family='sans-serif' font-size='12' font-weight='bold' fill='#92400e' text-anchor='middle'>6 Ω</text><line x1='340' y1='110' x2='385' y2='110' stroke='#334155' stroke-width='2.5'/><text x='144' y='115' font-family='sans-serif' font-size='11' font-weight='bold' fill='#0284c7' text-anchor='middle'>R_p = 3 Ω</text><text x='210' y='198' font-family='sans-serif' font-size='12' font-weight='bold' fill='#166534' text-anchor='middle'>R_eq = (6 Ω ∥ 6 Ω) + 6 Ω = 3 Ω + 6 Ω = 9 Ω</text></svg>",
+      "explanation": "Connecting two $6\\,\\Omega$ resistors in parallel produces $3\\,\\Omega$, and placing the third $6\\,\\Omega$ resistor in series with this parallel pair gives $3 + 6 = 9\\,\\Omega$.",
       "hint": "Test parallel-plus-series ($3 + 6 = 9\\,\\Omega$) vs series-plus-parallel ($12 \\parallel 6 = 4\\,\\Omega$).",
       "marks": 1,
       "negativeMarking": false,
@@ -567,7 +696,8 @@
       "imageUrl": "",
       "subject": "Physics",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606800949-15a5c2",
@@ -583,7 +713,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Exactly opposite! Heating alloys like Nichrome have HIGHER resistivity and HIGH melting points ($\\sim 1400^\\circ\\text{C}$)."
         },
         {
           "letter": "B",
@@ -591,7 +721,7 @@
           "isCorrect": true,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. These are the two exact CBSE marking-scheme points: (1) high resistivity $\\to$ large $I^2 Rt$ heat; (2) resists oxidation (burning) even when red-hot!"
         },
         {
           "letter": "C",
@@ -599,7 +729,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. A toaster WANTS heat generation ($H = I^2 Rt$), which requires significant resistance, not zero resistance!"
         },
         {
           "letter": "D",
@@ -607,7 +737,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Nichrome is a standard ohmic conductor used in lab resistors!"
         }
       ],
       "answer": "B",
@@ -616,7 +746,17 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "Alloys like Nichrome have much higher electrical resistivity than their constituent pure metals (producing large $I^2 R t$ heat), AND they do not oxidise (burn) readily even at red-hot temperatures.",
+      "shortAnswer": "B (Alloys have higher resistivity and do not oxidise/burn readily at high temperatures)",
+      "keyConcept": "Why Alloys (Nichrome = Ni + Cr + Mn + Fe) Are Used in Heating Appliances (NCERT Intext Q): (1) Higher resistivity than pure constituent metals produces strong Joule heating ($H = I^2 Rt$), AND (2) Alloys do not oxidise (burn) readily even at red-hot temperatures (high melting point).",
+      "formulasUsed": [
+        "H = I^2 R t, \\quad R = \\rho\\frac{l}{A}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Requirement 1 — Strong Heat Generation): Higher resistivity ($\\rho_{\\text{Nichrome}} \\approx 100 \\times 10^{-8}\\,\\Omega\\cdot\\text{m}$, ~60× copper!) gives large resistance $R$ and abundant $I^2 Rt$ heat.",
+        "Step 2 (Requirement 2 — Durability at Red-Hot Temperatures): Unlike pure metals that quickly oxidise and snap when glowing red-hot in air, Nichrome forms a protective oxide film and resists burning/melting."
+      ],
+      "commonMistake": "In CBSE 2-mark board answers, writing ONLY 'high resistivity' earns just 1/2 mark! Always include BOTH points: **high resistivity** AND **does not oxidise (burn) readily at high temperature**!",
+      "explanation": "Alloys such as Nichrome possess much higher electrical resistivity than their constituent pure metals (producing large Joule heat) and do not oxidise (burn) readily even at red-hot temperatures.",
       "hint": "Think of the two exact NCERT reasons why Nichrome beats pure copper or iron in toasters.",
       "marks": 1,
       "negativeMarking": false,
@@ -624,7 +764,8 @@
       "imageUrl": "",
       "subject": "Physics",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606800949-7bad2b",
@@ -640,7 +781,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. $\\frac{1}{25}\\,\\Omega$ is the MINIMUM resistance (all 5 in parallel: $\\frac{1/5}{5} = \\frac{1}{25}\\,\\Omega$)!"
         },
         {
           "letter": "B",
@@ -648,7 +789,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. $\\frac{1}{5}\\,\\Omega$ is just one single resistor."
         },
         {
           "letter": "C",
@@ -656,7 +797,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Adding five $\\frac{1}{5}\\,\\Omega$ resistors gives $\\frac{5}{5} = 1\\,\\Omega$, NOT $5\\,\\Omega$."
         },
         {
           "letter": "D",
@@ -664,7 +805,7 @@
           "isCorrect": true,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. Maximum resistance is in SERIES: $R_{\\max} = 5 \\times \\frac{1}{5}\\,\\Omega = 1\\,\\Omega$."
         }
       ],
       "answer": "D",
@@ -673,7 +814,18 @@
       "correctAnswers": [
         "D"
       ],
-      "explanation": "Maximum resistance is obtained by connecting all $5$ resistors in SERIES: $R_{\\max} = 5 \\times \\frac{1}{5}\\,\\Omega = 1\\,\\Omega$. Minimum resistance is obtained in PARALLEL: $R_{\\min} = \\frac{1/5}{5} = \\frac{1}{25}\\,\\Omega$. Here the question asks for MAXIMUM resistance, which is $1\\,\\Omega$.",
+      "shortAnswer": "D ($1\\,\\Omega$)",
+      "keyConcept": "Extremes of $n$ Identical Resistors (NCERT Exemplar MCQ): **MAXIMUM** resistance = all $n$ in **SERIES** ($R_{\\max} = n R$). **MINIMUM** resistance = all $n$ in **PARALLEL** ($R_{\\min} = \\frac{R}{n}$). Bonus: $\\frac{R_{\\max}}{R_{\\min}} = n^2$!",
+      "formulasUsed": [
+        "R_{\\max} = n R = 5 \\times \\frac{1}{5}\\,\\Omega = 1\\,\\Omega",
+        "R_{\\min} = \\frac{R}{n} = \\frac{1/5}{5}\\,\\Omega = \\frac{1}{25}\\,\\Omega"
+      ],
+      "detailedSteps": [
+        "Step 1 (Choose Series for Maximum Resistance): Connect all $5$ resistors end-to-end in series.",
+        "Step 2 (Add Resistances): $R_{\\max} = \\frac{1}{5} + \\frac{1}{5} + \\frac{1}{5} + \\frac{1}{5} + \\frac{1}{5} = \\frac{5}{5} = 1\\,\\Omega$."
+      ],
+      "commonMistake": "Read MAXIMUM vs MINIMUM carefully! Both Q11 ($R_{\\max} = 1\\,\\Omega$) and its twin ($R_{\\min} = \\frac{1}{25}\\,\\Omega$) appear back-to-back in NCERT Exemplar!",
+      "explanation": "Connecting all five $\\frac{1}{5}\\,\\Omega$ resistors in series maximizes equivalent resistance: $R_{\\max} = 5 \\times \\frac{1}{5}\\,\\Omega = 1\\,\\Omega$.",
       "hint": "Series maximizes resistance ($R_s = nR$); parallel minimizes it ($R_p = R/n$).",
       "marks": 1,
       "negativeMarking": false,
@@ -681,7 +833,8 @@
       "imageUrl": "",
       "subject": "Physics",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606800949-07a60f",
@@ -697,7 +850,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect (this IS valid power). Substituting $V = IR$ into $P = VI$ gives $P = (IR)I = I^2 R$."
         },
         {
           "letter": "B",
@@ -705,7 +858,7 @@
           "isCorrect": true,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct! $I R^2 = (IR)R = VR$ (units $\\text{V}\\cdot\\Omega \\neq \\text{W}$)—it does NOT represent electrical power!"
         },
         {
           "letter": "C",
@@ -713,7 +866,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect (this IS valid power). $P = \\frac{W}{t} = \\frac{QV}{t} = VI$ is the fundamental definition of electric power."
         },
         {
           "letter": "D",
@@ -721,7 +874,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect (this IS valid power). Substituting $I = V/R$ into $P = VI$ gives $P = \\frac{V^2}{R}$."
         }
       ],
       "answer": "B",
@@ -730,7 +883,19 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "$P = VI = I^2 R = \\frac{V^2}{R}$. Notice $I R^2$ does NOT represent electric power—its units are $\\text{A}\\cdot\\Omega^2 = \\text{V}\\cdot\\Omega \\neq \\text{Watt}$! Classic NCERT MCQ.",
+      "shortAnswer": "B ($I R^2$)",
+      "keyConcept": "Three Valid Forms of Electric Power (NCERT Ex 12.2): From $P = VI$ and Ohm's Law ($V = IR$), the ONLY three valid power formulas are **$P = VI$**, **$P = I^2 R$** (use in series), and **$P = \\frac{V^2}{R}$** (use in parallel)!",
+      "formulasUsed": [
+        "P = VI = I^2 R = \\frac{V^2}{R} \\neq IR^2"
+      ],
+      "detailedSteps": [
+        "Step 1 (Start from Definition): $P = \\frac{W}{t} = \\frac{QV}{t} = VI$ (Option C is valid).",
+        "Step 2 (Substitute $V = IR$): $P = (IR)I = I^2 R$ (Option A is valid).",
+        "Step 3 (Substitute $I = V/R$): $P = V\\left(\\frac{V}{R}\\right) = \\frac{V^2}{R}$ (Option D is valid).",
+        "Step 4 (Check Option B): $IR^2 = (IR)R = VR \\neq \\text{Power}$. Thus Option B does NOT represent electric power!"
+      ],
+      "commonMistake": "Easy slip under exam speed: mixing up $I^2 R$ (squared current $\\to$ VALID) with $I R^2$ (squared resistance $\\to$ INVALID)!",
+      "explanation": "Valid expressions for electric power are $VI$, $I^2 R$, and $\\frac{V^2}{R}$. $I R^2$ does not simplify to power (units $\\text{V}\\cdot\\Omega \\neq \\text{W}$).",
       "hint": "Verify each expression using Ohm's Law $V = IR$ substituted into $P = VI$.",
       "marks": 1,
       "negativeMarking": false,
@@ -738,7 +903,8 @@
       "imageUrl": "",
       "subject": "Physics",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606800949-a96c30",
@@ -754,7 +920,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. Series ammeter needs near-zero $R$ so it doesn't reduce circuit current; parallel voltmeter needs huge $R$ so it draws negligible current!"
         },
         {
           "letter": "B",
@@ -762,7 +928,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. A high-resistance ammeter in series would choke off current, while a low-resistance voltmeter in parallel would short-circuit the resistor!"
         },
         {
           "letter": "C",
@@ -770,7 +936,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Connecting a low-resistance ammeter in parallel creates a dangerous short circuit that blows the ammeter!"
         },
         {
           "letter": "D",
@@ -778,7 +944,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Ammeter and voltmeter have opposite resistance requirements and opposite connection styles."
         }
       ],
       "answer": "A",
@@ -787,7 +953,18 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "An ammeter measures current flowing THROUGH a branch, so it is connected in SERIES and must have VERY LOW resistance so it does not reduce circuit current. A voltmeter measures potential difference ACROSS two points, so it is connected in PARALLEL and must have VERY HIGH resistance so negligible current diverts through it.",
+      "shortAnswer": "A (Ammeter: very low $R$, in series; Voltmeter: very high $R$, in parallel)",
+      "keyConcept": "Ideal Measuring Meters: **Ammeter** (measures current $I$) $\\to$ **Series**, **Very Low Resistance** (ideal $= 0\\,\\Omega$) so full current passes unaltered. **Voltmeter** (measures PD $V$) $\\to$ **Parallel**, **Very High Resistance** (ideal $= \\infty$) so zero current leaks through it!",
+      "formulasUsed": [
+        "\\text{Ideal Ammeter: } R_A \\to 0 \\text{ (Series)} \\quad | \\quad \\text{Ideal Voltmeter: } R_V \\to \\infty \\text{ (Parallel)}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Ammeter Placement & Resistance): To measure the exact current passing THROUGH a resistor, all current must flow through the ammeter (SERIES). Its resistance must be nearly zero so it does not increase $R_{\\text{eq}}$ or drop the current.",
+        "Step 2 (Voltmeter Placement & Resistance): To measure potential difference ACROSS two ends of a resistor, connect it in PARALLEL. Its resistance must be very high so negligible current bypasses the resistor."
+      ],
+      "commonMistake": "Remember what happens if you accidentally swap them in the lab: a **low-$R$ ammeter in parallel** draws massive short-circuit current and burns out; a **high-$R$ voltmeter in series** blocks current so the circuit stops working!",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='220' fill='#f8fafc' rx='10'/><text x='210' y='22' font-family='sans-serif' font-size='14' font-weight='bold' fill='#0f172a' text-anchor='middle'>Correct Circuit Connection of Ammeter &amp; Voltmeter</text><line x1='55' y1='115' x2='105' y2='115' stroke='#334155' stroke-width='2.5'/><circle cx='125' cy='115' r='20' fill='#dbeafe' stroke='#0284c7' stroke-width='2.5'/><text x='125' y='120' font-family='sans-serif' font-size='14' font-weight='bold' fill='#0369a1' text-anchor='middle'>A</text><text x='125' y='152' font-family='sans-serif' font-size='10' font-weight='bold' fill='#0369a1' text-anchor='middle'>Series (Low R)</text><line x1='145' y1='115' x2='210' y2='115' stroke='#334155' stroke-width='2.5'/><rect x='210' y='101' width='90' height='28' rx='4' fill='#fef3c7' stroke='#d97706' stroke-width='2'/><text x='255' y='120' font-family='sans-serif' font-size='12' font-weight='bold' fill='#92400e' text-anchor='middle'>Resistor R</text><line x1='300' y1='115' x2='365' y2='115' stroke='#334155' stroke-width='2.5'/><line x1='190' y1='115' x2='190' y2='60' stroke='#16a34a' stroke-width='2'/><line x1='320' y1='115' x2='320' y2='60' stroke='#16a34a' stroke-width='2'/><line x1='190' y1='60' x2='235' y2='60' stroke='#16a34a' stroke-width='2'/><line x1='275' y1='60' x2='320' y2='60' stroke='#16a34a' stroke-width='2'/><circle cx='255' cy='60' r='20' fill='#dcfce7' stroke='#16a34a' stroke-width='2.5'/><text x='255' y='65' font-family='sans-serif' font-size='14' font-weight='bold' fill='#166534' text-anchor='middle'>V</text><text x='355' y='64' font-family='sans-serif' font-size='10' font-weight='bold' fill='#166534'>Parallel (High R)</text><line x1='55' y1='115' x2='55' y2='182' stroke='#334155' stroke-width='2.5'/><line x1='365' y1='115' x2='365' y2='182' stroke='#334155' stroke-width='2.5'/><line x1='55' y1='182' x2='365' y2='182' stroke='#334155' stroke-width='2.5'/><rect x='175' y='170' width='70' height='24' rx='4' fill='#334155'/><text x='210' y='186' font-family='sans-serif' font-size='11' font-weight='bold' fill='#ffffff' text-anchor='middle'>Battery</text></svg>",
+      "explanation": "An ammeter is connected in series with very low resistance so it does not alter circuit current; a voltmeter is connected in parallel with very high resistance so it draws negligible current.",
       "hint": "Connect ammeter in series (low $R$) and voltmeter in parallel (high $R$).",
       "marks": 1,
       "negativeMarking": false,
@@ -795,7 +972,8 @@
       "imageUrl": "",
       "subject": "Physics",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606800949-94322c",
@@ -811,7 +989,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. $6$ comes from dividing $12 / 2$ instead of multiplying $V \\times Q$!"
         },
         {
           "letter": "B",
@@ -819,7 +997,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Adding $12 + 2$ is dimensionally invalid."
         },
         {
           "letter": "C",
@@ -827,7 +1005,7 @@
           "isCorrect": true,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. $W = Q \\times V = 2\\text{ C} \\times 12\\text{ V} = 24\\text{ J}$."
         },
         {
           "letter": "D",
@@ -835,7 +1013,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. $2 \\times 12 = 24\\text{ J}$, not $48\\text{ J}$."
         }
       ],
       "answer": "C",
@@ -844,7 +1022,17 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "Potential difference $V = \\frac{W}{Q} \\implies W = Q \\times V = 2\\text{ C} \\times 12\\text{ V} = 24\\text{ J}$.",
+      "shortAnswer": "C ($24\\text{ J}$)",
+      "keyConcept": "Definition of Electric Potential Difference (NCERT Example 12.2): Potential difference between two points is the work done in moving a unit positive charge from one point to the other: $V = \\frac{W}{Q} \\implies W = QV$.",
+      "formulasUsed": [
+        "V = \\frac{W}{Q} \\implies W = Q \\times V"
+      ],
+      "detailedSteps": [
+        "Step 1 (Given Values): Charge $Q = 2\\text{ C}$, Potential difference $V = 12\\text{ V}$.",
+        "Step 2 (Substitute into $W = Q V$): $W = 2\\text{ C} \\times 12\\text{ V} = 24\\text{ J}$."
+      ],
+      "commonMistake": "Check the unit meaning of Volt: $1\\text{ V} = 1\\text{ J/C}$, so $12\\text{ V}$ means $12\\text{ joules}$ per coulomb—moving $2\\text{ C}$ naturally requires $2 \\times 12 = 24\\text{ J}$!",
+      "explanation": "From $V = \\frac{W}{Q}$, work done $W = Q \\times V = 2\\text{ C} \\times 12\\text{ V} = 24\\text{ J}$.",
       "hint": "Use $W = Q V$.",
       "marks": 1,
       "negativeMarking": false,
@@ -852,7 +1040,8 @@
       "imageUrl": "",
       "subject": "Physics",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606800949-ef71cc",
@@ -868,7 +1057,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. $R_s / R_p = 2R / (R/2) = 4$, not $2$!"
         },
         {
           "letter": "B",
@@ -876,7 +1065,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Parallel draws $4$ times more current and generates $4$ times MORE heat across the same voltage $V$."
         },
         {
           "letter": "C",
@@ -884,7 +1073,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. $4 : 1$ happens if you wrongly use $H = I^2 R t$ assuming current $I$ stays constant—but it is VOLTAGE $V$ that stays constant, NOT current $I$!"
         },
         {
           "letter": "D",
@@ -892,7 +1081,7 @@
           "isCorrect": true,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. Across constant $V$, $H = \\frac{V^2}{R_{\\text{eq}}}t \\propto \\frac{1}{R_{\\text{eq}}}$. Thus $\\frac{H_s}{H_p} = \\frac{R_p}{R_s} = \\frac{R/2}{2R} = 1 : 4$!"
         }
       ],
       "answer": "D",
@@ -901,7 +1090,21 @@
       "correctAnswers": [
         "D"
       ],
-      "explanation": "Two identical wires of resistance $R$ each: in SERIES, $R_s = 2R$, so $H_s = \\frac{V^2}{2R} t$. In PARALLEL across the SAME voltage $V$, $R_p = \\frac{R}{2}$, so $H_p = \\frac{V^2}{R/2} t = \\frac{2V^2}{R} t$. Hence ratio $\\frac{H_s}{H_p} = \\frac{1/2}{2} = 1 : 4$! Classic NCERT Board question!",
+      "shortAnswer": "D ($1 : 4$)",
+      "keyConcept": "Choosing the Right Joule Heat Formula (Iconic NCERT Ex 12.4!): When comparing two circuits connected across the **SAME VOLTAGE $V$**, ALWAYS use $H = \\frac{V^2}{R_{\\text{eq}}}t$ (so $H \\propto \\frac{1}{R_{\\text{eq}}}$). Lower resistance draws MORE current and produces MORE heat!",
+      "formulasUsed": [
+        "R_s = 2R, \\quad R_p = \\frac{R}{2}",
+        "H = \\frac{V^2}{R_{\\text{eq}}} t \\quad (\\text{because } V \\text{ is constant!})",
+        "\\frac{H_s}{H_p} = \\frac{R_p}{R_s} = \\frac{R/2}{2R} = \\frac{1}{4}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Resistance of Each Identical Wire): Same material, length, and diameter $\\implies$ each wire has equal resistance $R$.",
+        "Step 2 (Equivalent Resistances): In Series, $R_s = R + R = 2R$. In Parallel, $R_p = \\frac{R \\times R}{R + R} = \\frac{R}{2}$.",
+        "Step 3 (Compute Heat Across Same Voltage $V$): $H_s = \\frac{V^2}{2R}t$ and $H_p = \\frac{V^2}{R/2}t = \\frac{2V^2}{R}t$.",
+        "Step 4 (Take Ratio): $\\frac{H_s}{H_p} = \\frac{V^2 t / (2R)}{2 V^2 t / R} = \\frac{1}{2 \\times 2} = 1 : 4$."
+      ],
+      "commonMistake": "Option C ($4 : 1$) is the single most famous trap in CBSE Class 10 Physics! Students plug $R_s = 2R$ and $R_p = R/2$ into $H = I^2 Rt$ forgetting that current $I$ is FOUR TIMES larger in parallel than in series! Always use **$H = \\frac{V^2}{R}t$** when voltage $V$ is fixed!",
+      "explanation": "Let each wire have resistance $R$. Then $R_s = 2R$ and $R_p = R/2$. Since both circuits share the same voltage $V$ and time $t$, use $H = \\frac{V^2}{R_{\\text{eq}}}t$: $\\frac{H_s}{H_p} = \\frac{R_p}{R_s} = \\frac{R/2}{2R} = 1 : 4$.",
       "hint": "Because voltage $V$ is the SAME in both circuits, use $H = \\frac{V^2}{R_{\\text{eq}}} t$, NOT $I^2 R t$!",
       "marks": 1,
       "negativeMarking": false,
@@ -909,7 +1112,8 @@
       "imageUrl": "",
       "subject": "Physics",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606800949-90a68d",
@@ -925,7 +1129,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Wrong exponent ($10^5$ instead of $10^6$) AND wrong quantity (kWh is ENERGY, not power!)."
         },
         {
           "letter": "B",
@@ -933,7 +1137,7 @@
           "isCorrect": true,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. $1\\text{ kWh} = 1000\\text{ W} \\times 3600\\text{ s} = 3,600,000\\text{ J} = 3.6 \\times 10^6\\text{ J}$ (electrical energy)."
         },
         {
           "letter": "C",
@@ -941,7 +1145,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. $3.6 \\times 10^3\\text{ J}$ is $1\\text{ Wh}$ (watt-hour), not $1\\text{ kWh}$, and charge is measured in coulombs."
         },
         {
           "letter": "D",
@@ -949,7 +1153,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Exponent is $10^6$, not $10^7$, and potential difference is measured in volts."
         }
       ],
       "answer": "B",
@@ -958,7 +1162,17 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "$1\\text{ kWh} = 1000\\text{ W} \\times 3600\\text{ s} = 3.6 \\times 10^6\\text{ J}$. Notice kilowatt-hour is a unit of ENERGY (not power!).",
+      "shortAnswer": "B ($3.6 \\times 10^6\\text{ J}$ — unit of electrical energy)",
+      "keyConcept": "Commercial Unit of Electrical Energy ($1\\text{ Unit} = 1\\text{ kWh} = 3.6 \\times 10^6\\text{ J}$): Because $\\text{Power} \\times \\text{Time} = \\text{Energy}$, multiplying kilowatt (power) by hour (time) yields **ENERGY**, never power!",
+      "formulasUsed": [
+        "1\\text{ kWh} = 1000\\text{ J/s} \\times 3600\\text{ s} = 3.6 \\times 10^6\\text{ J} = 3.6\\text{ MJ}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Expand kW and Hour): $1\\text{ kW} = 1000\\text{ W} = 1000\\text{ J/s}$; $1\\text{ hour} = 60 \\times 60 = 3600\\text{ s}$.",
+        "Step 2 (Multiply): $1\\text{ kWh} = 1000\\text{ J/s} \\times 3600\\text{ s} = 3,600,000\\text{ J} = 3.6 \\times 10^6\\text{ J}$."
+      ],
+      "commonMistake": "Seeing 'watt' inside 'kilowatt-hour' tricks students into calling kWh a unit of power! Remember: **kW = Power**, **kWh = Energy**!",
+      "explanation": "$1\\text{ kWh} = 1000\\text{ W} \\times 3600\\text{ s} = 3.6 \\times 10^6\\text{ J}$, which is the commercial unit of electrical energy.",
       "hint": "Convert $1\\text{ kW} = 1000\\text{ J/s}$ and $1\\text{ hour} = 3600\\text{ s}$.",
       "marks": 1,
       "negativeMarking": false,
@@ -966,7 +1180,8 @@
       "imageUrl": "",
       "subject": "Physics",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606800949-7c5310",
@@ -982,7 +1197,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. $\\Omega / \\text{m}$ is resistance per unit length, not resistivity! Look at $\\rho = \\frac{RA}{l}$."
         },
         {
           "letter": "B",
@@ -990,7 +1205,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Ohm ($\\Omega$) is the SI unit of RESISTANCE ($R$), not resistivity ($\\rho$)."
         },
         {
           "letter": "C",
@@ -998,7 +1213,7 @@
           "isCorrect": true,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. $\\rho = \\frac{RA}{l} \\implies \\frac{\\Omega \\cdot \\text{m}^2}{\\text{m}} = \\Omega\\cdot\\text{m}$ (ohm-metre)."
         },
         {
           "letter": "D",
@@ -1006,7 +1221,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Forgetting to divide by length ($\\text{m}$) leaves $\\Omega\\cdot\\text{m}^2$."
         }
       ],
       "answer": "C",
@@ -1015,7 +1230,17 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "From $R = \\rho \\frac{l}{A}$, $\\rho = \\frac{R A}{l}$. Its SI unit is $\\frac{\\Omega \\cdot \\text{m}^2}{\\text{m}} = \\Omega\\cdot\\text{m}$ (ohm-metre).",
+      "shortAnswer": "C ($\\Omega\\cdot\\text{m}$ — ohm-metre)",
+      "keyConcept": "SI Unit of Resistivity ($\\rho$): Rearranging $R = \\rho\\frac{l}{A}$ gives $\\rho = \\frac{RA}{l}$, so its SI unit is $\\frac{\\Omega \\cdot \\text{m}^2}{\\text{m}} = \\Omega\\cdot\\text{m}$ (numerically equal to the resistance of a $1\\text{ m} \\times 1\\text{ m} \\times 1\\text{ m}$ cube of that material).",
+      "formulasUsed": [
+        "R = \\rho\\frac{l}{A} \\implies \\rho = \\frac{RA}{l} \\quad (\\text{SI Unit: } \\Omega\\cdot\\text{m})"
+      ],
+      "detailedSteps": [
+        "Step 1 (Isolate $\\rho$): From $R = \\rho\\frac{l}{A}$, multiply by $A$ and divide by $l$: $\\rho = \\frac{RA}{l}$.",
+        "Step 2 (Substitute SI Units): $\\text{Unit of } \\rho = \\frac{\\Omega \\times \\text{m}^2}{\\text{m}} = \\Omega\\cdot\\text{m}$."
+      ],
+      "commonMistake": "Students frequently guess Option A ($\\Omega/\\text{m}$) because 'per metre' sounds intuitive—ALWAYS derive it from $\\rho = \\frac{RA}{l}$ in 2 seconds!",
+      "explanation": "Solving $R = \\rho l/A$ gives $\\rho = RA/l$, whose SI unit is $\\frac{\\Omega \\cdot \\text{m}^2}{\\text{m}} = \\Omega\\cdot\\text{m}$.",
       "hint": "Solve $R = \\rho l/A$ for $\\rho$ and simplify $\\Omega \\cdot \\text{m}^2 / \\text{m}$.",
       "marks": 1,
       "negativeMarking": false,
@@ -1023,7 +1248,8 @@
       "imageUrl": "",
       "subject": "Physics",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606800949-99051a",
@@ -1039,7 +1265,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. Tungsten's $3380^\\circ\\text{C}$ melting point lets it glow white-hot without melting, while inert argon/nitrogen prevents oxidation."
         },
         {
           "letter": "B",
@@ -1047,7 +1273,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. R directly states the physical properties that make tungsten ideal for bulb filaments."
         },
         {
           "letter": "C",
@@ -1055,7 +1281,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Tungsten's melting point is indeed $\\approx 3380^\\circ\\text{C}$ (highest of all pure metals!), and bulbs are filled with inert $\\text{N}_2$/$\\text{Ar}$."
         },
         {
           "letter": "D",
@@ -1063,7 +1289,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Incandescent lamp filaments are indeed made almost exclusively of tungsten."
         }
       ],
       "answer": "A",
@@ -1072,7 +1298,18 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Both Assertion and Reason are true, and Reason correctly explains Assertion. Tungsten has an extremely high melting point ($\\approx 3380^\\circ\\text{C}$), allowing it to glow white-hot without melting, while inert gases like argon or nitrogen prevent oxidation/evaporation of the hot filament.",
+      "shortAnswer": "A (Both A and R are true, and R is the correct explanation of A)",
+      "keyConcept": "Tungsten Filament & Inert Gas Filling (NCERT Section 12.7.1): Bulb filaments must glow white-hot ($\\sim 2500^\\circ\\text{C}$) without melting or oxidising—achieved by high-melting-point **Tungsten ($3380^\\circ\\text{C}$)** sealed inside chemically inactive **Nitrogen & Argon** gas.",
+      "formulasUsed": [
+        "\\text{Melting Point of Tungsten (W)} = 3380^\\circ\\text{C}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Check Assertion A): Tungsten is the universal material for incandescent filaments—TRUE.",
+        "Step 2 (Check Reason R): Tungsten has the highest melting point of any pure metal ($3380^\\circ\\text{C}$) and inert $\\text{N}_2/\\text{Ar}$ gas prolongs filament life by preventing oxidation/evaporation—TRUE.",
+        "Step 3 (Verify Link): R directly explains WHY tungsten is chosen over copper, iron, or nichrome for lamps!"
+      ],
+      "commonMistake": "Contrast the two opposite melting-point applications in CBSE Ch 12: **Bulb Filament (Tungsten)** needs **VERY HIGH melting point ($3380^\\circ\\text{C}$)**; **Electric Fuse (Sn–Pb alloy)** needs **LOW melting point**!",
+      "explanation": "Both A and R are true, and R directly explains A: tungsten's $3380^\\circ\\text{C}$ melting point allows white-hot emission without melting, while inert argon/nitrogen gas prevents filament oxidation.",
       "hint": "Recall why tungsten is chosen for bulb filaments and why oxygen is removed from the bulb.",
       "marks": 1,
       "negativeMarking": false,
@@ -1080,7 +1317,8 @@
       "imageUrl": "",
       "subject": "Physics",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606800949-77b85c",
@@ -1096,7 +1334,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. Across parallel branches, potential difference is identical ($220\\text{ V}$ for every socket/fan/bulb)."
         },
         {
           "letter": "B",
@@ -1104,7 +1342,7 @@
           "isCorrect": true,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. Each branch has its own independent switch and current path—one blown bulb doesn't black out the whole house!"
         },
         {
           "letter": "C",
@@ -1112,7 +1350,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Adding more parallel branches DECREASES total equivalent resistance (increasing total current drawn from mains—which is why plugging too many heaters into one socket causes OVERLOADING!)."
         },
         {
           "letter": "D",
@@ -1120,7 +1358,7 @@
           "isCorrect": true,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. In parallel, each branch draws $I_k = V / R_k$ independently, unlike series where every device is forced to carry the exact same current."
         }
       ],
       "answer": "",
@@ -1131,7 +1369,19 @@
         "B",
         "D"
       ],
-      "explanation": "In a parallel domestic circuit: (A) True—every appliance receives full $220\\text{ V}$ mains voltage. (B) True—switching off or fusing one appliance does NOT interrupt current to other appliances. (C) False—adding more appliances in parallel DECREASES total equivalent resistance (increasing total current drawn from mains!). (D) True—each appliance can draw the exact current it needs according to its power rating.",
+      "shortAnswer": "A, B, D",
+      "keyConcept": "Why Domestic Wiring Is Always PARALLEL (Guaranteed CBSE 3-Mark Question): (1) Same full $220\\text{ V}$ across every appliance, (2) Independent on/off switches & fault isolation, (3) Each appliance draws its own required current, (4) Lower overall equivalent resistance.",
+      "formulasUsed": [
+        "\\frac{1}{R_{\\text{eq}}} = \\frac{1}{R_1} + \\frac{1}{R_2} + \\dots \\implies \\text{More appliances} \\Rightarrow R_{\\text{eq}} \\downarrow \\Rightarrow I_{\\text{total}} \\uparrow"
+      ],
+      "detailedSteps": [
+        "Step 1 (Check A): Every parallel branch connects directly across the $220\\text{ V}$ live-neutral pair. A is CORRECT.",
+        "Step 2 (Check B): Opening one parallel branch leaves all other branches closed and powered. B is CORRECT.",
+        "Step 3 (Check C): Adding parallel paths DECREASES $R_{\\text{eq}}$ (NEVER increases it!). C is INCORRECT.",
+        "Step 4 (Check D): Parallel branches divide total current according to individual device resistances ($I_k = P_k / 220$). D is CORRECT."
+      ],
+      "commonMistake": "Remember the direct link between Option C and household safety: turning on AC + geyser + iron in parallel **LOWERS** total circuit resistance, causing total mains current $I = V / R_{\\text{eq}}$ to **SPIKE** (overloading)!",
+      "explanation": "In parallel domestic circuits, every device receives $220\\text{ V}$ (A), operates independently (B), and draws its own rated current (D). Adding more parallel appliances decreases—not increases—total resistance (C false). Correct choices: A, B, D.",
       "hint": "Think about what happens to total resistance when you add extra parallel branches!",
       "marks": 2,
       "negativeMarking": false,
@@ -1139,7 +1389,8 @@
       "imageUrl": "",
       "subject": "Physics",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606800949-1672b0",
@@ -1155,7 +1406,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. All four NCERT factors: $R \\propto l$, $R \\propto 1/A$, nature of material ($\\rho$), and temperature."
         },
         {
           "letter": "B",
@@ -1163,7 +1414,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Cutting halves its RESISTANCE ($R$), NOT its resistivity ($\\rho$)! Copper's resistivity stays $1.62 \\times 10^{-8}\\,\\Omega\\cdot\\text{m}$ regardless of length!"
         },
         {
           "letter": "C",
@@ -1171,7 +1422,7 @@
           "isCorrect": true,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. $A = \\frac{\\pi d^2}{4}$; doubling $d$ multiplies area $A$ by $2^2 = 4$, cutting $R = \\rho l / A$ to $\\frac{1}{4}$!"
         },
         {
           "letter": "D",
@@ -1179,7 +1430,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Transmission wires need VERY LOW resistivity (good conductors) to minimize wasted $I^2 R t$ heat loss!"
         }
       ],
       "answer": "",
@@ -1189,7 +1440,19 @@
         "A",
         "C"
       ],
-      "explanation": "(A) True—resistance $R = \\rho l/A$ depends on length, cross-sectional area, nature of material, and temperature. (B) False—resistivity $\\rho$ is an intensive material property independent of wire length or thickness! (C) True—doubling wire radius quadruples cross-sectional area ($A = \\pi r^2$), reducing resistance to $\\frac{1}{4}$ for the same length. (D) False—copper and aluminium have VERY LOW resistivity (good conductors), not high resistivity.",
+      "shortAnswer": "A, C",
+      "keyConcept": "Resistance ($R$) vs. Resistivity ($\\rho$): **$R$** depends on 4 things ($l$, $A = \\pi r^2 = \\frac{\\pi d^2}{4}$, material, temperature). **$\\rho$** depends on ONLY 2 things (material & temperature)—NEVER on length or thickness!",
+      "formulasUsed": [
+        "R = \\rho\\frac{l}{\\pi r^2} = \\frac{4\\rho l}{\\pi d^2} \\implies R \\propto \\frac{1}{d^2}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Check A): Resistance depends on $l, A$, material, and temperature. A is CORRECT.",
+        "Step 2 (Check B): Resistivity $\\rho$ is independent of wire length or cutting. B is INCORRECT.",
+        "Step 3 (Check C): Doubling diameter $d \\to 2d$ quadruples cross-sectional area ($A' = 4A$), so $R' = R/4$. C is CORRECT.",
+        "Step 4 (Check D): Copper and aluminium are chosen for transmission lines because of their VERY LOW resistivity (not high). D is INCORRECT."
+      ],
+      "commonMistake": "Watch diameter/radius scaling in Option C! Because $A = \\pi r^2 = \\frac{\\pi d^2}{4}$, doubling diameter cuts resistance to **$\\frac{1}{4}$** (NOT $\\frac{1}{2}$), and halving diameter makes resistance **$4$ times** larger!",
+      "explanation": "Resistance depends on length, area, material, and temperature (A true) and scales as $1/d^2$ so doubling diameter cuts $R$ to $1/4$ (C true). Resistivity does not change on cutting (B false), and transmission lines use low-resistivity metals (D false). Correct choices: A, C.",
       "hint": "Distinguish Resistance ($R$, depends on geometry) from Resistivity ($\\rho$, depends ONLY on material & temperature).",
       "marks": 2,
       "negativeMarking": false,
@@ -1197,7 +1460,8 @@
       "imageUrl": "",
       "subject": "Physics",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606800949-721adf",
@@ -1213,7 +1477,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. Outside the cell, free electrons drift from $(-)$ to $(+)$, while conventional current is defined from $(+)$ to $(-)$."
         },
         {
           "letter": "B",
@@ -1221,7 +1485,7 @@
           "isCorrect": true,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. $I = \\frac{Q}{t} \\implies 1\\text{ A} = 1\\text{ C/s}$."
         },
         {
           "letter": "C",
@@ -1229,7 +1493,7 @@
           "isCorrect": true,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. $V = \\frac{W}{Q} \\implies 1\\text{ V} = 1\\text{ J/C}$."
         },
         {
           "letter": "D",
@@ -1237,7 +1501,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. The mandatory condition of Ohm's Law is **'provided physical conditions like TEMPERATURE remain CONSTANT'**! When temperature rises sharply, $R$ increases and $V$-$I$ curves away from a straight line!"
         }
       ],
       "answer": "",
@@ -1248,7 +1512,19 @@
         "B",
         "C"
       ],
-      "explanation": "(A) True—conventional current flows from positive terminal to negative terminal outside the cell, which is OPPOSITE to the direction of electron drift (negative to positive). (B) True—$1\\text{ A} = 1\\text{ C/s}$. (C) True—$1\\text{ V} = 1\\text{ J/C}$. (D) False—Ohm's law ($V \\propto I$) holds ONLY when physical conditions like temperature remain constant (semiconductor diodes and hot filaments are non-ohmic!).",
+      "shortAnswer": "A, B, C",
+      "keyConcept": "Exact Definitions of $1\\text{ A}$, $1\\text{ V}$, Conventional Current & Ohm's Law Condition: Always state **'at constant temperature'** when writing Ohm's Law ($V \\propto I$) in CBSE boards—leaving out that phrase costs marks!",
+      "formulasUsed": [
+        "1\\text{ A} = \\frac{1\\text{ C}}{1\\text{ s}}, \\quad 1\\text{ V} = \\frac{1\\text{ J}}{1\\text{ C}}, \\quad V = IR \\; (\\text{at constant } T)"
+      ],
+      "detailedSteps": [
+        "Step 1 (Check A): Historical convention sets current from $+$ to $-$, opposite to negatively charged electron flow ($-$ to $+$). A is CORRECT.",
+        "Step 2 (Check B): $1\\text{ A} = 1\\text{ C/s}$. B is CORRECT.",
+        "Step 3 (Check C): $1\\text{ V} = 1\\text{ J/C}$. C is CORRECT.",
+        "Step 4 (Check D): Ohm's law FAILS when temperature changes significantly (e.g., a hot tungsten lamp filament is non-ohmic!). D is INCORRECT."
+      ],
+      "commonMistake": "Never skip 'at constant temperature' when stating Ohm's Law in board theory papers—examiners specifically deduct $0.5$ marks if the constant-temperature clause is omitted!",
+      "explanation": "Conventional current flows opposite to electrons (A), $1\\text{ A} = 1\\text{ C/s}$ (B), and $1\\text{ V} = 1\\text{ J/C}$ (C). Ohm's law requires constant temperature and breaks down under drastic heating (D false). Correct choices: A, B, C.",
       "hint": "Check conventional vs electron current direction and the constant-temperature condition of Ohm's law.",
       "marks": 2,
       "negativeMarking": false,
@@ -1256,7 +1532,8 @@
       "imageUrl": "",
       "subject": "Physics",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606800949-9aa7b2",
@@ -1272,7 +1549,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. Placing the fuse in series on the live wire cuts high-voltage mains completely when overloaded."
         },
         {
           "letter": "B",
@@ -1280,7 +1557,7 @@
           "isCorrect": true,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. Tin-lead alloy heats up rapidly via $I^2 Rt$ and melts safely before thick copper house wiring can catch fire."
         },
         {
           "letter": "C",
@@ -1288,7 +1565,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Extremely DANGEROUS! Thick copper has low resistance and a high melting point ($1085^\\circ\\text{C}$)—it won't melt on short-circuit, causing house wiring to overheat and catch fire!"
         },
         {
           "letter": "D",
@@ -1296,7 +1573,7 @@
           "isCorrect": true,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. $I = \\frac{P}{V} = \\frac{2200\\text{ W}}{220\\text{ V}} = 10\\text{ A} > 5\\text{ A}$, so the $5\\text{ A}$ fuse melts instantly to protect the circuit!"
         }
       ],
       "answer": "",
@@ -1307,15 +1584,28 @@
         "B",
         "D"
       ],
-      "explanation": "An electric fuse protects circuits via Joule heating ($H = I^2 R t$): (A) True—it is ALWAYS connected in SERIES with the live wire so melting breaks the entire circuit. (B) True—fuse wire (e.g., tin-lead alloy) has a LOW melting point and relatively high resistance so it melts immediately on overload/short-circuit. (C) False—NEVER use thick copper wire as a fuse; it has too high a melting point and low resistance, causing fire hazards! (D) True—for a $2200\\text{ W}$ geyser at $220\\text{ V}$, $I = \\frac{2200}{220} = 10\\text{ A}$, so a $5\\text{ A}$ fuse will blow immediately (requires a $15\\text{ A}$ fuse/circuit).",
-      "hint": "Calculate $I = P/V$ for the $2200\\text{ W}$ geyser and check fuse placement and melting point.",
+      "shortAnswer": "A, B, D",
+      "keyConcept": "Electric Fuse Design & Current Rating Check: Fuse sits in **SERIES** on the **LIVE wire**, made of **low-melting-point, high-resistivity alloy** (e.g., tin-lead). Always check appliance current via $I = \\frac{P}{V}$ against the fuse rating!",
+      "formulasUsed": [
+        "I = \\frac{P}{V} = \\frac{2200\\text{ W}}{220\\text{ V}} = 10\\text{ A} > 5\\text{ A (Fuse Blows!)}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Check A): Fuse MUST be in series with the LIVE wire (putting it on neutral would leave appliances live at $220\\text{ V}$ even after blowing!). A is CORRECT.",
+        "Step 2 (Check B): Low melting point + higher resistivity ensures it melts first during fault currents. B is CORRECT.",
+        "Step 3 (Check C): Thick copper defeats the fuse and risks electrical fires. C is INCORRECT.",
+        "Step 4 (Check D): $I = \\frac{2200}{220} = 10\\text{ A}$, which exceeds a $5\\text{ A}$ fuse rating, blowing it immediately (needs a $15\\text{ A}$ power circuit!). D is CORRECT."
+      ],
+      "commonMistake": "Remember the exact NCERT oven example: a $2\\text{ kW}$ ($2000\\text{ W}$) or $2200\\text{ W}$ heater draws $\\approx 9$–$10\\text{ A}$, so it MUST run on a **$15\\text{ A}$ power line**, NEVER a $5\\text{ A}$ lighting socket!",
+      "explanation": "Fuses go in series on the live wire (A), use low-melting-point higher-resistivity alloy (B), and a $2200\\text{ W} / 220\\text{ V}$ oven draws $10\\text{ A}$, blowing a $5\\text{ A}$ fuse (D). Using thick copper wire as a fuse is a serious fire hazard (C false). Correct choices: A, B, D.",
+      "hint": "Calculate $I = P/V$ for the $2200\\text{ W}$ oven and check fuse placement and melting point.",
       "marks": 2,
       "negativeMarking": false,
       "negativeMark": 0,
       "imageUrl": "",
       "subject": "Physics",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606800949-909db6",
@@ -1331,7 +1621,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. $R_{\\text{eq}} = \\frac{3 \\times 6}{3 + 6} = \\frac{18}{9} = 2\\,\\Omega$."
         },
         {
           "letter": "B",
@@ -1339,7 +1629,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. $I_{\\text{total}} = \\frac{V}{R_{\\text{eq}}} = \\frac{12\\text{ V}}{2\\,\\Omega} = 6\\text{ A}$ ($2\\text{ A}$ is ONLY the current in the $6\\,\\Omega$ branch!)."
         },
         {
           "letter": "C",
@@ -1347,7 +1637,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Reversed! Current divides INVERSELY to resistance ($I = V/R$), so the SMALLER $3\\,\\Omega$ resistor carries $4\\text{ A}$ (TWICE as much as the $6\\,\\Omega$ resistor's $2\\text{ A}$)!"
         },
         {
           "letter": "D",
@@ -1355,7 +1645,7 @@
           "isCorrect": true,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. $P_{\\text{total}} = V I_{\\text{total}} = 12\\text{ V} \\times 6\\text{ A} = 72\\text{ W}$ (also $P_1 + P_2 = 48\\text{ W} + 24\\text{ W} = 72\\text{ W}$!)."
         }
       ],
       "answer": "",
@@ -1365,7 +1655,22 @@
         "A",
         "D"
       ],
-      "explanation": "Two resistors $R_1 = 3\\,\\Omega$ and $R_2 = 6\\,\\Omega$ connected in PARALLEL across $12\\text{ V}$: $R_{\\text{eq}} = \\frac{3 \\times 6}{3 + 6} = 2\\,\\Omega$ -> (A) TRUE! Total current $I = \\frac{12}{2} = 6\\text{ A}$ -> (B) says $2\\text{ A}$ (FALSE!). Current through $3\\,\\Omega$ is $\\frac{12}{3} = 4\\text{ A}$ and through $6\\,\\Omega$ is $\\frac{12}{6} = 2\\text{ A}$, so the $3\\,\\Omega$ resistor carries MORE current -> (C) is FALSE! Total power $P = VI = 12 \\times 6 = 72\\text{ W}$ -> (D) TRUE!",
+      "shortAnswer": "A, D",
+      "keyConcept": "Full Parallel Circuit Analysis: In parallel, **voltage $V$ is identical across every branch**, **current splits inversely to resistance ($I_k = V / R_k$)**, and **total power equals the sum of branch powers ($P = VI = P_1 + P_2$)**!",
+      "formulasUsed": [
+        "R_{\\text{eq}} = \\frac{R_1 R_2}{R_1 + R_2}",
+        "I_1 = \\frac{V}{R_1}, \\quad I_2 = \\frac{V}{R_2}, \\quad I_{\\text{total}} = I_1 + I_2",
+        "P_{\\text{total}} = V I_{\\text{total}} = \\frac{V^2}{R_{\\text{eq}}}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Equivalent Resistance): $R_{\\text{eq}} = \\frac{3 \\times 6}{3 + 6} = \\frac{18}{9} = 2\\,\\Omega$. Statement A is CORRECT.",
+        "Step 2 (Branch Currents): $I_{3\\Omega} = \\frac{12\\text{ V}}{3\\,\\Omega} = 4\\text{ A}$; $I_{6\\Omega} = \\frac{12\\text{ V}}{6\\,\\Omega} = 2\\text{ A}$. Thus $3\\,\\Omega$ carries TWICE the current of $6\\,\\Omega$ (Statement C is INCORRECT).",
+        "Step 3 (Total Battery Current): $I_{\\text{total}} = I_{3\\Omega} + I_{6\\Omega} = 4\\text{ A} + 2\\text{ A} = 6\\text{ A} \\neq 2\\text{ A}$ (Statement B is INCORRECT).",
+        "Step 4 (Total Power): $P_{\\text{total}} = V I_{\\text{total}} = 12\\text{ V} \\times 6\\text{ A} = 72\\text{ W}$ (Check: $\\frac{12^2}{2} = \\frac{144}{2} = 72\\text{ W}$). Statement D is CORRECT."
+      ],
+      "commonMistake": "Remember the golden parallel intuition: electricity always takes the path of **LEAST resistance**, so the SMALLER resistor ($3\\,\\Omega$) ALWAYS draws MORE current ($4\\text{ A}$) than the larger resistor ($6\\,\\Omega \\to 2\\text{ A}$)!",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='220' fill='#f8fafc' rx='10'/><text x='210' y='22' font-family='sans-serif' font-size='13' font-weight='bold' fill='#0f172a' text-anchor='middle'>Parallel Circuit: 3 Ω ∥ 6 Ω Across 12 V (R_eq = 2 Ω)</text><line x1='60' y1='110' x2='120' y2='110' stroke='#334155' stroke-width='2.5'/><line x1='120' y1='64' x2='120' y2='156' stroke='#334155' stroke-width='2.5'/><line x1='120' y1='64' x2='165' y2='64' stroke='#334155' stroke-width='2.5'/><rect x='165' y='50' width='90' height='28' rx='4' fill='#dbeafe' stroke='#0284c7' stroke-width='2'/><text x='210' y='69' font-family='sans-serif' font-size='12' font-weight='bold' fill='#0369a1' text-anchor='middle'>3 Ω (I₁ = 4 A)</text><line x1='255' y1='64' x2='300' y2='64' stroke='#334155' stroke-width='2.5'/><line x1='120' y1='156' x2='165' y2='156' stroke='#334155' stroke-width='2.5'/><rect x='165' y='142' width='90' height='28' rx='4' fill='#fef3c7' stroke='#d97706' stroke-width='2'/><text x='210' y='161' font-family='sans-serif' font-size='12' font-weight='bold' fill='#92400e' text-anchor='middle'>6 Ω (I₂ = 2 A)</text><line x1='255' y1='156' x2='300' y2='156' stroke='#334155' stroke-width='2.5'/><line x1='300' y1='64' x2='300' y2='156' stroke='#334155' stroke-width='2.5'/><line x1='300' y1='110' x2='360' y2='110' stroke='#334155' stroke-width='2.5'/><text x='90' y='100' font-family='sans-serif' font-size='11' font-weight='bold' fill='#dc2626' text-anchor='middle'>I = 6 A</text><text x='210' y='114' font-family='sans-serif' font-size='11' font-weight='bold' fill='#166534' text-anchor='middle'>V = 12 V across both!</text><text x='210' y='204' font-family='sans-serif' font-size='12' font-weight='bold' fill='#0f172a' text-anchor='middle'>R_eq = 2 Ω  |  I_total = 4 + 2 = 6 A  |  P = 12 × 6 = 72 W</text></svg>",
+      "explanation": "For $3\\,\\Omega \\parallel 6\\,\\Omega$ across $12\\text{ V}$: $R_{\\text{eq}} = 2\\,\\Omega$ (A true), $I_{3\\Omega} = 4\\text{ A}$, $I_{6\\Omega} = 2\\text{ A}$ (C false), $I_{\\text{total}} = 6\\text{ A}$ (B false), and $P = 12 \\times 6 = 72\\text{ W}$ (D true). Correct choices: A, D.",
       "hint": "Calculate $R_{\\text{eq}}$, branch currents ($I_1 = 12/3$, $I_2 = 12/6$), total current, and $P = VI$ carefully!",
       "marks": 2,
       "negativeMarking": false,
@@ -1373,7 +1678,8 @@
       "imageUrl": "",
       "subject": "Physics",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606800949-8fb78b",
@@ -1389,7 +1695,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Since $V_i = I R_i$ with equal current $I$, unequal resistances get UNEQUAL voltage drops (larger $R$ gets larger $V$)!"
         },
         {
           "letter": "B",
@@ -1397,7 +1703,7 @@
           "isCorrect": true,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. There is only one single path for charge flow, so $I_1 = I_2 = I_3 = I$."
         },
         {
           "letter": "C",
@@ -1405,7 +1711,7 @@
           "isCorrect": true,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. $R_s = R_1 + R_2 + R_3 > \\max(R_1, R_2, R_3)$ since all resistances are positive."
         },
         {
           "letter": "D",
@@ -1413,7 +1719,7 @@
           "isCorrect": true,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. $V_{\\text{battery}} = V_1 + V_2 + V_3$ (conservation of energy / Kirchhoff's loop rule)."
         }
       ],
       "answer": "",
@@ -1424,7 +1730,19 @@
         "C",
         "D"
       ],
-      "explanation": "When three resistors $R_1, R_2, R_3$ are connected in SERIES across a battery: (A) False—potential difference divides in proportion to resistance ($V_i = I R_i$), so it is NOT identical unless all resistances are equal. (B) True—the exact same current $I$ flows through every resistor. (C) True—$R_{\\text{eq}} = R_1 + R_2 + R_3$, which is always GREATER than the largest individual resistor. (D) True—by conservation of energy, $V_{\\text{total}} = V_1 + V_2 + V_3$.",
+      "shortAnswer": "B, C, D",
+      "keyConcept": "Series vs. Parallel Laws Contrast: **SERIES:** Same $I$, $V$ adds up ($V_1 + V_2 + V_3$), $R_s > \\text{largest } R$. **PARALLEL:** Same $V$, $I$ adds up ($I_1 + I_2 + I_3$), $R_p < \\text{smallest } R$.",
+      "formulasUsed": [
+        "I = \\text{constant}, \\quad V = V_1 + V_2 + V_3, \\quad R_s = R_1 + R_2 + R_3"
+      ],
+      "detailedSteps": [
+        "Step 1 (Check A): $V_i = IR_i$ differs whenever $R_1, R_2, R_3$ are unequal. A is INCORRECT.",
+        "Step 2 (Check B): Single unbroken loop forces identical current $I$ everywhere. B is CORRECT.",
+        "Step 3 (Check C): Adding positive resistances makes $R_s$ larger than the largest single resistor. C is CORRECT.",
+        "Step 4 (Check D): Individual potential drops sum to total battery voltage $V = V_1 + V_2 + V_3$. D is CORRECT."
+      ],
+      "commonMistake": "Remember the exact symmetric swap: in Series **Current** is constant and **Voltage** splits; in Parallel **Voltage** is constant and **Current** splits!",
+      "explanation": "In a series chain, current is identical through all resistors (B), $R_s$ exceeds the largest individual resistance (C), and individual potential drops sum to battery voltage (D). Unequal resistors have unequal voltage drops (A false). Correct choices: B, C, D.",
       "hint": "Contrast what stays constant in series (current) vs what adds up (voltage and resistance).",
       "marks": 2,
       "negativeMarking": false,
@@ -1432,7 +1750,8 @@
       "imageUrl": "",
       "subject": "Physics",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
       "id": "q-1798606800949-3037af",
@@ -1448,7 +1767,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. $t = 10 \\times 60 = 600\\text{ s} \\implies Q = I t = 0.5 \\times 600 = 300\\text{ C}$ (NCERT Example 12.1!)."
         },
         {
           "letter": "B",
@@ -1456,7 +1775,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Incorrect. Heat per second (Power) $= I^2 R$! Tripling $I$ multiplies heat per second by $3^2 = 9$ times, NOT $3$ times!"
         },
         {
           "letter": "C",
@@ -1464,7 +1783,7 @@
           "isCorrect": true,
           "index": 2,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. $P = VI = 220 \\times 5 = 1100\\text{ W} = 1.1\\text{ kW}$."
         },
         {
           "letter": "D",
@@ -1472,7 +1791,7 @@
           "isCorrect": true,
           "index": 3,
           "imageUrl": "",
-          "explanation": ""
+          "explanation": "Correct. Because $\\frac{1}{R_p} = \\frac{1}{R_1} + \\frac{1}{R_2} + \\dots > \\frac{1}{R_{\\min}}$, inverting gives $R_p < R_{\\min}$ ALWAYS!"
         }
       ],
       "answer": "",
@@ -1483,7 +1802,19 @@
         "C",
         "D"
       ],
-      "explanation": "Check each numerical: (A) $I = 0.5\\text{ A}$ for $10\\text{ min} = 600\\text{ s} \\implies Q = I t = 0.5 \\times 600 = 300\\text{ C}$ — TRUE! (B) If current triples through fixed $R$, $H = I^2 R t$ becomes $3^2 = 9$ times (NOT $3$ times!) — FALSE. (C) $220\\text{ V}$ heater drawing $5\\text{ A}$ has $P = VI = 1100\\text{ W} = 1.1\\text{ kW}$ — TRUE! (D) In parallel, $R_{\\text{eq}}$ is ALWAYS strictly smaller than the smallest individual resistor — TRUE!",
+      "shortAnswer": "A, C, D",
+      "keyConcept": "Master Electricity Numericals Check: Always convert minutes $\\to$ seconds for $Q = It$, remember $H \\propto I^2$ (quadratic!), convert $\\text{W} \\to \\text{kW}$ by dividing by $1000$, and remember $R_p < R_{\\min}$!",
+      "formulasUsed": [
+        "Q = I t, \\quad P = I^2 R = VI, \\quad R_p < \\min(R_1, R_2, \\dots)"
+      ],
+      "detailedSteps": [
+        "Step 1 (Check A): $t = 10\\text{ min} = 600\\text{ s} \\implies Q = 0.5 \\times 600 = 300\\text{ C}$. A is CORRECT.",
+        "Step 2 (Check B): $P = I^2 R$; setting $I' = 3I$ gives $P' = (3I)^2 R = 9 I^2 R = 9P \\neq 3P$. B is INCORRECT.",
+        "Step 3 (Check C): $P = VI = 220 \\times 5 = 1100\\text{ W} = 1.1\\text{ kW}$. C is CORRECT.",
+        "Step 4 (Check D): Parallel combination ALWAYS yields $R_{\\text{eq}} <$ smallest individual resistor (e.g., $1\\,\\Omega \\parallel 10^6\\,\\Omega < 1\\,\\Omega$!). D is CORRECT."
+      ],
+      "commonMistake": "Option B catches anyone rushing past Joule's Law—remember heat scales with the **SQUARE** of current ($I^2$), so $2I \\to 4H$ and $3I \\to 9H$!",
+      "explanation": "Checking all four: (A) $Q = 0.5 \\times 600 = 300\\text{ C}$ (True); (B) Tripling $I$ multiplies $I^2 R$ by $9$, not $3$ (False); (C) $P = 220 \\times 5 = 1.1\\text{ kW}$ (True); (D) $R_p$ is always smaller than the smallest branch resistor (True). Correct choices: A, C, D.",
       "hint": "Convert $10\\text{ min}$ to $600\\text{ s}$, and remember Joule heat scales with $I^2$!",
       "marks": 2,
       "negativeMarking": false,
@@ -1491,7 +1822,8 @@
       "imageUrl": "",
       "subject": "Physics",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     }
   ],
   "tags": [],
