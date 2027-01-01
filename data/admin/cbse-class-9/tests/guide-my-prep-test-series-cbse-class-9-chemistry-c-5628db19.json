@@ -52,12 +52,12 @@
   ],
   "isAiGenerated": true,
   "aiAgentLabel": "Google",
-  "id": "5628db19-0bb0-4621-aee4-313bb869929c",
+  "id": "5628db19-6c41-4a92-8e12-6b37c079ece5",
   "totalMarks": 32,
   "totalQuestions": 25,
   "questions": [
     {
-      "id": "q-1798815863524-051673",
+      "id": "q-cbse9-chem1-01",
       "order": 1,
       "question": "On converting $25^\\circ\\text{C}$, $38^\\circ\\text{C}$, and $66^\\circ\\text{C}$ to the Kelvin scale (taking $0^\\circ\\text{C} = 273\\text{ K}$), the correct sequence of temperatures is:",
       "type": "mcq",
@@ -70,7 +70,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Incorrect. $66 + 273 = 339\\text{ K}$, not $338\\text{ K}$ or $336\\text{ K}$."
+          "explanation": "Incorrect. $66 + 273 = 339\\text{ K}$, NOT $338\\text{ K}$!"
         },
         {
           "letter": "B",
@@ -78,7 +78,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Incorrect. $25 + 273 = 298\\text{ K}$ (not $297\\text{ K}$)."
+          "explanation": "Incorrect. $25 + 273 = 298\\text{ K}$ and $38 + 273 = 311\\text{ K}$, both off by $1\\text{ K}$."
         },
         {
           "letter": "C",
@@ -86,7 +86,7 @@
           "isCorrect": true,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Correct. $25+273=298\\text{ K}$, $38+273=311\\text{ K}$, and $66+273=339\\text{ K}$."
+          "explanation": "Correct. Adding $273$ to each Celsius reading gives $298\\text{ K}$, $311\\text{ K}$, and $339\\text{ K}$!"
         },
         {
           "letter": "D",
@@ -94,7 +94,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Incorrect. Subtracting $273$ converts Kelvin to Celsius, not Celsius to Kelvin!"
+          "explanation": "Incorrect. Both $38 + 273 = 311\\text{ K}$ and $66 + 273 = 339\\text{ K}$ are calculated wrong here."
         }
       ],
       "answer": "C",
@@ -103,7 +103,20 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "Using $T(\\text{K}) = t(^\\circ\\text{C}) + 273$ (exact: $273.15$): $25^\\circ\\text{C} = 298\\text{ K}$, $38^\\circ\\text{C} = 311\\text{ K}$, and $66^\\circ\\text{C} = 339\\text{ K}$. Classic NCERT Exemplar Class 9 numerical!",
+      "shortAnswer": "C ($298\\text{ K},\\; 311\\text{ K},\\; 339\\text{ K}$)",
+      "keyConcept": "Celsius-to-Kelvin Conversion (NCERT Exemplar Classic): To convert from Celsius ($^\\circ\\text{C}$) to the SI Kelvin scale ($\\text{K}$), ALWAYS **ADD $273$** (exact value: $273.15$). Notice Kelvin NEVER uses a degree symbol ($^\\circ$)!",
+      "formulasUsed": [
+        "T(\\text{K}) = t(^\\circ\\text{C}) + 273",
+        "t(^\\circ\\text{C}) = T(\\text{K}) - 273"
+      ],
+      "detailedSteps": [
+        "Step 1 (Convert $25^\\circ\\text{C}$): $25 + 273 = 298\\text{ K}$.",
+        "Step 2 (Convert $38^\\circ\\text{C}$): $38 + 273 = 311\\text{ K}$.",
+        "Step 3 (Convert $66^\\circ\\text{C}$): $66 + 273 = 339\\text{ K}$.",
+        "Step 4 (Match Sequence): Exact sequence is $298\\text{ K},\\; 311\\text{ K},\\; 339\\text{ K}$ (Option C)."
+      ],
+      "commonMistake": "Watch out for carry errors in quick mental addition ($6 + 3 = 9$, so $66 + 273 = 339$, NOT $338$ in Option A!) and never write `$^\\circ\\text{K}$`—SI strictly mandates plain `$\\text{K}$`!",
+      "explanation": "Using $T(\\text{K}) = t(^\\circ\\text{C}) + 273$: $25^\\circ\\text{C} = 298\\text{ K}$, $38^\\circ\\text{C} = 311\\text{ K}$, and $66^\\circ\\text{C} = 339\\text{ K}$.",
       "hint": "Add $273$ to each Celsius temperature ($25, 38, 66$) to convert to Kelvin.",
       "marks": 1,
       "negativeMarking": false,
@@ -111,10 +124,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815863524-4294a1",
+      "id": "q-cbse9-chem1-02",
       "order": 2,
       "question": "Why does a desert air cooler cool a room much more effectively on a hot, dry summer day in Delhi than on a hot, humid monsoon day in Kolkata?",
       "type": "mcq",
@@ -127,7 +141,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Correct. High temperature + low humidity maximize evaporation rate from the cooler pads, producing maximum cooling!"
+          "explanation": "Correct. Both HIGH temperature and LOW humidity accelerate water evaporation from the cooler's wet pads, drawing massive latent heat out of the blown air!"
         },
         {
           "letter": "B",
@@ -135,7 +149,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Incorrect. High humidity suppresses evaporation, making desert coolers feel sticky and ineffective!"
+          "explanation": "Incorrect. Dry days have LOW humidity (not high), and condensation RELEASES heat rather than cooling!"
         },
         {
           "letter": "C",
@@ -143,7 +157,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Incorrect. Desert coolers have no refrigerant compressor—they rely purely on evaporative cooling of water."
+          "explanation": "Incorrect. Evaporative cooling is purely a physical phase change, not a chemical reaction."
         },
         {
           "letter": "D",
@@ -151,7 +165,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Incorrect. Dry air actually has lower density than moist air? Wait—dry air is slightly denser, not the cooling mechanism; cooling is 100% due to rapid evaporation!"
+          "explanation": "Incorrect. Fan speed depends on electrical power supply, not ambient humidity."
         }
       ],
       "answer": "A",
@@ -160,7 +174,19 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "Because evaporation is a cooling process that speeds up when ambient humidity is LOW and temperature is HIGH, a desert cooler works BEST on a **hot, dry day** (low humidity allows rapid water evaporation from the wet pads, pulling large latent heat out of the incoming air!). On a humid monsoon day, high humidity slows evaporation, making desert coolers ineffective.",
+      "shortAnswer": "A (High temperature + low humidity maximize evaporation rate & latent heat absorption)",
+      "keyConcept": "Evaporative Cooling & The Four Evaporation Factors (NCERT Intext Q): Rate of evaporation **INCREASES** with (1) Higher Temperature, (2) Larger Surface Area, (3) Higher Wind Speed, and (4) **LOWER Humidity**! A hot, dry day gives BOTH high temperature and low humidity—producing peak cooling!",
+      "formulasUsed": [
+        "\\text{Evaporation Rate } \\propto \\frac{\\text{Temperature} \\times \\text{Surface Area} \\times \\text{Wind Speed}}{\\text{Humidity}}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Operating Principle of Desert Cooler): A fan pulls hot outdoor air through water-soaked honeycomb/wood-wool pads; evaporating water absorbs latent heat of vaporisation from the air, chilling it.",
+        "Step 2 (Hot Dry Day — Delhi): Air has very LOW humidity, so water evaporates rapidly from the pads $\\implies$ huge heat absorption $\\implies$ icy-cool breeze!",
+        "Step 3 (Hot Humid Day — Kolkata Monsoon): Air is already nearly saturated with water vapour (high humidity), sharply suppressing evaporation $\\implies$ minimal cooling and sticky air!"
+      ],
+      "commonMistake": "Remember the exact inverse factor: Humidity is the ONLY factor among the four that has an **INVERSE** relationship with evaporation rate (Higher Humidity $\\implies$ SLOWER Evaporation)!",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='220' fill='#f8fafc' rx='10'/><text x='210' y='22' font-family='sans-serif' font-size='13' font-weight='bold' fill='#0f172a' text-anchor='middle'>Evaporation Rate: 4 Governing Factors (NCERT Ch 1)</text><rect x='22' y='44' width='180' height='68' rx='8' fill='#dcfce7' stroke='#16a34a' stroke-width='2'/><text x='112' y='66' font-family='sans-serif' font-size='11' font-weight='bold' fill='#166534' text-anchor='middle'>1. Temperature ↑</text><text x='112' y='84' font-family='sans-serif' font-size='10' fill='#14532d' text-anchor='middle'>More molecules escape</text><text x='112' y='100' font-family='sans-serif' font-size='10' font-weight='bold' fill='#16a34a' text-anchor='middle'>Evaporation ↑</text><rect x='218' y='44' width='180' height='68' rx='8' fill='#dbeafe' stroke='#0284c7' stroke-width='2'/><text x='308' y='66' font-family='sans-serif' font-size='11' font-weight='bold' fill='#0369a1' text-anchor='middle'>2. Surface Area ↑</text><text x='308' y='84' font-family='sans-serif' font-size='10' fill='#1e3a8a' text-anchor='middle'>Saucer vs Cup / Spread clothes</text><text x='308' y='100' font-family='sans-serif' font-size='10' font-weight='bold' fill='#0284c7' text-anchor='middle'>Evaporation ↑</text><rect x='22' y='128' width='180' height='68' rx='8' fill='#fef3c7' stroke='#d97706' stroke-width='2'/><text x='112' y='150' font-family='sans-serif' font-size='11' font-weight='bold' fill='#92400e' text-anchor='middle'>3. Wind Speed ↑</text><text x='112' y='168' font-family='sans-serif' font-size='10' fill='#78350f' text-anchor='middle'>Sweeps vapour away</text><text x='112' y='184' font-family='sans-serif' font-size='10' font-weight='bold' fill='#d97706' text-anchor='middle'>Evaporation ↑</text><rect x='218' y='128' width='180' height='68' rx='8' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><text x='308' y='150' font-family='sans-serif' font-size='11' font-weight='bold' fill='#991b1b' text-anchor='middle'>4. Humidity ↑ (INVERSE!)</text><text x='308' y='168' font-family='sans-serif' font-size='10' fill='#7f1d1d' text-anchor='middle'>Air already moist</text><text x='308' y='184' font-family='sans-serif' font-size='10' font-weight='bold' fill='#dc2626' text-anchor='middle'>Evaporation ↓ (Less Cooling)</text></svg>",
+      "explanation": "High temperature and low humidity on a hot dry day maximize evaporation from the desert cooler's wet pads, absorbing maximum latent heat of vaporisation and cooling the air dramatically.",
       "hint": "Compare evaporation rate on a hot dry day vs a hot humid day!",
       "marks": 1,
       "negativeMarking": false,
@@ -168,10 +194,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815863524-df6fa9",
+      "id": "q-cbse9-chem1-03",
       "order": 3,
       "question": "What is \"Dry Ice\" chemically, and why does it carry the name \"dry\"?",
       "type": "mcq",
@@ -184,7 +211,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Incorrect. Water ice melts into liquid water at $0^\\circ\\text{C}$ under $1\\text{ atm}$."
+          "explanation": "Incorrect. Frozen water is ordinary wet ice ($\\text{H}_2\\text{O}$), not Dry Ice!"
         },
         {
           "letter": "B",
@@ -192,7 +219,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Incorrect. Solid $\\text{CO}_2$ converts directly to gas at $1\\text{ atm}$, NEVER melting to liquid first!"
+          "explanation": "Incorrect. Liquid $\\text{CO}_2$ cannot exist at $1\\text{ atm}$ (requires $> 5.1\\text{ atm}$!)—at $1\\text{ atm}$, solid $\\text{CO}_2$ sublimes DIRECTLY into gas!"
         },
         {
           "letter": "C",
@@ -200,7 +227,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Incorrect. Dry ice is solid $\\text{CO}_2$, not solid nitrogen."
+          "explanation": "Incorrect. Nitrogen boils at $-196^\\circ\\text{C}$ and is not Dry Ice."
         },
         {
           "letter": "D",
@@ -208,7 +235,7 @@
           "isCorrect": true,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Correct. Solid $\\text{CO}_2$ stored under high pressure sublimes directly into $\\text{CO}_2$ gas when pressure drops to $1\\text{ atm}$, without forming a liquid phase."
+          "explanation": "Correct. Solid $\\text{CO}_2$ stored under high pressure converts directly into $\\text{CO}_2$ gas at $1\\text{ atm}$ without forming liquid—leaving no wet residue ('Dry Ice')!"
         }
       ],
       "answer": "D",
@@ -217,7 +244,17 @@
       "correctAnswers": [
         "D"
       ],
-      "explanation": "Solid carbon dioxide ($\\text{CO}_2$) is stored under HIGH pressure. When external pressure is lowered to $1\\text{ atm}$, solid $\\text{CO}_2$ converts DIRECTLY into $\\text{CO}_2$ gas (sublimation) without melting into liquid—hence it is called **Dry Ice** because it never wets anything!",
+      "shortAnswer": "D (Solid $\\text{CO}_2$, which sublimes directly to gas at $1\\text{ atm}$ without melting)",
+      "keyConcept": "Effect of Pressure & Dry Ice (NCERT Section 1.4.2): Both **pressure** and **temperature** determine the state of matter. Solid $\\text{CO}_2$ is stored under high pressure; dropping pressure to $1\\text{ atm}$ causes instant **sublimation** ($-78.5^\\circ\\text{C}$) directly into gas without wetting anything!",
+      "formulasUsed": [
+        "\\text{CO}_2(s)\\; [\\text{High Pressure}] \\xrightarrow{\\text{Reduce } P \\text{ to } 1\\text{ atm}} \\text{CO}_2(g)\\; [\\text{Direct Sublimation, No Liquid!}]"
+      ],
+      "detailedSteps": [
+        "Step 1 (Chemical Identity): Dry Ice is pure solid **Carbon dioxide ($\\text{CO}_2$)**.",
+        "Step 2 (Why 'Dry'?): At normal atmospheric pressure ($1\\text{ atm}$), solid $\\text{CO}_2$ never melts into a puddle of liquid—it sublimes directly into cold $\\text{CO}_2$ gas, keeping frozen vaccines/ice-cream completely dry!"
+      ],
+      "commonMistake": "Remember the exact 2-mark NCERT question: 'Why is solid $\\text{CO}_2$ stored under high pressure?' Because reducing pressure to **$1\\text{ atm}$** immediately turns it straight into gas without passing through the liquid state!",
+      "explanation": "Dry Ice is solid carbon dioxide ($\\text{CO}_2$) stored under high pressure; when pressure drops to $1\\text{ atm}$, it sublimes directly into gas without melting into liquid, leaving no moisture.",
       "hint": "Why is solid $\\text{CO}_2$ nicknamed 'dry' ice at $1\\text{ atm}$?",
       "marks": 1,
       "negativeMarking": false,
@@ -225,10 +262,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815863524-8ac8cd",
+      "id": "q-cbse9-chem1-04",
       "order": 4,
       "question": "Compare the internal energy of $1\\text{ kg}$ of solid ice at $273\\text{ K}$ ($0^\\circ\\text{C}$) with $1\\text{ kg}$ of liquid water at the exact same temperature of $273\\text{ K}$ ($0^\\circ\\text{C}$). Which statement is scientifically accurate?",
       "type": "mcq",
@@ -241,7 +279,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Incorrect. Ice at $273\\text{ K}$ has LESS energy than water at $273\\text{ K}$—it must ABSORB latent heat to melt into water!"
+          "explanation": "Incorrect. Backwards! Ice has LESS internal energy—that is precisely why ice at $0^\\circ\\text{C}$ cools drinks much better than water at $0^\\circ\\text{C}$ (it absorbs extra latent heat to melt!)!"
         },
         {
           "letter": "B",
@@ -249,7 +287,7 @@
           "isCorrect": true,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Correct. Liquid water at $273\\text{ K}$ has absorbed the extra latent heat of fusion ($3.34 \\times 10^5\\text{ J/kg}$) compared to solid ice at $273\\text{ K}$, so water particles have more energy!"
+          "explanation": "Correct. $1\\text{ kg}$ of water at $273\\text{ K}$ has already absorbed $3.34 \\times 10^5\\text{ J}$ (latent heat of fusion) more energy than $1\\text{ kg}$ of ice at $273\\text{ K}$!"
         },
         {
           "letter": "C",
@@ -257,7 +295,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Incorrect. Same temperature means same average KINETIC energy, NOT same total energy—potential energy is much higher in liquid water!"
+          "explanation": "Incorrect. Equal temperature means equal average KINETIC energy, NOT equal total energy—liquid water has much higher molecular POTENTIAL energy!"
         },
         {
           "letter": "D",
@@ -265,7 +303,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Incorrect. Liquid water at $0^\\circ\\text{C}$ has less energy than steam at $100^\\circ\\text{C}$, not more."
+          "explanation": "Incorrect. Steam at $373\\text{ K}$ has the HIGHEST energy of all three states!"
         }
       ],
       "answer": "B",
@@ -274,7 +312,19 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "A pure liquid boils at $100^\\circ\\text{C}$ ($373\\text{ K}$) at $1\\text{ atm}$. For a sample of water at $273\\text{ K}$ ($0^\\circ\\text{C}$), BOTH solid ice and liquid water can coexist (solid-liquid equilibrium); at $373\\text{ K}$ ($100^\\circ\\text{C}$), liquid water and steam coexist; at $250^\\circ\\text{C}$, water is purely gaseous steam! Checking the question: at $0^\\circ\\text{C}$ ($273\\text{ K}$), water particles have MORE energy than ice particles at the exact same $0^\\circ\\text{C}$ because water molecules have already absorbed the extra **latent heat of fusion** ($3.34 \\times 10^5\\text{ J/kg}$)!",
+      "shortAnswer": "B (Liquid water at $273\\text{ K}$ has more energy than ice at $273\\text{ K}$ by the latent heat of fusion)",
+      "keyConcept": "Latent Heat Energy Ladder (Guaranteed CBSE Class 9 Exam Question!): **Ice ($273\\text{ K}$) $+ 3.34 \\times 10^5\\text{ J/kg}$ (Latent Heat of Fusion) $\\longrightarrow$ Water ($273\\text{ K}$)**. Similarly, **Water ($373\\text{ K}$) $+ 22.6 \\times 10^5\\text{ J/kg}$ (Latent Heat of Vaporisation) $\\longrightarrow$ Steam ($373\\text{ K}$)**!",
+      "formulasUsed": [
+        "E_{\\text{water at } 273\\text{ K}} = E_{\\text{ice at } 273\\text{ K}} + L_f \\quad (L_f = 3.34 \\times 10^5\\text{ J/kg})"
+      ],
+      "detailedSteps": [
+        "Step 1 (Compare Phase Transition): To convert $1\\text{ kg}$ of solid ice at $273\\text{ K}$ into $1\\text{ kg}$ of liquid water at the EXACT SAME $273\\text{ K}$, you MUST supply $3.34 \\times 10^5\\text{ J}$ of latent heat of fusion.",
+        "Step 2 (Compare Energies): Therefore, particles in liquid water at $273\\text{ K}$ store $3.34 \\times 10^5\\text{ J/kg}$ MORE energy than ice particles at $273\\text{ K}$!",
+        "Step 3 (Cooling Consequence): Because ice at $273\\text{ K}$ has less energy and pulls that extra $3.34 \\times 10^5\\text{ J/kg}$ from your drink to melt, ice at $273\\text{ K}$ is far MORE effective at cooling than water at $273\\text{ K}$ (NCERT Exercise Q7!)."
+      ],
+      "commonMistake": "Don't assume 'same temperature = same total energy' (Option C)! Same temperature fixes only average KINETIC energy; breaking solid bonds stores huge extra **POTENTIAL energy (latent heat)** in the liquid!",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='220' fill='#f8fafc' rx='10'/><text x='210' y='20' font-family='sans-serif' font-size='13' font-weight='bold' fill='#0f172a' text-anchor='middle'>Heating Curve of Water: Hidden Latent Heat Plateaus</text><line x1='55' y1='178' x2='385' y2='178' stroke='#334155' stroke-width='2'/><line x1='55' y1='34' x2='55' y2='178' stroke='#334155' stroke-width='2'/><text x='46' y='152' font-family='sans-serif' font-size='10' font-weight='bold' fill='#0369a1' text-anchor='end'>273 K</text><text x='46' y='74' font-family='sans-serif' font-size='10' font-weight='bold' fill='#dc2626' text-anchor='end'>373 K</text><polyline points='65,172 95,148 175,148 235,70 335,70 370,40' fill='none' stroke='#0284c7' stroke-width='3'/><line x1='95' y1='148' x2='175' y2='148' stroke='#16a34a' stroke-width='4'/><text x='135' y='138' font-family='sans-serif' font-size='10' font-weight='bold' fill='#166534' text-anchor='middle'>Melting (+L_f)</text><text x='135' y='164' font-family='sans-serif' font-size='9' fill='#166534' text-anchor='middle'>Ice → Water (273 K)</text><line x1='235' y1='70' x2='335' y2='70' stroke='#dc2626' stroke-width='4'/><text x='285' y='60' font-family='sans-serif' font-size='10' font-weight='bold' fill='#dc2626' text-anchor='middle'>Boiling (+L_v)</text><text x='285' y='86' font-family='sans-serif' font-size='9' fill='#dc2626' text-anchor='middle'>Water → Steam (373 K)</text><text x='220' y='198' font-family='sans-serif' font-size='11' font-weight='bold' fill='#0f172a' text-anchor='middle'>Heat Supplied →  (Flat plateaus = Latent Heat stored at constant T!)</text></svg>",
+      "explanation": "Liquid water at $273\\text{ K}$ has absorbed the extra latent heat of fusion ($3.34 \\times 10^5\\text{ J/kg}$) required to overcome solid ice forces, so it possesses strictly more internal energy than ice at $273\\text{ K}$.",
       "hint": "Compare total internal energy of $1\\text{ kg}$ liquid water at $273\\text{ K}$ vs $1\\text{ kg}$ solid ice at $273\\text{ K}$.",
       "marks": 1,
       "negativeMarking": false,
@@ -282,10 +332,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815863524-3ad9b5",
+      "id": "q-cbse9-chem1-05",
       "order": 5,
       "question": "Arrange Oxygen, Water, and Sugar in strictly INCREASING order of forces of attraction between their particles at room temperature ($25^\\circ\\text{C}$):",
       "type": "mcq",
@@ -298,7 +349,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Incorrect. Sugar is a solid (strongest attraction), NOT the weakest!"
+          "explanation": "Incorrect. Completely reversed—that is DECREASING order of intermolecular attraction (it IS increasing order of intermolecular space!)."
         },
         {
           "letter": "B",
@@ -306,7 +357,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Incorrect. Water (liquid) has stronger intermolecular forces than Oxygen (gas)."
+          "explanation": "Incorrect. Water (liquid) has MUCH stronger intermolecular attraction than Oxygen (gas)!"
         },
         {
           "letter": "C",
@@ -314,7 +365,7 @@
           "isCorrect": true,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Correct. Gas ($\\text{O}_2$) $<$ Liquid ($\\text{H}_2\\text{O}$) $<$ Solid ($\\text{Sugar}$) in increasing order of intermolecular forces of attraction."
+          "explanation": "Correct. Gas ($\\text{O}_2$, negligible attraction) $<$ Liquid ($\\text{H}_2\\text{O}$, moderate attraction) $<$ Solid (Sugar crystals, strongest attraction)!"
         },
         {
           "letter": "D",
@@ -322,7 +373,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Incorrect. Oxygen has weaker intermolecular forces than both water and sugar."
+          "explanation": "Incorrect. Solid sugar has stronger intermolecular forces than liquid water."
         }
       ],
       "answer": "C",
@@ -331,7 +382,17 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "Compare physical states of Water, Sugar, and Oxygen at room temperature ($25^\\circ\\text{C}$): Intermolecular forces of attraction are WEAKEST in gases (Oxygen), intermediate in liquids (Water), and STRONGEST in crystalline solids (Sugar). Hence strictly INCREASING order of intermolecular attraction is: $\\text{Oxygen} < \\text{Water} < \\text{Sugar}$! Classic NCERT Exercise Q!",
+      "shortAnswer": "C ($\\text{Oxygen} < \\text{Water} < \\text{Sugar}$)",
+      "keyConcept": "Intermolecular Force vs. Space Ordering (NCERT Exercise Q4): **Force of Attraction:** $\\text{Gas} < \\text{Liquid} < \\text{Solid}$. **Intermolecular Space & Kinetic Energy:** $\\text{Solid} < \\text{Liquid} < \\text{Gas}$ (exact opposite!).",
+      "formulasUsed": [
+        "\\text{Force of Attraction: } \\text{Oxygen (Gas)} < \\text{Water (Liquid)} < \\text{Sugar (Solid)}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Identify States at $25^\\circ\\text{C}$): Oxygen = Gas; Water = Liquid; Sugar = Crystalline Solid.",
+        "Step 2 (Order Strictly Increasing): Weakest force (Gas) $\\to$ Moderate force (Liquid) $\\to$ Strongest force (Solid) $\\implies \\text{Oxygen} < \\text{Water} < \\text{Sugar}$!"
+      ],
+      "commonMistake": "Always check the inequality sign (`<` increasing vs `>` decreasing) AND whether the prompt asks for **Force** ($\\text{Gas} < \\text{Liquid} < \\text{Solid}$) or **Space/KE** ($\\text{Solid} < \\text{Liquid} < \\text{Gas}$)!",
+      "explanation": "At $25^\\circ\\text{C}$, oxygen is a gas (weakest attraction), water is a liquid (intermediate), and sugar is a crystalline solid (strongest attraction), giving $\\text{Oxygen} < \\text{Water} < \\text{Sugar}$.",
       "hint": "Order from Gas (weakest attraction) $\\to$ Liquid (moderate) $\\to$ Solid (strongest attraction)!",
       "marks": 1,
       "negativeMarking": false,
@@ -339,10 +400,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815863524-bb553a",
+      "id": "q-cbse9-chem1-06",
       "order": 6,
       "question": "When 2–3 tiny crystals of potassium permanganate ($\\text{KMnO}_4$) are dissolved in $100\\text{ mL}$ of water, and $10\\text{ mL}$ of that solution is successively diluted into $90\\text{ mL}$ of fresh water five times, the final beaker still appears noticeably pink. What does this NCERT experiment prove?",
       "type": "mcq",
@@ -355,7 +417,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Incorrect. Serial dilution does not test compressibility of water."
+          "explanation": "Incorrect. Serial dilution tests particle size, not compressibility (and water is practically incompressible!)."
         },
         {
           "letter": "B",
@@ -363,7 +425,7 @@
           "isCorrect": true,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Correct. Remaining visibly pink even after repeated $10\\times$ dilutions proves a single tiny crystal contains millions of unimaginably small particles."
+          "explanation": "Correct. Even after a $10^5$-fold ($100,000\\times$) dilution, enough purple $\\text{KMnO}_4$ particles remain to colour the water—proving particles are unimaginably tiny!"
         },
         {
           "letter": "C",
@@ -371,7 +433,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Incorrect. $\\text{KMnO}_4$ dissolves physically without creating new atoms."
+          "explanation": "Incorrect. Dilution only spreads existing particles farther apart; it never creates new atoms!"
         },
         {
           "letter": "D",
@@ -379,7 +441,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Incorrect. Solid $\\text{KMnO}_4$ is a compound, not a gas."
+          "explanation": "Incorrect. Dissolving a solid in water is dissolution, not sublimation."
         }
       ],
       "answer": "B",
@@ -388,7 +450,17 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "When a crystal of $\\text{KMnO}_4$ (or $\\text{CuSO}_4$) is diluted repeatedly across 5–6 beakers of water (10 mL into 90 mL each time), even after a $100,000$-fold dilution the water remains visibly pink/purple! This NCERT activity directly demonstrates that **particles of matter are extraordinarily tiny**—just one tiny crystal contains millions of microscopic particles that keep subdividing!",
+      "shortAnswer": "B (Particles of matter are extraordinarily tiny — millions in one crystal)",
+      "keyConcept": "NCERT Activity 1.2 (How Small Are Particles of Matter?): Serial $10\\times$ dilution of $2$–$3$ crystals of $\\text{KMnO}_4$ (or Dettol!) through $5$–$8$ beakers still leaves visible pink colour (or Dettol smell), proving matter consists of unimaginably tiny sub-microscopic particles!",
+      "formulasUsed": [
+        "\\text{5 Serial } 10\\times \\text{ Dilutions} = 10^5\\text{-fold dilution} \\implies \\text{Still Pink!}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Track Dilution): Each transfer of $10\\text{ mL}$ into $90\\text{ mL}$ fresh water dilutes concentration by $10\\times$. Five steps dilute the original crystal by $10^5 = 100,000$ times!",
+        "Step 2 (Deduction): Because the 5th beaker is STILL visibly pink, a single tiny grain of $\\text{KMnO}_4$ must contain **millions and billions** of minuscule particles that keep dividing into smaller samples!"
+      ],
+      "commonMistake": "Don't confuse NCERT **Activity 1.1** (salt/sugar level stays constant $\\to$ **intermolecular spaces**) with **Activity 1.2** (serial $\\text{KMnO}_4$ dilution $\\to$ **particles are extraordinarily tiny**)!",
+      "explanation": "Remaining visibly pink even after five $10\\times$ serial dilutions ($100,000$-fold) directly demonstrates that particles of matter are extraordinarily tiny, with millions packed into a single small crystal.",
       "hint": "Recall NCERT Activity 1.2 (serial dilution of 2–3 crystals of $\\text{KMnO}_4$ in water).",
       "marks": 1,
       "negativeMarking": false,
@@ -396,10 +468,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815863524-a7ca53",
+      "id": "q-cbse9-chem1-07",
       "order": 7,
       "question": "The boiling points of diethyl ether, acetone, and n-butyl alcohol are $35^\\circ\\text{C}$, $56^\\circ\\text{C}$, and $118^\\circ\\text{C}$ respectively. Which option correctly expresses these boiling points on the Kelvin scale ($0^\\circ\\text{C} = 273\\text{ K}$)?",
       "type": "mcq",
@@ -412,7 +485,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Incorrect. $35 + 273 = 308\\text{ K}$ (not $306\\text{ K}$)."
+          "explanation": "Incorrect. $35 + 273 = 308\\text{ K}$, NOT $306\\text{ K}$!"
         },
         {
           "letter": "B",
@@ -420,7 +493,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Incorrect. $118 + 273 = 391\\text{ K}$ (not $383\\text{ K}$)."
+          "explanation": "Incorrect. $118 + 273 = 391\\text{ K}$, NOT $383\\text{ K}$!"
         },
         {
           "letter": "C",
@@ -428,7 +501,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Incorrect. $56 + 273 = 329\\text{ K}$ (not $328\\text{ K}$)."
+          "explanation": "Incorrect. $56 + 273 = 329\\text{ K}$, NOT $328\\text{ K}$!"
         },
         {
           "letter": "D",
@@ -436,7 +509,7 @@
           "isCorrect": true,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Correct. $35+273 = 308\\text{ K}$, $56+273 = 329\\text{ K}$, and $118+273 = 391\\text{ K}$."
+          "explanation": "Correct. $35+273 = 308\\text{ K}$, $56+273 = 329\\text{ K}$, and $118+273 = 391\\text{ K}$!"
         }
       ],
       "answer": "D",
@@ -445,7 +518,19 @@
       "correctAnswers": [
         "D"
       ],
-      "explanation": "The boiling points of Diethyl ether ($35^\\circ\\text{C}$), Acetone ($56^\\circ\\text{C}$), and n-Butyl alcohol ($118^\\circ\\text{C}$) are $308\\text{ K}$, $329\\text{ K}$, and $391\\text{ K}$ respectively ($+273$). Remember: a HIGHER boiling point indicates STRONGER intermolecular forces of attraction! Classic NCERT Exemplar question!",
+      "shortAnswer": "D ($308\\text{ K},\\; 329\\text{ K},\\; 391\\text{ K}$)",
+      "keyConcept": "Exact NCERT Exemplar Kelvin Conversion: Add $273$ carefully to every single Celsius value—don't stop after verifying just the first number!",
+      "formulasUsed": [
+        "T(\\text{K}) = t(^\\circ\\text{C}) + 273"
+      ],
+      "detailedSteps": [
+        "Step 1 (Diethyl ether): $35 + 273 = 308\\text{ K}$.",
+        "Step 2 (Acetone): $56 + 273 = 329\\text{ K}$.",
+        "Step 3 (n-Butyl alcohol): $118 + 273 = 391\\text{ K}$.",
+        "Step 4 (Bonus Insight): Higher boiling point ($391\\text{ K} > 329\\text{ K} > 308\\text{ K}$) also proves n-butyl alcohol has the STRONGEST intermolecular attraction among the three!"
+      ],
+      "commonMistake": "NCERT Exemplar purposely sets options differing by just $1$ or $2\\text{ K}$ on the middle or last entry ($328$ vs $329$, $383$ vs $391$)—ALWAYS calculate all three numbers!",
+      "explanation": "Adding $273$ to $35^\\circ\\text{C}$, $56^\\circ\\text{C}$, and $118^\\circ\\text{C}$ yields $308\\text{ K}$, $329\\text{ K}$, and $391\\text{ K}$.",
       "hint": "Add $273$ to each boiling point ($35, 56, 118$) to get Kelvin!",
       "marks": 1,
       "negativeMarking": false,
@@ -453,10 +538,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815863524-4b5614",
+      "id": "q-cbse9-chem1-08",
       "order": 8,
       "question": "A rubber band changes its shape easily when stretched. Why is it still strictly classified as a SOLID in Chemistry?",
       "type": "mcq",
@@ -469,7 +555,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Correct. A rubber band changes shape ONLY under an external force and returns to its definite shape on release—confirming it is an elastic solid!"
+          "explanation": "Correct. Exact NCERT explanation: an elastic solid deforms only under applied force, restores its original shape upon release, and breaks under excessive force!"
         },
         {
           "letter": "B",
@@ -477,7 +563,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Incorrect. Rubber is a cross-linked solid polymer, NOT a liquid!"
+          "explanation": "Incorrect. Vulcanised rubber does not flow like a liquid."
         },
         {
           "letter": "C",
@@ -485,7 +571,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Incorrect. Rubber bands do not contain large macroscopic air pockets like a sponge."
+          "explanation": "Incorrect. Trapped air holes explain a SPONGE, NOT a rubber band! A rubber band stretches via coiled polymer elasticity."
         },
         {
           "letter": "D",
@@ -493,7 +579,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Incorrect. Rubber has definite volume and is practically incompressible like other solids."
+          "explanation": "Incorrect. That describes a GAS, not a rubber band!"
         }
       ],
       "answer": "A",
@@ -502,7 +588,17 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "When a rubber band is stretched by external force, it changes shape and regains its original shape when the force is removed (breaks if pulled excessively). Similarly, individual crystals of salt/sugar keep their exact cubic crystal shape regardless of the jar! Both are therefore strictly SOLIDS!",
+      "shortAnswer": "A (Changes shape only under external force and regains its original shape when released)",
+      "keyConcept": "Three Classic NCERT 'Is It Really a Solid?' Explanations: (1) **Rubber band** = deforms ONLY under external force & regains original shape (breaks if pulled too hard); (2) **Sugar/Salt in jars** = each individual tiny crystal keeps its exact cubic shape; (3) **Sponge** = solid with tiny air-trapping holes!",
+      "formulasUsed": [
+        "\\text{Elastic Solid: Deforms under Force} \\xrightarrow{\\text{Force Removed}} \\text{Original Definite Shape Restored}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Compare with Liquids): A liquid changes shape spontaneously without external pulling and NEVER snaps back to its original shape.",
+        "Step 2 (Apply NCERT Solid Test): A rubber band changes shape ONLY when pulled, snaps back to its exact definite shape upon release, and breaks under excessive force—strictly a **SOLID**!"
+      ],
+      "commonMistake": "Don't mix up the reasons for the three NCERT solid puzzles: **Rubber band** = elastic recovery; **Sponge** = air pores; **Salt/Sugar** = fixed crystal shape!",
+      "explanation": "A rubber band changes shape only when an external stretching force is applied and regains its original definite shape once the force is removed (breaking if pulled too hard), so it is strictly a solid.",
       "hint": "Check the NCERT explanation for why a rubber band and a jar of sugar crystals are still classified as solids.",
       "marks": 1,
       "negativeMarking": false,
@@ -510,10 +606,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815863524-3d3d89",
+      "id": "q-cbse9-chem1-09",
       "order": 9,
       "question": "Solids generally have higher density than liquids, yet solid ice floats effortlessly on liquid water. What is the exact structural reason?",
       "type": "mcq",
@@ -526,7 +623,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Incorrect. Ice actually has GREATER volume (lower density) for the same mass than liquid water!"
+          "explanation": "Incorrect. Anything DENSER than water SINKS—ice floats specifically because its density ($0.917\\text{ g/cm}^3$) is LOWER than water ($1.00\\text{ g/cm}^3$)!"
         },
         {
           "letter": "B",
@@ -534,7 +631,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Incorrect. Water molecules inside ice still have identical mass ($18\\text{ u}$) as in liquid water."
+          "explanation": "Incorrect. Every $\\text{H}_2\\text{O}$ molecule has identical mass ($18\\text{ u}$) whether frozen or liquid—it is VOLUME that expands on freezing!"
         },
         {
           "letter": "C",
@@ -542,7 +639,7 @@
           "isCorrect": true,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Correct. Ice forms a porous, cage-like open crystal structure with empty spaces, giving it larger volume and lower density ($0.917\\text{ g/cm}^3$) than liquid water ($1.00\\text{ g/cm}^3$)."
+          "explanation": "Correct. Hydrogen bonding locks frozen $\\text{H}_2\\text{O}$ into an open hexagonal cage-like lattice with empty spaces, expanding volume by ~9% and lowering density below liquid water!"
         },
         {
           "letter": "D",
@@ -550,7 +647,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Incorrect. Ice floats even in freshly boiled, degassed pure water—it's due to hydrogen-bonded crystal geometry, not trapped bubbles!"
+          "explanation": "Incorrect. Even pure bubble-free clear ice floats on water due to its open hexagonal crystal lattice!"
         }
       ],
       "answer": "C",
@@ -559,7 +656,17 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "Ice floats on liquid water (even though solids are generally denser than their liquids!) because water forms an open, cage-like hexagonal hydrogen-bonded crystal lattice upon freezing, creating tiny empty spaces inside ice—making ice's density ($\\approx 0.917\\text{ g/cm}^3$) LOWER than liquid water ($1.00\\text{ g/cm}^3$)! Classic NCERT Intext Question!",
+      "shortAnswer": "C (Open cage-like crystal structure with empty spaces lowers ice's density below liquid water)",
+      "keyConcept": "Why Ice Floats on Water (NCERT Intext Q): Upon freezing, water molecules arrange via hydrogen bonds into an **open, cage-like hexagonal lattice** containing vacant voids. Because mass stays constant while volume expands by ~9%, $\\rho_{\\text{ice}} (0.917\\text{ g/cm}^3) < \\rho_{\\text{water}} (1.00\\text{ g/cm}^3)$, so ice floats!",
+      "formulasUsed": [
+        "\\rho = \\frac{m}{V} \\implies V_{\\text{ice}} > V_{\\text{water}} \\implies \\rho_{\\text{ice}} (0.917\\text{ g/cm}^3) < \\rho_{\\text{water}} (1.00\\text{ g/cm}^3)"
+      ],
+      "detailedSteps": [
+        "Step 1 (Compare Structure): In liquid water, $\\text{H}_2\\text{O}$ molecules pack closely and slide past each other; on freezing at $0^\\circ\\text{C}$, they lock into an open hexagonal cage structure with vacant spaces.",
+        "Step 2 (Apply Density Formula): Larger volume for the exact same mass gives LOWER density ($0.917 < 1.00\\text{ g/cm}^3$), allowing ice to float and insulate aquatic life underneath in winter!"
+      ],
+      "commonMistake": "Don't say 'ice floats because of trapped air bubbles' (Option D)—it's the **open cage-like hydrogen-bonded crystal structure** with vacant microscopic spaces!",
+      "explanation": "Solid ice forms an open, cage-like crystal lattice with vacant intermolecular spaces, increasing its volume for the same mass so its density ($0.917\\text{ g/cm}^3$) is lower than liquid water ($1.00\\text{ g/cm}^3$), causing it to float.",
       "hint": "Compare the open hexagonal crystal structure of ice with compact liquid water!",
       "marks": 1,
       "negativeMarking": false,
@@ -567,10 +674,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815863524-579523",
+      "id": "q-cbse9-chem1-10",
       "order": 10,
       "question": "Why are we advised to wear cotton clothes rather than synthetic polyester clothes during hot Indian summers?",
       "type": "mcq",
@@ -583,7 +691,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Incorrect. Cotton is actually an insulator, not a metal-like thermal conductor."
+          "explanation": "Incorrect. Cotton fabric is a thermal insulator, not a metallic conductor."
         },
         {
           "letter": "B",
@@ -591,7 +699,7 @@
           "isCorrect": true,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Correct. Cotton absorbs sweat efficiently and exposes it to air for rapid evaporation, drawing latent heat from our skin and cooling us."
+          "explanation": "Correct. Exact NCERT two-step mechanism: cotton absorbs sweat well + spreads it to air for fast evaporation, drawing latent heat of vaporisation from our body!"
         },
         {
           "letter": "C",
@@ -599,7 +707,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Incorrect. Cotton does not prevent sweating—it helps sweat evaporate effectively!"
+          "explanation": "Incorrect. Blocking sweating would overheat the body dangerously!"
         },
         {
           "letter": "D",
@@ -607,7 +715,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Incorrect. No chemical reaction occurs between sweat and cotton cellulose."
+          "explanation": "Incorrect. The cooling is purely physical evaporation, not a chemical reaction."
         }
       ],
       "answer": "B",
@@ -616,7 +724,17 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "Cotton is a natural hydrophilic (water-absorbing) fibre that absorbs sweat quickly from our skin and exposes it over a wide porous surface to the surrounding air for easy EVAPORATION. As sweat evaporates, it draws latent heat of vaporisation from our body, keeping us cool! Synthetic polyester/nylon does not absorb sweat well.",
+      "shortAnswer": "B (Cotton absorbs sweat and exposes it to air for easy evaporation, absorbing latent heat from the body)",
+      "keyConcept": "Cotton Clothes in Summer (Guaranteed CBSE 2-Mark Question!): Two mandatory marking-scheme keywords: (1) Cotton is a **good absorber of water/sweat**, AND (2) it **exposes sweat to the atmosphere for easy evaporation**, absorbing **latent heat of vaporisation** from our body to keep us cool!",
+      "formulasUsed": [
+        "\\text{Sweat Absorbed by Cotton} \\xrightarrow{\\text{Evaporates in Air}} \\text{Absorbs Latent Heat from Body} \\implies \\text{Cooling!}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Sweat Absorption): Natural cellulose fibres in cotton readily absorb perspiration from skin (unlike hydrophobic synthetic polyester).",
+        "Step 2 (Evaporative Cooling): Spreading sweat over the breathable cotton surface exposes a large area to air so sweat evaporates quickly, pulling latent heat of vaporisation from our skin!"
+      ],
+      "commonMistake": "Writing only 'cotton absorbs sweat' without mentioning **evaporation** and **absorption of latent heat** earns only half credit in CBSE exams!",
+      "explanation": "Cotton is a good absorber of sweat and exposes it over a large porous surface to the atmosphere for easy evaporation; as sweat evaporates, it draws latent heat from our body, keeping us cool.",
       "hint": "Connect sweat absorption by cotton $\\to$ surface exposure $\\to$ rapid evaporation $\\to$ latent heat absorption!",
       "marks": 1,
       "negativeMarking": false,
@@ -624,10 +742,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815863524-09fdb6",
+      "id": "q-cbse9-chem1-11",
       "order": 11,
       "question": "Four pure liquids $A$, $B$, $C$, and $D$ have normal boiling points of $56^\\circ\\text{C}$, $78^\\circ\\text{C}$, $100^\\circ\\text{C}$, and $35^\\circ\\text{C}$ respectively. Equal drops of each are placed on four identical watch glasses at $25^\\circ\\text{C}$. Which liquid will evaporate completely FIRST?",
       "type": "mcq",
@@ -640,7 +759,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Correct. Liquid $D$ ($35^\\circ\\text{C}$) has the lowest boiling point, meaning weakest intermolecular attraction and fastest evaporation at $25^\\circ\\text{C}$!"
+          "explanation": "Correct. Lowest boiling point ($35^\\circ\\text{C}$, like diethyl ether) indicates the WEAKEST intermolecular forces, letting surface molecules escape fastest at $25^\\circ\\text{C}$!"
         },
         {
           "letter": "B",
@@ -648,7 +767,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Incorrect. Liquid $C$ ($100^\\circ\\text{C}$, water) has the strongest intermolecular attraction and evaporates the SLOWEST among the four!"
+          "explanation": "Incorrect. Reversed! Highest boiling point ($100^\\circ\\text{C}$, water) means STRONGEST intermolecular forces, so Liquid $C$ evaporates the SLOWEST!"
         },
         {
           "letter": "C",
@@ -656,7 +775,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Incorrect. Liquid $B$ ($78^\\circ\\text{C}$, ethanol) evaporates faster than water but slower than $A$ and $D$."
+          "explanation": "Incorrect. Ethanol ($78^\\circ\\text{C}$) evaporates faster than water ($100^\\circ\\text{C}$), but SLOWER than acetone ($56^\\circ\\text{C}$) and ether ($35^\\circ\\text{C}$)!"
         },
         {
           "letter": "D",
@@ -664,7 +783,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Incorrect. Evaporation rate depends strongly on the nature (intermolecular force strength) of the liquid!"
+          "explanation": "Incorrect. Volatility and evaporation rate depend critically on intermolecular bond strength!"
         }
       ],
       "answer": "A",
@@ -673,7 +792,19 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "In a liquid with a HIGHER boiling point, particles are held together by STRONGER intermolecular forces of attraction—requiring more thermal energy to escape! Comparing $A$ ($56^\\circ\\text{C}$), $B$ ($78^\\circ\\text{C}$), $C$ ($100^\\circ\\text{C}$), and $D$ ($35^\\circ\\text{C}$): Liquid $D$ ($35^\\circ\\text{C}$, like diethyl ether) has the LOWEST boiling point $\\implies$ WEAKEST intermolecular attraction $\\implies$ HIGHEST volatility and FASTEST evaporation rate at $25^\\circ\\text{C}$!",
+      "shortAnswer": "A (Liquid $D$, b.p. $35^\\circ\\text{C}$ — lowest boiling point = weakest intermolecular attraction)",
+      "keyConcept": "Boiling Point vs. Volatility & Evaporation Speed (Competency HOTS): **Lower Boiling Point $\\iff$ Weaker Intermolecular Forces $\\iff$ Higher Volatility $\\iff$ FASTER Evaporation**! (That's why rubbing acetone/perfume on your palm feels ice-cold instantly compared to water!)",
+      "formulasUsed": [
+        "\\text{Boiling Point: } D(35^\\circ\\text{C}) < A(56^\\circ\\text{C}) < B(78^\\circ\\text{C}) < C(100^\\circ\\text{C})",
+        "\\text{Evaporation Rate: } D > A > B > C"
+      ],
+      "detailedSteps": [
+        "Step 1 (Link Boiling Point to Intermolecular Force): Boiling point directly measures how tightly liquid molecules attract each other.",
+        "Step 2 (Rank Intermolecular Attraction): $D$ ($35^\\circ\\text{C}$, diethyl ether) has the weakest attraction, while $C$ ($100^\\circ\\text{C}$, water) has the strongest.",
+        "Step 3 (Identify Fastest Evaporator): At $25^\\circ\\text{C}$, $D$ needs the least kinetic energy to break free—evaporating completely FIRST!"
+      ],
+      "commonMistake": "This also explains NCERT Exercise Q5 ('Why does our palm feel cold when we put acetone/petrol/perfume on it?'): low boiling point $\\to$ very weak attraction $\\to$ rapid evaporation $\\to$ fast heat drain from palm!",
+      "explanation": "A lower boiling point indicates weaker intermolecular forces of attraction, so Liquid $D$ ($35^\\circ\\text{C}$) is the most volatile and evaporates completely first at $25^\\circ\\text{C}$.",
       "hint": "Lower boiling point = weaker intermolecular attraction = faster evaporation at room temperature!",
       "marks": 1,
       "negativeMarking": false,
@@ -681,10 +812,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815863524-a4845d",
+      "id": "q-cbse9-chem1-12",
       "order": 12,
       "question": "Convert a temperature of $573\\text{ K}$ directly into the Celsius scale (taking $0^\\circ\\text{C} = 273\\text{ K}$):",
       "type": "mcq",
@@ -697,7 +829,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Incorrect. $846$ comes from ADDING $273$ instead of subtracting $273$!"
+          "explanation": "Incorrect. $846$ comes from ADDING $273$ ($573 + 273$) instead of subtracting $273$!"
         },
         {
           "letter": "B",
@@ -705,7 +837,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Incorrect. $273^\\circ\\text{C}$ would correspond to $546\\text{ K}$, not $573\\text{ K}$."
+          "explanation": "Incorrect. $273^\\circ\\text{C}$ equals $546\\text{ K}$, not $573\\text{ K}$."
         },
         {
           "letter": "C",
@@ -713,7 +845,7 @@
           "isCorrect": true,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Correct. $573\\text{ K} - 273 = 300^\\circ\\text{C}$."
+          "explanation": "Correct. $t(^\\circ\\text{C}) = 573 - 273 = 300^\\circ\\text{C}$ (direct NCERT Exercise Q1b!)."
         },
         {
           "letter": "D",
@@ -721,7 +853,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Incorrect. Negative sign is wrong since $573 > 273$."
+          "explanation": "Incorrect. Even $-273.15^\\circ\\text{C}$ ($0\\text{ K}$) is the absolute lowest temperature possible in the universe—$-300^\\circ\\text{C}$ is physically impossible!"
         }
       ],
       "answer": "C",
@@ -730,7 +862,17 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "To convert Kelvin to Celsius, SUBTRACT $273$ ($t^\\circ\\text{C} = T\\text{ K} - 273$): $573\\text{ K} - 273 = 300^\\circ\\text{C}$. Classic NCERT Exercise Q1!",
+      "shortAnswer": "C ($300^\\circ\\text{C}$)",
+      "keyConcept": "Kelvin-to-Celsius Conversion (NCERT Exercise Q1): Kelvin values are ALWAYS $273$ units HIGHER than Celsius values ($T_K > t_C$). Therefore, **Kelvin $\\to$ Celsius = SUBTRACT $273$**!",
+      "formulasUsed": [
+        "t(^\\circ\\text{C}) = T(\\text{K}) - 273 = 573 - 273 = 300^\\circ\\text{C}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Write Formula): $t(^\\circ\\text{C}) = T(\\text{K}) - 273$.",
+        "Step 2 (Substitute $T = 573\\text{ K}$): $t = 573 - 273 = 300^\\circ\\text{C}$."
+      ],
+      "commonMistake": "Remember the sanity check: **Kelvin number is ALWAYS larger than Celsius number** (e.g., $273\\text{ K} = 0^\\circ\\text{C}$; $573\\text{ K} = 300^\\circ\\text{C}$)! If your Celsius result came out larger ($846^\\circ\\text{C}$, Option A), you went the wrong way!",
+      "explanation": "Subtracting $273$ from $573\\text{ K}$ converts directly to Celsius: $573 - 273 = 300^\\circ\\text{C}$.",
       "hint": "Apply $t(^\\circ\\text{C}) = T(\\text{K}) - 273$.",
       "marks": 1,
       "negativeMarking": false,
@@ -738,10 +880,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815863524-3b182c",
+      "id": "q-cbse9-chem1-13",
       "order": 13,
       "question": "A pure substance $X$ has a melting point of $-20^\\circ\\text{C}$ and a boiling point of $65^\\circ\\text{C}$ at $1\\text{ atm}$. What is its physical state at room temperature ($25^\\circ\\text{C}$)?",
       "type": "mcq",
@@ -754,7 +897,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Incorrect. $X$ is solid ONLY below its melting point ($< -20^\\circ\\text{C}$)."
+          "explanation": "Incorrect. Substance $X$ is solid ONLY below its melting point ($T < -20^\\circ\\text{C}$)."
         },
         {
           "letter": "B",
@@ -762,7 +905,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Incorrect. $X$ becomes a gas ONLY above its boiling point ($> 65^\\circ\\text{C}$)."
+          "explanation": "Incorrect. Substance $X$ becomes a gas ONLY above its boiling point ($T > 65^\\circ\\text{C}$)."
         },
         {
           "letter": "C",
@@ -770,7 +913,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Incorrect. Solid and liquid coexist ONLY right at its melting point ($-20^\\circ\\text{C}$)."
+          "explanation": "Incorrect. Solid and liquid coexist ONLY right AT its melting point ($-20^\\circ\\text{C}$), not $45^\\circ\\text{C}$ above it!"
         },
         {
           "letter": "D",
@@ -778,7 +921,7 @@
           "isCorrect": true,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Correct. Since $\\text{MP } (-20^\\circ\\text{C}) < 25^\\circ\\text{C} < \\text{BP } (65^\\circ\\text{C})$, substance $X$ is strictly in the LIQUID state at $25^\\circ\\text{C}$!"
+          "explanation": "Correct. Since $-20^\\circ\\text{C} < 25^\\circ\\text{C} < 65^\\circ\\text{C}$, $X$ has already melted and has not yet boiled—so it is strictly a **LIQUID**!"
         }
       ],
       "answer": "D",
@@ -787,7 +930,19 @@
       "correctAnswers": [
         "D"
       ],
-      "explanation": "Let's check the physical state of a substance $X$ whose melting point is $-20^\\circ\\text{C}$ and boiling point is $65^\\circ\\text{C}$ at room temperature ($25^\\circ\\text{C}$): Since $-20^\\circ\\text{C} < 25^\\circ\\text{C} < 65^\\circ\\text{C}$, $X$ has ALREADY melted above $-20^\\circ\\text{C}$ and has NOT yet boiled below $65^\\circ\\text{C}$—therefore $X$ exists strictly as a **LIQUID** at $25^\\circ\\text{C}$!",
+      "shortAnswer": "D (Liquid — since $\\text{MP} < 25^\\circ\\text{C} < \\text{BP}$)",
+      "keyConcept": "Predicting State of Matter on a Temperature Number Line: **$T < \\text{MP}$ $\\implies$ SOLID**; **$\\text{MP} < T < \\text{BP}$ $\\implies$ LIQUID**; **$T > \\text{BP}$ $\\implies$ GAS**! (At exact $T = \\text{MP}$: Solid + Liquid coexist; at exact $T = \\text{BP}$: Liquid + Gas coexist!)",
+      "formulasUsed": [
+        "T < \\text{MP} \\to \\text{Solid} \\quad | \\quad \\text{MP} < T < \\text{BP} \\to \\text{Liquid} \\quad | \\quad T > \\text{BP} \\to \\text{Gas}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Mark Thresholds on Number Line): $\\text{MP} = -20^\\circ\\text{C}$ and $\\text{BP} = +65^\\circ\\text{C}$.",
+        "Step 2 (Locate Room Temperature $25^\\circ\\text{C}$): $-20^\\circ\\text{C} < 25^\\circ\\text{C} < 65^\\circ\\text{C}$ falls squarely inside the LIQUID zone!",
+        "Step 3 (Conclusion): Substance $X$ is strictly a **Liquid** at $25^\\circ\\text{C}$ (very similar to methanol, b.p. $65^\\circ\\text{C}$!)."
+      ],
+      "commonMistake": "Watch negative melting points! $-20^\\circ\\text{C}$ is LESS than $+25^\\circ\\text{C}$, so the substance has ALREADY melted well before reaching room temperature!",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='220' fill='#f8fafc' rx='10'/><text x='210' y='24' font-family='sans-serif' font-size='13' font-weight='bold' fill='#0f172a' text-anchor='middle'>State of Matter Number Line for Substance X</text><rect x='25' y='82' width='115' height='46' fill='#dbeafe' stroke='#0284c7' stroke-width='2'/><text x='82' y='110' font-family='sans-serif' font-size='13' font-weight='bold' fill='#0369a1' text-anchor='middle'>SOLID</text><rect x='140' y='82' width='145' height='46' fill='#dcfce7' stroke='#16a34a' stroke-width='2'/><text x='212' y='110' font-family='sans-serif' font-size='13' font-weight='bold' fill='#166534' text-anchor='middle'>LIQUID</text><rect x='285' y='82' width='110' height='46' fill='#fef3c7' stroke='#d97706' stroke-width='2'/><text x='340' y='110' font-family='sans-serif' font-size='13' font-weight='bold' fill='#92400e' text-anchor='middle'>GAS</text><line x1='140' y1='66' x2='140' y2='142' stroke='#0f172a' stroke-width='2.5'/><text x='140' y='58' font-family='sans-serif' font-size='11' font-weight='bold' fill='#0f172a' text-anchor='middle'>MP = −20°C</text><line x1='285' y1='66' x2='285' y2='142' stroke='#0f172a' stroke-width='2.5'/><text x='285' y='58' font-family='sans-serif' font-size='11' font-weight='bold' fill='#0f172a' text-anchor='middle'>BP = +65°C</text><circle cx='216' cy='158' r='6' fill='#dc2626'/><line x1='216' y1='152' x2='216' y2='130' stroke='#dc2626' stroke-width='2.5'/><text x='216' y='182' font-family='sans-serif' font-size='12' font-weight='bold' fill='#dc2626' text-anchor='middle'>25°C lies inside LIQUID zone!</text><text x='210' y='204' font-family='sans-serif' font-size='11' fill='#334155' text-anchor='middle'>−20°C &lt; 25°C &lt; 65°C  ⇒  Strictly Liquid at Room Temperature</text></svg>",
+      "explanation": "Because $25^\\circ\\text{C}$ lies strictly between the melting point ($-20^\\circ\\text{C}$) and boiling point ($65^\\circ\\text{C}$), substance $X$ exists strictly as a liquid at room temperature.",
       "hint": "Check where $25^\\circ\\text{C}$ sits on the number line relative to melting point ($-20^\\circ\\text{C}$) and boiling point ($65^\\circ\\text{C}$)!",
       "marks": 1,
       "negativeMarking": false,
@@ -795,10 +950,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815863524-d84f55",
+      "id": "q-cbse9-chem1-14",
       "order": 14,
       "question": "The Sun and stars glow brightly at extreme temperatures, and neon sign bulbs emit colourful light when electricity passes through them. Which state of matter is responsible for this glow?",
       "type": "mcq",
@@ -811,7 +967,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Incorrect. Bose–Einstein Condensate (BEC, 5th state) forms at ultra-low temperatures near absolute zero ($0\\text{ K}$), NOT in hot stars!"
+          "explanation": "Incorrect. BEC (5th state) forms at ultra-cold temperatures near $0\\text{ K}$ ($-273.15^\\circ\\text{C}$), the exact opposite of hot stars!"
         },
         {
           "letter": "B",
@@ -819,7 +975,7 @@
           "isCorrect": true,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Correct. Plasma consists of super-energetic ionized gas particles and causes stars, neon sign bulbs, and fluorescent tubes to glow!"
+          "explanation": "Correct. Plasma (4th state of matter) consists of super-energetic, super-excited ionized gas particles that make stars, neon signs, and fluorescent tubes glow!"
         },
         {
           "letter": "C",
@@ -827,7 +983,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Incorrect. Supercooled liquid describes glass, not glowing ionized gas in stars."
+          "explanation": "Incorrect. Supercooled liquid describes amorphous glass, not glowing ionized gas."
         },
         {
           "letter": "D",
@@ -835,7 +991,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Incorrect. Crystalline solid cannot exist at millions of degrees inside the Sun."
+          "explanation": "Incorrect. No solid can survive millions of degrees inside the Sun and stars."
         }
       ],
       "answer": "B",
@@ -844,7 +1000,17 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "Plasma (the 4th state of matter in NCERT Ch 1 enrichment) consists of super-energetic, super-excited ionized gas particles (positive ions + free electrons). Fluorescent tube lights (containing helium/argon) and neon sign bulbs (containing neon) glow brightly because high voltage ionizes the gas inside into glowing PLASMA—and stars including the Sun shine because of plasma!",
+      "shortAnswer": "B (Plasma — super-energetic ionised gas)",
+      "keyConcept": "Plasma (4th State of Matter — NCERT Ch 1 Box): Composed of **super-energetic, super-excited ionised gases** (cations + free electrons). Created by intense heat (Sun & stars) or high electric voltage (neon sign bulbs with $\\text{Ne}$, fluorescent tubes with $\\text{He/Ar}$), glowing in gas-specific colours!",
+      "formulasUsed": [
+        "\\text{Gas} \\xrightarrow{\\text{Extreme Heat / High Voltage}} \\text{Plasma (Positive Ions + Free } e^-\\text{)}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Compare the Two Extra States): **4th State = Plasma** (super-HOT / high-voltage ionized gas: Sun, stars, neon signs, lightning). **5th State = BEC** (super-COLD near $0\\text{ K}$, ultra-low-density gas).",
+        "Step 2 (Match Question): Sun, stars, and neon sign bulbs all glow because of **Plasma** (Option B)!"
+      ],
+      "commonMistake": "Never mix up **Plasma** (super-HOT / electrified) with **Bose–Einstein Condensate** (super-COLD near $0\\text{ K}$)!",
+      "explanation": "Plasma consists of super-energetic, super-excited ionised gases and is the 4th state of matter responsible for the glow of the Sun, stars, fluorescent tubes, and neon sign bulbs.",
       "hint": "Recall the 4th state of matter found inside stars, neon signs, and fluorescent tube lights.",
       "marks": 1,
       "negativeMarking": false,
@@ -852,10 +1018,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815863524-09b8f2",
+      "id": "q-cbse9-chem1-15",
       "order": 15,
       "question": "A diver is able to cut cleanly through water in a swimming pool. Which property of matter does this observation demonstrate?",
       "type": "mcq",
@@ -868,7 +1035,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Correct. Liquids have empty intermolecular spaces and weak-to-moderate intermolecular forces that can be easily overcome by the diver's force."
+          "explanation": "Correct. Liquid water has intermolecular spaces and weak-to-moderate cohesive attraction that a diver's hands easily part while diving!"
         },
         {
           "letter": "B",
@@ -876,7 +1043,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Incorrect. Water molecules definitely attract each other (cohesion)—the forces are simply much weaker than in solids."
+          "explanation": "Incorrect. Water definitely has intermolecular attraction (hydrogen bonding—otherwise water would be a gas at room temperature!), just weaker than in solids."
         },
         {
           "letter": "C",
@@ -884,7 +1051,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Incorrect. Water is virtually incompressible—the diver pushes water aside, not compresses it."
+          "explanation": "Incorrect. Liquids are virtually incompressible—the diver pushes water aside, NOT compresses it!"
         },
         {
           "letter": "D",
@@ -892,7 +1059,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Incorrect. Swimming does not convert water into gas."
+          "explanation": "Incorrect. Human body temperature ($37^\\circ\\text{C}$) is nowhere near water's boiling point ($100^\\circ\\text{C}$)."
         }
       ],
       "answer": "A",
@@ -901,7 +1068,17 @@
       "correctAnswers": [
         "A"
       ],
-      "explanation": "A diver can slice smoothly through swimming pool water because (1) water molecules have intermolecular spaces between them and (2) intermolecular forces of attraction in liquids are weak enough to be pushed aside by the diver's hands—whereas a karate expert cannot effortlessly slice through a solid brick wall! Classic NCERT Intext Question!",
+      "shortAnswer": "A (Water has intermolecular spaces and relatively weak forces of attraction)",
+      "keyConcept": "NCERT Intext Q3 (Diver Cutting Through Water): Demonstrates TWO core particle properties of liquids: (1) particles of water have **empty spaces** between them, AND (2) **intermolecular forces of attraction in liquids are weak enough** to be overcome by a small external force (unlike solid bricks!).",
+      "formulasUsed": [
+        "\\text{Liquid Water: Intermolecular Spaces} + \\text{Moderate/Weak Forces} \\implies \\text{Easily Parted by Diver}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Compare Diving into Water vs. Air vs. Wood): You wave your hand effortlessly through air (weakest forces), cut smoothly through pool water (moderate forces), and bruise your hand on solid wood (strongest forces).",
+        "Step 2 (Match NCERT Marking Scheme): Both intermolecular spaces AND relatively weak attractive forces explain the diver's smooth entry!"
+      ],
+      "commonMistake": "Watch Option B—never say water molecules have *ZERO* attraction! Even gases have tiny attractions; liquids have *moderate/weak* forces compared to solids!",
+      "explanation": "A diver cuts easily through swimming-pool water because liquid water particles have empty intermolecular spaces between them and relatively weak intermolecular forces of attraction.",
       "hint": "Recall NCERT Ch 1 Intext Q: Why can a diver cut through water in a swimming pool?",
       "marks": 1,
       "negativeMarking": false,
@@ -909,10 +1086,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "medium",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815863524-8889e2",
+      "id": "q-cbse9-chem1-16",
       "order": 16,
       "question": "According to NCERT Class 9 Chapter 1 SI unit standards, which statement is strictly CORRECT?",
       "type": "mcq",
@@ -925,7 +1103,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Incorrect. Celsius ($^\\circ\\text{C}$) is a common unit; the SI unit of temperature is KELVIN ($\\text{K}$)!"
+          "explanation": "Incorrect. Celsius is a common metric unit; the official **SI unit of temperature is Kelvin ($\\text{K}$)**!"
         },
         {
           "letter": "B",
@@ -933,7 +1111,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Incorrect. Litre is a common metric unit; the SI unit of volume is CUBIC METRE ($\\text{m}^3$)!"
+          "explanation": "Incorrect. Litre is a common liquid unit ($1\\text{ L} = 1\\text{ dm}^3$); the official **SI unit of volume is cubic metre ($\\text{m}^3$)**!"
         },
         {
           "letter": "C",
@@ -941,7 +1119,7 @@
           "isCorrect": true,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Correct. Kelvin ($\\text{K}$, with no degree sign) is the SI unit of temperature, and $1\\text{ atm} = 1.01 \\times 10^5\\text{ Pa}$."
+          "explanation": "Correct. Exact NCERT Ch 1 Table 1.1 facts: SI Temperature = $\\text{K}$ (no degree symbol!) and standard atmospheric pressure $1\\text{ atm} = 1.01 \\times 10^5\\text{ Pa}$!"
         },
         {
           "letter": "D",
@@ -949,7 +1127,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Incorrect. Kilogram per cubic metre ($\\text{kg/m}^3$) is the SI unit of density, not $\\text{g/cm}^3$."
+          "explanation": "Incorrect. SI unit of density is $\\text{kg/m}^3$ (not $\\text{g/cm}^3$), and $1\\text{ atm} = 1.01 \\times 10^5\\text{ Pa}$ (not $10^3\\text{ Pa}$)!"
         }
       ],
       "answer": "C",
@@ -958,7 +1136,17 @@
       "correctAnswers": [
         "C"
       ],
-      "explanation": "Look at the SI units of physical quantities listed in NCERT Class 9 Chapter 1 Table 1.1: Temperature $\\to$ Kelvin ($\\text{K}$); Pressure $\\to$ Pascal ($\\text{Pa}$); Volume $\\to$ cubic metre ($\\text{m}^3$); Density $\\to$ $\\text{kg/m}^3$. Notice **$1\\text{ atm} = 1.01 \\times 10^5\\text{ Pa}$**! Checking options: Option C accurately states SI unit of temperature is Kelvin ($\\text{K}$, written WITHOUT a degree symbol!) and $1\\text{ atm} = 1.01 \\times 10^5\\text{ Pa}$.",
+      "shortAnswer": "C (SI unit of temperature is Kelvin [$\\text{K}$, no degree sign] and $1\\text{ atm} = 1.01 \\times 10^5\\text{ Pa}$)",
+      "keyConcept": "NCERT Ch 1 Table 1.1 SI Unit Checklist: Temperature $\\to$ **Kelvin ($\\text{K}$)**; Length $\\to$ **metre ($\\text{m}$)**; Mass $\\to$ **kilogram ($\\text{kg}$)**; Weight $\\to$ **newton ($\\text{N}$)**; Volume $\\to$ **$\\text{m}^3$**; Density $\\to$ **$\\text{kg/m}^3$**; Pressure $\\to$ **Pascal ($\\text{Pa}$)**, with **$1\\text{ atm} = 1.01 \\times 10^5\\text{ Pa}$**!",
+      "formulasUsed": [
+        "1\\text{ atm} = 1.01 \\times 10^5\\text{ Pa}, \\quad 1\\text{ m}^3 = 1000\\text{ L}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Audit Options A, B, D): Celsius (A), Litre (B), and $\\text{g/cm}^3$ (D) are common/CGS units—NOT official SI units!",
+        "Step 2 (Verify Option C): Kelvin ($\\text{K}$, strictly without `$^\\circ$`) is the SI unit of temperature, and $1\\text{ atm} = 1.01 \\times 10^5\\text{ Pa}$ is the exact NCERT footnote conversion!"
+      ],
+      "commonMistake": "Many students instinctively pick Litre (Option B) or Celsius (Option A) as SI units because we use them daily—always double-check official **SI** units ($\\text{m}^3$, $\\text{K}$, $\\text{Pa}$, $\\text{kg/m}^3$)!",
+      "explanation": "By NCERT Chapter 1 Table 1.1, Kelvin ($\\text{K}$, written without a degree sign) is the SI unit of temperature, and $1\\text{ atm} = 1.01 \\times 10^5\\text{ Pa}$.",
       "hint": "Check NCERT Table 1.1: Kelvin never uses a degree symbol ($^\\circ$), and $1\\text{ atm} = 1.01 \\times 10^5\\text{ Pa}$.",
       "marks": 1,
       "negativeMarking": false,
@@ -966,10 +1154,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815863524-7f4c32",
+      "id": "q-cbse9-chem1-17",
       "order": 17,
       "question": "Which statement gives the exact NCERT definition of the Latent Heat of Fusion of a solid?",
       "type": "mcq",
@@ -982,7 +1171,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Incorrect. Raising temperature by $1^\\circ\\text{C}$ defines Specific Heat Capacity, NOT latent heat!"
+          "explanation": "Incorrect. Raising temperature by $1^\\circ\\text{C}$ defines **Specific Heat Capacity**, NOT latent heat (latent heat causes ZERO temperature rise!)."
         },
         {
           "letter": "B",
@@ -990,7 +1179,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Incorrect. Converting liquid to gas is Latent Heat of VAPORISATION, not fusion!"
+          "explanation": "Incorrect. Liquid $\\to$ vapour at boiling point defines **Latent Heat of VAPORISATION**, not fusion!"
         },
         {
           "letter": "C",
@@ -998,7 +1187,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Incorrect. Converting solid directly to gas is Latent Heat of SUBLIMATION, not fusion!"
+          "explanation": "Incorrect. Solid $\\to$ gas directly is Sublimation, not fusion (melting)!"
         },
         {
           "letter": "D",
@@ -1006,7 +1195,7 @@
           "isCorrect": true,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Correct. Exact NCERT definition: heat energy needed to convert $1\\text{ kg}$ of solid into liquid at atmospheric pressure at its melting point."
+          "explanation": "Correct. Exact word-for-word NCERT definition containing all three mandatory qualifiers: **$1\\text{ kg}$**, **atmospheric pressure**, and **at its melting point**!"
         }
       ],
       "answer": "D",
@@ -1015,7 +1204,17 @@
       "correctAnswers": [
         "D"
       ],
-      "explanation": "The exact NCERT definition of **Latent Heat of Fusion** is: the amount of heat energy required to change **$1\\text{ kg}$ of a solid into liquid** at atmospheric pressure **at its melting point** (without any rise in temperature). Similarly, **Latent Heat of Vaporisation** changes **$1\\text{ kg}$ of a liquid into gas** at atmospheric pressure **at its boiling point**!",
+      "shortAnswer": "D (Heat required to convert $1\\text{ kg}$ of solid into liquid at atmospheric pressure at its melting point)",
+      "keyConcept": "Why It's Called 'LATENT' (Hidden) Heat: During melting or boiling, thermometer readings stay completely frozen while heat keeps flowing in—because the hidden ('latent') heat is spent breaking intermolecular bonds rather than raising temperature!",
+      "formulasUsed": [
+        "Q = m L_f \\quad (\\text{SI Unit of } L_f: \\text{ J/kg})"
+      ],
+      "detailedSteps": [
+        "Step 1 (Check All 3 NCERT Definition Clauses): (a) Unit mass ($1\\text{ kg}$), (b) Solid $\\to$ Liquid (Fusion), (c) At atmospheric pressure AND at its melting point (constant temperature).",
+        "Step 2 (Match Option): Only Option D satisfies every single clause accurately!"
+      ],
+      "commonMistake": "In 2-mark CBSE exams, omitting **'$1\\text{ kg}$'** or **'at its melting point'** loses 0.5–1 mark! Memorize all three qualifiers!",
+      "explanation": "Latent heat of fusion is defined as the amount of heat energy required to change $1\\text{ kg}$ of a solid into liquid at atmospheric pressure at its melting point (without temperature rise).",
       "hint": "Check all three NCERT keywords: $1\\text{ kg}$, at atmospheric pressure, and at its melting point!",
       "marks": 1,
       "negativeMarking": false,
@@ -1023,10 +1222,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815863524-88dfd0",
+      "id": "q-cbse9-chem1-18",
       "order": 18,
       "question": "Assertion (A): Large volumes of oxygen for hospitals and CNG for vehicles can be transported conveniently inside small steel cylinders. Reason (R): Gases have huge empty intermolecular spaces and very weak intermolecular forces, making them highly compressible under pressure.",
       "type": "mcq",
@@ -1039,7 +1239,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Incorrect. Reason directly explains WHY huge amounts of CNG/oxygen fit into compact cylinders."
+          "explanation": "Incorrect. High compressibility of gases directly explains WHY massive gas volumes fit inside compact steel cylinders!"
         },
         {
           "letter": "B",
@@ -1047,7 +1247,7 @@
           "isCorrect": true,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Correct. Both A and R are true, and large intermolecular spaces + high compressibility of gases directly explain why large volumes of CNG/oxygen fit in small cylinders."
+          "explanation": "Correct. Huge empty intermolecular spaces make gases highly compressible, enabling compact storage of LPG, CNG, and medical $\\text{O}_2$ cylinders!"
         },
         {
           "letter": "C",
@@ -1055,7 +1255,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Incorrect. Gases indeed have maximum intermolecular spaces and compressibility."
+          "explanation": "Incorrect. Gases definitely possess huge empty spaces and highest compressibility."
         },
         {
           "letter": "D",
@@ -1063,7 +1263,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Incorrect. Compressed Natural Gas (CNG) and hospital oxygen cylinders are everyday examples of compressed gases."
+          "explanation": "Incorrect. Hospital $\\text{O}_2$, domestic LPG, and auto CNG cylinders are direct real-life examples in NCERT Ch 1!"
         }
       ],
       "answer": "B",
@@ -1072,7 +1272,17 @@
       "correctAnswers": [
         "B"
       ],
-      "explanation": "Both Assertion and Reason are true, and Reason explains Assertion! In a closed syringe, pressing the piston easily compresses AIR (gas) almost halfway down, while WATER (liquid) and CHALK POWDER (solid) barely budge—proving gases have huge intermolecular spaces and highest compressibility!",
+      "shortAnswer": "B (Both A and R are true, and R is the correct explanation of A)",
+      "keyConcept": "Compressibility of Gases (NCERT Activity 1.11 — Three Syringes Experiment): Pressing pistons on three rubber-corked syringes containing chalk powder (solid), water (liquid), and air (gas) compresses ONLY the air syringe easily—proving high compressibility of gases enables compact LPG, CNG, and medical $\\text{O}_2$ cylinders!",
+      "formulasUsed": [
+        "\\text{Compressibility: } \\text{Gases} \\gg \\text{Liquids} \\approx \\text{Solids}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Verify A): Large volumes of CNG, LPG, and hospital oxygen are compressed into compact steel cylinders for transport. A is TRUE.",
+        "Step 2 (Verify R): Vast empty spaces between gas molecules allow external pressure to squeeze them drastically closer together. R is TRUE and directly explains A!"
+      ],
+      "commonMistake": "Know the exact full forms asked in Class 9 exams: **LPG** = Liquefied Petroleum Gas; **CNG** = Compressed Natural Gas!",
+      "explanation": "Both A and R are true, and R explains A: because gases have huge empty intermolecular spaces and weak intermolecular forces, they are highly compressible, allowing large volumes of oxygen and CNG to fit into small steel cylinders.",
       "hint": "Recall NCERT Activity 1.11 (three syringes filled with chalk powder, water, and air).",
       "marks": 1,
       "negativeMarking": false,
@@ -1080,10 +1290,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815863524-45be6e",
+      "id": "q-cbse9-chem1-19",
       "order": 19,
       "question": "Select ALL scientifically accurate statements from NCERT Class 9 Chapter 1:",
       "type": "msq",
@@ -1096,7 +1307,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Correct. Dissolved $\\text{O}_2$ and $\\text{CO}_2$ diffuse from air into water, enabling aquatic plants and fish to respire and photosynthesize!"
+          "explanation": "Correct. NCERT Section 1.3.2 highlights gas-in-liquid diffusion of $\\text{O}_2$ (fish respiration) and $\\text{CO}_2$ (aquatic photosynthesis) as vital for underwater life!"
         },
         {
           "letter": "B",
@@ -1104,7 +1315,7 @@
           "isCorrect": true,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Correct. Gas molecules move much faster with far more empty space than liquid molecules, so gas-in-gas diffusion is fastest."
+          "explanation": "Correct. Gas particles travel much faster with far wider empty spaces than liquid molecules."
         },
         {
           "letter": "C",
@@ -1112,7 +1323,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Incorrect. Rigidity means resisting shape change (property of SOLIDS); flowing to take container shape is FLUIDITY!"
+          "explanation": "Incorrect. Flowing and taking container shape is **FLUIDITY**! **Rigidity** is the tendency of SOLIDS to resist deformation!"
         },
         {
           "letter": "D",
@@ -1120,7 +1331,7 @@
           "isCorrect": true,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Correct. Applying high pressure and lowering temperature together liquefies atmospheric gases."
+          "explanation": "Correct. High pressure + low temperature squeeze and slow gas molecules into liquid state (NCERT Intext Q!)."
         }
       ],
       "answer": "",
@@ -1131,7 +1342,18 @@
         "B",
         "D"
       ],
-      "explanation": "(A) True—aquatic animals (fish) survive because atmospheric $\\text{O}_2$ and $\\text{CO}_2$ diffuse and dissolve into river/pond water! (B) True—diffusion of a gas into a gas (perfume in air) is much faster than liquid into liquid (ink in water). (C) False—rigidity is the tendency of SOLIDS to maintain fixed shape under outside force; fluidity belongs to liquids and gases! (D) True—compressing a gas while cooling it brings molecules close enough to liquefy.",
+      "shortAnswer": "A, B, D",
+      "keyConcept": "Rigidity vs. Fluidity & Gas-in-Liquid Diffusion: **Rigidity** = resisting shape change (SOLIDS). **Fluidity** = flowing freely (LIQUIDS & GASES). Dissolved $\\text{O}_2$ & $\\text{CO}_2$ via diffusion sustain all aquatic ecosystems!",
+      "formulasUsed": [
+        "\\text{Gas } \\xrightarrow{\\text{High } P + \\text{Low } T} \\text{Liquid}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Check A & B): Gas diffusion into water supports fish/plants, and gas-in-gas diffusion beats liquid-in-liquid. A and B are CORRECT.",
+        "Step 2 (Check C): Confuses Rigidity (solids) with Fluidity (liquids/gases). C is INCORRECT.",
+        "Step 3 (Check D): High pressure + low temperature liquefies gases. D is CORRECT."
+      ],
+      "commonMistake": "Watch Option C's terminology trap: **Rigid** = stiff solid; **Fluid** = flowing liquid or gas!",
+      "explanation": "Dissolved $\\text{O}_2/\\text{CO}_2$ via diffusion supports aquatic life (A), gas-in-gas diffusion is faster than liquid-in-liquid (B), and high pressure + low temperature liquefies gases (D). Flowing is fluidity, not rigidity (C false). Correct choices: A, B, D.",
       "hint": "Check aquatic gas diffusion, rigidity vs fluidity, and liquefaction conditions!",
       "marks": 2,
       "negativeMarking": false,
@@ -1139,10 +1361,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815863524-b697ae",
+      "id": "q-cbse9-chem1-20",
       "order": 20,
       "question": "Which statements about EVAPORATION and its everyday applications are TRUE?",
       "type": "msq",
@@ -1155,7 +1378,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Correct. Evaporating water absorbs large latent heat of vaporisation from the hot terrace concrete, cooling it down!"
+          "explanation": "Correct. Exact NCERT Section 1.5.2 example: evaporating water absorbs huge latent heat of vaporisation ($22.6 \\times 10^5\\text{ J/kg}$) from the baked rooftop concrete!"
         },
         {
           "letter": "B",
@@ -1163,7 +1386,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Incorrect. Higher temperature speeds up evaporation—hot water evaporates FASTER than cold water!"
+          "explanation": "Incorrect. Higher temperature gives more surface molecules enough KE to escape—so HOT water evaporates MUCH faster than cold water!"
         },
         {
           "letter": "C",
@@ -1171,7 +1394,7 @@
           "isCorrect": true,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Correct. Saturated/humid monsoon air holds less additional water vapour, slowing evaporation and drying."
+          "explanation": "Correct. High atmospheric humidity reduces net evaporation rate, slowing laundry drying."
         },
         {
           "letter": "D",
@@ -1179,7 +1402,7 @@
           "isCorrect": true,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Correct. Increasing surface area, temperature, or wind speed—or decreasing humidity—all accelerate evaporation."
+          "explanation": "Correct. All three directly increase evaporation rate (e.g., sipping hot tea from a wide saucer, drying clothes on a windy sunny day)!"
         }
       ],
       "answer": "",
@@ -1190,7 +1413,18 @@
         "C",
         "D"
       ],
-      "explanation": "(A) True—sprinkling water on hot open rooftops in summer cools the roof as water absorbs large latent heat of vaporisation while evaporating! (B) False—hot water evaporates FASTER than cold water (higher temperature increases KE of surface molecules). (C) True—high humidity slows evaporation, which is why wet laundry takes much longer to dry during the rainy season. (D) True—surface area $\\uparrow$, temperature $\\uparrow$, wind speed $\\uparrow$, and humidity $\\downarrow$ ALL increase evaporation rate.",
+      "shortAnswer": "A, C, D",
+      "keyConcept": "Five Classic NCERT Evaporative Cooling Applications: (1) Sprinkling water on hot summer roofs, (2) Cool water in porous earthen *matka*, (3) Sipping hot tea faster from a wide saucer, (4) Desert cooler on a hot dry day, (5) Acetone/perfume chilling your palm!",
+      "formulasUsed": [
+        "L_v(\\text{water}) = 22.6 \\times 10^5\\text{ J/kg} \\; (\\text{Huge heat absorbed per kg evaporated!})"
+      ],
+      "detailedSteps": [
+        "Step 1 (Check A): Large latent heat of vaporisation cools hot roofs on sprinkling water. A is CORRECT.",
+        "Step 2 (Check B): Hot water always evaporates faster than cold water. B is INCORRECT.",
+        "Step 3 (Check C & D): High humidity slows evaporation, whereas higher wind speed, surface area, or temperature accelerate it. C and D are CORRECT."
+      ],
+      "commonMistake": "Don't confuse **sweating/condensation on an ice-cold glass tumbler** (atmospheric water vapour CONDENSING on cold glass!) with **evaporation through a porous clay *matka*** (water EVAPORATING outward to chill the *matka*!)!",
+      "explanation": "Sprinkling water cools hot rooftops via latent heat of vaporisation (A), humid air slows clothes drying (C), and higher wind speed/area/temperature boost evaporation (D). Hot water evaporates faster than cold water (B false). Correct choices: A, C, D.",
       "hint": "Check all four NCERT real-life evaporation examples (hot roof, rainy season laundry, humidity, temperature).",
       "marks": 2,
       "negativeMarking": false,
@@ -1198,10 +1432,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815863524-709d3e",
+      "id": "q-cbse9-chem1-21",
       "order": 21,
       "question": "Verify the temperature conversions below (taking $0^\\circ\\text{C} = 273\\text{ K}$) and select ALL CORRECT statements:",
       "type": "msq",
@@ -1214,7 +1449,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Correct. Melting point of pure ice at $1\\text{ atm}$ is $0^\\circ\\text{C} = 273\\text{ K}$ ($273.15\\text{ K}$)."
+          "explanation": "Correct. Ice point $= 0^\\circ\\text{C} = 273.15\\text{ K} \\approx 273\\text{ K}$."
         },
         {
           "letter": "B",
@@ -1222,7 +1457,7 @@
           "isCorrect": true,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Correct. Boiling point of pure water at $1\\text{ atm}$ is $100^\\circ\\text{C} = 373\\text{ K}$."
+          "explanation": "Correct. Steam point $= 100^\\circ\\text{C} = 100 + 273 = 373\\text{ K}$."
         },
         {
           "letter": "C",
@@ -1230,7 +1465,7 @@
           "isCorrect": true,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Correct. $300 - 273 = 27^\\circ\\text{C}$ (standard NCERT Exercise Q1!)."
+          "explanation": "Correct. $300 - 273 = 27^\\circ\\text{C}$ (NCERT Exercise Q1a!)."
         },
         {
           "letter": "D",
@@ -1238,7 +1473,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Incorrect. $-273 + 273 = 0\\text{ K}$ (Absolute Zero), NOT $546\\text{ K}$!"
+          "explanation": "Incorrect. $-273 + 273 = \\mathbf{0\\text{ K}}$ (**Absolute Zero** — the lowest possible temperature!), NOT $546\\text{ K}$ (which is $+273^\\circ\\text{C}$)!"
         }
       ],
       "answer": "",
@@ -1249,7 +1484,18 @@
         "B",
         "C"
       ],
-      "explanation": "Check all 4 temperature conversions ($T\\text{ K} = t^\\circ\\text{C} + 273$): (A) $0^\\circ\\text{C} = 273\\text{ K}$ (exact: $273.15\\text{ K}$) — TRUE! (B) $100^\\circ\\text{C} = 373\\text{ K}$ — TRUE! (C) $300\\text{ K} = 300 - 273 = 27^\\circ\\text{C}$ — TRUE! (D) $-273^\\circ\\text{C} = 0\\text{ K}$ (Absolute Zero—temperatures on the Kelvin scale are NEVER negative!), NOT $546\\text{ K}$ — FALSE!",
+      "shortAnswer": "A, B, C",
+      "keyConcept": "Anchor Temperatures on Celsius vs. Kelvin Scales: **Absolute Zero:** $-273^\\circ\\text{C} = 0\\text{ K}$ (never negative!). **Ice Melting:** $0^\\circ\\text{C} = 273\\text{ K}$. **Room Temp:** $27^\\circ\\text{C} = 300\\text{ K}$. **Water Boiling:** $100^\\circ\\text{C} = 373\\text{ K}$.",
+      "formulasUsed": [
+        "-273^\\circ\\text{C} = 0\\text{ K}, \\quad 0^\\circ\\text{C} = 273\\text{ K}, \\quad 27^\\circ\\text{C} = 300\\text{ K}, \\quad 100^\\circ\\text{C} = 373\\text{ K}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Check A & B): $0 + 273 = 273\\text{ K}$ and $100 + 273 = 373\\text{ K}$. A and B are CORRECT.",
+        "Step 2 (Check C): $300 - 273 = 27^\\circ\\text{C}$. C is CORRECT.",
+        "Step 3 (Check D): $-273 + 273 = 0\\text{ K} \\neq 546\\text{ K}$ (sign trap!). D is INCORRECT."
+      ],
+      "commonMistake": "Watch the negative sign in Option D! $+273^\\circ\\text{C} = 546\\text{ K}$, whereas **$-273^\\circ\\text{C} = 0\\text{ K}$** (Absolute Zero)!",
+      "explanation": "Ice melts at $273\\text{ K}$ (A), water boils at $373\\text{ K}$ (B), and $300\\text{ K} = 27^\\circ\\text{C}$ (C). $-273^\\circ\\text{C}$ equals $0\\text{ K}$ (Absolute Zero), not $546\\text{ K}$ (D false). Correct choices: A, B, C.",
       "hint": "Test $K = ^\\circ\\text{C} + 273$ on all four conversions carefully—especially Option D with $-273^\\circ\\text{C}$!",
       "marks": 2,
       "negativeMarking": false,
@@ -1257,10 +1503,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815863524-262653",
+      "id": "q-cbse9-chem1-22",
       "order": 22,
       "question": "Select ALL true statements about melting, boiling, sublimation, and deposition:",
       "type": "msq",
@@ -1273,7 +1520,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Correct. Higher melting point directly indicates stronger intermolecular forces holding particles in the solid lattice."
+          "explanation": "Correct. Verbatim NCERT sentence: stronger intermolecular attractions require higher temperature (higher MP) to break the crystal lattice!"
         },
         {
           "letter": "B",
@@ -1281,7 +1528,7 @@
           "isCorrect": true,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Correct. Steam at $373\\text{ K}$ carries extra latent heat of vaporisation, causing far more severe burns than boiling water at $373\\text{ K}$."
+          "explanation": "Correct. Condensing steam dumps an extra $22.6 \\times 10^5\\text{ J/kg}$ of latent heat directly onto skin before even cooling below $100^\\circ\\text{C}$ (NCERT Exercise Q8!)."
         },
         {
           "letter": "C",
@@ -1289,7 +1536,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Incorrect. Boiling is a BULK phenomenon (occurs throughout the liquid), while evaporation is a SURFACE phenomenon!"
+          "explanation": "Incorrect. Exactly swapped! **Boiling = BULK phenomenon** (bubbles form throughout the entire liquid at fixed BP); **Evaporation = SURFACE phenomenon** (occurs quietly at the top surface at ANY temperature below BP)!"
         },
         {
           "letter": "D",
@@ -1297,7 +1544,7 @@
           "isCorrect": true,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Correct. NCERT Fig 1.9: Solid $\\to$ Gas is Sublimation; Gas $\\to$ Solid directly is Deposition."
+          "explanation": "Correct. Exact NCERT Fig. 1.9 terminology: Solid $\\to$ Gas = Sublimation; Gas $\\to$ Solid = **Deposition**!"
         }
       ],
       "answer": "",
@@ -1308,7 +1555,19 @@
         "B",
         "D"
       ],
-      "explanation": "(A) True—melting point of a solid is a direct indicator of the strength of intermolecular forces of attraction between its particles (higher MP = stronger attraction!). (B) True—pure crystalline substances have sharp fixed melting points, whereas impurities lower melting point and broaden it. (C) False—at $100^\\circ\\text{C}$, STEAM causes far more severe burns than boiling water because steam carries extra latent heat of vaporisation! (D) True—deposition is the direct change of gas into solid without passing through liquid (NCERT Fig 1.9!).",
+      "shortAnswer": "A, B, D",
+      "keyConcept": "Boiling vs. Evaporation & Phase Triangle (NCERT Fig. 1.9): **Boiling** = bulk, fast, fixed BP, no cooling. **Evaporation** = surface, slow, ANY temperature below BP, ALWAYS causes cooling! **Sublimation** = Solid $\\to$ Gas; **Deposition** = Gas $\\to$ Solid.",
+      "formulasUsed": [
+        "\\text{Solid} \\underset{\\text{Deposition}}{\\overset{\\text{Sublimation}}{\\rightleftharpoons}} \\text{Gas}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Check A & B): MP indicates intermolecular force strength, and steam at $373\\text{ K}$ burns far worse than boiling water at $373\\text{ K}$ due to extra $L_v$. A and B are CORRECT.",
+        "Step 2 (Check C): Boiling is BULK; evaporation is SURFACE—Option C reverses them! C is INCORRECT.",
+        "Step 3 (Check D): Gas directly $\\to$ Solid is Deposition (NCERT Fig. 1.9). D is CORRECT."
+      ],
+      "commonMistake": "Watch the NCERT update in Fig. 1.9! Older editions used 'sublimation' for both arrows, whereas current NCERT strictly labels **Solid $\\to$ Gas = Sublimation** and **Gas $\\to$ Solid = Deposition**!",
+      "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><rect width='420' height='220' fill='#f8fafc' rx='10'/><text x='210' y='20' font-family='sans-serif' font-size='13' font-weight='bold' fill='#0f172a' text-anchor='middle'>NCERT Fig. 1.9: Interconversion Triangle of Three States</text><rect x='160' y='34' width='100' height='36' rx='8' fill='#dbeafe' stroke='#0284c7' stroke-width='2'/><text x='210' y='57' font-family='sans-serif' font-size='13' font-weight='bold' fill='#0369a1' text-anchor='middle'>SOLID</text><rect x='36' y='156' width='100' height='36' rx='8' fill='#dcfce7' stroke='#16a34a' stroke-width='2'/><text x='86' y='179' font-family='sans-serif' font-size='13' font-weight='bold' fill='#166534' text-anchor='middle'>LIQUID</text><rect x='284' y='156' width='100' height='36' rx='8' fill='#fef3c7' stroke='#d97706' stroke-width='2'/><text x='334' y='179' font-family='sans-serif' font-size='13' font-weight='bold' fill='#92400e' text-anchor='middle'>GAS</text><line x1='168' y1='72' x2='96' y2='152' stroke='#16a34a' stroke-width='2.5'/><text x='92' y='108' font-family='sans-serif' font-size='10' font-weight='bold' fill='#166534' text-anchor='end'>Fusion /</text><text x='92' y='122' font-family='sans-serif' font-size='10' font-weight='bold' fill='#0369a1' text-anchor='end'>Solidification</text><line x1='252' y1='72' x2='324' y2='152' stroke='#dc2626' stroke-width='2.5'/><text x='328' y='108' font-family='sans-serif' font-size='10' font-weight='bold' fill='#dc2626'>Sublimation →</text><text x='328' y='122' font-family='sans-serif' font-size='10' font-weight='bold' fill='#92400e'>← Deposition</text><line x1='140' y1='174' x2='280' y2='174' stroke='#d97706' stroke-width='2.5'/><text x='210' y='166' font-family='sans-serif' font-size='10' font-weight='bold' fill='#d97706' text-anchor='middle'>Vaporisation →</text><text x='210' y='190' font-family='sans-serif' font-size='10' font-weight='bold' fill='#0369a1' text-anchor='middle'>← Condensation</text></svg>",
+      "explanation": "Melting point reflects intermolecular attraction strength (A), steam at $373\\text{ K}$ burns worse than water due to extra $L_v$ (B), and gas-to-solid is deposition (D). Boiling is bulk while evaporation is surface (C false). Correct choices: A, B, D.",
       "hint": "Recall NCERT's exact wording: 'The melting point of a solid is an indication of...' and check NCERT Fig 1.9!",
       "marks": 2,
       "negativeMarking": false,
@@ -1316,10 +1575,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815863524-8f3356",
+      "id": "q-cbse9-chem1-23",
       "order": 23,
       "question": "Which statements about the 4th (Plasma) and 5th (Bose–Einstein Condensate) states of matter are CORRECT?",
       "type": "msq",
@@ -1332,7 +1592,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Correct. Indian physicist Satyendra Nath Bose laid the mathematical foundation (1920), which Albert Einstein extended to predict BEC!"
+          "explanation": "Correct. Kolkata's legendary physicist Prof. S.N. Bose (1920) sent his quantum statistics paper to Einstein, leading to the prediction of the 5th state: BEC!"
         },
         {
           "letter": "B",
@@ -1340,7 +1600,7 @@
           "isCorrect": false,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Incorrect. BEC requires SUPER-LOW temperatures near $0\\text{ K}$ and ultra-low density—heating a dense gas creates Plasma, not BEC!"
+          "explanation": "Incorrect. Completely opposite! BEC requires cooling an **ultra-low-density gas** ($\sim 1/100,000$ of air) to **super-low temperatures** near $0\\text{ K}$!"
         },
         {
           "letter": "C",
@@ -1348,7 +1608,7 @@
           "isCorrect": true,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Correct. Eric Cornell, Wolfgang Ketterle, and Carl Wieman shared the 2001 Nobel Prize in Physics for achieving BEC."
+          "explanation": "Correct. Achieved experimentally in 1995 by Cornell, Ketterle, and Wieman (2001 Nobel Prize in Physics!)."
         },
         {
           "letter": "D",
@@ -1356,7 +1616,7 @@
           "isCorrect": true,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Correct. Inside neon signs and fluorescent tubes, plasma emits characteristic colours depending on the nature of the gas filled."
+          "explanation": "Correct. Neon glows bright orange-red, helium/argon/mercury vapour emit distinct fluorescent colours!"
         }
       ],
       "answer": "",
@@ -1367,7 +1627,18 @@
         "C",
         "D"
       ],
-      "explanation": "Compare Bose–Einstein Condensate (BEC, 5th state) and Plasma (4th state) from NCERT Box: (A) True—Satyendra Nath Bose (1920) did the foundational calculations for a fifth state of matter, extended by Albert Einstein (hence Bose–Einstein Condensate!). (B) False—BEC is formed by cooling an ultra-low-density gas ($\\sim \\frac{1}{100,000}$ the density of normal air) to SUPER-LOW temperatures near absolute zero ($0\\text{ K}$), NOT high temperatures! (C) True—Cornell, Ketterle, and Wieman received the 2001 Nobel Prize in Physics for creating BEC experimentally. (D) True—Plasma glows in different colours depending on the specific gas (e.g., orange-red in neon, pale pink/blue in helium/argon).",
+      "shortAnswer": "A, C, D",
+      "keyConcept": "4th State (Plasma) vs. 5th State (BEC — S.N. Bose & Einstein): **Plasma** = super-HOT / high-voltage ionized gas (glow colour depends on gas). **BEC** = super-COLD (near $0\\text{ K}$) ultra-low-density gas ($\\sim 10^{-5} \\times$ normal air density)!",
+      "formulasUsed": [
+        "\\text{BEC: Ultra-Low Density } (\\sim 10^{-5}\\rho_{\\text{air}}) + \\text{Ultra-Low } T \\; (\\to 0\\text{ K})"
+      ],
+      "detailedSteps": [
+        "Step 1 (Check A & C): S.N. Bose + Einstein predicted BEC, formed by super-cooling an ultra-low-density gas near $0\\text{ K}$. A and C are CORRECT.",
+        "Step 2 (Check B): Heating a dense gas to millions of degrees produces Plasma (like the Sun), NOT BEC! B is INCORRECT.",
+        "Step 3 (Check D): Plasma discharge colour depends on the gas (e.g., orange-red for Neon). D is CORRECT."
+      ],
+      "commonMistake": "Remember BOTH conditions for BEC: **ultra-low DENSITY** AND **ultra-low TEMPERATURE**!",
+      "explanation": "S.N. Bose & Einstein predicted BEC (A), BEC forms by cooling an ultra-low-density gas near absolute zero (C), and plasma colour depends on the gas (D). Heating dense gas makes plasma, not BEC (B false). Correct choices: A, C, D.",
       "hint": "Check the NCERT Ch 1 enrichment box on S.N. Bose, Einstein, BEC (ultra-cold, ultra-low density), and Plasma!",
       "marks": 2,
       "negativeMarking": false,
@@ -1375,10 +1646,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815863524-187067",
+      "id": "q-cbse9-chem1-24",
       "order": 24,
       "question": "Select ALL scientifically accurate everyday observations explained by Class 9 Chemistry Chapter 1:",
       "type": "msq",
@@ -1391,7 +1663,7 @@
           "isCorrect": true,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Correct. Higher temperature increases kinetic energy and diffusion rate of aroma vapours, reaching metres away quickly (cold food requires coming close!)."
+          "explanation": "Correct. Exact NCERT Intext Q2: higher temperature boosts kinetic energy and diffusion rate of aroma vapours!"
         },
         {
           "letter": "B",
@@ -1399,7 +1671,7 @@
           "isCorrect": true,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Correct. Camphor, naphthalene, iodine, and ammonium chloride all undergo sublimation on heating."
+          "explanation": "Correct. Classic sublimable solids (also explains why naphthalene mothballs vanish slowly over weeks without leaving wet stains on clothes!)."
         },
         {
           "letter": "C",
@@ -1407,7 +1679,7 @@
           "isCorrect": false,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Incorrect. Dissolving common salt in water RAISES its boiling point above $100^\\circ\\text{C}$ (and lowers freezing point below $0^\\circ\\text{C}$)!"
+          "explanation": "Incorrect. Non-volatile dissolved impurities like $\\text{NaCl}$ **ELEVATE (RAISE)** the boiling point above $100^\\circ\\text{C}$ and **DEPRESS (LOWER)** the freezing point below $0^\\circ\\text{C}$!"
         },
         {
           "letter": "D",
@@ -1415,7 +1687,7 @@
           "isCorrect": true,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Correct. Higher kinetic energy of hot water molecules accelerates dissolution and diffusion of $\\text{CuSO}_4$."
+          "explanation": "Correct. Exact NCERT Activity 1.5: faster molecular motion in hot water speeds up dissolution and diffusion."
         }
       ],
       "answer": "",
@@ -1426,7 +1698,18 @@
         "B",
         "D"
       ],
-      "explanation": "(A) True—smell of hot sizzling food travels several metres in seconds because higher temperature raises kinetic energy and diffusion speed far above cold food! (B) True—camphor, ammonium chloride, iodine, and naphthalene sublime on gentle heating without forming liquid. (C) False—adding salt to water RAISES its boiling point above $100^\\circ\\text{C}$ and LOWERS its freezing point below $0^\\circ\\text{C}$ (impurities NEVER lower water's boiling point!). (D) True—because kinetic energy rises on heating, a crystal of copper sulphate dissolves and diffuses faster in hot water than cold water.",
+      "shortAnswer": "A, B, D",
+      "keyConcept": "Impurities & Phase Temperatures + Thermal Diffusion: Adding salt to water **WIDENS its liquid range**—freezing point DROPS below $0^\\circ\\text{C}$ (why salt melts icy roads!) AND boiling point RISES above $100^\\circ\\text{C}$!",
+      "formulasUsed": [
+        "\\text{Salt in Water} \\implies \\text{FP} < 0^\\circ\\text{C} \\; \\text{AND} \\; \\text{BP} > 100^\\circ\\text{C}"
+      ],
+      "detailedSteps": [
+        "Step 1 (Check A & D): Higher temperature boosts diffusion speed in both air (hot food) and water ($\\text{CuSO}_4$). A and D are CORRECT.",
+        "Step 2 (Check B): Camphor, naphthalene, and $\\text{NH}_4\\text{Cl}$ undergo direct sublimation. B is CORRECT.",
+        "Step 3 (Check C): Salt RAISES water's boiling point above $100^\\circ\\text{C}$ (never lowers it!). C is INCORRECT."
+      ],
+      "commonMistake": "Remember the clean impurity rule: adding salt pushes BOTH endpoints outward (**Freezing drops $< 0^\\circ\\text{C}$**, **Boiling rises $> 100^\\circ\\text{C}$**)!",
+      "explanation": "Higher temperature speeds aroma and $\\text{CuSO}_4$ diffusion (A, D), and camphor/naphthalene/$\\text{NH}_4\\text{Cl}$ sublime directly (B). Adding salt raises—not lowers—water's boiling point above $100^\\circ\\text{C}$ (C false). Correct choices: A, B, D.",
       "hint": "Check hot vs cold food smell, sublimable solids, and how impurities affect boiling point.",
       "marks": 2,
       "negativeMarking": false,
@@ -1434,10 +1717,11 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     },
     {
-      "id": "q-1798815863524-f7847c",
+      "id": "q-cbse9-chem1-25",
       "order": 25,
       "question": "Evaluate each conceptual statement carefully and select ALL that are CORRECT:",
       "type": "msq",
@@ -1450,7 +1734,7 @@
           "isCorrect": false,
           "index": 0,
           "imageUrl": "",
-          "explanation": "Incorrect. Among iron nail, chalk, and rubber band, the IRON NAIL has the strongest intermolecular attraction (hardest to break by hammering or stretching!)."
+          "explanation": "Incorrect. NCERT Activity 1.7 proves the EXACT opposite: an iron nail cannot be broken by hammering or cutting, proving IRON has far stronger inter-particle forces than brittle chalk!"
         },
         {
           "letter": "B",
@@ -1458,7 +1742,7 @@
           "isCorrect": true,
           "index": 1,
           "imageUrl": "",
-          "explanation": "Correct. Although granular salt pours to fill a jar, every single microscopic salt crystal keeps its fixed shape and volume—so it is strictly a solid!"
+          "explanation": "Correct. Exact NCERT explanation: whether poured into a round bottle or square jar, every single microscopic $\\text{NaCl}$ crystal keeps its exact cubic shape!"
         },
         {
           "letter": "C",
@@ -1466,7 +1750,7 @@
           "isCorrect": true,
           "index": 2,
           "imageUrl": "",
-          "explanation": "Correct. At its boiling point ($100^\\circ\\text{C}$ at $1\\text{ atm}$), water coexists as both liquid water and gaseous steam while absorbing latent heat."
+          "explanation": "Correct. At its boiling point ($100^\\circ\\text{C}$), liquid water and steam coexist in equilibrium while absorbing latent heat of vaporisation (NCERT Exercise Q5!)."
         },
         {
           "letter": "D",
@@ -1474,7 +1758,7 @@
           "isCorrect": false,
           "index": 3,
           "imageUrl": "",
-          "explanation": "Incorrect. Honey ($\\approx 1.4\\text{ g/cm}^3$) is DENSER than water ($1.0\\text{ g/cm}^3$), so $\\text{Water} < \\text{Honey} < \\text{Iron}$!"
+          "explanation": "Incorrect. Air is the LEAST dense gas, and viscous Honey ($\\approx 1.4\\text{ g/cm}^3$) is DENSER than Water ($1.0\\text{ g/cm}^3$)! Exact NCERT order: $\\text{Air} < \\text{Water} < \\text{Honey} < \\text{Iron}$!"
         }
       ],
       "answer": "",
@@ -1484,7 +1768,19 @@
         "B",
         "C"
       ],
-      "explanation": "Test each statement carefully: (A) False—iron nail, chalk, and rubber band differ in strength of intermolecular forces: iron nail has the STRONGEST attraction (hardest to break), chalk is brittle (weakest), NOT the reverse! (B) True—when salt is poured into jars of different shapes, each tiny individual salt crystal retains its own fixed cubical shape—that's why salt is a SOLID! (C) True—at $100^\\circ\\text{C}$ ($373\\text{ K}$), water can exist in BOTH liquid and gaseous (steam) states simultaneously during boiling. (D) False—density of a substance is $\\text{Mass} / \\text{Volume}$: in increasing order of density, $\\text{Air} < \\text{Cotton} < \\text{Water} < \\text{Honey} < \\text{Chalk} < \\text{Iron}$ (Honey is denser than Water, NOT less dense!).",
+      "shortAnswer": "B, C",
+      "keyConcept": "Master NCERT Intext Concept Verification: (1) Force strength: Iron nail $>$ Rubber band $>$ Chalk; (2) Density order: Air $<$ Exhaust $<$ Cotton $<$ Water $<$ Honey $<$ Chalk $<$ Iron; (3) At $0^\\circ\\text{C}$: Solid + Liquid coexist; At $100^\\circ\\text{C}$: Liquid + Gas coexist!",
+      "formulasUsed": [
+        "\\text{Density: } \\text{Air} < \\text{Cotton} < \\text{Water } (1.0) < \\text{Honey } (1.4) < \\text{Chalk} < \\text{Iron } (7.9)"
+      ],
+      "detailedSteps": [
+        "Step 1 (Check A): Iron nail has much stronger inter-particle forces than brittle chalk. A is INCORRECT.",
+        "Step 2 (Check B): Every individual granular salt crystal retains its fixed cubic shape $\\implies$ solid! B is CORRECT.",
+        "Step 3 (Check C): At $100^\\circ\\text{C}$ ($1\\text{ atm}$), water coexists as both liquid and steam. C is CORRECT.",
+        "Step 4 (Check D): Air is far lighter than water, and honey is denser than water ($\\text{Air} < \\text{Water} < \\text{Honey} < \\text{Iron}$). D is INCORRECT."
+      ],
+      "commonMistake": "Remember NCERT Exercise Q5 cleanly: State of water at $25^\\circ\\text{C} =$ **Liquid**; at $0^\\circ\\text{C} =$ **Solid and/or Liquid**; at $100^\\circ\\text{C} =$ **Liquid and/or Gas (Steam)**; at $250^\\circ\\text{C} =$ **Gas (Steam)**!",
+      "explanation": "Granular salt keeps fixed individual crystal shape (B true) and water coexists as liquid and steam at $100^\\circ\\text{C}$ (C true). Iron has stronger forces than chalk (A false) and density follows $\\text{Air} < \\text{Water} < \\text{Honey} < \\text{Iron}$ (D false). Correct choices: B, C.",
       "hint": "Check NCERT Intext ordering of density (Air, Cotton, Water, Honey, Chalk, Iron) and why granular salt is a solid!",
       "marks": 2,
       "negativeMarking": false,
@@ -1492,7 +1788,8 @@
       "imageUrl": "",
       "subject": "Chemistry",
       "difficulty": "hard",
-      "hasError": false
+      "hasError": false,
+      "solutionQuality": 3
     }
   ],
   "tags": [],
@@ -1500,7 +1797,7 @@
   "showCorrectAnswers": true,
   "randomizeQuestions": false,
   "isPublic": true,
-  "publishedAt": "2027-01-01T15:04:23.758Z",
+  "publishedAt": "2027-01-01T15:01:00.000Z",
   "publishedBy": "69edeed60cbdb69536343b6b",
   "publishedByName": "PrepGuide Officials",
   "isAdmin": true,
@@ -1508,5 +1805,5 @@
   "aiGrantId": "user-ai:69edeed60cbdb69536343b6b",
   "isAnonymous": false,
   "githubPath": "data/admin/cbse-class-9/tests/guide-my-prep-test-series-cbse-class-9-chemistry-c-5628db19.json",
-  "cdnUrl": "https://prepguidedata.launchyourconcept.com/data/admin/cbse-class-9/tests/guide-my-prep-test-series-cbse-class-9-chemistry-c-5628db19.json"
+  "cdnUrl": "https:\\/\\/prepguidedata.launchyourconcept.com\\/data\\/admin\\/cbse-class-9\\/tests\\/guide-my-prep-test-series-cbse-class-9-chemistry-c-5628db19.json"
 }
